@@ -75,7 +75,22 @@ git clone https://github.com/Nischhalsubba/nischhalsubba.com.np.git
 cd nischhalsubba.com.np
 ```
 
-Use the committed manifests and lockfiles to determine the supported runtime and development commands.
+The root and `site/` manifests declare Node.js 24.x and npm 11.x (`npm@11.17.0`). The root is a wrapper around the production site package.
+
+```bash
+# Install the site dependencies and start local development
+npm --prefix site ci
+npm --prefix site run dev
+
+# From the repository root: production build and full verification
+npm run build
+npm run validate
+
+# Preview the built site
+npm run preview
+```
+
+The build generates search discovery files from the canonical route manifest. Edit the manifest and generator rather than hand-editing generated sitemap or robots output. See [build pipeline](site/docs/build-pipeline.md), [discovery sources](site/src/discovery/README.md), and the publication evidence gate below. A passing local build is not proof of live deployment, indexing, or contact delivery.
 
 ## Design & accessibility
 
