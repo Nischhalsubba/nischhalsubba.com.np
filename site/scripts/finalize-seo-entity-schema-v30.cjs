@@ -29,6 +29,7 @@ const verifiedProfiles = [
   'https://www.behance.net/nischhal',
   'https://github.com/Nischhalsubba',
   'https://app.uxcel.com/ux/nischhal',
+  'https://contra.com/nischhal',
   'https://dribbble.com/Nischhal',
   'https://x.com/imnischhal',
 ];
