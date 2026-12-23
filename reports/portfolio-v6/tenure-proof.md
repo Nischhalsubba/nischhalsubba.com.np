@@ -15,7 +15,7 @@ The résumé at `site/src/workspace-home/assets/resume.pdf` already states 7+ ye
 | Mokshya — Product Designer | Mar 2024–Jul 2025 |
 | Idealaya — Product Designer | Aug–Dec 2025 |
 
-The eight records include an internship and a part-time role. Diagonal/Gurzu overlap, as do ESR/Tegzy in February 2023. At month-level resolution, their union covers 84 distinct calendar months through December 2025, approximately seven years. This is not an exact day-based or full-time-equivalent calculation, and elapsed time since August 2018 is not asserted as uninterrupted employment. The résumé separately lists MAS DataHub from October 2025 to Present; it is not added on top of overlapping employment to inflate tenure.
+The eight records include an internship and a part-time role. Diagonal/Gurzu overlap, as do ESR/Tegzy in February 2023. At month-level resolution, their union covers 84 distinct calendar months through December 2025, approximately seven years. This is not an exact day-based or full-time-equivalent calculation, and elapsed time since August 2018 is not asserted as uninterrupted employment. The résumé separately lists Confidential Enterprise ETL Platform from October 2025 to Present; it is not added on top of overlapping employment to inflate tenure.
 
 Updated current profile configuration, résumé generator, source metadata, current copy and build-stage templates from 6+ to 7+. Historical résumé PDFs and past audit evidence remain unchanged as dated artifacts; production `/assets/resume.pdf` is rebuilt from the updated profile configuration. The existing owner résumé download already says 7+.
 

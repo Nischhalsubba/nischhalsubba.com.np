@@ -69,7 +69,7 @@ The blog detail pages use the folder route pattern:
 
 - Do not add exaggerated impact metrics.
 - Do not mention NDA/confidential projects.
-- Keep MAS DataHub out of public portfolio pages.
+- Keep Confidential Enterprise ETL Platform out of public portfolio pages.
 - Use “contribution” wording when the work was part of a team.
 - Use “designed and built” only when Nischhal actually handled both design and front-end implementation.
 - Use project-specific language on detail pages. Avoid generic filler.
