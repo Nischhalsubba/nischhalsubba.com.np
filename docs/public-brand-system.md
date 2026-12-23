@@ -5,7 +5,7 @@ This file is the source of truth for public-facing identity and profile copy acr
 ## Canonical identity
 
 **Display name:** Nischhal Raj Subba  
-**Primary role:** Senior Product Designer  
+**Primary role:** Lead Product Designer at Idealaya  
 **Location:** Kathmandu, Nepal · Remote  
 **Primary domains:** SaaS · Fintech · Web3 · Complex software  
 **Differentiators:** Design systems · Complex workflows · Accessibility · Design-to-engineering delivery
@@ -19,15 +19,15 @@ This file is the source of truth for public-facing identity and profile copy acr
 
 ### One-line positioning
 
-Senior Product Designer turning complex product logic into clear workflows, scalable interface systems, and implementation-ready product decisions.
+Lead Product Designer turning complex product logic into clear workflows, scalable interface systems, and implementation-ready product decisions.
 
 ### Short bio
 
-Senior Product Designer based in Kathmandu, working across SaaS, fintech, Web3, and complex software. I design workflows, interfaces, design systems, and implementation-ready product experiences, with particular attention to high-trust states, accessibility, and design-to-engineering continuity.
+Lead Product Designer at Idealaya based in Kathmandu, working across SaaS, fintech, Web3, and complex software. I design workflows, interfaces, design systems, and implementation-ready product experiences, with particular attention to high-trust states, accessibility, and design-to-engineering continuity.
 
 ### Extended bio
 
-I’m Nischhal Raj Subba, a Senior Product Designer based in Kathmandu, Nepal. My work focuses on products that become difficult when roles, permissions, data, transactions, system states, and implementation constraints collide.
+I’m Nischhal Raj Subba, a Lead Product Designer at Idealaya based in Kathmandu, Nepal. My work focuses on products that become difficult when roles, permissions, data, transactions, system states, and implementation constraints collide.
 
 I work across product strategy, UX research, information architecture, interaction design, accessible UI, prototyping, design systems, and developer handoff. Front-end knowledge helps me make decisions that are practical to build, easier to document, and more resilient once shipped.
 
@@ -51,11 +51,11 @@ Do not give an inactive social profile equal visual weight to the portfolio, Lin
 
 ### LinkedIn headline
 
-Senior Product Designer | SaaS, Fintech & Web3 | Design Systems | Complex Workflows | Design-to-Engineering
+Lead Product Designer | SaaS, Fintech & Web3 | Design Systems | Complex Workflows | Design-to-Engineering
 
 ### LinkedIn About
 
-I’m a Senior Product Designer based in Kathmandu, working across SaaS, fintech, Web3, and complex software.
+I’m a Lead Product Designer at Idealaya based in Kathmandu, working across SaaS, fintech, Web3, and complex software.
 
 I’m most useful when a product has become structurally difficult: multi-role workflows, permissions, dense information, transactions, system states, reusable components, or a design-to-engineering handoff that is losing important context.
 
@@ -67,25 +67,25 @@ Selected work: https://nischhalsubba.com.np/
 
 ### GitHub profile line
 
-Senior Product Designer · Complex SaaS, Fintech & Web3 · Design Systems · Design-to-Engineering
+Lead Product Designer · Complex SaaS, Fintech & Web3 · Design Systems · Design-to-Engineering
 
 ### Uxcel bio
 
-Senior Product Designer focused on complex workflows, design systems, accessible interfaces, and stronger continuity between product design and implementation. Based in Kathmandu, Nepal.
+Lead Product Designer focused on complex workflows, design systems, accessible interfaces, and stronger continuity between product design and implementation. Based in Kathmandu, Nepal.
 
 ### Behance bio
 
-Senior Product Designer designing complex SaaS, fintech, Web3, and software products. Focused on workflow clarity, design systems, accessible interfaces, and implementation-ready handoff.
+Lead Product Designer designing complex SaaS, fintech, Web3, and software products. Focused on workflow clarity, design systems, accessible interfaces, and implementation-ready handoff.
 
 ### Dribbble bio
 
-Senior Product Designer · Product systems, complex workflows, SaaS, fintech, Web3, and implementation-aware interface design.
+Lead Product Designer · Product systems, complex workflows, SaaS, fintech, Web3, and implementation-aware interface design.
 
 ## Portfolio language rules
 
 ### Prefer
 
-- Senior Product Designer
+- Lead Product Designer
 - Product design
 - Complex workflows
 - Design systems

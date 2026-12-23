@@ -23,7 +23,7 @@ This document records the repository's production-safety rules for manual change
 
 - Approved source: the latest approved `hero-section-theme-demo` HTML.
 - Headline: `I turn complicated product logic into interfaces people can act on.`
-- Kicker: `Senior product designer · Kathmandu, Nepal · Remote`.
+- Kicker: `Lead product designer at Idealaya · Kathmandu, Nepal · Remote`.
 - Main portrait source: `/assets/images/portrait.png`.
 - Desktop layout follows the approved two-column `1320px` composition with the established `390 / 590` visual proportion.
 - Dark background: `#0b0c0a`.

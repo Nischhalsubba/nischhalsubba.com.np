@@ -2,7 +2,7 @@
 
 # nischhalsubba.com.np
 
-**The source repository for Nischhal Raj Subba, a Senior Product Designer focused on complex SaaS, fintech, design systems, and design-to-engineering delivery.**
+**The source repository for Nischhal Raj Subba, Lead Product Designer at Idealaya focused on complex SaaS, fintech, design systems, and design-to-engineering delivery.**
 
 ![Top language](https://img.shields.io/github/languages/top/Nischhalsubba/nischhalsubba.com.np?style=flat-square)
 ![Last commit](https://img.shields.io/github/last-commit/Nischhalsubba/nischhalsubba.com.np?style=flat-square)
@@ -50,7 +50,7 @@ flowchart LR
 
 ```mermaid
 flowchart TD
-    LAND["Land on site"] --> POSITION["Understand senior product-design focus"] --> CHOOSE{"What matters?"}
+    LAND["Land on site"] --> POSITION["Understand lead product-design focus"] --> CHOOSE{"What matters?"}
     CHOOSE -->|Work| CASE["Explore case studies"]
     CHOOSE -->|Thinking| BLOG["Read articles / notes"]
     CHOOSE -->|Fit| ABOUT["Review capabilities and proof"]
@@ -98,7 +98,7 @@ Keep project storytelling clear, images purposeful, headings meaningful, focus v
 
 ## SEO & discoverability
 
-Maintain unique titles and descriptions for portfolio and article pages, semantic headings, internal links between related work and writing, canonical URLs, sitemap/robots configuration, Open Graph metadata, meaningful image alt text, and structured `Person`, `Article`, or `CreativeWork` data where appropriate. Use accurate terms around **Senior Product Designer, complex SaaS, fintech UX, design systems, product strategy, workflow architecture, and design-to-engineering delivery** only where supported by actual work.
+Maintain unique titles and descriptions for portfolio and article pages, semantic headings, internal links between related work and writing, canonical URLs, sitemap/robots configuration, Open Graph metadata, meaningful image alt text, and structured `Person`, `Article`, or `CreativeWork` data where appropriate. Use accurate terms around **Lead Product Designer, complex SaaS, fintech UX, design systems, product strategy, workflow architecture, and design-to-engineering delivery** only where supported by actual work.
 
 ## Contribution flow
 

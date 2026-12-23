@@ -111,7 +111,7 @@ for (const file of manifest.html) {
     if (!person) throw new Error('[seo-entity-audit] index.html: canonical Person entity missing');
     if (person.name !== 'Nischhal Raj Subba') throw new Error(`[seo-entity-audit] index.html: canonical Person name mismatch: ${person.name || 'missing'}`);
     if (person.url !== `${site}/`) throw new Error(`[seo-entity-audit] index.html: Person URL mismatch: ${person.url || 'missing'}`);
-    if (person.jobTitle !== 'Senior Product Designer') throw new Error(`[seo-entity-audit] index.html: Person jobTitle mismatch: ${person.jobTitle || 'missing'}`);
+    if (person.jobTitle !== 'Lead Product Designer') throw new Error(`[seo-entity-audit] index.html: Person jobTitle mismatch: ${person.jobTitle || 'missing'}`);
     const sameAs = Array.isArray(person.sameAs) ? person.sameAs : [];
     if (sameAs.length !== requiredProfiles.length) {
       throw new Error(`[seo-entity-audit] index.html: Person.sameAs expected ${requiredProfiles.length} canonical profiles, found ${sameAs.length}`);

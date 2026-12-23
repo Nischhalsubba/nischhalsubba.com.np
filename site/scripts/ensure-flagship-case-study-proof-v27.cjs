@@ -79,15 +79,15 @@ function insertAfterLead(html, block) {
 
 /**
  * Function contract: identity
- * Purpose: Keep structured professional identity on the targeted routes aligned with the current Senior Product Designer positioning.
+ * Purpose: Keep structured professional identity on the targeted routes aligned with the current Lead Product Designer positioning.
  * Inputs: `html`
  * Side effects: No external side effects.
  * Returns: HTML with legacy Product Designer structured-data job titles normalized where present.
  */
 function identity(html) {
   return html
-    .replaceAll('"jobTitle":"Product Designer"', '"jobTitle":"Senior Product Designer"')
-    .replaceAll('"jobTitle": "Product Designer"', '"jobTitle": "Senior Product Designer"');
+    .replaceAll('"jobTitle":"Product Designer"', '"jobTitle":"Lead Product Designer"')
+    .replaceAll('"jobTitle": "Product Designer"', '"jobTitle": "Lead Product Designer"');
 }
 
 /**

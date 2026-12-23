@@ -125,7 +125,7 @@ function patchJsonLd(html, route) {
             node['@id'] = node['@id'] || personId;
             node.name = 'Nischhal Raj Subba';
             node.url = `${site}/`;
-            node.jobTitle = 'Senior Product Designer';
+            node.jobTitle = 'Lead Product Designer';
             node.alternateName = [...new Set([...asArray(node.alternateName), ...identityAliases])];
             node.sameAs = [...verifiedProfiles];
             personPatched = true;

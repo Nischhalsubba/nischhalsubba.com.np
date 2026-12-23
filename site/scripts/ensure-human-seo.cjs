@@ -25,7 +25,7 @@ const websiteId = `${site}/#website`;
 
 const coreMeta = {
   '/': {
-    title: 'Nischhal Raj Subba | Senior Product Designer',
+    title: 'Nischhal Raj Subba | Lead Product Designer',
     description: 'Product designer based in Nepal. I work on complex SaaS, Web3, fintech and software products, from product structure and interface design to design systems and handoff.',
   },
   '/projects': {
@@ -42,7 +42,7 @@ const coreMeta = {
   },
   '/contact': {
     title: 'Contact Nischhal Raj Subba',
-    description: 'Get in touch about senior product design roles or focused product work. Share the product, current friction, timeline and any useful links.',
+    description: 'Get in touch about lead product design roles or focused product work. Share the product, current friction, timeline and any useful links.',
   },
   '/privacy': {
     title: 'Privacy | Nischhal Raj Subba',
@@ -430,7 +430,7 @@ function schema(route, title, description, image, html) {
       '@type': 'Person',
       '@id': personId,
       name: 'Nischhal Raj Subba',
-      jobTitle: 'Senior Product Designer',
+      jobTitle: 'Lead Product Designer',
       url: `${site}/`,
       image: portrait,
       address: { '@type': 'PostalAddress', addressLocality: 'Kathmandu', addressCountry: 'NP' },

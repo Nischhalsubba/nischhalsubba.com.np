@@ -44,7 +44,7 @@ const manifest = {
 
 const humans = `/* TEAM */
 Owner: Nischhal Raj Subba
-Role: Senior Product Designer
+Role: Lead Product Designer at Idealaya
 Location: Nepal
 Contact: ${email}
 Website: ${SITE}/
