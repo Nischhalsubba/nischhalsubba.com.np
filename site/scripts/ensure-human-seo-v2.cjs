@@ -43,6 +43,7 @@ const projectMeta = {
   '/project-mokshya': ['Mokshya.io: Web3 Protocol Website | Nischhal Raj Subba'],
   '/project-pihub': ['piHub: Fintech Product UX | Nischhal Raj Subba'],
   '/project-orkest': ['Orkest HQ: Modular SaaS Product Design | Nischhal Raj Subba'],
+  '/project-confidential-enterprise-etl-platform': ['Confidential Enterprise ETL Platform — Data Integration Workflow UX | Nischhal Raj Subba'],
   '/project-neverwinter-parser': ['Neverwinter Live Parser: Data Product Case Study | Nischhal Raj Subba'],
   '/project-masteriyo': ['Masteriyo: LMS Product Design | Nischhal Raj Subba'],
   '/project-zapp': ['Zapp Today: Logistics Product Design | Nischhal Raj Subba'],

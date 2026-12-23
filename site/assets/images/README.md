@@ -4,7 +4,7 @@ This folder stores portfolio graphics, project thumbnails, blog covers, product 
 
 ## Important
 
-Do not upload NDA/confidential enterprise screenshots or MAS DataHub assets here.
+Do not upload NDA/confidential enterprise screenshots or confidential project assets here.
 
 ## Identity
 - `portrait.png` — profile portrait used on homepage/about pages

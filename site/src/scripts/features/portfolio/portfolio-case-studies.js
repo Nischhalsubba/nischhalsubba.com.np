@@ -420,7 +420,7 @@ function addAllWorkNote() {
   note.innerHTML = `
     <div class="case-label">Additional work and experience</div>
     <h2 class="section-title">Other confirmed work</h2>
-    <p class="body-large">This portfolio also reflects experience across MAS DataHub, Idealaya, Tegzy, ESR Tech, ThemeGrill, Gurzu, and Diagonal Softwares where relevant. Those entries should be expanded into full case studies only when project-specific scope, assets, and constraints are available.</p>
+    <p class="body-large">This portfolio also reflects experience across a confidential enterprise ETL platform at Idealaya, Tegzy, ESR Tech, ThemeGrill, Gurzu, and Diagonal Softwares where relevant. Those entries should be expanded into full case studies only when project-specific scope, assets, and constraints are available.</p>
   `;
   grid.closest('section')?.after(note);
 }

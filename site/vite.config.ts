@@ -501,6 +501,7 @@ export default defineConfig(   /** Callback contract: Perform the local callback
           projectZapp: page('project-zapp.html'),
           projectNeverwinterParser: page('project-neverwinter-parser.html'),
           projectOrkest: page('project-orkest.html'),
+          projectConfidentialEnterpriseEtlPlatform: page('project-confidential-enterprise-etl-platform.html'),
           projectSplashnode: page('project-splashnode.html'),
           projectGridLabs: page('project-grid-labs.html'),
           projectZakraFurniture: page('project-zakra-furniture.html'),

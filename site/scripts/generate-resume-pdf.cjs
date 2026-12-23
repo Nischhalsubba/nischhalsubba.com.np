@@ -49,11 +49,11 @@ const pages = [
   [
     'PROJECTS',
     '',
-    'MAS DataHub - Enterprise Data Integration Platform, Oct 2025 to Dec 2025',
+    'Confidential Enterprise ETL Platform (name withheld under NDA), Aug 2025 to Present',
     '- Designed workflow-heavy UX for enterprise data integration and automation.',
     '- Established layout patterns for complex screens: navigation, tables, panels, and system states.',
     '- Delivered high-fidelity prototypes and UI specifications to support consistent implementation.',
-    'https://masdatahub.com/',
+    'https://nischhalsubba.com.np/project-confidential-enterprise-etl-platform',
     '',
     'Yarsha - Web3 Chat + Transfers, Mar 2024 to Feb 2025',
     '- Designed messaging and transfer flows under Web3 constraints: wallet connection, trust, and clarity.',

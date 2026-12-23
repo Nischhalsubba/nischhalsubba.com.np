@@ -126,6 +126,17 @@ export const projects = [
     featured: false,
   },
   {
+    slug: 'confidential-enterprise-etl-platform',
+    title: "Confidential Enterprise ETL Platform",
+    route: '/project-confidential-enterprise-etl-platform.html',
+    category: "Enterprise SaaS · Data integration and complex workflows",
+    role: "Lead Product Designer",
+    tags: ["Enterprise SaaS","ETL","Workflow UX","Design systems"],
+    cover: '/assets/images/confidential-etl/01-overview.svg',
+    summary: "Governed data integration into an enterprise asset management system: visual mapping, validation, exception review, reconciliation, and audit. Client and product names withheld under NDA.",
+    featured: true,
+  },
+  {
     slug: 'splashnode',
     title: "Splashnode",
     route: '/project-splashnode.html',
