@@ -533,6 +533,7 @@
     },
     {
       "slug": "masteriyo",
+      "live": { "url": "https://masteriyo.com/", "label": "Live product ↗", "note": "Masteriyo — WordPress LMS (team product; my contribution scoped in this case study)" },
       "title": "Masteriyo",
       "category": "WordPress LMS · Collaborative product design",
       "role": "Product UI and UX contribution within a team",
@@ -647,6 +648,7 @@
     },
     {
       "slug": "mokshya",
+      "live": { "url": "https://mokshya.io/", "label": "Live product ↗", "note": "Mokshya.io — live website" },
       "title": "Mokshya.io",
       "category": "AI/Web3 R&D lab · Website communication",
       "role": "Website UX and product communication contribution",
