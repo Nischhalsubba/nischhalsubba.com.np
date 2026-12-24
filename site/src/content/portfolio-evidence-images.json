@@ -393,11 +393,11 @@
     "fileKey": "pYismUGSJo9vLjViMjZENz",
     "nodeId": "6092:253254",
     "source": "artifacts/figma-exports/yarsha/pYismUGSJo9vLjViMjZENz/0-1/6092-253254.png",
-    "source_sha256": "8e10ae34d8f12ca9656fa1e604581164e5e21ae2b6cf939da4230a7d28cc5aa7",
+    "source_sha256": "dad564d73fa8b2481273ab5bfb3c5245591b3a6f866c0bada3a85a4d9c1773e7",
     "alt": "Yarsha contact search preserves the entered query, Contacts and Invite tabs, empty result and keyboard.",
     "caption": "Yarsha contact search preserves the entered query, Contacts and Invite tabs, empty result and keyboard. Full original Figma frame; design content is sample data.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; HIRES_REEXPORT_2026_12_24",
     "presentation": "Complete mobile screen",
     "variants": [
       {
@@ -406,6 +406,27 @@
         "height": 812,
         "bytes": 14066,
         "sha256": "4a45626e359e8273ed96967f075dd8d542b6aaf925b5a1e77a6ab7300da3b02d"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-contact-empty-480-809961733136.svg",
+        "width": 480,
+        "height": 1039,
+        "bytes": 18893,
+        "sha256": "809961733136fba4eacb09e3e2953624530a802eb539c58797d410aa8532e85a"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-contact-empty-800-562c4e7bb94e.svg",
+        "width": 800,
+        "height": 1732,
+        "bytes": 33417,
+        "sha256": "562c4e7bb94e0ff2ec7cfa48e350350813e0d664a959ce3d021d294888285b5c"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-contact-empty-1125-3cf8250d685d.svg",
+        "width": 1125,
+        "height": 2436,
+        "bytes": 49876,
+        "sha256": "3cf8250d685d3ef437362a998989b29baa85655084cc0218b955a2842f7cb1c1"
       }
     ],
     "socialSrc": "/assets/images/evidence/yarsha-contact-empty-social-829d7bf9a993.png"
@@ -416,11 +437,11 @@
     "fileKey": "pYismUGSJo9vLjViMjZENz",
     "nodeId": "6092:253000",
     "source": "artifacts/figma-exports/yarsha/pYismUGSJo9vLjViMjZENz/0-1/6092-253000.png",
-    "source_sha256": "aedad8dd29d87c729fe2e0555a622b90eec90868ba0aaf2452fbc2fcd3311a73",
+    "source_sha256": "91b8d5d74b50710f31e0516217247fa325fd02ab95dc90dae3096d4a73245b96",
     "alt": "Yarsha contact directory pairs names and wallet identifiers with search and an add-contact action.",
     "caption": "Yarsha contact directory pairs names and wallet identifiers with search and an add-contact action. Full original Figma frame; design content is sample data.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; HIRES_REEXPORT_2026_12_24",
     "presentation": "Complete mobile screen",
     "variants": [
       {
@@ -429,6 +450,27 @@
         "height": 812,
         "bytes": 24308,
         "sha256": "5f5e83c6eea7355e68a7549ab26bc4c3abc779191ccb5c7067695a50c9652b06"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-contacts-480-115554ed0976.svg",
+        "width": 480,
+        "height": 1039,
+        "bytes": 34753,
+        "sha256": "115554ed0976f1fbc06b5392b7edca9a50c11526ec4c22fe0b631d504a6336a4"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-contacts-800-4df9b2094c87.svg",
+        "width": 800,
+        "height": 1732,
+        "bytes": 65673,
+        "sha256": "4df9b2094c87fa6e7da09f8ceedf1cad25efef11382041fd5f6db8b61dc48bc1"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-contacts-1125-ba26f11a6622.svg",
+        "width": 1125,
+        "height": 2436,
+        "bytes": 101660,
+        "sha256": "ba26f11a6622c56c8b9c98e5d66e57ea4020b031001877bd127a5d28e85d8bf8"
       }
     ],
     "socialSrc": "/assets/images/evidence/yarsha-contacts-social-2aa746755c98.png"
@@ -439,11 +481,11 @@
     "fileKey": "pYismUGSJo9vLjViMjZENz",
     "nodeId": "6092:253307",
     "source": "artifacts/figma-exports/yarsha/pYismUGSJo9vLjViMjZENz/0-1/6092-253307.png",
-    "source_sha256": "e92a7265788418913332d45e02e80134447fda87ece927efb87533b0bcad4301",
-    "alt": "Yarsha direct conversation keeps the contact identity, search and message composer in one screen.",
-    "caption": "Yarsha direct conversation keeps the contact identity, search and message composer in one screen. Full original Figma frame; design content is sample data.",
+    "source_sha256": "0ff26a3ab61fc83dff2a55bde2f2ce9fe489133de3bd2da068334dfdfa5ced22",
+    "alt": "Yarsha direct conversation keeps the contact identity, search and message composer in one screen; the sample thread is empty.",
+    "caption": "Yarsha direct conversation keeps the contact identity, search and message composer in one screen; the sample thread is empty. Full original Figma frame; design content is sample data.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; HIRES_REEXPORT_2026_12_24",
     "presentation": "Complete mobile screen",
     "variants": [
       {
@@ -452,6 +494,27 @@
         "height": 812,
         "bytes": 19428,
         "sha256": "8710318fbee68db088c21100674f1759a234c23d20b2d7f1e7ad58a8ad78bf2b"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-conversation-480-320a5ebaf04e.svg",
+        "width": 480,
+        "height": 1039,
+        "bytes": 24261,
+        "sha256": "320a5ebaf04e13b5c849a97709d4cc134e6dbd5a97a953daf0a843091c1231a6"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-conversation-800-57f7644103f1.svg",
+        "width": 800,
+        "height": 1732,
+        "bytes": 45685,
+        "sha256": "57f7644103f1ba071e6ef0e794d93f89e5b1f3df708ff305d3799cb0798d35b4"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-conversation-1125-24910d49b725.svg",
+        "width": 1125,
+        "height": 2436,
+        "bytes": 66796,
+        "sha256": "24910d49b725111ed12269d271c52b8cbfc089d1aa8e9f41e61c3e6e825d1db9"
       }
     ],
     "socialSrc": "/assets/images/evidence/yarsha-conversation-social-d448f77431ef.png"
@@ -462,11 +525,11 @@
     "fileKey": "pYismUGSJo9vLjViMjZENz",
     "nodeId": "6092:253312",
     "source": "artifacts/figma-exports/yarsha/pYismUGSJo9vLjViMjZENz/0-1/6092-253312.png",
-    "source_sha256": "1a8274d20c0c978e93b12691cdfd76901298021b145bad11f6d134f3cc5ee7fb",
-    "alt": "Yarsha profile connects a display identity, wallet address and shared media, groups and links.",
-    "caption": "Yarsha profile connects a display identity, wallet address and shared media, groups and links. Full original Figma frame; design content is sample data.",
+    "source_sha256": "473dbca7e181dcd9baac6e8d1f32a536d4ea649fd29c5f70a6fbbe3a93666df7",
+    "alt": "Yarsha profile connects a display identity, a wallet-address slot (not provided in the sample), and shared media, groups and links.",
+    "caption": "Yarsha profile connects a display identity, a wallet-address slot shown as not provided, and shared media, groups and links. Full original Figma frame; design content is sample data.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; HIRES_REEXPORT_2026_12_24",
     "presentation": "Complete mobile screen",
     "variants": [
       {
@@ -475,6 +538,27 @@
         "height": 812,
         "bytes": 43802,
         "sha256": "3f59ed4b2ac43091750aaef66b46a22e0c411aac06f697f108d9d552942784a0"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-profile-480-57ff14dab14c.svg",
+        "width": 480,
+        "height": 1039,
+        "bytes": 61977,
+        "sha256": "57ff14dab14c5ffc69d083d5581a958d4003dae899bc953a8d18587ff65a813f"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-profile-800-d56de84832ac.svg",
+        "width": 800,
+        "height": 1732,
+        "bytes": 116485,
+        "sha256": "d56de84832acd61e0d7b1332ba7bf53ed9c49c8122669ee2f8e2cda921c83a58"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-profile-1125-df0b6a38debe.svg",
+        "width": 1125,
+        "height": 2436,
+        "bytes": 179372,
+        "sha256": "df0b6a38debe196d1e6d280db832133458d36ec10c183345796dc2b74715f0be"
       }
     ],
     "socialSrc": "/assets/images/evidence/yarsha-profile-social-6fdc5d05ffea.png"
@@ -485,11 +569,11 @@
     "fileKey": "pYismUGSJo9vLjViMjZENz",
     "nodeId": "6092:253681",
     "source": "artifacts/figma-exports/yarsha/pYismUGSJo9vLjViMjZENz/0-1/6092-253681.png",
-    "source_sha256": "e8aea4a446dabc2789eaa4e7fd40804dc16d8756b0fb59b21deda69a139273ce",
+    "source_sha256": "59c6db48b41a590ab3e03935f1bf1f0119b0736b71c8853e4464c30a96d08b0b",
     "alt": "Yarsha Send Money starts with username or wallet-address search and familiar contacts.",
     "caption": "Yarsha Send Money starts with username or wallet-address search and familiar contacts. Full original Figma frame; design content is sample data.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; HIRES_REEXPORT_2026_12_24",
     "presentation": "Complete mobile screen",
     "variants": [
       {
@@ -498,6 +582,27 @@
         "height": 812,
         "bytes": 28638,
         "sha256": "22133880749ed6005e37f5211b5e16d0bccb0b07fb761dddf87da4df75553b60"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-recipient-selection-480-622bd14e9cd1.svg",
+        "width": 480,
+        "height": 1039,
+        "bytes": 41349,
+        "sha256": "622bd14e9cd178a617c43c8ded1cc126da2ae0b23f68e7c7bdbb7eb1ca970b0a"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-recipient-selection-800-4a01d58d9222.svg",
+        "width": 800,
+        "height": 1732,
+        "bytes": 81869,
+        "sha256": "4a01d58d92229ea2a5c08f4d6744d4349a4097c763f5c7676271c87f9c134fbc"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-recipient-selection-1125-e7329bc4222f.svg",
+        "width": 1125,
+        "height": 2436,
+        "bytes": 128232,
+        "sha256": "e7329bc4222f15e082b7ec3ed263f37f3698bfa825f4052532fb673a2f134e1e"
       }
     ],
     "socialSrc": "/assets/images/evidence/yarsha-recipient-selection-social-a4bbf8ef0ce7.png"
@@ -508,11 +613,11 @@
     "fileKey": "pYismUGSJo9vLjViMjZENz",
     "nodeId": "6092:253788",
     "source": "artifacts/figma-exports/yarsha/pYismUGSJo9vLjViMjZENz/0-1/6092-253788.png",
-    "source_sha256": "923cfe61006fb6b39fb2f2b670993674280a800849c32118613ae25171e0db87",
+    "source_sha256": "df4f000a62b311f397c11f74b1a120772fe47c6437320acf312e840f7a784782",
     "alt": "Yarsha token selection separates tokens from NFTs and pairs asset names with symbols and sample balances.",
     "caption": "Yarsha token selection separates tokens from NFTs and pairs asset names with symbols and sample balances. Full original Figma frame; design content is sample data.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; HIRES_REEXPORT_2026_12_24",
     "presentation": "Complete mobile screen",
     "variants": [
       {
@@ -521,6 +626,27 @@
         "height": 812,
         "bytes": 17108,
         "sha256": "d3363b9c13f8210682af9dd6f2960ac1cb0f726b54e1b2a1c04a42af1029903b"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-token-selection-480-32cf779e6c57.svg",
+        "width": 480,
+        "height": 1039,
+        "bytes": 25361,
+        "sha256": "32cf779e6c57b848f7bb1bc1292750012a3e9e39c9dd325137b1d02d32b9b0e7"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-token-selection-800-c1a4b25054ad.svg",
+        "width": 800,
+        "height": 1732,
+        "bytes": 46025,
+        "sha256": "c1a4b25054ad9cd057a4d612d0cf4976e048091efe3c5349b10fda64a9ee028b"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-token-selection-1125-dba2225469ad.svg",
+        "width": 1125,
+        "height": 2436,
+        "bytes": 68188,
+        "sha256": "dba2225469ad07ddd4688e2631e508a4248e5635ba3f649cc7ec0edf087ded0f"
       }
     ],
     "socialSrc": "/assets/images/evidence/yarsha-token-selection-social-474c9dd33499.png"
@@ -531,11 +657,11 @@
     "fileKey": "pYismUGSJo9vLjViMjZENz",
     "nodeId": "6092:254051",
     "source": "artifacts/figma-exports/yarsha/pYismUGSJo9vLjViMjZENz/0-1/6092-254051.png",
-    "source_sha256": "121aacb4608bce79185f37e316b36aa4d41d0c77fa9f654d82860a16ff3803d2",
+    "source_sha256": "c083f01e0f74bc0257f88d956dd8dee821deaa06b271960ef36688ce76dd954f",
     "alt": "Yarsha NFT selection uses collection artwork, collection names and sample counts.",
     "caption": "Yarsha NFT selection uses collection artwork, collection names and sample counts. Full original Figma frame; design content is sample data.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; HIRES_REEXPORT_2026_12_24",
     "presentation": "Complete mobile screen",
     "variants": [
       {
@@ -544,6 +670,27 @@
         "height": 812,
         "bytes": 22578,
         "sha256": "cb560d0601dec792bb237a9cdc6f1da4cd0cfb2eb441278e13ad2bc75d4a05c7"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-nft-selection-480-5f5eadf7be57.svg",
+        "width": 480,
+        "height": 1039,
+        "bytes": 31769,
+        "sha256": "5f5eadf7be57337cac8d99f00eee6a76d6482ae752581d19644116cd99442f36"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-nft-selection-800-45341e102d5b.svg",
+        "width": 800,
+        "height": 1732,
+        "bytes": 62665,
+        "sha256": "45341e102d5b59d7c815d7cbd0b8e47947a5fb275f05464fdbb598a1a060c3bc"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-nft-selection-1125-3e9fcc025902.svg",
+        "width": 1125,
+        "height": 2436,
+        "bytes": 94436,
+        "sha256": "3e9fcc0259024a67a4b9f909de213e55d9402b4086ec79a0c0f8ca51b8d5bfd4"
       }
     ],
     "socialSrc": "/assets/images/evidence/yarsha-nft-selection-social-fd168837b2ae.png"
@@ -554,11 +701,11 @@
     "fileKey": "pYismUGSJo9vLjViMjZENz",
     "nodeId": "6092:256565",
     "source": "artifacts/figma-exports/yarsha/pYismUGSJo9vLjViMjZENz/0-1/6092-256565.png",
-    "source_sha256": "bd18df388b4146e103dc0498be366e0aa17eb699baf63c08888a0c2b250e7445",
+    "source_sha256": "19cdc5563ebe448abb58180063384efa5858be87bddb63dd0abbaf1833702512",
     "alt": "Yarsha new-group screen lets the person select members before continuing.",
     "caption": "Yarsha new-group screen lets the person select members before continuing. Full original Figma frame; design content is sample data.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; HIRES_REEXPORT_2026_12_24",
     "presentation": "Complete mobile screen",
     "variants": [
       {
@@ -567,6 +714,27 @@
         "height": 812,
         "bytes": 25746,
         "sha256": "6f99bae6ad3d70bfb82e976ae4372acb722d4274d5d522ca658151108b014ed3"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-new-group-480-2b80428ad8ab.svg",
+        "width": 480,
+        "height": 1039,
+        "bytes": 38677,
+        "sha256": "2b80428ad8ab4823f9a4dba9147e9721381020bd4ada99740d25c213f7f003a2"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-new-group-800-078b9fc7b742.svg",
+        "width": 800,
+        "height": 1732,
+        "bytes": 74577,
+        "sha256": "078b9fc7b742e3f16b4a6508f84ddb48613e85cff24c0f9f4a7da0f0ae334fe7"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-new-group-1125-5e0bb6e5bfb3.svg",
+        "width": 1125,
+        "height": 2436,
+        "bytes": 115180,
+        "sha256": "5e0bb6e5bfb3466caace7c95c78b377ab1964e70489c915cfa3b37f6ca3b1d41"
       }
     ],
     "socialSrc": "/assets/images/evidence/yarsha-new-group-social-6643563fc1c8.png"
@@ -577,11 +745,11 @@
     "fileKey": "pYismUGSJo9vLjViMjZENz",
     "nodeId": "6092:255588",
     "source": "artifacts/figma-exports/yarsha/pYismUGSJo9vLjViMjZENz/0-1/6092-255588.png",
-    "source_sha256": "16a10ea26901a686369a7b168bee77b5331eca9cf3bffb19b30dbeada8a98318",
+    "source_sha256": "363d2021cbdad778def10179b250e0181b6b835ce534bf8ac18e0893ce4190a5",
     "alt": "Yarsha group details show the group identity, description, member roles and shared-content tabs.",
     "caption": "Yarsha group details show the group identity, description, member roles and shared-content tabs. Full original Figma frame; design content is sample data.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; HIRES_REEXPORT_2026_12_24",
     "presentation": "Complete mobile screen",
     "variants": [
       {
@@ -590,6 +758,27 @@
         "height": 812,
         "bytes": 20470,
         "sha256": "87b8f658368f4b804e5fb3ed022ade9c448b6be9a7cb3b49b033bec1fe910422"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-group-detail-480-fd8ba4519784.svg",
+        "width": 480,
+        "height": 1039,
+        "bytes": 29949,
+        "sha256": "fd8ba4519784edd2d41c11cab02d8f3f3d8a4b1d6cfa5878a62551bfe20bc2fa"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-group-detail-800-f3aa2ca0750c.svg",
+        "width": 800,
+        "height": 1732,
+        "bytes": 56473,
+        "sha256": "f3aa2ca0750cc05b032394e07b8b246257444b96bf64dcdc53cbb81ccbce7d4b"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-group-detail-1125-3d614e8f0ce5.svg",
+        "width": 1125,
+        "height": 2436,
+        "bytes": 87356,
+        "sha256": "3d614e8f0ce5cfd0498a79af9b278a7dd5c49b4e9816fef8c174b35f60e37981"
       }
     ],
     "socialSrc": "/assets/images/evidence/yarsha-group-detail-social-c25c8e4edec2.png"
@@ -600,11 +789,11 @@
     "fileKey": "pYismUGSJo9vLjViMjZENz",
     "nodeId": "6092:255626",
     "source": "artifacts/figma-exports/yarsha/pYismUGSJo9vLjViMjZENz/0-1/6092-255626.png",
-    "source_sha256": "6dcb5ec818bd933aef5dac246579c4ff0c0ad272eec7ce244338190fbf99b30d",
+    "source_sha256": "942260563320796f016a7e1be70d4a781f58c9456c3f42d97d188da62b6a5d5c",
     "alt": "Yarsha group invitation offers an invite link with separate Copy and Share actions.",
     "caption": "Yarsha group invitation offers an invite link with separate Copy and Share actions. Full original Figma frame; design content is sample data.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; HIRES_REEXPORT_2026_12_24",
     "presentation": "Complete mobile screen",
     "variants": [
       {
@@ -613,6 +802,27 @@
         "height": 812,
         "bytes": 9660,
         "sha256": "7288c5ee6bdcce928eda0d34dafd0e37ce7266cac1f5b555f0dcc4ab8b3567c0"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-group-invite-480-8def71f789e3.svg",
+        "width": 480,
+        "height": 1039,
+        "bytes": 14273,
+        "sha256": "8def71f789e3702e3b27ff3e664463d64d50ed8e377b6ecab5f656189b5c9163"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-group-invite-800-2e9db1bc6fec.svg",
+        "width": 800,
+        "height": 1732,
+        "bytes": 26937,
+        "sha256": "2e9db1bc6feca2d1da6d66706c0b4433f3284ec40dbd0bac218a006604b2e221"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-group-invite-1125-674988ec3db1.svg",
+        "width": 1125,
+        "height": 2436,
+        "bytes": 40836,
+        "sha256": "674988ec3db1f7754aff842cff9ec608ac2ba2916f29286a8635fe97e3bd8b28"
       }
     ],
     "socialSrc": "/assets/images/evidence/yarsha-group-invite-social-db12322403da.png"
@@ -623,11 +833,11 @@
     "fileKey": "pYismUGSJo9vLjViMjZENz",
     "nodeId": "6092:256260",
     "source": "artifacts/figma-exports/yarsha/pYismUGSJo9vLjViMjZENz/0-1/6092-256260.png",
-    "source_sha256": "5358d7abaa7067a32013d6bfca91b674ae758d5bf083797e686daa629d15fbd0",
-    "alt": "Yarsha in-conversation search retains the thread, a match count and previous and next controls.",
-    "caption": "Yarsha in-conversation search retains the thread, a match count and previous and next controls. Full original Figma frame; design content is sample data.",
+    "source_sha256": "e83c689f6f391e49082f1de84b6f2bc9e05b69525951969d39f8b99ea4f398e1",
+    "alt": "Yarsha in-conversation search retains the thread, a match count and previous and next controls; the sample query field is empty.",
+    "caption": "Yarsha in-conversation search retains the thread, a match count and previous and next controls; the sample query field is empty. Full original Figma frame; design content is sample data.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; HIRES_REEXPORT_2026_12_24",
     "presentation": "Complete mobile screen",
     "variants": [
       {
@@ -636,6 +846,27 @@
         "height": 812,
         "bytes": 34038,
         "sha256": "72ad7cc318c6041549e03b751af620c7d2d698a4d584bd17ecc990fc9b055175"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-chat-search-480-886e3b15c3ac.svg",
+        "width": 480,
+        "height": 1039,
+        "bytes": 48257,
+        "sha256": "886e3b15c3ac4259084c4219c1c5f50b9b134513846282534bd8c51869a85e6a"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-chat-search-800-af6a007bc6d7.svg",
+        "width": 800,
+        "height": 1732,
+        "bytes": 86785,
+        "sha256": "af6a007bc6d7857085b381922096bbebc47f75cd53c3973af3c85ddccfb99440"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-chat-search-1125-4fe3c273dea3.svg",
+        "width": 1125,
+        "height": 2436,
+        "bytes": 127668,
+        "sha256": "4fe3c273dea3042857f7b7b663b577f06bee9a22c4b4446d3c26bf105d291033"
       }
     ],
     "socialSrc": "/assets/images/evidence/yarsha-chat-search-social-9f0644f0b4e1.png"
@@ -646,11 +877,11 @@
     "fileKey": "pYismUGSJo9vLjViMjZENz",
     "nodeId": "6092:262038",
     "source": "artifacts/figma-exports/yarsha/pYismUGSJo9vLjViMjZENz/0-1/6092-262038.png",
-    "source_sha256": "a4c50043c42fb4320ef1c41ab31043114513d1c4275bb9b1574bd75a42ec0bdc",
-    "alt": "Yarsha transaction-detail design separates spent and received assets, destination, fee and explorer action.",
-    "caption": "Yarsha transaction-detail design separates spent and received assets, destination, fee and explorer action. Full original Figma frame; design content is sample data.",
+    "source_sha256": "6563ac79b9dd6e5d776e3d8208a38e3b4ed43ac9e99ebbe2d3ace6ac1dedc4d9",
+    "alt": "Yarsha transaction-detail design separates spent and received assets, destination and fee, with a disabled explorer action in a labelled demo transaction.",
+    "caption": "Yarsha transaction-detail design separates spent and received assets, destination and fee, with a disabled explorer action in a labelled demo transaction. Full original Figma frame; design content is sample data.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; HIRES_REEXPORT_2026_12_24",
     "presentation": "Complete mobile screen",
     "variants": [
       {
@@ -659,6 +890,27 @@
         "height": 812,
         "bytes": 15126,
         "sha256": "f191eb3d983e81230d57eeafda3d04a8cfb3fd2e1a5bb4c5d02a2b485fe25635"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-transaction-detail-480-422a1c3976c6.svg",
+        "width": 480,
+        "height": 1039,
+        "bytes": 27305,
+        "sha256": "422a1c3976c65a7f585833d2e2b69f2c8171f81603d3d5aefa8a687200da2836"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-transaction-detail-800-caf1c0d33c04.svg",
+        "width": 800,
+        "height": 1732,
+        "bytes": 49453,
+        "sha256": "caf1c0d33c0407423a6441ff4eedcb2b647c95ea3d286f311920cc816304baad"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-transaction-detail-1125-694efec91f1a.svg",
+        "width": 1125,
+        "height": 2436,
+        "bytes": 74556,
+        "sha256": "694efec91f1a6b8f7a587ebe047af0add3401d6a4078a996ba5712115f5d716c"
       }
     ],
     "socialSrc": "/assets/images/evidence/yarsha-transaction-detail-social-bf1e40b21a54.png"
@@ -1642,12 +1894,12 @@
     "fileKey": "pYismUGSJo9vLjViMjZENz",
     "nodeId": "6092:255560",
     "source": "artifacts/story-originals-2026-11-06/yarsha-edit-group.png",
-    "source_sha256": "a0717ae318100957102678a820a55994c7e4af3fbe3d0c8333cded8ada9fca8a",
+    "source_sha256": "006f9616b6c179e7072927b032f84daf45178b85c06b97780544816405ee27c6",
     "capturedAt": "2026-11-06T10:49:47.945077+00:00",
     "alt": "Yarsha group editor with name, description, administrator and member settings.",
     "caption": "Group details and membership settings stay together in the edit screen. Complete original Figma frame; sample design data.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; HIRES_REEXPORT_2026_12_24",
     "presentation": "Complete original screen; proportional resize; no crop or redaction",
     "variants": [
       {
@@ -1656,6 +1908,27 @@
         "height": 812,
         "bytes": 13794,
         "sha256": "af5b8a9b95747ab3c495f251bbc78e82d7217a0e3248bec35e4c19f67f7509dd"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-edit-group-480-f58a2d44a413.svg",
+        "width": 480,
+        "height": 1039,
+        "bytes": 21129,
+        "sha256": "f58a2d44a413e9e008fae7935e4eb7f7e7b7fd813f58beeb4ddf1dfd315d5f9e"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-edit-group-800-0e4e184a232b.svg",
+        "width": 800,
+        "height": 1732,
+        "bytes": 39353,
+        "sha256": "0e4e184a232b3e9c92972ec4f9bbcc4f6d4b0b4b38ff8b5eb82087d9c9ccc2cd"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-edit-group-1125-05a7ff96798e.svg",
+        "width": 1125,
+        "height": 2436,
+        "bytes": 58716,
+        "sha256": "05a7ff96798e3f3681d4cb240753525dca3fe69d03b16575235a3756e2637768"
       }
     ],
     "socialSrc": "/assets/images/evidence/yarsha-edit-group-social-5aaf6384c7b1.png"
@@ -1666,12 +1939,12 @@
     "fileKey": "pYismUGSJo9vLjViMjZENz",
     "nodeId": "6092:255618",
     "source": "artifacts/story-originals-2026-11-06/yarsha-group-administrators.png",
-    "source_sha256": "e2bdb71e350318421af08c668beb6a48c80205cb1548abecda0aa71d3ff294ad",
+    "source_sha256": "cba0345b84ba5bba01933cc57894f8c228d9091a4288d79a2cdd8de719149c0d",
     "capturedAt": "2026-11-06T10:49:48.071221+00:00",
     "alt": "Yarsha administrators screen showing the group owner and an Add admin action.",
     "caption": "The administrator list separates group ownership from adding another administrator. Complete original Figma frame; sample design data.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; HIRES_REEXPORT_2026_12_24",
     "presentation": "Complete original screen; proportional resize; no crop or redaction",
     "variants": [
       {
@@ -1680,6 +1953,27 @@
         "height": 812,
         "bytes": 8344,
         "sha256": "f4d2802f0b520c291f1998cdc5a7af87f8705fa86be5f2fee6d7aa89ec08e844"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-group-administrators-480-5b494d5d0223.svg",
+        "width": 480,
+        "height": 1039,
+        "bytes": 13085,
+        "sha256": "5b494d5d02232271bba9693c846322497c7b952fb60c66e305dddc1d4a409af2"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-group-administrators-800-996597e6d862.svg",
+        "width": 800,
+        "height": 1732,
+        "bytes": 24969,
+        "sha256": "996597e6d862c70242337e46f73aa03e8af05fe722b350d515bf6b410fa95342"
+      },
+      {
+        "src": "/assets/images/evidence/yarsha-group-administrators-1125-f3f4340ef640.svg",
+        "width": 1125,
+        "height": 2436,
+        "bytes": 37812,
+        "sha256": "f3f4340ef64022fa8fc23c700c269b6ffff1d396b3befc5cb995b183dbb640fc"
       }
     ],
     "socialSrc": "/assets/images/evidence/yarsha-group-administrators-social-e89f223fa38a.png"
