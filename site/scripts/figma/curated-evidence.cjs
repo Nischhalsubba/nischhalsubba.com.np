@@ -21,15 +21,15 @@ function figure(id) {
   const image = images.find(item => item.id === id);
   if (!image || image.permission !== 'OWNER_AUTHORIZED_REVIEW_BRANCH') throw new Error(`Unreviewed image: ${id}`);
   const largest = image.variants.at(-1);
-  const source = `https://www.figma.com/design/${image.fileKey}/?node-id=${image.nodeId.replaceAll(':', '-')}`;
-  return `<figure class="workspace-evidence-figure${largest.width < 600 ? ' workspace-evidence-mobile' : ''}" data-evidence-image="${escape(id)}"><img src="${escape(largest.src)}" srcset="${image.variants.map(item => `${escape(item.src)} ${item.width}w`).join(', ')}" sizes="${largest.width < 600 ? `(max-width: 460px) calc(100vw - 48px), ${largest.width}px` : '(max-width: 768px) calc(100vw - 48px), (max-width: 1200px) calc(100vw - 80px), 1000px'}" width="${largest.width}" height="${largest.height}" loading="lazy" decoding="async" alt="${escape(image.alt)}"><figcaption>${escape(image.caption)}</figcaption></figure><p class="workspace-evidence-source"><a href="${escape(source)}" target="_blank" rel="noopener noreferrer">Inspect the original Figma frame (access may be required)</a></p>`;
+  const source = image.fileKey && image.nodeId ? `<p class="workspace-evidence-source"><a href="https://www.figma.com/design/${image.fileKey}/?node-id=${image.nodeId.replaceAll(':', '-')}" target="_blank" rel="noopener noreferrer">Inspect the original Figma frame (access may be required)</a></p>` : '<p class="workspace-evidence-source">Captured from the interactive build; sample data.</p>';
+  return `<figure class="workspace-evidence-figure${largest.width < 600 ? ' workspace-evidence-mobile' : ''}" data-evidence-image="${escape(id)}"><img src="${escape(largest.src)}" srcset="${image.variants.map(item => `${escape(item.src)} ${item.width}w`).join(', ')}" sizes="${largest.width < 600 ? `(max-width: 460px) calc(100vw - 48px), ${largest.width}px` : '(max-width: 768px) calc(100vw - 48px), (max-width: 1200px) calc(100vw - 80px), 1000px'}" width="${largest.width}" height="${largest.height}" loading="lazy" decoding="async" alt="${escape(image.alt)}"><figcaption>${escape(image.caption)}</figcaption></figure>${source}`;
 }
 const sections = {
   'project-sajilo-hq.html': { title:'CRM decisions in the current design', paragraphs:[
     'The leads screen separates ownership views from search and filters. “All leads”, “My leads” and “Unassigned” answer different questions without changing the table’s underlying record model. Labeled statuses keep qualification visible alongside ownership.',
     'The create-lead screen groups contact information and qualification, then explains capture, qualification, assignment and conversion in a side panel. Its note that a lead score is calculated after saving makes a dependency visible before the user commits.',
     'These are current-labeled design artifacts from the supplied Sajilo file. They demonstrate interface decisions; they do not establish production adoption, research findings or a measured improvement. Validation should test whether people understand ownership, required information and the next step.'
-  ], images:['orkest-lead-list','orkest-lead-capture'] },
+  ], images:['sajilo-crm-leads','sajilo-crm-lead-new-form'] },
   'project-pihub.html': { title:'Application status as comparison evidence', paragraphs:[
     'The creditor design keeps submitted applications in a table with service, industry, timing and explicit status. “Approved” and “Awaiting Approval” remain readable text rather than color alone. This helps explain the intended status model without presenting the mock rows as financial results.',
     'The screen is evidence of a designed list state. It does not verify the approval process, the accuracy of sample amounts or how quickly an application was processed. Investor and administrator prototypes remain separate artifacts.'
@@ -45,19 +45,19 @@ const sections = {
   'blog/figma-handoff-notes-for-developers.html': { title:'A handoff note tied to an actual form', paragraphs:[
     'In the Sajilo create-lead design below, the interface says required information is marked and the score is calculated after saving. A useful handoff must resolve what the image leaves open: which fields the server requires, when duplicate email checking runs, whether a draft can omit required values, and what remains after a failed save.',
     'Write acceptance criteria around those decisions. For example: a failed save preserves entered values; an invalid field receives a text error; focus moves to an error summary only when it helps recovery; and a successful draft is distinguished from a created lead. These are proposed checks for implementation, not claims that the screenshot proves them.'
-  ], images:['orkest-lead-capture'] },
+  ], images:['sajilo-crm-lead-new-form'] },
   'blog/saas-dashboard-filter-ux.html': { title:'Separate ownership views from filter conditions', paragraphs:[
     'The Sajilo CRM design places All leads, My leads and Unassigned beside search and a Filters action. That hierarchy distinguishes a recurring ownership question from a temporary record condition. It also gives a review a concrete starting point: can someone tell which view is active before interpreting an empty result?',
     'The screenshot does not show the open filter panel, active filter chips or persistence rules. Do not infer those states from a closed button. During handoff, specify how combined conditions are displayed, how Clear all behaves, and whether changing an ownership view preserves or resets filters.'
-  ], images:['orkest-lead-list'] },
+  ], images:['sajilo-crm-leads'] },
   'blog/blog-good-handoff.html': { title:'Use a screen to expose unanswered behavior', paragraphs:[
     'A polished form can still leave important decisions unresolved. The Sajilo example names contact details, qualification, an owner and an initial status. Before implementation, clarify which values a draft requires, who can assign an owner and what happens if creating the lead fails.',
     'Keep these decisions next to the relevant frame and assign an owner to each open question. A screenshot is evidence of layout and visible content; a short state contract supplies behavior. Review both together instead of treating export delivery as a completed handoff.'
-  ], images:['orkest-lead-capture'] },
+  ], images:['sajilo-crm-lead-new-form'] },
   'blog/role-based-saas-dashboard-ux.html': { title:'A view is not an authorization boundary', paragraphs:[
     'All leads, My leads and Unassigned are visible choices in the Sajilo CRM design. They organize work by ownership, but the presence of a view does not prove who may read, edit or export a record.',
     'Document visibility and action permissions separately. Check a direct record URL, an export action and a stale session after access changes. These are implementation review scenarios; the design image cannot verify server authorization.'
-  ], images:['orkest-lead-list'] },
+  ], images:['sajilo-crm-leads'] },
   'blog/saas-dashboard-empty-state-ux-guide.html': { title:'Name the cause before choosing the action', paragraphs:[
     'Start with the evidence available to the interface. A new workspace with no records can offer a first-record action. An empty search should preserve the query and offer a clear way to broaden it. Restricted data needs an access explanation only when revealing that information is appropriate. A delayed synchronization needs an honest update state rather than a misleading “nothing here”.',
     'The Yarsha contact-search frame below is a mobile example of the same distinction, rather than a SaaS dashboard screenshot. It reports “No contact found” while retaining the search context. An Invite tab is visible, but the image alone does not establish what invitation does or whether it is the right recovery.',

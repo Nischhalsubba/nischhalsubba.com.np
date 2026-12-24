@@ -73,7 +73,7 @@ window.NRS_PROJECTS = [
     id: "sajilo-hq",
     title: "Sajilo HQ",
     href: "project-sajilo-hq.html",
-    thumbnail: "assets/images/project-orkest-cover.svg",
+    thumbnail: "assets/images/project-sajilo-hq-cover.svg",
     alt: "Sajilo finance dashboard interface showing chart of accounts and account details",
     category: "saas product ux",
     meta: ["Modular SaaS", "UX Architecture"],

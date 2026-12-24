@@ -19,7 +19,7 @@
             "Take an input. Its contract includes label, help, value, error, disabled behavior and content constraints, not only its height and border. The surrounding form owns some decisions, such as validation timing and submission state. Keeping those responsibilities distinct prevents a reusable input from accumulating unrelated product logic.",
             "In the Sajilo create-lead design, the visible form provides a concrete place to discuss that boundary. A reusable control can display an error, but the business rule that decides whether a lead is valid is not proved by the control's appearance."
           ],
-          "image": "orkest-lead-capture"
+          "image": "sajilo-crm-lead-new-form"
         },
         {
           "heading": "Treat content variation as part of the API",
@@ -128,7 +128,7 @@
             "Build the shared rule from those responsibilities, then document the differences that need to remain. The aim is to make another form easier to design and build."
           ],
           "images": [
-            "orkest-edit-lead"
+            "sajilo-crm-lead-detail"
           ]
         },
         {
@@ -151,7 +151,7 @@
             "Sajilo combines a readiness message with a conversion action in the panel below. The panel can share text and action styling with other tasks, while the CRM owns the rule for readiness and the records that conversion creates.",
             "That is a useful limit for a small library: reuse the presentation without embedding one product workflow in a generic component."
           ],
-          "image": "orkest-conversion-readiness"
+          "image": "sajilo-crm-opportunities"
         }
       ],
       "related": [
@@ -169,7 +169,7 @@
         ]
       ],
       "updatedAt": "2026-11-06",
-      "leadEvidence": "orkest-conversion-readiness"
+      "leadEvidence": "sajilo-crm-opportunities"
     },
     {
       "slug": "blog-service-websites",
@@ -289,7 +289,7 @@
             "Keep the contribution and outcome limits clear, but do not make every paragraph sound like a disclaimer. Put the useful screen beside the decision it helps the reader understand."
           ],
           "images": [
-            "orkest-module-directory"
+            "sajilo-overview-cover"
           ]
         },
         {

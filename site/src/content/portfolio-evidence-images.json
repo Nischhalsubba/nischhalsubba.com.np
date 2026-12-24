@@ -1,42 +1,5 @@
 [
   {
-    "id": "orkest-lead-capture",
-    "project": "Sajilo HQ",
-    "fileKey": "k2qY1tdrTDdm1iFry9Qq4F",
-    "nodeId": "160:386",
-    "source": "artifacts/figma-exports/orkest/k2qY1tdrTDdm1iFry9Qq4F/157-2/160-386.png",
-    "source_sha256": "2ffae670af1de943df404a1047fa5fb37b06ccd80bb48efad742fd6b35f56aac",
-    "alt": "Sajilo create-lead screen with grouped contact and qualification fields and a next-step explanation.",
-    "caption": "Sajilo create-lead screen with grouped contact and qualification fields and a next-step explanation. Full original Figma frame; design content is sample data.",
-    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
-    "presentation": "Complete original screen",
-    "variants": [
-      {
-        "src": "/assets/images/evidence/orkest-lead-capture-480-ca6c3112ca49.webp",
-        "width": 480,
-        "height": 350,
-        "bytes": 13312,
-        "sha256": "ca6c3112ca49555bcae00d5ed80d6d0e8c048c5084baa7bf2786d1427ad0c009"
-      },
-      {
-        "src": "/assets/images/evidence/orkest-lead-capture-800-8108256e5d88.webp",
-        "width": 800,
-        "height": 583,
-        "bytes": 30186,
-        "sha256": "8108256e5d88e64d6fa9419450fcaef13aad017701216d435a316cf74a598ca9"
-      },
-      {
-        "src": "/assets/images/evidence/orkest-lead-capture-1240-c7e16c798757.webp",
-        "width": 1240,
-        "height": 904,
-        "bytes": 56972,
-        "sha256": "c7e16c7987578e24eeb01b377f5216bd7a11834c296f9a2a51f242bf966be6e6"
-      }
-    ],
-    "socialSrc": "/assets/images/evidence/orkest-lead-capture-social-e119b1cfef76.png"
-  },
-  {
     "id": "zapp-account-entry",
     "project": "Zapp Today",
     "fileKey": "dRPI1NQ1uEFJTgdGKSwoaL",
@@ -118,43 +81,6 @@
       }
     ],
     "socialSrc": "/assets/images/evidence/zapp-parcel-details-social-b5d329371935.png"
-  },
-  {
-    "id": "orkest-conversion-readiness",
-    "project": "Sajilo HQ",
-    "fileKey": "k2qY1tdrTDdm1iFry9Qq4F",
-    "nodeId": "160:387",
-    "source": "artifacts/figma-exports/orkest/k2qY1tdrTDdm1iFry9Qq4F/157-2/160-387.png",
-    "source_sha256": "cabfdf00f4b319d966da9f6a45015bc9793dd5c4d3242dc22dee864df5b5a6d9",
-    "alt": "Sajilo full lead-detail workspace connects record identity, activity history and conversion readiness.",
-    "caption": "Sajilo full lead-detail workspace connects record identity, activity history and conversion readiness. Full original Figma frame; design content is sample data.",
-    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
-    "presentation": "Complete original screen",
-    "variants": [
-      {
-        "src": "/assets/images/evidence/orkest-conversion-readiness-480-9445d84d687d.webp",
-        "width": 480,
-        "height": 350,
-        "bytes": 14112,
-        "sha256": "9445d84d687de58aecebb596ac0814f1959edcf215c9225e698d25937af3a806"
-      },
-      {
-        "src": "/assets/images/evidence/orkest-conversion-readiness-800-636577d28dee.webp",
-        "width": 800,
-        "height": 583,
-        "bytes": 32018,
-        "sha256": "636577d28dee2f185df995db4b969665cebae96a99a80103d597014a805aac29"
-      },
-      {
-        "src": "/assets/images/evidence/orkest-conversion-readiness-1240-02f790e40a01.webp",
-        "width": 1240,
-        "height": 904,
-        "bytes": 60044,
-        "sha256": "02f790e40a0140f04c37abdf6010a93b9ede16c7fd2c5006a4632659d0b7c9e9"
-      }
-    ],
-    "socialSrc": "/assets/images/evidence/orkest-conversion-readiness-social-0fc4fb9f21ac.png"
   },
   {
     "id": "pihub-access-denied",
@@ -423,43 +349,6 @@
       }
     ],
     "socialSrc": "/assets/images/evidence/zapp-delivery-complete-social-07a0c6ba3da7.png"
-  },
-  {
-    "id": "orkest-lead-list",
-    "project": "Sajilo HQ",
-    "fileKey": "k2qY1tdrTDdm1iFry9Qq4F",
-    "nodeId": "160:380",
-    "source": "artifacts/figma-exports/orkest/k2qY1tdrTDdm1iFry9Qq4F/157-2/160-380.png",
-    "source_sha256": "81a06b117f8d3a2d7d5c7026317b6c3290e4c84f50c3f5d35e49af8410345989",
-    "alt": "Sajilo leads workspace with summary cards, ownership views, search, filters and the complete record table.",
-    "caption": "Sajilo leads workspace with summary cards, ownership views, search, filters and the complete record table. Full original Figma frame; design content is sample data.",
-    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
-    "presentation": "Complete original screen",
-    "variants": [
-      {
-        "src": "/assets/images/evidence/orkest-lead-list-480-ca7e452bdbcd.webp",
-        "width": 480,
-        "height": 350,
-        "bytes": 13712,
-        "sha256": "ca7e452bdbcdbd7afb0c0bf1e46ca95698d0017e9e466c9536133e4312e937ff"
-      },
-      {
-        "src": "/assets/images/evidence/orkest-lead-list-800-b51f2daf43cc.webp",
-        "width": 800,
-        "height": 583,
-        "bytes": 29728,
-        "sha256": "b51f2daf43cc1cf33e1a96d157879031df9742c8fba2093904dfb86cb6ebcb97"
-      },
-      {
-        "src": "/assets/images/evidence/orkest-lead-list-1240-e6745d9b7a86.webp",
-        "width": 1240,
-        "height": 904,
-        "bytes": 55878,
-        "sha256": "e6745d9b7a8699308f86fa31d709fe47c39be5f9ffec692932343fb8ae5f9443"
-      }
-    ],
-    "socialSrc": "/assets/images/evidence/orkest-lead-list-social-649b4a4e0554.png"
   },
   {
     "id": "pihub-application-status",
@@ -773,117 +662,6 @@
       }
     ],
     "socialSrc": "/assets/images/evidence/yarsha-transaction-detail-social-bf1e40b21a54.png"
-  },
-  {
-    "id": "orkest-lead-filters",
-    "project": "Sajilo HQ",
-    "fileKey": "k2qY1tdrTDdm1iFry9Qq4F",
-    "nodeId": "246:14560",
-    "source": "artifacts/figma-exports/orkest/k2qY1tdrTDdm1iFry9Qq4F/157-2/246-14560.png",
-    "source_sha256": "a9dca854baaf817eabc4729afa400013d93fabc15ed4dd2da56999a9783c8338",
-    "alt": "Sajilo lead-filter form separates criteria from scope and the action to apply filters.",
-    "caption": "Sajilo lead-filter form separates criteria from scope and the action to apply filters. Full original Figma frame; design content is sample data.",
-    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
-    "presentation": "Complete original screen",
-    "variants": [
-      {
-        "src": "/assets/images/evidence/orkest-lead-filters-480-10239e3c71a7.webp",
-        "width": 480,
-        "height": 350,
-        "bytes": 13098,
-        "sha256": "10239e3c71a7a7d0510c4d6b115d4ed4bb880c3c8e3c3955e1121409b7a04ac4"
-      },
-      {
-        "src": "/assets/images/evidence/orkest-lead-filters-800-af66f7153942.webp",
-        "width": 800,
-        "height": 583,
-        "bytes": 30570,
-        "sha256": "af66f7153942aefde45a4d3ac39f8ebc5c9d05a8e1814496cf5b8aa2d8bb68ed"
-      },
-      {
-        "src": "/assets/images/evidence/orkest-lead-filters-1240-5bb33ef5f6c1.webp",
-        "width": 1240,
-        "height": 904,
-        "bytes": 57130,
-        "sha256": "5bb33ef5f6c191dd252a384ae10717a9cbbc6b0b00edbca1f71d1fad1b319b2c"
-      }
-    ],
-    "socialSrc": "/assets/images/evidence/orkest-lead-filters-social-f149950484f0.png"
-  },
-  {
-    "id": "orkest-lead-filter-error",
-    "project": "Sajilo HQ",
-    "fileKey": "k2qY1tdrTDdm1iFry9Qq4F",
-    "nodeId": "246:15008",
-    "source": "artifacts/figma-exports/orkest/k2qY1tdrTDdm1iFry9Qq4F/157-2/246-15008.png",
-    "source_sha256": "158f15375d1e9b6e3ddebc60aa28f14237fbc941aa7aeca100a877522e53897c",
-    "alt": "Sajilo filter review state presents field feedback while retaining the surrounding workspace.",
-    "caption": "Sajilo filter review state presents field feedback while retaining the surrounding workspace. Full original Figma frame; design content is sample data.",
-    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
-    "presentation": "Complete original screen",
-    "variants": [
-      {
-        "src": "/assets/images/evidence/orkest-lead-filter-error-480-9076c88a1f17.webp",
-        "width": 480,
-        "height": 350,
-        "bytes": 13476,
-        "sha256": "9076c88a1f17e6134afc39949b567458da1dd4fa4f71ad4cee9f697bbd4680af"
-      },
-      {
-        "src": "/assets/images/evidence/orkest-lead-filter-error-800-3ece43adb272.webp",
-        "width": 800,
-        "height": 583,
-        "bytes": 30922,
-        "sha256": "3ece43adb272188de624e54be21491da5c56320c2a1af6be7366d1e465f999ac"
-      },
-      {
-        "src": "/assets/images/evidence/orkest-lead-filter-error-1240-3348586a0934.webp",
-        "width": 1240,
-        "height": 904,
-        "bytes": 57636,
-        "sha256": "3348586a0934f79b5f48462e37372f866605943ca415c99e692e7a5d7bb9ff48"
-      }
-    ],
-    "socialSrc": "/assets/images/evidence/orkest-lead-filter-error-social-62d490e9571c.png"
-  },
-  {
-    "id": "orkest-lead-filter-confirmation",
-    "project": "Sajilo HQ",
-    "fileKey": "k2qY1tdrTDdm1iFry9Qq4F",
-    "nodeId": "246:15456",
-    "source": "artifacts/figma-exports/orkest/k2qY1tdrTDdm1iFry9Qq4F/157-2/246-15456.png",
-    "source_sha256": "2fc775ba6429c99051db49076fd787e49b5da34fadfff8f82c85fd453e0fca1b",
-    "alt": "Sajilo filter confirmation presents the reviewed request and the next available action.",
-    "caption": "Sajilo filter confirmation presents the reviewed request and the next available action. Full original Figma frame; design content is sample data.",
-    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
-    "presentation": "Complete original screen",
-    "variants": [
-      {
-        "src": "/assets/images/evidence/orkest-lead-filter-confirmation-480-947e42e57ecc.webp",
-        "width": 480,
-        "height": 350,
-        "bytes": 12522,
-        "sha256": "947e42e57ecc3cc3c85db596537eb9681c5c087c3bd0af7f4851afe326af1bec"
-      },
-      {
-        "src": "/assets/images/evidence/orkest-lead-filter-confirmation-800-1ac1f8bf0d22.webp",
-        "width": 800,
-        "height": 583,
-        "bytes": 28936,
-        "sha256": "1ac1f8bf0d221a94b43c3798598f8efcc40282c1c347e61f67e9550ea5895d31"
-      },
-      {
-        "src": "/assets/images/evidence/orkest-lead-filter-confirmation-1240-c78be47020d9.webp",
-        "width": 1240,
-        "height": 904,
-        "bytes": 53494,
-        "sha256": "c78be47020d9baad1abf0dfbcbe30e8294e308fd7e2c0d2b519fab43da9326a9"
-      }
-    ],
-    "socialSrc": "/assets/images/evidence/orkest-lead-filter-confirmation-social-819ca5a6b66d.png"
   },
   {
     "id": "pihub-investor-products",
@@ -1859,80 +1637,6 @@
     "socialSrc": "/assets/images/evidence/hamro-idea-project-detail-social-13b63ba4b2f9.png"
   },
   {
-    "id": "orkest-module-directory",
-    "project": "Sajilo HQ",
-    "fileKey": "k2qY1tdrTDdm1iFry9Qq4F",
-    "nodeId": "404:33597",
-    "source": "artifacts/figma-exports/orkest/k2qY1tdrTDdm1iFry9Qq4F/157-2/404-33597.png",
-    "source_sha256": "dc7921f0b3b8b68855fccefb1cad521570de70a52dd671b0ec0ea0f2d0ea96c4",
-    "alt": "Sajilo current module directory groups workspace capabilities into navigable business areas.",
-    "caption": "Sajilo current module directory groups workspace capabilities into navigable business areas. Complete original Figma frame; design content is sample data.",
-    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
-    "presentation": "Complete original screen",
-    "variants": [
-      {
-        "src": "/assets/images/evidence/orkest-module-directory-480-1c2e9e3a5eb7.webp",
-        "width": 480,
-        "height": 350,
-        "bytes": 11244,
-        "sha256": "1c2e9e3a5eb7b1dfde9c26d978a2e213913f263798ebc9ab900d637f311ad632"
-      },
-      {
-        "src": "/assets/images/evidence/orkest-module-directory-800-a225bfe79f67.webp",
-        "width": 800,
-        "height": 583,
-        "bytes": 25366,
-        "sha256": "a225bfe79f6702af84bfd80f1204f6dd178ed97ecf95eb845059cecd1995be9a"
-      },
-      {
-        "src": "/assets/images/evidence/orkest-module-directory-1240-0d3ebfcef26d.webp",
-        "width": 1240,
-        "height": 904,
-        "bytes": 49996,
-        "sha256": "0d3ebfcef26dafd9b78a2a4544f5060d0479e57189ed4823a9429562382956ed"
-      }
-    ],
-    "socialSrc": "/assets/images/evidence/orkest-module-directory-social-de2903fa1e16.png"
-  },
-  {
-    "id": "orkest-edit-lead",
-    "project": "Sajilo HQ",
-    "fileKey": "k2qY1tdrTDdm1iFry9Qq4F",
-    "nodeId": "247:19849",
-    "source": "artifacts/figma-exports/orkest/k2qY1tdrTDdm1iFry9Qq4F/157-2/247-19849.png",
-    "source_sha256": "b4aba863d13c9dc15cbb1b2175c9518a60e6424fea535d85f84c1a98f29571ae",
-    "alt": "Sajilo supporting edit-lead form keeps record fields, save behavior and duplicate-check guidance together.",
-    "caption": "Sajilo supporting edit-lead form keeps record fields, save behavior and duplicate-check guidance together. Complete original Figma frame; design content is sample data.",
-    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
-    "presentation": "Complete original screen",
-    "variants": [
-      {
-        "src": "/assets/images/evidence/orkest-edit-lead-480-69dec461a993.webp",
-        "width": 480,
-        "height": 350,
-        "bytes": 12288,
-        "sha256": "69dec461a9936421b6255d21f495a5721bad762e0def40ee2f1d5bfeed36f587"
-      },
-      {
-        "src": "/assets/images/evidence/orkest-edit-lead-800-1946f582beda.webp",
-        "width": 800,
-        "height": 583,
-        "bytes": 28412,
-        "sha256": "1946f582beda7c483f943a56e48fea683c9374512a745d6b842df7e4d751e9e7"
-      },
-      {
-        "src": "/assets/images/evidence/orkest-edit-lead-1240-6597e7b7e0e3.webp",
-        "width": 1240,
-        "height": 904,
-        "bytes": 53254,
-        "sha256": "6597e7b7e0e3666a39c874d899b440c1f2ee8773df922bdfadc49b5ca9459d7c"
-      }
-    ],
-    "socialSrc": "/assets/images/evidence/orkest-edit-lead-social-c9ac7b5badfa.png"
-  },
-  {
     "id": "yarsha-edit-group",
     "project": "Yarsha",
     "fileKey": "pYismUGSJo9vLjViMjZENz",
@@ -2141,5 +1845,794 @@
       }
     ],
     "socialSrc": "/assets/images/evidence/pihub-admin-credit-review-social-1f1f32c606c0.png"
+  },
+  {
+    "id": "sajilo-overview-cover",
+    "project": "Sajilo HQ",
+    "source": "artifacts/live-captures/sajilo-hq/01-overview-cover.png",
+    "source_sha256": "d6bd2cad3115840aaffd84f46b236e136e19e7035911c65a824a6d513ebab68d",
+    "alt": "Dark cover screen reading SAJILO HQ — One platform. Every business operation, with CRM, Sales, Inventory and Finance listed.",
+    "caption": "Sajilo HQ — one platform for every business operation. Captured from the interactive build; sample data.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "MOCK_DATA_LIVE_BUILD_CAPTURE_2026_12_24",
+    "presentation": "Interactive build capture",
+    "capturedAt": "2026-12-24",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/sajilo-overview-cover-480-89bd987c0084.svg",
+        "width": 480,
+        "height": 264,
+        "bytes": 6542,
+        "sha256": "89bd987c00841c8e8c1d1cdd59a17968ff0ca1dabfb93dd15fb61555d042f302"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-overview-cover-800-31d3139c1771.svg",
+        "width": 800,
+        "height": 440,
+        "bytes": 11958,
+        "sha256": "31d3139c17713ce529c5431c24924ca454eeec490445b0df47df33c3a64658bb"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-overview-cover-1240-aef9ebaece82.svg",
+        "width": 1240,
+        "height": 682,
+        "bytes": 21353,
+        "sha256": "aef9ebaece821395c98261ac90e8c72c0499ffd0573e39fb2f9dc476cebe7c16"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-overview-cover-1920-0720bb5540ff.svg",
+        "width": 1920,
+        "height": 1056,
+        "bytes": 37188,
+        "sha256": "0720bb5540ff7aaee456e62f19145b51ab5003098fcbe5d7a23b01a4ae5ba486"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/sajilo-overview-cover-social-2bc895e8971e.svg"
+  },
+  {
+    "id": "sajilo-sign-in",
+    "project": "Sajilo HQ",
+    "source": "artifacts/live-captures/sajilo-hq/02-sign-in.png",
+    "source_sha256": "66065c38b37763b3b04d502a01acbbbe8c091ae263dd9e33e949b2bada92d0ac",
+    "alt": "Sajilo HQ sign-in screen with email and password fields beside the headline Every part of your business, in sync.",
+    "caption": "Secure workspace sign-in. Captured from the interactive build; sample data.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "MOCK_DATA_LIVE_BUILD_CAPTURE_2026_12_24",
+    "presentation": "Interactive build capture",
+    "capturedAt": "2026-12-24",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/sajilo-sign-in-480-0985e430889c.svg",
+        "width": 480,
+        "height": 300,
+        "bytes": 7838,
+        "sha256": "0985e430889c21b97e6818c182b839d624c1119433b01474a0e4313a5e2fe275"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-sign-in-800-a7288e25460f.svg",
+        "width": 800,
+        "height": 500,
+        "bytes": 17342,
+        "sha256": "a7288e25460ff691c4a6af47ad38b38421450bef9cf5cee7c675ec0eb7a610b4"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-sign-in-1240-cb9d3475a93e.svg",
+        "width": 1240,
+        "height": 775,
+        "bytes": 34017,
+        "sha256": "cb9d3475a93e81e4b3cb25afe5f83960d1b1cc32acd1f6639cb7a92e49d6fd1d"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-sign-in-1920-0ae8570c74b5.svg",
+        "width": 1920,
+        "height": 1200,
+        "bytes": 62724,
+        "sha256": "0ae8570c74b5d493c1c87087d1fa9fd43f704e5986bc608f69919f13f7a3cdf6"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/sajilo-sign-in-social-4495d26ed18e.svg"
+  },
+  {
+    "id": "sajilo-dashboard",
+    "project": "Sajilo HQ",
+    "source": "artifacts/live-captures/sajilo-hq/03-dashboard.png",
+    "source_sha256": "c12827401cf9c69e3a384dc1ad3b304158874489886730f7bb0a403f31a91d1e",
+    "alt": "Sajilo HQ executive dashboard showing revenue of NPR 4.8M, open pipeline of NPR 2.4M, receivables, active clients, a revenue bar chart and recent activity.",
+    "caption": "Executive dashboard: revenue, pipeline, receivables and active clients at a glance. Captured from the interactive build; sample data.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "MOCK_DATA_LIVE_BUILD_CAPTURE_2026_12_24",
+    "presentation": "Interactive build capture",
+    "capturedAt": "2026-12-24",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/sajilo-dashboard-480-2e9deedcfc24.svg",
+        "width": 480,
+        "height": 300,
+        "bytes": 12070,
+        "sha256": "2e9deedcfc249cbf0ac40d4dbffe0bbcf801535f724aec631962906bd200cdb6"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-dashboard-800-cb1bd5c5584f.svg",
+        "width": 800,
+        "height": 500,
+        "bytes": 24878,
+        "sha256": "cb1bd5c5584f6c0f21be9cdd150c7c4c5d260d6369cea2bcdc5c009ea40ae1ee"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-dashboard-1240-6562e697ade1.svg",
+        "width": 1240,
+        "height": 775,
+        "bytes": 46049,
+        "sha256": "6562e697ade188b3a701a6341560c4d556bc79aa67066460bdbb522791882ac2"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-dashboard-1920-1ff05545f4de.svg",
+        "width": 1920,
+        "height": 1200,
+        "bytes": 82564,
+        "sha256": "1ff05545f4de8b3303a860b78d4d231c31e07c6f07aec7ee76727a79bdfc420a"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/sajilo-dashboard-social-be61b47ccd7d.svg"
+  },
+  {
+    "id": "sajilo-crm-leads",
+    "project": "Sajilo HQ",
+    "source": "artifacts/live-captures/sajilo-hq/04-crm-leads.png",
+    "source_sha256": "d57c17d0f700ed7ef401a4434fe9bdc032d1120283a3c35f25cf2221f2b377d6",
+    "alt": "Sajilo HQ CRM leads list with 248 total leads, qualification stats, filters, and a table of leads with scores, statuses, owners and sources.",
+    "caption": "CRM leads with scoring, status and follow-up tracking. Captured from the interactive build; sample data.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "MOCK_DATA_LIVE_BUILD_CAPTURE_2026_12_24",
+    "presentation": "Interactive build capture",
+    "capturedAt": "2026-12-24",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/sajilo-crm-leads-480-928f4a568d89.svg",
+        "width": 480,
+        "height": 300,
+        "bytes": 13638,
+        "sha256": "928f4a568d89cf03145278c6df1c35a3ca2582e26e2649d1a1746b5036122ba3"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-crm-leads-800-002d8e548260.svg",
+        "width": 800,
+        "height": 500,
+        "bytes": 30014,
+        "sha256": "002d8e548260c474353eb4f99d90cfbec2502e468b1fb250797de91f2752c997"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-crm-leads-1240-c05272aead01.svg",
+        "width": 1240,
+        "height": 775,
+        "bytes": 57809,
+        "sha256": "c05272aead01294e884646cb85d380e7ce75481d2cf962ff7b9a336d5bf93cf9"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-crm-leads-1920-ce0c260cd6d4.svg",
+        "width": 1920,
+        "height": 1200,
+        "bytes": 104736,
+        "sha256": "ce0c260cd6d4ca883023407cfd4924901f957d2ec1c503de735a79f28b2d4c61"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/sajilo-crm-leads-social-984d2d5da2f4.svg"
+  },
+  {
+    "id": "sajilo-crm-lead-detail",
+    "project": "Sajilo HQ",
+    "source": "artifacts/live-captures/sajilo-hq/05-crm-lead-detail.png",
+    "source_sha256": "a1a985af438ef76889a6f8a124dba0bce524279370362ed5fb4aeb3641e6b122",
+    "alt": "Sajilo HQ lead detail page showing contact information, lead score, status and activity history.",
+    "caption": "Lead detail with activity and next steps. Captured from the interactive build; sample data.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "MOCK_DATA_LIVE_BUILD_CAPTURE_2026_12_24",
+    "presentation": "Interactive build capture",
+    "capturedAt": "2026-12-24",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/sajilo-crm-lead-detail-480-95f35af727fa.svg",
+        "width": 480,
+        "height": 300,
+        "bytes": 13942,
+        "sha256": "95f35af727fa3f3127e8cb4d4c26b9beae3587e978c75ac95bef5479dfd66468"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-crm-lead-detail-800-204f452a101e.svg",
+        "width": 800,
+        "height": 500,
+        "bytes": 31694,
+        "sha256": "204f452a101e7706158ed10567e0513542c22873e6cdbeb48abe95171bab8148"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-crm-lead-detail-1240-7c5160e09fde.svg",
+        "width": 1240,
+        "height": 775,
+        "bytes": 61953,
+        "sha256": "7c5160e09fdec553cbdeba55e28a8a862537c24440d2032972926b81b54dddc1"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-crm-lead-detail-1920-030be0e180af.svg",
+        "width": 1920,
+        "height": 1200,
+        "bytes": 112372,
+        "sha256": "030be0e180af362443244dd9ff1321716b826e99771682a3f1dcdda590578212"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/sajilo-crm-lead-detail-social-adf9084007f9.svg"
+  },
+  {
+    "id": "sajilo-crm-lead-new-form",
+    "project": "Sajilo HQ",
+    "source": "artifacts/live-captures/sajilo-hq/06-crm-lead-new-form.png",
+    "source_sha256": "8ad8d97d4639de6786e9dfe94a7be3ef612aa1ef6bf67864d046b4554a83288a",
+    "alt": "Sajilo HQ new-lead form with fields for contact details, organization, source and ownership.",
+    "caption": "Structured lead capture form. Captured from the interactive build; sample data.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "MOCK_DATA_LIVE_BUILD_CAPTURE_2026_12_24",
+    "presentation": "Interactive build capture",
+    "capturedAt": "2026-12-24",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/sajilo-crm-lead-new-form-480-0e4a3fb99162.svg",
+        "width": 480,
+        "height": 300,
+        "bytes": 13590,
+        "sha256": "0e4a3fb99162e8aa3e61134028486099c455c938a3b2646f9248d72ca9469517"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-crm-lead-new-form-800-d92ac54143be.svg",
+        "width": 800,
+        "height": 500,
+        "bytes": 33574,
+        "sha256": "d92ac54143be7482a5ad96472f7e4f0d5745d1c441175d0524584f4fbeec096d"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-crm-lead-new-form-1240-d63c70365633.svg",
+        "width": 1240,
+        "height": 775,
+        "bytes": 67149,
+        "sha256": "d63c703656330515e25334b99159ad6700fce1eb3eb6b6efc3ac234f5ae8d9f5"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-crm-lead-new-form-1920-f4231c8014fb.svg",
+        "width": 1920,
+        "height": 1200,
+        "bytes": 125012,
+        "sha256": "f4231c8014fb354b190328444484e1eba847d768d8f7cd0fbba0255594f8593d"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/sajilo-crm-lead-new-form-social-6f28e1367297.svg"
+  },
+  {
+    "id": "sajilo-crm-opportunities",
+    "project": "Sajilo HQ",
+    "source": "artifacts/live-captures/sajilo-hq/07-crm-opportunities.png",
+    "source_sha256": "ef3214053655b125f3904b42815fd74d55561c410f048400ca7a21bd95e47f95",
+    "alt": "Sajilo HQ opportunities view listing deals by stage with values and expected close dates.",
+    "caption": "Opportunity pipeline across stages. Captured from the interactive build; sample data.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "MOCK_DATA_LIVE_BUILD_CAPTURE_2026_12_24",
+    "presentation": "Interactive build capture",
+    "capturedAt": "2026-12-24",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/sajilo-crm-opportunities-480-a1a00b60e1c9.svg",
+        "width": 480,
+        "height": 300,
+        "bytes": 11210,
+        "sha256": "a1a00b60e1c915cf7097f6b2dfe1922b8acd7ca9c38410390fdf2f473c6e6965"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-crm-opportunities-800-2264a8b56c88.svg",
+        "width": 800,
+        "height": 500,
+        "bytes": 26686,
+        "sha256": "2264a8b56c8816bd58da4c578af6bf39824e4ab542b2b347d75d024a37d6ddc5"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-crm-opportunities-1240-6e80969e449f.svg",
+        "width": 1240,
+        "height": 775,
+        "bytes": 51953,
+        "sha256": "6e80969e449fe1cc97510e16f2589e009b297fe427f40c16f084dbceafab9afb"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-crm-opportunities-1920-5854dacc578f.svg",
+        "width": 1920,
+        "height": 1200,
+        "bytes": 95388,
+        "sha256": "5854dacc578fedfd90d49ab2966ef82070c83d59deed601ed54af317cd4a84ef"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/sajilo-crm-opportunities-social-072eab81602c.svg"
+  },
+  {
+    "id": "sajilo-sales",
+    "project": "Sajilo HQ",
+    "source": "artifacts/live-captures/sajilo-hq/08-sales.png",
+    "source_sha256": "591e29b385658ed990806585f5e60b8d2d724d88d01357b7b7874b4817766fc7",
+    "alt": "Sajilo HQ sales opportunities list with deal probability, stage, close date and estimated value in NPR, plus tabs for quotations, orders and invoices.",
+    "caption": "Sales pipeline: probability, estimated value and close dates. Captured from the interactive build; sample data.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "MOCK_DATA_LIVE_BUILD_CAPTURE_2026_12_24",
+    "presentation": "Interactive build capture",
+    "capturedAt": "2026-12-24",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/sajilo-sales-480-15eefa17bde6.svg",
+        "width": 480,
+        "height": 300,
+        "bytes": 12090,
+        "sha256": "15eefa17bde66b3379cf6ce086499028d4bc7b7bcd6d3efa2b39a04743333231"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-sales-800-700463d5a160.svg",
+        "width": 800,
+        "height": 500,
+        "bytes": 26206,
+        "sha256": "700463d5a160e5c2be4fd5119fa8796c978b4abc33675ed21581edb6273f0194"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-sales-1240-bda64894a246.svg",
+        "width": 1240,
+        "height": 775,
+        "bytes": 51617,
+        "sha256": "bda64894a246f657ed0b08a1818f56637c4ab02419de755c170abf6bd94294c2"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-sales-1920-2b1390a49601.svg",
+        "width": 1920,
+        "height": 1200,
+        "bytes": 95740,
+        "sha256": "2b1390a49601bb88543c9d410ea2d3e0911d967b1ba0597209424712716764a1"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/sajilo-sales-social-81285bf6f490.svg"
+  },
+  {
+    "id": "sajilo-sales-invoices",
+    "project": "Sajilo HQ",
+    "source": "artifacts/live-captures/sajilo-hq/09-sales-invoices.png",
+    "source_sha256": "431a9823b54509158c594e6ac0e19b63ed0da5f27f4f458f23dd86e40d25cace",
+    "alt": "Sajilo HQ invoices list showing invoice numbers, customers, amounts, due dates and payment statuses.",
+    "caption": "Invoice management with payment status. Captured from the interactive build; sample data.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "MOCK_DATA_LIVE_BUILD_CAPTURE_2026_12_24",
+    "presentation": "Interactive build capture",
+    "capturedAt": "2026-12-24",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/sajilo-sales-invoices-480-c6d3a25fa1bc.svg",
+        "width": 480,
+        "height": 300,
+        "bytes": 10666,
+        "sha256": "c6d3a25fa1bc287d2d7398a66195730e094177153deeb7a72ee7d2b7bece2037"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-sales-invoices-800-6d93294a704d.svg",
+        "width": 800,
+        "height": 500,
+        "bytes": 23290,
+        "sha256": "6d93294a704d26da3a28ffc174ee2cabd5f79ac01032d76a08cc1a6b0a2f6a6c"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-sales-invoices-1240-6973bdbd3e6b.svg",
+        "width": 1240,
+        "height": 775,
+        "bytes": 46361,
+        "sha256": "6973bdbd3e6b3855853c0221fa195feb3dd3ad7dabf8b0d1deda20fbbeaadf8c"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-sales-invoices-1920-f1737fd20fc4.svg",
+        "width": 1920,
+        "height": 1200,
+        "bytes": 85356,
+        "sha256": "f1737fd20fc48e485fbceb2e0f90d001608d405cdedc506feb672e4642e8d7ba"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/sajilo-sales-invoices-social-fff3b9fd93c6.svg"
+  },
+  {
+    "id": "sajilo-sales-invoice-detail",
+    "project": "Sajilo HQ",
+    "source": "artifacts/live-captures/sajilo-hq/10-sales-invoice-detail.png",
+    "source_sha256": "485e89b1c3cf832f99419658d900186532044221422b57a6c2f901ae1d9964cc",
+    "alt": "Sajilo HQ invoice detail page with line items, tax, totals and payment information.",
+    "caption": "Invoice detail with line items and totals. Captured from the interactive build; sample data.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "MOCK_DATA_LIVE_BUILD_CAPTURE_2026_12_24",
+    "presentation": "Interactive build capture",
+    "capturedAt": "2026-12-24",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/sajilo-sales-invoice-detail-480-3fb8605e73db.svg",
+        "width": 480,
+        "height": 300,
+        "bytes": 13934,
+        "sha256": "3fb8605e73db0306d3a936b4f4851c7d5a165a9fb81101158cbf1ce825d4fbe4"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-sales-invoice-detail-800-af08e83b2577.svg",
+        "width": 800,
+        "height": 500,
+        "bytes": 31218,
+        "sha256": "af08e83b2577abf33439593f04e7db043d2f4cccafd70ab116ebc0b4f14ff552"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-sales-invoice-detail-1240-04f4cac1c18e.svg",
+        "width": 1240,
+        "height": 775,
+        "bytes": 60945,
+        "sha256": "04f4cac1c18ed80461cf69a7a4132703c32992bc5d4cdfeb606606e9bfa354b5"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-sales-invoice-detail-1920-013320579f4d.svg",
+        "width": 1920,
+        "height": 1200,
+        "bytes": 110252,
+        "sha256": "013320579f4d640a8d6fe36163329a1c5503da658559d01da68a300fbfdb366f"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/sajilo-sales-invoice-detail-social-3f87371874e5.svg"
+  },
+  {
+    "id": "sajilo-inventory-stock",
+    "project": "Sajilo HQ",
+    "source": "artifacts/live-captures/sajilo-hq/11-inventory-stock.png",
+    "source_sha256": "9b86d617c805df4ed578653f7974a358c7f4a9ccda7a228537ef7856305cf278",
+    "alt": "Sajilo HQ inventory stock page showing products, quantities on hand and stock status.",
+    "caption": "Stock levels across warehouses. Captured from the interactive build; sample data.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "MOCK_DATA_LIVE_BUILD_CAPTURE_2026_12_24",
+    "presentation": "Interactive build capture",
+    "capturedAt": "2026-12-24",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/sajilo-inventory-stock-480-fc8a1a76b89c.svg",
+        "width": 480,
+        "height": 300,
+        "bytes": 11222,
+        "sha256": "fc8a1a76b89c98fff48a67a1e4cce110c1369f89c29e46c29b763210347b1fad"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-inventory-stock-800-71423a4dec49.svg",
+        "width": 800,
+        "height": 500,
+        "bytes": 24534,
+        "sha256": "71423a4dec49ed84aca904e5a596348a5dfa5ceaf06ca1adb131f60d2846baa1"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-inventory-stock-1240-386056a039c6.svg",
+        "width": 1240,
+        "height": 775,
+        "bytes": 47057,
+        "sha256": "386056a039c6c5cec4f2d67d8bdac12f1b0439e82950b3f7233b6b649c838753"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-inventory-stock-1920-e08b635a4559.svg",
+        "width": 1920,
+        "height": 1200,
+        "bytes": 87088,
+        "sha256": "e08b635a4559f78e85a8c7cccaa576503988b3c38db196f9acac343317dff541"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/sajilo-inventory-stock-social-969c2d571bbe.svg"
+  },
+  {
+    "id": "sajilo-finance-ledger",
+    "project": "Sajilo HQ",
+    "source": "artifacts/live-captures/sajilo-hq/12-finance-ledger.png",
+    "source_sha256": "08ce7383ac0daa47cf3ee90c01f922d0d850b379984d4a2ddc83a79fbbbf8dba",
+    "alt": "Sajilo HQ finance ledger listing accounts with debit, credit and balance columns.",
+    "caption": "General ledger with account balances. Captured from the interactive build; sample data.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "MOCK_DATA_LIVE_BUILD_CAPTURE_2026_12_24",
+    "presentation": "Interactive build capture",
+    "capturedAt": "2026-12-24",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/sajilo-finance-ledger-480-ea8ee7d8397b.svg",
+        "width": 480,
+        "height": 300,
+        "bytes": 11146,
+        "sha256": "ea8ee7d8397b592dbbcffe274cd87d15606b5a93d987cc1fffab19e7ca7a07bb"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-finance-ledger-800-642c8d430803.svg",
+        "width": 800,
+        "height": 500,
+        "bytes": 24518,
+        "sha256": "642c8d430803a58a47c741ea78b55300f100d2282053b7077c8bd79be98422d5"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-finance-ledger-1240-70af48425241.svg",
+        "width": 1240,
+        "height": 775,
+        "bytes": 47321,
+        "sha256": "70af484252410c90b2d15dab579e34fb73a719efa3ad062764dda212f86f40b6"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-finance-ledger-1920-92ba513ba615.svg",
+        "width": 1920,
+        "height": 1200,
+        "bytes": 87956,
+        "sha256": "92ba513ba6156efe1331ca209b3f226bb45d0339bf7aa5ca050ffb306ae77be7"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/sajilo-finance-ledger-social-686d9b97c58f.svg"
+  },
+  {
+    "id": "sajilo-design-system",
+    "project": "Sajilo HQ",
+    "source": "artifacts/live-captures/sajilo-hq/13-design-system.png",
+    "source_sha256": "85dee2f54c11ec0d7ff3c0b19dd57a053cf198366314b0d9b64fe4dad4817baa",
+    "alt": "Sajilo HQ design system index showing component specimen cards for inputs, data display and other UI patterns.",
+    "caption": "shadcn/ui-based design system specimens. Captured from the interactive build; sample data.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "MOCK_DATA_LIVE_BUILD_CAPTURE_2026_12_24",
+    "presentation": "Interactive build capture",
+    "capturedAt": "2026-12-24",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/sajilo-design-system-480-6aa70a988ce1.svg",
+        "width": 480,
+        "height": 300,
+        "bytes": 10166,
+        "sha256": "6aa70a988ce1dd4709a34839c1216ec532cc6564ca94032bcc3b33c0e15872e9"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-design-system-800-11bbd81d8936.svg",
+        "width": 800,
+        "height": 500,
+        "bytes": 25214,
+        "sha256": "11bbd81d8936624fc39a76a63fae3c7e09d0c7c39d66d70309b2053b57620f1f"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-design-system-1240-3e006aa7d671.svg",
+        "width": 1240,
+        "height": 775,
+        "bytes": 50893,
+        "sha256": "3e006aa7d67102ef51f8aca268fecd4d4594196aec049a30858c0adcdf262651"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-design-system-1920-f16948865d55.svg",
+        "width": 1920,
+        "height": 1200,
+        "bytes": 93632,
+        "sha256": "f16948865d552c27b4aee23b6c8e11e00aa83d2064fe9326a59065bc90a8cd53"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/sajilo-design-system-social-6e6b06887993.svg"
+  },
+  {
+    "id": "sajilo-admin-team",
+    "project": "Sajilo HQ",
+    "source": "artifacts/live-captures/sajilo-hq/14-admin-team.png",
+    "source_sha256": "a7241ac44ef0656f1200bbd4d648f7ff4eb569d4f158fe98901beaaba698819f",
+    "alt": "Sajilo HQ team administration page listing members, roles and access status.",
+    "caption": "Team and role administration. Captured from the interactive build; sample data.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "MOCK_DATA_LIVE_BUILD_CAPTURE_2026_12_24",
+    "presentation": "Interactive build capture",
+    "capturedAt": "2026-12-24",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/sajilo-admin-team-480-4e08b70db02c.svg",
+        "width": 480,
+        "height": 300,
+        "bytes": 10858,
+        "sha256": "4e08b70db02c42794e92f44f97f327bd6902faf406d10c7b6883b2ea10a38377"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-admin-team-800-94465b992047.svg",
+        "width": 800,
+        "height": 500,
+        "bytes": 23314,
+        "sha256": "94465b99204711eaf6b2544ebb45a91a4149b0d0850fce7652cf34304a146d7f"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-admin-team-1240-1046c4f68d5c.svg",
+        "width": 1240,
+        "height": 775,
+        "bytes": 46301,
+        "sha256": "1046c4f68d5cedc9a2f226f3df62f67d130d6ff7854f3b10295ad90007a46a90"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-admin-team-1920-865d2e5ed541.svg",
+        "width": 1920,
+        "height": 1200,
+        "bytes": 87608,
+        "sha256": "865d2e5ed541c51e594c53773a9fb81c0935461d3568f2b430f2ac3a6cc3771a"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/sajilo-admin-team-social-0b315096e450.svg"
+  },
+  {
+    "id": "sajilo-mobile-dashboard",
+    "project": "Sajilo HQ",
+    "source": "artifacts/live-captures/sajilo-hq/15-mobile-dashboard.png",
+    "source_sha256": "ea546877f84b69ef01010fb80b5377f10a2f385715cc64531f753e7ec1df3cc1",
+    "alt": "Sajilo HQ mobile dashboard showing revenue, pipeline, receivables and follow-ups due, with bottom navigation.",
+    "caption": "Mobile executive overview. Captured from the interactive build; sample data.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "MOCK_DATA_LIVE_BUILD_CAPTURE_2026_12_24",
+    "presentation": "Interactive build capture",
+    "capturedAt": "2026-12-24",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/sajilo-mobile-dashboard-480-67a3f491e8db.svg",
+        "width": 480,
+        "height": 1039,
+        "bytes": 23769,
+        "sha256": "67a3f491e8db4ed3c610ef95750f20acfaa9f359d799c93d3b36bed1bf065303"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-mobile-dashboard-780-f0c2b87e081e.svg",
+        "width": 780,
+        "height": 1688,
+        "bytes": 43313,
+        "sha256": "f0c2b87e081e6910188ef7491d7a996588b681cb5291196cfeef67fcdb125f5e"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/sajilo-mobile-dashboard-social-40689d24bd81.svg"
+  },
+  {
+    "id": "sajilo-mobile-crm-leads",
+    "project": "Sajilo HQ",
+    "source": "artifacts/live-captures/sajilo-hq/16-mobile-crm-leads.png",
+    "source_sha256": "ddced9001592d8cefaa455d1cf51410694191f5a1fbf5802db3b258258da0038",
+    "alt": "Sajilo HQ mobile leads screen listing recent leads with qualification status and a create-lead button.",
+    "caption": "Mobile CRM leads. Captured from the interactive build; sample data.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "MOCK_DATA_LIVE_BUILD_CAPTURE_2026_12_24",
+    "presentation": "Interactive build capture",
+    "capturedAt": "2026-12-24",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/sajilo-mobile-crm-leads-480-ee192f8b7a64.svg",
+        "width": 480,
+        "height": 1039,
+        "bytes": 24665,
+        "sha256": "ee192f8b7a6485a97a74cf9bb4d2cf873b357b92498c257304c77f8e2638088c"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-mobile-crm-leads-780-ea8b7a89f975.svg",
+        "width": 780,
+        "height": 1688,
+        "bytes": 45077,
+        "sha256": "ea8b7a89f9755b7c7fdb029bf1bddc916a50a1b0a6dfa4c2a3755d6d0d4ef9ab"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/sajilo-mobile-crm-leads-social-c6cfb8b83931.svg"
+  },
+  {
+    "id": "sajilo-tablet-overview",
+    "project": "Sajilo HQ",
+    "source": "artifacts/live-captures/sajilo-hq/17-tablet-overview.png",
+    "source_sha256": "2f4c5392f1a77a2af5bed6771d97104bb18c8960f1543ca40e192e1d94f85253",
+    "alt": "Sajilo HQ tablet dashboard with sidebar navigation, revenue and pipeline cards, and recent records.",
+    "caption": "Tablet executive dashboard. Captured from the interactive build; sample data.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "MOCK_DATA_LIVE_BUILD_CAPTURE_2026_12_24",
+    "presentation": "Interactive build capture",
+    "capturedAt": "2026-12-24",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/sajilo-tablet-overview-480-ba1321248009.svg",
+        "width": 480,
+        "height": 360,
+        "bytes": 8346,
+        "sha256": "ba1321248009480cd8262bd76d06601fc425946171ef642748d0f199b88e40e4"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-tablet-overview-800-47efcb11673f.svg",
+        "width": 800,
+        "height": 600,
+        "bytes": 18594,
+        "sha256": "47efcb11673f91a19b94ad8ea762aedea3737eb4eab6ca3c74d771e87e690187"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-tablet-overview-1240-5a4bce00576c.svg",
+        "width": 1240,
+        "height": 930,
+        "bytes": 33221,
+        "sha256": "5a4bce00576cc61beb8acd921184444a5d22d2453b2d38ce842b1380a07be531"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-tablet-overview-1920-b8d47c9ab70a.svg",
+        "width": 1920,
+        "height": 1440,
+        "bytes": 60392,
+        "sha256": "b8d47c9ab70a3dada9b4c491e64770bfaa26c3868ab488d778092b95cf46d7e4"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/sajilo-tablet-overview-social-cc22f0cb640d.svg"
+  },
+  {
+    "id": "sajilo-detail-dashboard-kpis-chart",
+    "project": "Sajilo HQ",
+    "source": "artifacts/live-captures/sajilo-hq/18-detail-dashboard-kpis-chart.png",
+    "source_sha256": "d8ff892aafdd90727abc26d1ff69d605d11619c5c22a66a3442d6ceda186611f",
+    "alt": "Close-up of Sajilo HQ dashboard KPI cards for revenue, pipeline, receivables and active clients above a revenue bar chart.",
+    "caption": "Detail: KPI cards and revenue chart. Captured from the interactive build; sample data.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "MOCK_DATA_LIVE_BUILD_CAPTURE_2026_12_24",
+    "presentation": "Interactive build detail crop",
+    "capturedAt": "2026-12-24",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/sajilo-detail-dashboard-kpis-chart-480-f0cc78416c72.svg",
+        "width": 480,
+        "height": 263,
+        "bytes": 8882,
+        "sha256": "f0cc78416c72526d6256c0854cd381bc19d9320452653ad396683f3f17a1d84c"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-detail-dashboard-kpis-chart-800-5a79168fefe6.svg",
+        "width": 800,
+        "height": 438,
+        "bytes": 18118,
+        "sha256": "5a79168fefe6ea9d107ed49641c396ab9b19f919c40659acf629cf6378cc19f2"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-detail-dashboard-kpis-chart-1240-58978138ba68.svg",
+        "width": 1240,
+        "height": 680,
+        "bytes": 32553,
+        "sha256": "58978138ba68d21af9ac583f3fb870d3d8d4d4c5e67755ccde84c4faba29410a"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-detail-dashboard-kpis-chart-1920-f9d726cfb7f8.svg",
+        "width": 1920,
+        "height": 1052,
+        "bytes": 55372,
+        "sha256": "f9d726cfb7f8bade75ebf6585579dc56c8e17f0e6dacd4520332c4fe418422d9"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/sajilo-detail-dashboard-kpis-chart-social-ca1191222d96.svg"
+  },
+  {
+    "id": "sajilo-detail-leads-table",
+    "project": "Sajilo HQ",
+    "source": "artifacts/live-captures/sajilo-hq/19-detail-leads-table.png",
+    "source_sha256": "1f48a5cc95f214d985380c41b9e236f6b0415ca9b472e979f52ed3be338a9365",
+    "alt": "Close-up of the Sajilo HQ leads table showing lead names, organizations, scores, status badges, owners and last activity.",
+    "caption": "Detail: leads table with scores and statuses. Captured from the interactive build; sample data.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "MOCK_DATA_LIVE_BUILD_CAPTURE_2026_12_24",
+    "presentation": "Interactive build detail crop",
+    "capturedAt": "2026-12-24",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/sajilo-detail-leads-table-480-55d32785c60b.svg",
+        "width": 480,
+        "height": 185,
+        "bytes": 8374,
+        "sha256": "55d32785c60b0d7d3fbad7dd2206f93f6f7994e3548cc1ea224691eab2471279"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-detail-leads-table-800-37ddf92b0399.svg",
+        "width": 800,
+        "height": 308,
+        "bytes": 19794,
+        "sha256": "37ddf92b039920b957ca47c36495a87cf401e3735457bf56d0834b92e0c1ab89"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-detail-leads-table-1240-6df0a3c32bf9.svg",
+        "width": 1240,
+        "height": 477,
+        "bytes": 36893,
+        "sha256": "6df0a3c32bf9a0d9f9a312f2d5642a911df08d4a3c87bfe3a3feea0e93827df1"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-detail-leads-table-1920-013b67d5763d.svg",
+        "width": 1920,
+        "height": 739,
+        "bytes": 64221,
+        "sha256": "013b67d5763d677cd69605a7e88e89d5b291946fe5dd9c489531f855d0a10a29"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/sajilo-detail-leads-table-social-768749c480f1.svg"
   }
 ]

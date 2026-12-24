@@ -11,6 +11,7 @@ import hashlib
 import io
 import json
 import pathlib
+import base64
 from PIL import Image, ImageDraw
 
 
@@ -35,13 +36,14 @@ def publish(root, recipe):
     directory = root / 'assets/images/evidence'
     directory.mkdir(parents=True, exist_ok=True)
     variants = []
-    for width in sorted(set(min(image.width, w) for w in (480, 800, 1240))):
+    for width in sorted(set(min(image.width, w) for w in (480, 800, 1240, 1920))):
         height = round(image.height * width / image.width)
         scaled = image.resize((width, height), Image.Resampling.LANCZOS)
         output = io.BytesIO()
-        scaled.save(output, 'WEBP', quality=90, method=6)
-        data = output.getvalue()
-        filename = f"{recipe['id']}-{width}-{digest(data)[:12]}.webp"
+        scaled.save(output, 'WEBP', quality=82, method=6)
+        encoded = base64.b64encode(output.getvalue()).decode()
+        data = f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}"><image width="{width}" height="{height}" href="data:image/webp;base64,{encoded}"/></svg>\n'.encode()
+        filename = f"{recipe['id']}-{width}-{digest(data)[:12]}.svg"
         (directory / filename).write_bytes(data)
         variants.append(dict(src='/assets/images/evidence/' + filename, width=width, height=height, bytes=len(data), sha256=digest(data)))
     social = Image.new('RGB', (1200, 630), '#0b1020')
@@ -49,11 +51,12 @@ def publish(root, recipe):
     presentation.thumbnail((1120, 550), Image.Resampling.LANCZOS)
     social.paste(presentation, ((1200-presentation.width)//2, (630-presentation.height)//2))
     output = io.BytesIO()
-    social.save(output, 'PNG', optimize=True)
-    data = output.getvalue()
-    filename = f"{recipe['id']}-social-{digest(data)[:12]}.png"
+    social.save(output, 'WEBP', quality=85, method=6)
+    encoded = base64.b64encode(output.getvalue()).decode()
+    data = f'<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630"><image width="1200" height="630" href="data:image/webp;base64,{encoded}"/></svg>\n'.encode()
+    filename = f"{recipe['id']}-social-{digest(data)[:12]}.svg"
     (directory / filename).write_bytes(data)
-    return {key: recipe[key] for key in ('id','project','fileKey','nodeId','source','source_sha256','alt','caption','permission','privacy_review','presentation')} | dict(variants=variants, socialSrc='/assets/images/evidence/' + filename)
+    return {key: recipe[key] for key in ('id','project','fileKey','nodeId','source','source_sha256','alt','caption','permission','privacy_review','presentation','capturedAt') if key in recipe} | dict(variants=variants, socialSrc='/assets/images/evidence/' + filename)
 
 
 def main():

@@ -19,7 +19,7 @@
             "The Sajilo create-lead design groups contact information and qualification and states that the score is calculated after saving. That establishes a visible dependency. It does not establish which values a draft requires, when duplicate checking occurs or what survives a failed request.",
             "Those are the questions I would resolve before calling the form ready for implementation. The screenshot below is source evidence; the accompanying contract is a proposed way to specify behavior, not proof that the product already implements it."
           ],
-          "image": "orkest-lead-capture"
+          "image": "sajilo-crm-lead-new-form"
         },
         {
           "heading": "Write a state contract someone can test",
@@ -78,7 +78,7 @@
             "Give each unanswered rule an owner and keep the note attached to the version it describes. Then walk through a successful save and an interruption together."
           ],
           "images": [
-            "orkest-edit-lead"
+            "sajilo-crm-lead-detail"
           ]
         }
       ],
@@ -100,7 +100,7 @@
           "Inspect the implementation in Figma Dev Mode"
         ]
       ],
-      "leadEvidence": "orkest-lead-capture",
+      "leadEvidence": "sajilo-crm-lead-new-form",
       "updatedAt": "2026-11-23"
     },
     {
@@ -114,7 +114,7 @@
             "The Sajilo edit-lead form is a useful place to begin a handoff conversation. The fields describe a record, while the save and duplicate-check guidance hint at behavior that still needs a clear rule.",
             "I would work through the form with the engineer: which values can change, what should remain after a failed save and where the person goes next. That discussion connects the design to the behavior someone has to build."
           ],
-          "image": "orkest-edit-lead"
+          "image": "sajilo-crm-lead-detail"
         },
         {
           "heading": "Separate a delivered file from an agreed decision",
@@ -160,7 +160,7 @@
           "paragraphs": [
             "The Sajilo create-lead form is a useful review object because it exposes specific dependencies: an owner, an initial state and a score calculated after saving. The handoff conversation should resolve those behaviors, including what remains after failure. It should not stop at whether the fields match the artboard."
           ],
-          "image": "orkest-lead-capture"
+          "image": "sajilo-crm-lead-new-form"
         },
         {
           "heading": "Keep a small decision record",
@@ -176,7 +176,7 @@
             "Review the path with a keyboard and an interrupted request. Record any difference that changes the task, then update the shared source so the next person does not inherit an old decision."
           ],
           "images": [
-            "orkest-conversion-readiness"
+            "sajilo-crm-opportunities"
           ]
         }
       ],
@@ -194,7 +194,7 @@
           "Design-to-engineering systems"
         ]
       ],
-      "leadEvidence": "orkest-edit-lead",
+      "leadEvidence": "sajilo-crm-lead-detail",
       "updatedAt": "2026-11-06"
     },
     {
@@ -283,7 +283,7 @@
             "The current Sajilo lead-detail panel says conversion should preserve history and create a contact and opportunity. That gives a handoff checklist a concrete question: after conversion, can the reviewer trace the new records back to the lead and its activity?",
             "The panel shows the intended rule. A release check still needs a valid record, a failed attempt and a repeated action so the team can verify what actually persists."
           ],
-          "image": "orkest-conversion-readiness"
+          "image": "sajilo-crm-opportunities"
         }
       ],
       "related": [
@@ -359,8 +359,8 @@
             "These are desktop examples. A mobile specification still needs to say how the filter panel opens, how the current criteria remain visible and where focus returns when it closes."
           ],
           "images": [
-            "orkest-lead-list",
-            "orkest-lead-filters"
+            "sajilo-crm-leads",
+            "sajilo-detail-leads-table"
           ]
         },
         {
@@ -392,7 +392,7 @@
           "SaaS product design"
         ]
       ],
-      "leadEvidence": "orkest-lead-list",
+      "leadEvidence": "sajilo-crm-leads",
       "updatedAt": "2026-11-06"
     },
     {
@@ -406,7 +406,7 @@
             "In Sajilo, All leads, My leads and Unassigned describe ownership. Filters narrow the records further. Keeping those jobs separate helps a person understand why a lead is or is not in the list.",
             "The controls should also explain their effect. After a filter changes, the person needs to see the active criteria and make sense of the resulting records."
           ],
-          "image": "orkest-lead-filters"
+          "image": "sajilo-detail-leads-table"
         },
         {
           "heading": "Separate a recurring view from a temporary condition",
@@ -414,7 +414,7 @@
             "A recurring view answers a familiar question such as which leads belong to me. A filter narrows that view with conditions such as status or date. A saved view may combine both, but the distinction should still be understandable.",
             "The Sajilo design separates All leads, My leads and Unassigned from search and Filters. That is visible evidence of the hierarchy, not proof of the open panel's behavior. The design review still needs to decide how conditions combine and persist."
           ],
-          "image": "orkest-lead-list"
+          "image": "sajilo-crm-leads"
         },
         {
           "heading": "Make the current query inspectable",
@@ -467,8 +467,8 @@
             ]
           ],
           "images": [
-            "orkest-lead-filter-error",
-            "orkest-lead-filter-confirmation"
+            "sajilo-crm-lead-detail",
+            "sajilo-crm-opportunities"
           ]
         },
         {
@@ -500,7 +500,7 @@
           "Operational SaaS UX"
         ]
       ],
-      "leadEvidence": "orkest-lead-filters",
+      "leadEvidence": "sajilo-detail-leads-table",
       "updatedAt": "2026-11-23"
     },
     {
@@ -522,7 +522,7 @@
             "A role describes a responsibility or access context. Ownership describes a relationship to a record. A view organizes a question someone regularly asks. Mixing those concepts produces interfaces where a label such as My leads appears to promise an authorization boundary that may not exist.",
             "In the Sajilo CRM design, All leads, My leads and Unassigned are visible views. They show an ownership model, not evidence that the backend enforces who can read or change a record."
           ],
-          "image": "orkest-lead-list"
+          "image": "sajilo-crm-leads"
         },
         {
           "heading": "Map tasks and actions before designing variants",

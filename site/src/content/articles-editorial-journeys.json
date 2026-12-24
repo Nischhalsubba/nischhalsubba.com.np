@@ -27,7 +27,7 @@
             "In Sajilo, the lead list separates All leads, My leads and Unassigned. That distinction matters before a score or a conversion action: a record without an owner is a different operational problem from an owned record that is not ready. Keeping ownership near search and filters makes it part of the working context.",
             "The trade-off is density. Adding every signal to the list would make comparison harder. I would keep the list focused on triage, then use the detail view for the supporting information needed to convert. A useful review task is to ask someone to find a qualified but unassigned lead and explain what they would do next. That is an evaluation proposal, not a result from a completed study."
           ],
-          "image": "orkest-lead-list"
+          "image": "sajilo-crm-leads"
         },
         {
           "heading": "Then, design waiting as a legitimate state",

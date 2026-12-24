@@ -121,7 +121,7 @@ export const projects = [
     year: '2025',
     role: "UX architecture and product design",
     tags: ["Enterprise SaaS","CRM","Workflow UX","Design systems"],
-    cover: '/assets/images/project-orkest-cover.svg',
+    cover: '/assets/images/project-sajilo-hq-cover.svg',
     summary: "A shared interface language for business software, with CRM screens that make ownership, qualification and the next action easier to inspect.",
     featured: false,
   },

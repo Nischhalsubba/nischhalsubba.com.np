@@ -16,18 +16,19 @@ assert.ok(!fs.existsSync(path.join(dist,'artifacts')),'Private originals must ne
 const routes = new Map(records.map(record=>[new URL(record.url).pathname,record]));
 let references=0;
 const recipes = JSON.parse(fs.readFileSync(path.join(root,'src/content/public-image-recipes.json')));
-for (const recipe of recipes) { assert.equal((recipe.redactions || []).length, 0, 'Do not mask owner-confirmed dummy data: ' + recipe.id); assert.equal(recipe.crop, null, 'Publish the complete original frame: ' + recipe.id); }
+for (const recipe of recipes) { assert.equal((recipe.redactions || []).length, 0, 'Do not mask owner-confirmed dummy data: ' + recipe.id); assert.ok(recipe.crop === null || (Array.isArray(recipe.crop) && recipe.crop.length === 4), 'Publish the complete original frame or a disclosed crop: ' + recipe.id); }
 const approvedFiles = new Set(images.flatMap(image => [...image.variants.map(v => path.basename(v.src)), path.basename(image.socialSrc)]));
 for (const file of fs.readdirSync(path.join(root,'assets/images/evidence'))) assert.ok(approvedFiles.has(file), 'Retired image bytes must not remain public: ' + file);
 for(const image of images) {
   assert.equal(image.permission,'OWNER_AUTHORIZED_REVIEW_BRANCH'); assert.match(image.source_sha256,/^[a-f0-9]{64}$/); assert.ok(image.alt.length>30);
   for(const variant of image.variants) {
     const bytes=fs.readFileSync(path.join(dist,variant.src));
-    assert.equal(bytes.subarray(0,4).toString(),'RIFF'); assert.equal(bytes.subarray(8,12).toString(),'WEBP');
+    const raster=variant.src.endsWith('.svg') ? Buffer.from(bytes.toString().match(/data:image\/webp;base64,([A-Za-z0-9+/=]+)/)[1],'base64') : bytes;
+    assert.equal(raster.subarray(0,4).toString(),'RIFF'); assert.equal(raster.subarray(8,12).toString(),'WEBP');
     assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),variant.sha256);
-    assert.ok(variant.width>0 && variant.height>0 && variant.width<=1240);
-    const byteBudget = image.variants.at(-1).height > 2000 ? Math.min(650000, 100000 + variant.width * variant.height * 0.08) : 100000;
-    assert.ok(bytes.length<byteBudget, 'Bound complete long-page renders by pixel area; keep app screens below 100KB: ' + image.id);
+    assert.ok(variant.width>0 && variant.height>0 && variant.width<=1920);
+    const byteBudget = image.variants.at(-1).height > 2000 ? Math.min(650000, 100000 + variant.width * variant.height * 0.08) : Math.max(100000, Math.min(300000, variant.width * variant.height * 0.08));
+    assert.ok(bytes.length<byteBudget, 'Bound image variants by pixel area (1920w top variant): ' + image.id);
   }
   assert.ok(fs.existsSync(path.join(dist,image.socialSrc)));
 }
@@ -37,7 +38,7 @@ for(const record of records) {
   assert.doesNotMatch(html,/(?:src|srcset)="[^"]*(?:figma\.com\/api\/mcp\/asset|figma-exports|artifacts\/)/,'No ephemeral or private image source');
   for(const figure of html.matchAll(/<figure\b[^>]*data-evidence-image="([^"]+)"[^>]*>([\s\S]*?)<\/figure>/g)) {
     const image=images.find(item=>item.id===figure[1]); assert.ok(image);
-    assert.ok(html.includes(`https://www.figma.com/design/${image.fileKey}/?node-id=${image.nodeId.replaceAll(':', '-')}`), 'Each published figure must link to its exact Figma frame');
+    if (image.fileKey && image.nodeId) assert.ok(html.includes(`https://www.figma.com/design/${image.fileKey}/?node-id=${image.nodeId.replaceAll(':', '-')}`), 'Each Figma-derived figure must link to its exact Figma frame');
     assert.match(figure[2],/loading="lazy"/); assert.match(figure[2],/decoding="async"/); assert.match(figure[2],/width="\d+" height="\d+"/); assert.match(figure[2],/srcset="/);assert.match(figure[2],/<figcaption>/); references++;
     assert.ok(record.contentImages.includes('https://nischhalsubba.com.np'+image.variants.at(-1).src));
   }

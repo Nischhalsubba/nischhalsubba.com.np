@@ -188,7 +188,7 @@ const intents = {
     title: 'Sajilo HQ SaaS Dashboard UX Architecture Case Study | Nischhal Raj Subba',
     description: 'Sajilo HQ case study covering UX architecture for a modular SaaS platform with CRM, sales, inventory, finance and shared workspace modules.',
     canonical: '/project-sajilo-hq.html',
-    image: `${SITE}/assets/images/project-orkest-cover.svg`,
+    image: `${SITE}/assets/images/project-sajilo-hq-cover.svg`,
   },
   'project-splashnode.html': {
     type: 'CreativeWork',

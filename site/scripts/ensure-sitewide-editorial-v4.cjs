@@ -458,7 +458,7 @@ function asset(prefix, fallback = '') {
 
 const coverPrefix = {
   yarsha: 'project-yarsha-cover-', mokshya: 'project-mokshya-cover-', pihub: 'project-pihub-cover-',
-  masteriyo: 'project-masteriyo-cover-', 'sajilo-hq': 'project-orkest-cover-', 'hamro-idea': 'project-hamro-idea-cover-',
+  masteriyo: 'project-masteriyo-cover-', 'sajilo-hq': 'project-sajilo-hq-cover-', 'hamro-idea': 'project-hamro-idea-cover-',
   morajaa: 'project-morajaa-cover-', splashnode: 'project-splashnode-cover-',
 };
 

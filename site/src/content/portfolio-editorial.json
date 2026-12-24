@@ -4,7 +4,11 @@
   "projects": [
     {
       "slug": "sajilo-hq",
-      "live": { "url": "/contact", "label": "Private preview on request ↗", "note": "Sajilo HQ — interactive build available privately; ask for access" },
+      "live": {
+        "url": "/contact",
+        "label": "Private preview on request ↗",
+        "note": "Sajilo HQ — interactive build available privately; ask for access"
+      },
       "title": "Sajilo HQ",
       "category": "Enterprise SaaS · CRM and shared workspace patterns",
       "role": "UX architecture and product design",
@@ -28,11 +32,11 @@
           "leadIn": "First, the list has to explain whose work is visible.",
           "tradeoff": "The list needs enough information to choose a record; the detail view can carry the explanation behind it.",
           "images": [
-            "orkest-module-directory",
-            "orkest-lead-list",
-            "orkest-lead-filters",
-            "orkest-lead-filter-error",
-            "orkest-lead-filter-confirmation"
+            "sajilo-overview-cover",
+            "sajilo-dashboard",
+            "sajilo-detail-dashboard-kpis-chart",
+            "sajilo-crm-leads",
+            "sajilo-detail-leads-table"
           ]
         },
         {
@@ -44,8 +48,9 @@
           "leadIn": "Once a lead needs to be added, the interface changes from comparison to careful entry.",
           "tradeoff": "A shorter form is useful only if it still collects what the next person needs.",
           "images": [
-            "orkest-lead-capture",
-            "orkest-edit-lead"
+            "sajilo-sign-in",
+            "sajilo-crm-lead-new-form",
+            "sajilo-crm-lead-detail"
           ]
         },
         {
@@ -57,11 +62,32 @@
           "leadIn": "Saving is an intermediate step. The next design problem is moving the record forward without losing its context.",
           "tradeoff": "Shared patterns should save people from relearning the interface without forcing every business task into the same form.",
           "images": [
-            "orkest-conversion-readiness"
+            "sajilo-crm-opportunities",
+            "sajilo-sales",
+            "sajilo-sales-invoices",
+            "sajilo-sales-invoice-detail"
+          ]
+        },
+        {
+          "heading": "Keep the same patterns across modules and screens",
+          "body": [
+            "Inventory, finance and team administration reuse the same shell, record tables and status language as CRM, so moving between modules does not mean relearning navigation or where actions live.",
+            "The design-system specimens, tablet overview and mobile screens show the same components adapting to narrower widths, with bottom navigation on mobile instead of the desktop sidebar."
+          ],
+          "leadIn": "The same workspace patterns then carry into the other modules.",
+          "tradeoff": "Shared patterns keep the product learnable; each module still needs its own columns, statuses and actions.",
+          "images": [
+            "sajilo-inventory-stock",
+            "sajilo-finance-ledger",
+            "sajilo-admin-team",
+            "sajilo-design-system",
+            "sajilo-tablet-overview",
+            "sajilo-mobile-dashboard",
+            "sajilo-mobile-crm-leads"
           ]
         }
       ],
-      "delivery": "The design work connects the module directory, lead list, filter states, capture form, edit form and conversion detail. Together, they show how the record moves through the CRM.",
+      "delivery": "The interactive build connects the dashboard, CRM lead sequence, sales and invoicing, inventory, finance, team administration and the design system across desktop, tablet and mobile. Together, they show how records move through the workspace.",
       "outcome": "The screens give the team a concrete sequence to build and review. I do not have measured task-time or adoption results for this work.",
       "related": [
         [
@@ -77,14 +103,15 @@
           "Operational filter UX"
         ]
       ],
-      "updatedAt": "2026-11-06",
+      "updatedAt": "2026-12-24",
       "journey": {
         "question": "How can one workspace support different business jobs without making people relearn the interface at every module?",
         "opening": "I started with the list because that is where the next task becomes visible. The form and detail view then carry the same lead forward, with more information as the decision becomes more specific.",
         "steps": [
           "Find the lead that needs attention",
           "Make creating and editing feel connected",
-          "Explain what conversion will do"
+          "Explain what conversion will do",
+          "Keep the same patterns across modules and screens"
         ],
         "reflection": "A useful shared system starts with repeated tasks. In this case, ownership, record identity and the next action were more useful foundations than a collection of matching cards."
       },
@@ -92,8 +119,9 @@
         "Find an unassigned lead, apply a filter and switch ownership views. Can the person explain which records are now included?",
         "Follow a failed save into retry and conversion. Check that ownership, input and record history survive each transition."
       ],
-      "scopeNote": "Original CRM design screens with sample data. These explain my design contribution; server validation, permissions and cross-module synchronization require implementation testing. Screens are from the design phase; the product has since been renamed Sajilo HQ, so in-screen branding may differ.",
-      "heroEvidence": "orkest-lead-list"
+      "scopeNote": "Screens captured from the interactive build with sample data. These explain my design contribution; server validation, permissions and cross-module synchronization require implementation testing.",
+      "heroEvidence": "sajilo-crm-leads",
+      "evidenceLabel": "Interactive build screens · sample data"
     },
     {
       "slug": "pihub",
@@ -534,7 +562,11 @@
     },
     {
       "slug": "masteriyo",
-      "live": { "url": "https://masteriyo.com/", "label": "Live product ↗", "note": "Masteriyo — WordPress LMS (team product; my contribution scoped in this case study)" },
+      "live": {
+        "url": "https://masteriyo.com/",
+        "label": "Live product ↗",
+        "note": "Masteriyo — WordPress LMS (team product; my contribution scoped in this case study)"
+      },
       "title": "Masteriyo",
       "category": "WordPress LMS · Collaborative product design",
       "role": "Product UI and UX contribution within a team",
@@ -649,7 +681,11 @@
     },
     {
       "slug": "mokshya",
-      "live": { "url": "https://mokshya.io/", "label": "Live product ↗", "note": "Mokshya.io — live website" },
+      "live": {
+        "url": "https://mokshya.io/",
+        "label": "Live product ↗",
+        "note": "Mokshya.io — live website"
+      },
       "title": "Mokshya.io",
       "category": "AI/Web3 R&D lab · Website communication",
       "role": "Website UX and product communication contribution",

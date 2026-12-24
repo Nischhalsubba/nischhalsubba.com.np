@@ -32,7 +32,7 @@ const PROJECT_IMAGES = {
     alt: 'Neverwinter Live Parser desktop tool case study cover',
   },
   '/project-sajilo-hq.html': {
-    src: '/assets/images/project-orkest-cover.svg',
+    src: '/assets/images/project-sajilo-hq-cover.svg',
     alt: 'Sajilo HQ modular SaaS dashboard UX case study cover',
   },
   '/project-splashnode.html': {
