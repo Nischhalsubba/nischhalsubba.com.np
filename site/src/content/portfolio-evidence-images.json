@@ -88,11 +88,11 @@
     "fileKey": "HILxD1DKnfALKo4Q5L1IfE",
     "nodeId": "2228:545",
     "source": "artifacts/figma-exports/pihub/HILxD1DKnfALKo4Q5L1IfE/1-3/2228-545.png",
-    "source_sha256": "69df55450d41d32b7d11813e41b74b3ec3fdadd0fc56c651a8fa2d2835cc7c36",
+    "source_sha256": "45b071616e4a9ebea508a526bb09b692f3e4ea138aed4a293043f73f9542569a",
     "alt": "PiHub administrator access-denied screen gives the person an explanation and a Go Back action.",
     "caption": "PiHub administrator access-denied screen gives the person an explanation and a Go Back action. Full original Figma frame; design content is sample data.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; COPY_FIXED_SAMPLE_DATA_HIRES_REEXPORT_2026_12_24",
     "presentation": "Complete original screen",
     "variants": [
       {
@@ -115,6 +115,34 @@
         "height": 664,
         "bytes": 8728,
         "sha256": "0a2848339d9a7e4bf31d151f5243e0477d213d5746b2a9a22e8826f87dbc3f1d"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-access-denied-480-10ce11fa566c.svg",
+        "width": 480,
+        "height": 257,
+        "bytes": 2774,
+        "sha256": "10ce11fa566c7d50b5a9b72899493644cab74463e9a2437379f5be9660dea274"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-access-denied-800-1d33750944e3.svg",
+        "width": 800,
+        "height": 428,
+        "bytes": 5366,
+        "sha256": "1d33750944e38ade4b33c29613891d06ee993a14187462bf59f131fb3643aeb2"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-access-denied-1240-2dc537f55326.svg",
+        "width": 1240,
+        "height": 664,
+        "bytes": 9265,
+        "sha256": "2dc537f55326f35d3e06f480b09be1aaea3c708b2c80be22dcc1e10c18b00008"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-access-denied-1920-62a9ba10378a.svg",
+        "width": 1920,
+        "height": 1028,
+        "bytes": 15140,
+        "sha256": "62a9ba10378ab41fa5bfbb55feaf4e41a251e981439ddc2e3c96163a970b9936"
       }
     ],
     "socialSrc": "/assets/images/evidence/pihub-access-denied-social-71e217997866.png"
@@ -356,11 +384,11 @@
     "fileKey": "HILxD1DKnfALKo4Q5L1IfE",
     "nodeId": "2:9102",
     "source": "artifacts/figma-exports/pihub/HILxD1DKnfALKo4Q5L1IfE/0-1/2-9102.png",
-    "source_sha256": "69e634a39897a7a40fccf89d0c7eba3604ae23864e35a791d958fb4d3391ceda",
+    "source_sha256": "b7c668122c9d03038ae570a654adf43193aa63c84ce8581d8e2b534616c033d9",
     "alt": "PiHub creditor application list keeps service, industry, dates, amounts and written approval status together.",
     "caption": "PiHub creditor application list keeps service, industry, dates, amounts and written approval status together. Full original Figma frame; design content is sample data.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; COPY_FIXED_SAMPLE_DATA_HIRES_REEXPORT_2026_12_24",
     "presentation": "Complete original screen",
     "variants": [
       {
@@ -383,6 +411,34 @@
         "height": 820,
         "bytes": 25118,
         "sha256": "b23302d6bda97e7436acd1d2762d5c33da699917d95ebdea1a774a750905c559"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-application-status-480-c8513367e58b.svg",
+        "width": 480,
+        "height": 317,
+        "bytes": 6490,
+        "sha256": "c8513367e58b96ad0c4f942406164bb8594dedb72d210dddc13da08009d46bed"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-application-status-800-749be3ad923e.svg",
+        "width": 800,
+        "height": 529,
+        "bytes": 13438,
+        "sha256": "749be3ad923e7ca9addb92768e8f1352221300227abdbef8fd6fd0569c077b10"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-application-status-1240-df4bcb5b00a9.svg",
+        "width": 1240,
+        "height": 820,
+        "bytes": 27385,
+        "sha256": "df4bcb5b00a9454035ec2e453da56fabf6a922cf1a327d1c5a7bf6cd6d9b7f21"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-application-status-1920-bf3531abac89.svg",
+        "width": 1920,
+        "height": 1269,
+        "bytes": 48780,
+        "sha256": "bf3531abac89c0dfa7237a706efbaae2f4e1ae370390d23e695487f436c28e76"
       }
     ],
     "socialSrc": "/assets/images/evidence/pihub-application-status-social-6b01861caea0.png"
@@ -921,11 +977,11 @@
     "fileKey": "HILxD1DKnfALKo4Q5L1IfE",
     "nodeId": "2:1272",
     "source": "artifacts/figma-exports/pihub/HILxD1DKnfALKo4Q5L1IfE/1-2/2-1272.png",
-    "source_sha256": "b89f8ba1fd7bb075e603dd9949214a34c3308bfd77db62a23694fbf42d72ebbb",
+    "source_sha256": "6c56631101f3e559f967260469f7158ddf36b0c5a61f5e98c0b8bb10c07685e9",
     "alt": "PiHub investor product directory compares services, industries, credit amounts and status.",
     "caption": "PiHub investor product directory compares services, industries, credit amounts and status. Full original Figma frame; design content is sample data.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; COPY_FIXED_SAMPLE_DATA_HIRES_REEXPORT_2026_12_24",
     "presentation": "Complete original screen",
     "variants": [
       {
@@ -948,6 +1004,34 @@
         "height": 966,
         "bytes": 42336,
         "sha256": "520e10fbcba4756af9590b1fc2c63d5f1996511c7b126319d5f4f068d852019b"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-investor-products-480-43a48bea2e8c.svg",
+        "width": 480,
+        "height": 374,
+        "bytes": 10426,
+        "sha256": "43a48bea2e8cc2c69ae1c19d76cc2f86c6ee4c7bf1ad2e362010e0c147e51a5d"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-investor-products-800-aa0cba9edfda.svg",
+        "width": 800,
+        "height": 623,
+        "bytes": 21510,
+        "sha256": "aa0cba9edfda7cb1848ccef1d79c3564de3ee1ea54c0646eb451b52d155bfe28"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-investor-products-1240-3f1b540f1ea2.svg",
+        "width": 1240,
+        "height": 966,
+        "bytes": 44049,
+        "sha256": "3f1b540f1ea2cdc009fe2db16ca84709ecd4e94928d70dc768b5f79bf10ded43"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-investor-products-1920-43d2410842c3.svg",
+        "width": 1920,
+        "height": 1495,
+        "bytes": 82732,
+        "sha256": "43d2410842c31a72c02c5aa39ee566ea0540058c226fe7d9c645878d8d6dc3ee"
       }
     ],
     "socialSrc": "/assets/images/evidence/pihub-investor-products-social-8890e5aa4335.png"
@@ -958,11 +1042,11 @@
     "fileKey": "HILxD1DKnfALKo4Q5L1IfE",
     "nodeId": "2:252",
     "source": "artifacts/figma-exports/pihub/HILxD1DKnfALKo4Q5L1IfE/1-2/2-252.png",
-    "source_sha256": "9ec7ea132da0f0564f8c7159c15329a3de54443560957df397c7a41a9fa9408e",
+    "source_sha256": "1736a0e4c4aba015bc75ff216dd68da7009b3f4ecbd0e43a60d910d01dfbd749",
     "alt": "PiHub investor product creation combines credit type, industry, amount range and product description.",
     "caption": "PiHub investor product creation combines credit type, industry, amount range and product description. Full original Figma frame; design content is sample data.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; COPY_FIXED_SAMPLE_DATA_HIRES_REEXPORT_2026_12_24",
     "presentation": "Complete original screen",
     "variants": [
       {
@@ -985,6 +1069,34 @@
         "height": 1229,
         "bytes": 41280,
         "sha256": "a22b1349e182406b6e148a526ca489d069626c5f3c5027ca833b0f9c0137ba85"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-create-product-480-17cef96129fe.svg",
+        "width": 480,
+        "height": 476,
+        "bytes": 11158,
+        "sha256": "17cef96129fed2be18191eb9146aa0a97f9971f0f8d1317e4a1130fbc8ce749e"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-create-product-800-3d13e4ad7a1f.svg",
+        "width": 800,
+        "height": 793,
+        "bytes": 23502,
+        "sha256": "3d13e4ad7a1f7489b33c043deff4582fc21440af3884f95db8e7614670a6b64d"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-create-product-1240-b56a2e57938a.svg",
+        "width": 1240,
+        "height": 1229,
+        "bytes": 42696,
+        "sha256": "b56a2e57938af7b126b793b63db5bc9014d7b73139a5491b2e7f60bf519c830d"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-create-product-1920-90df1a0e2bbf.svg",
+        "width": 1920,
+        "height": 1902,
+        "bytes": 75440,
+        "sha256": "90df1a0e2bbf241d21e14b6e03e0c0d95fe2a36172220f75def43e7b5a2cd9f8"
       }
     ],
     "socialSrc": "/assets/images/evidence/pihub-create-product-social-e09b18499590.png"
@@ -995,11 +1107,11 @@
     "fileKey": "HILxD1DKnfALKo4Q5L1IfE",
     "nodeId": "2:1094",
     "source": "artifacts/figma-exports/pihub/HILxD1DKnfALKo4Q5L1IfE/1-2/2-1094.png",
-    "source_sha256": "74c3e0a0db312c8d5f7206db915ce99a123692d39b42e2016442e88a62d61f11",
+    "source_sha256": "da37aee0ada57f508aefa9a30096327d15313abf3550b78e3fa78adddd78564c",
     "alt": "PiHub credit-request list makes incoming requests and their review status inspectable.",
     "caption": "PiHub credit-request list makes incoming requests and their review status inspectable. Full original Figma frame; design content is sample data.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; COPY_FIXED_SAMPLE_DATA_HIRES_REEXPORT_2026_12_24",
     "presentation": "Complete original screen",
     "variants": [
       {
@@ -1022,6 +1134,34 @@
         "height": 957,
         "bytes": 49202,
         "sha256": "10243a318707739513a04d84bc9d0aaeadf383fa9cf8458303eef3f4eace329a"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-credit-requests-480-9d038d116cc7.svg",
+        "width": 480,
+        "height": 370,
+        "bytes": 12198,
+        "sha256": "9d038d116cc7d5dbbf52c7bf0ef3a01d4cfb8d3e8abf570abe5ac414571f8a39"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-credit-requests-800-82336af60d3f.svg",
+        "width": 800,
+        "height": 617,
+        "bytes": 27658,
+        "sha256": "82336af60d3f169fa9dc487101a5a739c96caa551e313f5d2c3c983c4d790074"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-credit-requests-1240-fed29a255d0f.svg",
+        "width": 1240,
+        "height": 957,
+        "bytes": 55121,
+        "sha256": "fed29a255d0f35e76a319211b1382ff6024e29018b08773b83b4e7b739c31611"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-credit-requests-1920-d33d38267980.svg",
+        "width": 1920,
+        "height": 1482,
+        "bytes": 100336,
+        "sha256": "d33d38267980cfa35521debb210d5b62b53f19ff21711264f7da63fe6e18bfbd"
       }
     ],
     "socialSrc": "/assets/images/evidence/pihub-credit-requests-social-33cb46ba5782.png"
@@ -1450,11 +1590,11 @@
     "fileKey": "HILxD1DKnfALKo4Q5L1IfE",
     "nodeId": "2:8777",
     "source": "artifacts/figma-exports/pihub/HILxD1DKnfALKo4Q5L1IfE/0-1/2-8777.png",
-    "source_sha256": "ad6863c6416c3ab539fef23d5416eaf7222e58c394b6dc66cc4725f2f65774a2",
+    "source_sha256": "ddb3d34b170b5de3df98b7fdd79598f262244969ca43b272a603989f174d04d5",
     "alt": "PiHub corporate-information form groups company, contact and business details before an application.",
     "caption": "PiHub corporate-information form groups company, contact and business details before an application. Full original Figma frame; design content is sample data.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; COPY_FIXED_SAMPLE_DATA_HIRES_REEXPORT_2026_12_24",
     "presentation": "Complete original screen",
     "variants": [
       {
@@ -1477,6 +1617,34 @@
         "height": 1689,
         "bytes": 71874,
         "sha256": "1002deb169ce3e078c55069c2435778a568f061145de351d1a998728d4d1ebfd"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-corporate-information-480-ec867b752522.svg",
+        "width": 480,
+        "height": 654,
+        "bytes": 17382,
+        "sha256": "ec867b75252211c83e0916435368b544c5adbd4da0890c85c0a6cadf94b75e8e"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-corporate-information-800-f2f206c8a8c1.svg",
+        "width": 800,
+        "height": 1090,
+        "bytes": 40193,
+        "sha256": "f2f206c8a8c1ec2a853d970b56cf6592208ae4bc4fd53beebe18110f1a3d60c5"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-corporate-information-1240-3815dd58b9fa.svg",
+        "width": 1240,
+        "height": 1689,
+        "bytes": 74096,
+        "sha256": "3815dd58b9fa3b8f1c2a2d1930a559cf2dbc121cb2cb70da1f738aba65995bc0"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-corporate-information-1920-069aa20c2d07.svg",
+        "width": 1920,
+        "height": 2616,
+        "bytes": 123136,
+        "sha256": "069aa20c2d07d4419dd0632afc596a5665deed6a987df9c7df691a77d0836224"
       }
     ],
     "socialSrc": "/assets/images/evidence/pihub-corporate-information-social-0c315931fa52.png"
@@ -1487,11 +1655,11 @@
     "fileKey": "HILxD1DKnfALKo4Q5L1IfE",
     "nodeId": "2:9046",
     "source": "artifacts/figma-exports/pihub/HILxD1DKnfALKo4Q5L1IfE/0-1/2-9046.png",
-    "source_sha256": "39b50f022f8ef86667ea958e25ce021c8b54a8d2de42e9075ef6de524eec84d5",
+    "source_sha256": "5d86e6cc4ceb4a489fe1e2bb0ff205256eae702fb3128ab6c346cffc26d1c7f6",
     "alt": "PiHub creditor product details show an application acknowledgement, an APPLIED control, terms and attachments.",
     "caption": "PiHub product-application acknowledgement design with the message “Thank you for applying” and an APPLIED control. Complete original Figma frame with sample content; processing and approval are not verified.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; COPY_FIXED_SAMPLE_DATA_HIRES_REEXPORT_2026_12_24",
     "presentation": "Complete original screen",
     "variants": [
       {
@@ -1514,6 +1682,34 @@
         "height": 996,
         "bytes": 90156,
         "sha256": "df95434b5f6785bbda9a2909002414c8fd7ead03b072f8ea046f118e8cb5d375"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-product-application-480-c2961e1c77fa.svg",
+        "width": 480,
+        "height": 385,
+        "bytes": 12850,
+        "sha256": "c2961e1c77fa62ad545f195e0fa3b11a8003c9d518722cef81412e0bc5c2cbc7"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-product-application-800-6f11c8fc1962.svg",
+        "width": 800,
+        "height": 642,
+        "bytes": 29942,
+        "sha256": "6f11c8fc1962e3b91d936bede573f51e37abc5c2d7b085ab1ee538e1168bf3e5"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-product-application-1240-880666716c27.svg",
+        "width": 1240,
+        "height": 996,
+        "bytes": 61241,
+        "sha256": "880666716c272934fe14536b457bf4abc1bab22dc307e27a8b07eb753e7b66cc"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-product-application-1920-271dfb6e3b8b.svg",
+        "width": 1920,
+        "height": 1541,
+        "bytes": 113052,
+        "sha256": "271dfb6e3b8bef9a9571519e35e70db7cd3a04af35ed5bafab1f97757fc5c779"
       }
     ],
     "socialSrc": "/assets/images/evidence/pihub-product-application-social-748894295df9.png"
@@ -1524,11 +1720,11 @@
     "fileKey": "HILxD1DKnfALKo4Q5L1IfE",
     "nodeId": "2:9611",
     "source": "artifacts/figma-exports/pihub/HILxD1DKnfALKo4Q5L1IfE/0-1/2-9611.png",
-    "source_sha256": "c27f9000af8d986826600c8cc5ae8f0e901f95831e7b46a6dfd9be502ea41c5d",
+    "source_sha256": "0175d2c2c4def7a09ae222158dda4523b6a70b82fc7481414dcbf9a482f7f1be",
     "alt": "PiHub historical sign-up design places account creation beside the product introduction.",
     "caption": "PiHub historical sign-up design places account creation beside the product introduction. Full original Figma frame; design content is sample data.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; COPY_FIXED_SAMPLE_DATA_HIRES_REEXPORT_2026_12_24",
     "presentation": "Complete original screen",
     "variants": [
       {
@@ -1551,6 +1747,34 @@
         "height": 862,
         "bytes": 41878,
         "sha256": "30e98be3fcf94d3548a2e8e647e39b3e20a185c6dc66f932c311c8910991bb5f"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-signup-480-b4bb42ceb989.svg",
+        "width": 480,
+        "height": 334,
+        "bytes": 10982,
+        "sha256": "b4bb42ceb9899074ebdb0beea6b951e96789e35926b87be9fab0a9ab3543f450"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-signup-800-e8772bde51d8.svg",
+        "width": 800,
+        "height": 556,
+        "bytes": 23730,
+        "sha256": "e8772bde51d84b0a2a2f9ec1a8bdd08f74ffe22533edb1e5206ac9f923af35fc"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-signup-1240-352668f60660.svg",
+        "width": 1240,
+        "height": 862,
+        "bytes": 42689,
+        "sha256": "352668f60660fa81b1ab048f15007ed0c6f5f7fa956599ab05e54424a67e270b"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-signup-1920-29192bacc888.svg",
+        "width": 1920,
+        "height": 1334,
+        "bytes": 75820,
+        "sha256": "29192bacc8883afeb629d5f6779159a6226164e401e96226c62e919201a61f57"
       }
     ],
     "socialSrc": "/assets/images/evidence/pihub-signup-social-f5ec608df29c.png"
@@ -2032,12 +2256,12 @@
     "fileKey": "HILxD1DKnfALKo4Q5L1IfE",
     "nodeId": "2:6623",
     "source": "artifacts/story-originals-2026-11-06/pihub-admin-account-requests.png",
-    "source_sha256": "896a55ba9036e41392954ed9633f9199a458bae168e970e05cda00a9e1601aa0",
+    "source_sha256": "5dbae73df2b7bf179a6d5dcac97738a38f7ff39ce534a51c4132701d34246a36",
     "capturedAt": "2026-11-06T10:49:55.295405+00:00",
     "alt": "piHub administrator account-request list with applicants, contact information and written request status.",
     "caption": "The administrator list makes requests available for review. Contact information is owner-confirmed sample data. Complete original Figma frame; sample design data.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; COPY_FIXED_SAMPLE_DATA_HIRES_REEXPORT_2026_12_24",
     "presentation": "Complete original screen; proportional resize; no crop or redaction",
     "variants": [
       {
@@ -2060,6 +2284,34 @@
         "height": 820,
         "bytes": 43376,
         "sha256": "60e225dd218b88fd46103bc97a77c305a58b44539f579ce0fa608ac6dc257fc2"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-admin-account-requests-480-4d26d63f0f3c.svg",
+        "width": 480,
+        "height": 317,
+        "bytes": 11094,
+        "sha256": "4d26d63f0f3cb2088029c186ce6d50bcc8f7afec4c684cefaffdb51fdfe2c916"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-admin-account-requests-800-73e25c189dfc.svg",
+        "width": 800,
+        "height": 529,
+        "bytes": 24318,
+        "sha256": "73e25c189dfc9fe43eb0b82b96f567d19e1adb6539e6c064c8add9c7e2da0458"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-admin-account-requests-1240-c583d59c9e74.svg",
+        "width": 1240,
+        "height": 820,
+        "bytes": 46761,
+        "sha256": "c583d59c9e74890fc00f69578667ce72e5b22b7c9fb486be805cc4c269309c63"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-admin-account-requests-1920-f018efa2a26b.svg",
+        "width": 1920,
+        "height": 1269,
+        "bytes": 86084,
+        "sha256": "f018efa2a26bcd2216c90561f584c0fba102af2b32f8f77daa723f6b0d6f22a6"
       }
     ],
     "socialSrc": "/assets/images/evidence/pihub-admin-account-requests-social-1181013bdbab.png"
@@ -2070,12 +2322,12 @@
     "fileKey": "HILxD1DKnfALKo4Q5L1IfE",
     "nodeId": "2:4146",
     "source": "artifacts/story-originals-2026-11-06/pihub-admin-account-review.png",
-    "source_sha256": "19750fb663bc54b7664afe2ae1f83e18070723886b05c2acdddc1000d047c858",
+    "source_sha256": "c89589be8217358b68cbb1e179ff6bbfbb59c775397e7b8e24dfe2aabcb281de",
     "capturedAt": "2026-11-06T10:49:55.262806+00:00",
     "alt": "piHub administrator account-review design with company details and approve or disapprove actions.",
     "caption": "Account details give the administrator context before an approval decision. These are designed actions, not proof of server authorization. Complete original Figma frame; sample design data.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; COPY_FIXED_SAMPLE_DATA_HIRES_REEXPORT_2026_12_24",
     "presentation": "Complete original screen; proportional resize; no crop or redaction",
     "variants": [
       {
@@ -2098,6 +2350,34 @@
         "height": 635,
         "bytes": 19788,
         "sha256": "f8212d10f577eba3fdbbbf28184d9267e53d6905c6422c34a62a7adef2e591a9"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-admin-account-review-480-0d82b9fd080e.svg",
+        "width": 480,
+        "height": 246,
+        "bytes": 5670,
+        "sha256": "0d82b9fd080e461ce03225198e7f0e8c09e1b24cae3ccd573754688de64f1f57"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-admin-account-review-800-3d1ec1fa6276.svg",
+        "width": 800,
+        "height": 410,
+        "bytes": 11782,
+        "sha256": "3d1ec1fa627607f18066478f7e58663262ed23af737efd8863d75065870f7299"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-admin-account-review-1240-831dd84739da.svg",
+        "width": 1240,
+        "height": 635,
+        "bytes": 22633,
+        "sha256": "831dd84739da2bcf2add1ecad52603226298c1052254eeaebcee7b5b122eeccf"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-admin-account-review-1920-1df90b20a50f.svg",
+        "width": 1920,
+        "height": 983,
+        "bytes": 40825,
+        "sha256": "1df90b20a50fbb13a9f22ef3edbdb76074c310832916c6187d2c5ee89bd71248"
       }
     ],
     "socialSrc": "/assets/images/evidence/pihub-admin-account-review-social-0be0042d0cf7.png"
@@ -2108,12 +2388,12 @@
     "fileKey": "HILxD1DKnfALKo4Q5L1IfE",
     "nodeId": "2:3411",
     "source": "artifacts/story-originals-2026-11-06/pihub-admin-credit-review.png",
-    "source_sha256": "f06577ce2709b79e4c07c0ea8056e831122446e21d92f3ae1332c70ece8e37aa",
+    "source_sha256": "58504d60ff5ab6b27350772329de46ea8a44778a8755dc1f833dd4a2e190e21e",
     "capturedAt": "2026-11-06T10:49:55.275183+00:00",
     "alt": "piHub administrator credit-request detail with financial fields, attachments and review actions.",
     "caption": "The review page collects request details, attachments and decision actions. All financial content is sample data. Complete original Figma frame; sample design data.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; COPY_FIXED_SAMPLE_DATA_HIRES_REEXPORT_2026_12_24",
     "presentation": "Complete original screen; proportional resize; no crop or redaction",
     "variants": [
       {
@@ -2136,6 +2416,34 @@
         "height": 1035,
         "bytes": 49888,
         "sha256": "34d5a0f187bf59e4e2f13cb51fa546db3c9c95108bbf48c286bf0ba8d17bdf2d"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-admin-credit-review-480-eb63b556b1a0.svg",
+        "width": 480,
+        "height": 401,
+        "bytes": 12966,
+        "sha256": "eb63b556b1a08b570836ab5badabf41fdfac5e7affae6929d70a9dbc4b6e4490"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-admin-credit-review-800-3bdf2739ef18.svg",
+        "width": 800,
+        "height": 668,
+        "bytes": 30790,
+        "sha256": "3bdf2739ef182aa8360a452ff21f533aff48ef8e63bdda22828f58a9fb146512"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-admin-credit-review-1240-0bcff8325b59.svg",
+        "width": 1240,
+        "height": 1035,
+        "bytes": 60124,
+        "sha256": "0bcff8325b598b73fec20ffa8018ee645f0cb315a2527033028247bc7767b6cb"
+      },
+      {
+        "src": "/assets/images/evidence/pihub-admin-credit-review-1920-651caade1caa.svg",
+        "width": 1920,
+        "height": 1603,
+        "bytes": 110648,
+        "sha256": "651caade1caaff4a91c39609cb8c07749fe3e63332ead38d24b343eaaf4eff51"
       }
     ],
     "socialSrc": "/assets/images/evidence/pihub-admin-credit-review-social-1f1f32c606c0.png"

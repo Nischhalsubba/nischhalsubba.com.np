@@ -74,7 +74,8 @@ function card(title, description, category, cover) {
   if (cover?.endsWith('.webp') && fs.existsSync(cover.replace(/\.webp$/, '.png'))) cover = cover.replace(/\.webp$/, '.png');
   if (cover && fs.existsSync(cover)) {
     try {
-      const png = cover.endsWith('.png') ? fs.readFileSync(cover) : new Resvg(fs.readFileSync(cover, 'utf8'), { fitTo: { mode: 'width', value: 680 }, font: { fontFiles, loadSystemFonts: false } }).render().asPng();
+      const coverBytes = fs.readFileSync(cover);
+      const png = coverBytes.subarray(0, 4).toString() === '<svg' ? new Resvg(coverBytes.toString('utf8'), { fitTo: { mode: 'width', value: 680 }, font: { fontFiles, loadSystemFonts: false } }).render().asPng() : coverBytes;
       media = `<rect x="730" y="143" width="398" height="304" fill="#0b1020" stroke="#a259ff"/><image href="data:image/png;base64,${png.toString('base64')}" x="732" y="145" width="394" height="300" preserveAspectRatio="xMidYMid meet"/><g fill="#f4f4f2" stroke="#a259ff"><rect x="725" y="138" width="10" height="10"/><rect x="1123" y="138" width="10" height="10"/><rect x="725" y="442" width="10" height="10"/><rect x="1123" y="442" width="10" height="10"/></g>`;
     } catch (error) { throw new Error(`Cannot render project media ${cover}: ${error.message}`); }
   }
