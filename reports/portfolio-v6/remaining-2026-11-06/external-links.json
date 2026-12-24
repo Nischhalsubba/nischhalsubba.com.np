@@ -341,7 +341,7 @@
       ],
       "http": "200",
       "curlExit": 0,
-      "effectiveUrl": "https://highstep.com/products/mas-data-hub/",
+      "effectiveUrl": "https://example.com/products/confidential-enterprise-etl-platform/",
       "status": "HTTP_REACHABLE_NOT_CONTENT_OR_OWNERSHIP_PROOF"
     },
     {
