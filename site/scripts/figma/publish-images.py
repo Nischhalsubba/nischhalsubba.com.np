@@ -51,9 +51,9 @@ def publish(root, recipe):
     presentation.thumbnail((1120, 550), Image.Resampling.LANCZOS)
     social.paste(presentation, ((1200-presentation.width)//2, (630-presentation.height)//2))
     output = io.BytesIO()
-    social.save(output, 'WEBP', quality=85, method=6)
+    social.save(output, 'JPEG', quality=85, optimize=True)
     encoded = base64.b64encode(output.getvalue()).decode()
-    data = f'<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630"><image width="1200" height="630" href="data:image/webp;base64,{encoded}"/></svg>\n'.encode()
+    data = f'<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630"><image width="1200" height="630" href="data:image/jpeg;base64,{encoded}"/></svg>\n'.encode()
     filename = f"{recipe['id']}-social-{digest(data)[:12]}.svg"
     (directory / filename).write_bytes(data)
     return {key: recipe[key] for key in ('id','project','fileKey','nodeId','source','source_sha256','alt','caption','permission','privacy_review','presentation','capturedAt') if key in recipe} | dict(variants=variants, socialSrc='/assets/images/evidence/' + filename)
