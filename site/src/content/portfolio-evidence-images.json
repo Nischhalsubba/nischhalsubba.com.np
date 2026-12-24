@@ -2634,5 +2634,401 @@
       }
     ],
     "socialSrc": "/assets/images/evidence/sajilo-detail-leads-table-social-6c54ac3133bc.svg"
+  },
+  {
+    "id": "sajilo-figma-overview-cover",
+    "project": "Sajilo HQ",
+    "fileKey": "GN9US27OfZtwvdCWifhMHW",
+    "nodeId": "2:11",
+    "source": "artifacts/figma-exports/sajilo/GN9US27OfZtwvdCWifhMHW/2-11.png",
+    "source_sha256": "913936124a46027ceb61d4f709b288d4250a05c76c1daa5ade419f0fa31d75ca",
+    "alt": "Sajilo HQ overview cover presenting the modular workspace for CRM, sales, inventory and finance.",
+    "caption": "Sajilo HQ overview cover from the original Figma design. Full original Figma frame; design content is sample data.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "presentation": "Complete original screen",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/sajilo-figma-overview-cover-480-16181bb6e0f8.svg",
+        "width": 480,
+        "height": 300,
+        "bytes": 6930,
+        "sha256": "16181bb6e0f803782f3dd2cba019fe9cc244ed7329c9eb2c75f4be1831b8db76"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-figma-overview-cover-800-9b75c485665e.svg",
+        "width": 800,
+        "height": 500,
+        "bytes": 12910,
+        "sha256": "9b75c485665e2db49c0e89faaaf73899eadf723a46832fc3103ea4b47122b4cf"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-figma-overview-cover-1240-fedfc8df1c3a.svg",
+        "width": 1240,
+        "height": 775,
+        "bytes": 22801,
+        "sha256": "fedfc8df1c3a17d2277765b5819c221fad9fe955d97ad8405a54b4fb84a41578"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-figma-overview-cover-1920-82a913f13e8e.svg",
+        "width": 1920,
+        "height": 1200,
+        "bytes": 37420,
+        "sha256": "82a913f13e8e2d1385b9e3bdb796ae74e41f2f29537f0eee05a7b788a328d225"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/sajilo-figma-overview-cover-social-249a07fde93f.svg"
+  },
+  {
+    "id": "sajilo-lead-list",
+    "project": "Sajilo HQ",
+    "fileKey": "GN9US27OfZtwvdCWifhMHW",
+    "nodeId": "160:380",
+    "source": "artifacts/figma-exports/sajilo/GN9US27OfZtwvdCWifhMHW/160-380.png",
+    "source_sha256": "2e2144355d733fa864f0f3ddb66169a63cc072babc551c23c29ef9d11a6edc84",
+    "alt": "Sajilo leads workspace with summary cards, ownership views, search, filters and the complete record table.",
+    "caption": "Sajilo leads workspace with summary cards, ownership views, search, filters and the complete record table. Full original Figma frame; design content is sample data.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "presentation": "Complete original screen",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/sajilo-lead-list-480-39168757496d.svg",
+        "width": 480,
+        "height": 350,
+        "bytes": 14434,
+        "sha256": "39168757496de7c6b397564ffe2e48ea5a152b4b85c32cf7bc392d3828f1b1c2"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-lead-list-800-7d4725e60477.svg",
+        "width": 800,
+        "height": 583,
+        "bytes": 31998,
+        "sha256": "7d4725e60477ec813fa17b23e8f43946844fac34699dbcaddfc03c0bdbffd9c8"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-lead-list-1240-c73ef35c8f52.svg",
+        "width": 1240,
+        "height": 904,
+        "bytes": 61977,
+        "sha256": "c73ef35c8f52d3fd740115ecdd5c80624f58cc77c4a95e1f9c13bac27d775b61"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-lead-list-1920-c911135543e1.svg",
+        "width": 1920,
+        "height": 1400,
+        "bytes": 107484,
+        "sha256": "c911135543e12d07a3ad09332541864bf3eb9c5e8428a5fa7e91bde9e37c7eb1"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/sajilo-lead-list-social-6022dbe35783.svg"
+  },
+  {
+    "id": "sajilo-lead-filters",
+    "project": "Sajilo HQ",
+    "fileKey": "GN9US27OfZtwvdCWifhMHW",
+    "nodeId": "246:14560",
+    "source": "artifacts/figma-exports/sajilo/GN9US27OfZtwvdCWifhMHW/246-14560.png",
+    "source_sha256": "a1c30b49f7c6b74bffd1fddcb2acf5ab4e43c573752419d9b199a8c4fd70e6de",
+    "alt": "Sajilo lead-filter form separates criteria from scope and the action to apply filters.",
+    "caption": "Sajilo lead-filter form separates criteria from scope and the action to apply filters. Full original Figma frame; design content is sample data.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "presentation": "Complete original screen",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/sajilo-lead-filters-480-5f6d9131bc02.svg",
+        "width": 480,
+        "height": 350,
+        "bytes": 13542,
+        "sha256": "5f6d9131bc023d3a354885ca6c625414bc1bb916f4b54eb7d42113f80cffe374"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-lead-filters-800-3dffee1b0834.svg",
+        "width": 800,
+        "height": 583,
+        "bytes": 33094,
+        "sha256": "3dffee1b08340f9d47a2375f54cabcad648f99e9527089df5d8bdcf0707b2a7f"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-lead-filters-1240-24047354bf3d.svg",
+        "width": 1240,
+        "height": 904,
+        "bytes": 64121,
+        "sha256": "24047354bf3de9ab55d0091a21d2f2a5b82247999ccb142cbed3c83c00c79012"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-lead-filters-1920-e4d4d4b63629.svg",
+        "width": 1920,
+        "height": 1400,
+        "bytes": 112624,
+        "sha256": "e4d4d4b636296dc107fb41d015bef628812244ab6ace5cf19942f0b834588bd2"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/sajilo-lead-filters-social-bd840358e689.svg"
+  },
+  {
+    "id": "sajilo-lead-filter-error",
+    "project": "Sajilo HQ",
+    "fileKey": "GN9US27OfZtwvdCWifhMHW",
+    "nodeId": "246:15008",
+    "source": "artifacts/figma-exports/sajilo/GN9US27OfZtwvdCWifhMHW/246-15008.png",
+    "source_sha256": "87fad55be4cbd038f032327518d9cde0f4bf6d141008ae64880d9902667d081b",
+    "alt": "Sajilo filter review state presents field feedback while retaining the surrounding workspace.",
+    "caption": "Sajilo filter review state presents field feedback while retaining the surrounding workspace. Full original Figma frame; design content is sample data.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "presentation": "Complete original screen",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/sajilo-lead-filter-error-480-2c8157cf827d.svg",
+        "width": 480,
+        "height": 350,
+        "bytes": 14090,
+        "sha256": "2c8157cf827d7897d2bd628f555adfde492a73dec539e5ba730957e9b6c52f5c"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-lead-filter-error-800-31039770d86a.svg",
+        "width": 800,
+        "height": 583,
+        "bytes": 33094,
+        "sha256": "31039770d86ac0f3e1c41d2aeb35b3595ea2982ecffd354794f9469f3394fa19"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-lead-filter-error-1240-6e95dee966c2.svg",
+        "width": 1240,
+        "height": 904,
+        "bytes": 64649,
+        "sha256": "6e95dee966c25b93e70a6bdd6f5af4c0864af576c2d65902e3728df6fcde8d24"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-lead-filter-error-1920-2dd293ab89be.svg",
+        "width": 1920,
+        "height": 1400,
+        "bytes": 113440,
+        "sha256": "2dd293ab89be88b48c272f05627bf4d3bcadb1f9f55bff23e8d8c7d7ac7c03bc"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/sajilo-lead-filter-error-social-62e20bb8a07b.svg"
+  },
+  {
+    "id": "sajilo-lead-filter-confirmation",
+    "project": "Sajilo HQ",
+    "fileKey": "GN9US27OfZtwvdCWifhMHW",
+    "nodeId": "246:15456",
+    "source": "artifacts/figma-exports/sajilo/GN9US27OfZtwvdCWifhMHW/246-15456.png",
+    "source_sha256": "28c01ec3b6989c6e53747d48c0431838abbe63375ef991d0ebdcf4a670e954d2",
+    "alt": "Sajilo filter confirmation presents the reviewed request and the next available action.",
+    "caption": "Sajilo filter confirmation presents the reviewed request and the next available action. Full original Figma frame; design content is sample data.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "presentation": "Complete original screen",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/sajilo-lead-filter-confirmation-480-bf4606817eef.svg",
+        "width": 480,
+        "height": 350,
+        "bytes": 13054,
+        "sha256": "bf4606817eef31701f450f5f5d570ab1dada41c31c8335947d70239f06e22c96"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-lead-filter-confirmation-800-a41c3a01d830.svg",
+        "width": 800,
+        "height": 583,
+        "bytes": 31386,
+        "sha256": "a41c3a01d83029037d1cab2fc7ab7d45cc383d132cd3069ce2f3a10d938429b1"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-lead-filter-confirmation-1240-3b887d70e54c.svg",
+        "width": 1240,
+        "height": 904,
+        "bytes": 59677,
+        "sha256": "3b887d70e54c2feb81806e8557f11a630a863eb1d7125b2c714b956c42777aed"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-lead-filter-confirmation-1920-4ebe126da43b.svg",
+        "width": 1920,
+        "height": 1400,
+        "bytes": 107212,
+        "sha256": "4ebe126da43b2eb1f3cd4f1a87828761c5f56d2956023d65338ccc8b85fc1dd6"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/sajilo-lead-filter-confirmation-social-543cbe903d53.svg"
+  },
+  {
+    "id": "sajilo-edit-lead",
+    "project": "Sajilo HQ",
+    "fileKey": "GN9US27OfZtwvdCWifhMHW",
+    "nodeId": "247:19849",
+    "source": "artifacts/figma-exports/sajilo/GN9US27OfZtwvdCWifhMHW/247-19849.png",
+    "source_sha256": "78a6e97be3493932ca8c8a2d044a09c5dd52fba2ac7e3850a7594da4139278ab",
+    "alt": "Sajilo supporting edit-lead form keeps record fields, save behavior and duplicate-check guidance together.",
+    "caption": "Sajilo supporting edit-lead form keeps record fields, save behavior and duplicate-check guidance together. Complete original Figma frame; design content is sample data.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "presentation": "Complete original screen",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/sajilo-edit-lead-480-a5789f43aa27.svg",
+        "width": 480,
+        "height": 350,
+        "bytes": 12710,
+        "sha256": "a5789f43aa275eb3ef315f30ec0024ab50c924bc3352463f7c7ae1ffdfb07208"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-edit-lead-800-88e542bddbc0.svg",
+        "width": 800,
+        "height": 583,
+        "bytes": 30482,
+        "sha256": "88e542bddbc0fc1321ed1f2e6a2d5b3090751b0178e3951990f1c8beaf647fb4"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-edit-lead-1240-a402704bf70a.svg",
+        "width": 1240,
+        "height": 904,
+        "bytes": 59385,
+        "sha256": "a402704bf70a3a2e605120b6dfd4116c62e4befb498ac60c8d0fb271a9a8cee3"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-edit-lead-1920-f4a4a04c48c3.svg",
+        "width": 1920,
+        "height": 1400,
+        "bytes": 107072,
+        "sha256": "f4a4a04c48c38e5c008d1479d30c14078edd011a272881733fbb6ba021dc25e9"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/sajilo-edit-lead-social-826602fe9a65.svg"
+  },
+  {
+    "id": "sajilo-lead-capture",
+    "project": "Sajilo HQ",
+    "fileKey": "GN9US27OfZtwvdCWifhMHW",
+    "nodeId": "160:386",
+    "source": "artifacts/figma-exports/sajilo/GN9US27OfZtwvdCWifhMHW/160-386.png",
+    "source_sha256": "5ea0651cb6b5dbef844984985a84688c1182115fd4c68a04f0995e3ef57396b1",
+    "alt": "Sajilo create-lead screen with grouped contact and qualification fields and a next-step explanation.",
+    "caption": "Sajilo create-lead screen with grouped contact and qualification fields and a next-step explanation. Full original Figma frame; design content is sample data.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "presentation": "Complete original screen",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/sajilo-lead-capture-480-1d8d3912027a.svg",
+        "width": 480,
+        "height": 350,
+        "bytes": 14026,
+        "sha256": "1d8d3912027aa4a043052e71baf870348c6c765a6f67c6c5b9ecbda0e18f10e3"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-lead-capture-800-c3ab37fcb51d.svg",
+        "width": 800,
+        "height": 583,
+        "bytes": 33174,
+        "sha256": "c3ab37fcb51d787a5d05402cc7ec2ca93a76d1382c2dd05ce21388e229f88a71"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-lead-capture-1240-c50b6e84490c.svg",
+        "width": 1240,
+        "height": 904,
+        "bytes": 63929,
+        "sha256": "c50b6e84490c0190f6f4825db835dc7e26bb945bbe5a9afc97da40eabd333b0e"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-lead-capture-1920-a62e3a5e692c.svg",
+        "width": 1920,
+        "height": 1400,
+        "bytes": 114068,
+        "sha256": "a62e3a5e692cb3d8a89ea8d15416158754f748454bc0aba0453327319c33bbe3"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/sajilo-lead-capture-social-1046c11f1233.svg"
+  },
+  {
+    "id": "sajilo-conversion-readiness",
+    "project": "Sajilo HQ",
+    "fileKey": "GN9US27OfZtwvdCWifhMHW",
+    "nodeId": "160:392",
+    "source": "artifacts/figma-exports/sajilo/GN9US27OfZtwvdCWifhMHW/160-392.png",
+    "source_sha256": "b2f1019e84fe746d4a528a1b9647ed52598105627e767e416d571934ae806755",
+    "alt": "Sajilo full lead-detail workspace connects record identity, activity history and conversion readiness.",
+    "caption": "Sajilo full lead-detail workspace connects record identity, activity history and conversion readiness. Full original Figma frame; design content is sample data.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "presentation": "Complete original screen",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/sajilo-conversion-readiness-480-d615f6e33152.svg",
+        "width": 480,
+        "height": 350,
+        "bytes": 11262,
+        "sha256": "d615f6e33152d6c4181eddfef232b25d9a0dd479c41cbec91e27a857d10a8d40"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-conversion-readiness-800-9c0cc5aa88b8.svg",
+        "width": 800,
+        "height": 583,
+        "bytes": 26318,
+        "sha256": "9c0cc5aa88b8627ca3f06634efbada2211bd8c5a5f930cfb8a00c0b1008c7e63"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-conversion-readiness-1240-66d9dba30ee0.svg",
+        "width": 1240,
+        "height": 904,
+        "bytes": 52441,
+        "sha256": "66d9dba30ee0f3bc3b6e9bcf4da11dcfa51074e48f80c8b85df8440a08d7fa51"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-conversion-readiness-1920-763c0264b16b.svg",
+        "width": 1920,
+        "height": 1400,
+        "bytes": 94172,
+        "sha256": "763c0264b16b848883d5840588f84c98220b789bf42ed5e3a9fd3311f04724e3"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/sajilo-conversion-readiness-social-52b95935c292.svg"
+  },
+  {
+    "id": "sajilo-module-directory",
+    "project": "Sajilo HQ",
+    "fileKey": "GN9US27OfZtwvdCWifhMHW",
+    "nodeId": "405:80609",
+    "source": "artifacts/figma-exports/sajilo/GN9US27OfZtwvdCWifhMHW/405-80609.png",
+    "source_sha256": "4d6f45693abab01001edc0e7f1ac53b7bcd755d9e9350cf0cd244f9758620414",
+    "alt": "Sajilo current module directory groups workspace capabilities into navigable business areas.",
+    "caption": "Sajilo current module directory groups workspace capabilities into navigable business areas. Complete original Figma frame; design content is sample data.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "presentation": "Complete original screen",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/sajilo-module-directory-480-6ffa1601b569.svg",
+        "width": 480,
+        "height": 350,
+        "bytes": 11854,
+        "sha256": "6ffa1601b56904f131e98ee2eec1f9010fceb9df81dcbb531c0e220e0c323b53"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-module-directory-800-e96365be341c.svg",
+        "width": 800,
+        "height": 583,
+        "bytes": 27586,
+        "sha256": "e96365be341c2a117032b37f0d061ae4a1335af0bbed6f60fe55245c373fab19"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-module-directory-1240-aee29d752edc.svg",
+        "width": 1240,
+        "height": 904,
+        "bytes": 55921,
+        "sha256": "aee29d752edc46dbdb8b0fb54abdacc21fa6228b6376e1e7f78f8a008a759e5b"
+      },
+      {
+        "src": "/assets/images/evidence/sajilo-module-directory-1920-cc2c8ee618f9.svg",
+        "width": 1920,
+        "height": 1400,
+        "bytes": 100000,
+        "sha256": "cc2c8ee618f91b7ac9dbb1f19adb8029b7a45b9db14202c1eb5f85d8ebf140dc"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/sajilo-module-directory-social-48f7094db4f5.svg"
   }
 ]

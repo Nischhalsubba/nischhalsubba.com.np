@@ -36,7 +36,12 @@
             "sajilo-dashboard",
             "sajilo-detail-dashboard-kpis-chart",
             "sajilo-crm-leads",
-            "sajilo-detail-leads-table"
+            "sajilo-detail-leads-table",
+            "sajilo-figma-overview-cover",
+            "sajilo-lead-list",
+            "sajilo-lead-filters",
+            "sajilo-lead-filter-error",
+            "sajilo-lead-filter-confirmation"
           ]
         },
         {
@@ -50,7 +55,9 @@
           "images": [
             "sajilo-sign-in",
             "sajilo-crm-lead-new-form",
-            "sajilo-crm-lead-detail"
+            "sajilo-crm-lead-detail",
+            "sajilo-lead-capture",
+            "sajilo-edit-lead"
           ]
         },
         {
@@ -65,7 +72,8 @@
             "sajilo-crm-opportunities",
             "sajilo-sales",
             "sajilo-sales-invoices",
-            "sajilo-sales-invoice-detail"
+            "sajilo-sales-invoice-detail",
+            "sajilo-conversion-readiness"
           ]
         },
         {
@@ -83,7 +91,8 @@
             "sajilo-design-system",
             "sajilo-tablet-overview",
             "sajilo-mobile-dashboard",
-            "sajilo-mobile-crm-leads"
+            "sajilo-mobile-crm-leads",
+            "sajilo-module-directory"
           ]
         }
       ],
@@ -119,9 +128,9 @@
         "Find an unassigned lead, apply a filter and switch ownership views. Can the person explain which records are now included?",
         "Follow a failed save into retry and conversion. Check that ownership, input and record history survive each transition."
       ],
-      "scopeNote": "Screens captured from the interactive build with sample data. These explain my design contribution; server validation, permissions and cross-module synchronization require implementation testing.",
-      "heroEvidence": "sajilo-crm-leads",
-      "evidenceLabel": "Interactive build screens · sample data"
+      "scopeNote": "Screens include original Figma frames and captures from the interactive build, with sample data. These explain my design contribution; server validation, permissions and cross-module synchronization require implementation testing.",
+      "heroEvidence": "sajilo-figma-overview-cover",
+      "evidenceLabel": "Original Figma screens and interactive build captures · sample data"
     },
     {
       "slug": "pihub",

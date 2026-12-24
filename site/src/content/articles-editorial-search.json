@@ -5,14 +5,14 @@
       "updatedAt": "2026-11-23",
       "intent": "Figma Dev Mode handoff: how to inspect a design before building",
       "dek": "Inspect layout, component properties and version changes, then turn unresolved behavior into acceptance criteria.",
-      "leadEvidence": "orkest-lead-filter-confirmation",
+      "leadEvidence": "sajilo-lead-filter-confirmation",
       "sections": [
         {
           "heading": "Inspect one task from entry to recovery",
           "paragraphs": [
             "Open the frame for the approved flow and select the component the engineer will implement. In the Inspect panel, check how the selected layer is laid out and which component properties it uses. Match those properties to the component in your codebase. A 16-pixel gap tells you the distance in this frame. The layout rules tell you what happens when the owner’s name wraps."
           ],
-          "image": "orkest-lead-filters"
+          "image": "sajilo-lead-filters"
         },
         {
           "heading": "Compare the change that affects implementation",
@@ -25,7 +25,7 @@
           "paragraphs": [
             "Take the Sajilo lead filter as an example. Select an owner, apply the filter, open a lead and return to the list. Should the owner selection persist? Write the agreed behavior beside the frame. Then test the same sequence with zero matches and with an interrupted request. Those outcomes need different messages and different recovery actions."
           ],
-          "image": "orkest-lead-filter-confirmation"
+          "image": "sajilo-lead-filter-confirmation"
         }
       ],
       "related": [

@@ -54,7 +54,7 @@ function retainedEvidence(href){
  const slug=new URL(href,'https://portfolio.invalid').pathname.replace(/\.html$/,'').split('/').pop();
  const project=projects.find(p=>'project-'+p.slug===slug);const article=articles.find(p=>p.slug===slug);
  const decision=project?.decisions.find(d=>d.image||d.images?.length);
- const id=({'sajilo-hq':'sajilo-crm-leads',pihub:'pihub-application-status'})[project?.slug]||decision?.image||decision?.images?.[0]||article?.leadEvidence||article?.sections.find(section=>section.image)?.image;
+ const id=({'sajilo-hq':'sajilo-figma-overview-cover',pihub:'pihub-application-status'})[project?.slug]||decision?.image||decision?.images?.[0]||article?.leadEvidence||article?.sections.find(section=>section.image)?.image;
  return retainedImages.find(image=>image.id===id&&image.permission==='OWNER_AUTHORIZED_REVIEW_BRANCH');
 }
 /** Function contract: cardMedia

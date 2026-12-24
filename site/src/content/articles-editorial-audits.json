@@ -247,7 +247,7 @@
               ]
             ]
           },
-          "image": "orkest-lead-filter-error",
+          "image": "sajilo-lead-filter-error",
           "paragraphs": [
             "The Sajilo filter-error frame is a designed scenario, not a reproduced production incident. It gives a reviewer concrete feedback and retained context to inspect. Severity still depends on the affected task, available recovery and corroborating evidence."
           ]
@@ -259,7 +259,7 @@
             "Compare the default panel with the error example, then state the repair and the check that will establish it worked. A precise next action is more useful than an impressive priority score."
           ],
           "images": [
-            "orkest-lead-filters"
+            "sajilo-lead-filters"
           ]
         },
         {
@@ -304,7 +304,7 @@
         ]
       ],
       "updatedAt": "2026-11-06",
-      "leadEvidence": "orkest-lead-filter-error"
+      "leadEvidence": "sajilo-lead-filter-error"
     },
     {
       "slug": "when-startup-needs-ux-audit-before-redesign",
