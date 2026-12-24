@@ -114,9 +114,9 @@ export const projects = [
     featured: false,
   },
   {
-    slug: 'orkest',
-    title: "Orkest HQ",
-    route: '/project-orkest.html',
+    slug: 'sajilo-hq',
+    title: "Sajilo HQ",
+    route: '/project-sajilo-hq.html',
     category: "Enterprise SaaS · CRM and shared workspace patterns",
     year: '2025',
     role: "UX architecture and product design",

@@ -175,7 +175,7 @@ const CARD_COPY = {
   'Hamro Idea': ['Brand and website', 'Rebranded and built a static multi-page website for a Nepal-based software studio, with clearer service positioning and inquiry paths.'],
   'Morajaa': ['B2B consulting website', 'Designed service pages, sector pages, and guided inquiry paths for a consulting website with clearer business communication.'],
   'Neverwinter Live Parser': ['Desktop tool', 'Designed and developed an ongoing Windows desktop tool that turns Neverwinter combat logs into readable encounter and performance insights.'],
-  'Orkest HQ': ['Modular SaaS', 'Structured UX direction for a modular business platform covering CRM, Sales, Inventory, Finance, and shared workspace areas.'],
+  'Sajilo HQ': ['Modular SaaS', 'Structured UX direction for a modular business platform covering CRM, Sales, Inventory, Finance, and shared workspace areas.'],
   'Splashnode': ['Website and front-end', 'Designed and coded a website for a content, device, and data management platform, translating technical features into clearer web pages.'],
   'Zapp Today': ['Logistics app', 'Designed customer and driver app flows from wireframes to prototype for a logistics and delivery product.'],
   'Masteriyo LMS': ['EdTech contribution', 'Contributed to Figma design work for a WordPress LMS product as part of a multi-designer product team.'],

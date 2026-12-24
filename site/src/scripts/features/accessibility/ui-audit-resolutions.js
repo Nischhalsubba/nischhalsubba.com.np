@@ -335,7 +335,7 @@ function tagProjectCardsByDepth() {
       'project-morajaa.html',
       'project-masteriyo.html',
       'project-neverwinter-parser.html',
-      'project-orkest.html',
+      'project-sajilo-hq.html',
       'project-splashnode.html',
       'project-grid-labs.html',
       'project-zakra-furniture.html',

@@ -19,7 +19,7 @@ const base = process.argv.includes('--dist') ? path.join(root, 'dist') : root;
 const manifest = JSON.parse(fs.readFileSync(path.join(root, 'config', 'canonical-routes.json'), 'utf8'));
 const stylePath = path.join(base, 'style.css');
 const serviceRoutes = new Set(['/product-design-nepal','/web3-ux-designer','/saas-ux-designer','/website-ux-design','/figma-design-systems','/ux-audit']);
-const flagship = ['confidential-enterprise-etl-platform','yarsha','pihub','orkest','masteriyo'];
+const flagship = ['confidential-enterprise-etl-platform','yarsha','pihub','sajilo-hq','masteriyo'];
 const supporting = ['mokshya','neverwinter-parser'];
 
 

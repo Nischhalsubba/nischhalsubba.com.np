@@ -114,13 +114,13 @@ const projects = {
     outcomes: ['Course authoring is framed as progressive configuration instead of a settings dump.', 'Learner states emphasize progress and feedback rather than administration.', 'New interface work remains consistent with the existing LMS system.', 'The scope of my contribution stays clear inside a larger team effort.'],
     strengths: ['Collaborative product design', 'Complex authoring UX', 'Design-system discipline']
   },
-  orkest: {
-    title: 'Orkest HQ', group: 'Product systems', domain: 'Modular SaaS platform', cardLabel: 'SaaS · Product architecture',
+  'sajilo-hq': {
+    title: 'Sajilo HQ', group: 'Product systems', domain: 'Modular SaaS platform', cardLabel: 'SaaS · Product architecture',
     cardSummary: 'A shared product grammar for CRM, Sales, Inventory, and Finance, designed so modules feel related without forcing genuinely different business workflows into one generic admin template.',
     audience: 'Business teams, operators, and administrators across CRM, sales, inventory, and finance',
     deck: 'A multi-module SaaS platform designed from the system outward: navigation, density, actions, and exceptions before individual screens were polished.',
     briefTitle: 'Decide what should repeat before designing what should differ',
-    brief: 'Orkest is a platform problem before it is a screen problem. CRM, Sales, Inventory, and Finance share navigation, components, permissions, and data conventions, but each module represents a different operational job. The work therefore started by defining the product grammar that should remain stable across modules and the situations where variation is legitimate.',
+    brief: 'Sajilo is a platform problem before it is a screen problem. CRM, Sales, Inventory, and Finance share navigation, components, permissions, and data conventions, but each module represents a different operational job. The work therefore started by defining the product grammar that should remain stable across modules and the situations where variation is legitimate.',
     contribution: 'My scope focused on UX architecture and product design across the shared workspace and module structure: navigation levels, dashboards, tables, record views, information density, reusable patterns, and the rules for intentional variation.',
     constraints: ['Modules share infrastructure but not task models.', 'Operational users need enough information for fast scanning without drowning in secondary detail.', 'A design system becomes a liability when consistency is enforced where the business task genuinely differs.'],
     decisions: [['Define the grammar before the screen', 'Navigation, hierarchy, action placement, and state conventions are established before module-specific polish.'], ['Make location predictable', 'Global, module-level, and record-level actions live in consistent layers so users can build spatial memory.'], ['Design density around decisions', 'Tables and dashboards expose scan-level information first and move secondary detail into deliberate inspection.'], ['Document the exceptions', 'Variation is part of the system; when a workflow breaks a shared pattern, the reason is explicit.']],

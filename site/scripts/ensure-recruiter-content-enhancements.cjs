@@ -48,7 +48,7 @@ function enhanceAbout() {
 const serviceMap = new Map([
   ['Product UX', ['/product-design-nepal', '/project-pihub', 'piHub']],
   ['Interface design', ['/saas-ux-designer', '/project-yarsha', 'Yarsha']],
-  ['Design systems', ['/figma-design-systems', '/project-orkest', 'Orkest HQ']],
+  ['Design systems', ['/figma-design-systems', '/project-sajilo-hq', 'Sajilo HQ']],
   ['Website UX', ['/website-ux-design', '/project-morajaa', 'Morajaa']],
   ['UX audit', ['/ux-audit', '/project-neverwinter-parser', 'Neverwinter Live Parser']],
   ['Design-to-dev', ['/product-design-nepal', '/project-splashnode', 'Splashnode']],

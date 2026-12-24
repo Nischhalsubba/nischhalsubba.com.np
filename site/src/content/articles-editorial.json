@@ -10,13 +10,13 @@
           "heading": "Start with the decision, not the measurements",
           "paragraphs": [
             "A frame shows where the fields go. It often leaves the harder question unanswered: what should happen when someone uses them? I start a handoff note with the person, their task and the result they are trying to reach.",
-            "For an Orkest lead form, that means explaining what a successful save creates and which information the next screen needs. Measurements still matter, but the purpose helps an engineer make decisions the frame cannot settle."
+            "For an Sajilo lead form, that means explaining what a successful save creates and which information the next screen needs. Measurements still matter, but the purpose helps an engineer make decisions the frame cannot settle."
           ]
         },
         {
           "heading": "Use the form to expose unresolved behavior",
           "paragraphs": [
-            "The Orkest create-lead design groups contact information and qualification and states that the score is calculated after saving. That establishes a visible dependency. It does not establish which values a draft requires, when duplicate checking occurs or what survives a failed request.",
+            "The Sajilo create-lead design groups contact information and qualification and states that the score is calculated after saving. That establishes a visible dependency. It does not establish which values a draft requires, when duplicate checking occurs or what survives a failed request.",
             "Those are the questions I would resolve before calling the form ready for implementation. The screenshot below is source evidence; the accompanying contract is a proposed way to specify behavior, not proof that the product already implements it."
           ],
           "image": "orkest-lead-capture"
@@ -88,8 +88,8 @@
           "Figma design-system work"
         ],
         [
-          "/project-orkest",
-          "Inspect the Orkest case"
+          "/project-sajilo-hq",
+          "Inspect the Sajilo case"
         ],
         [
           "/blog/design-handoff-checklist-startup-product-teams",
@@ -111,7 +111,7 @@
         {
           "heading": "A concrete handoff: editing a lead",
           "paragraphs": [
-            "The Orkest edit-lead form is a useful place to begin a handoff conversation. The fields describe a record, while the save and duplicate-check guidance hint at behavior that still needs a clear rule.",
+            "The Sajilo edit-lead form is a useful place to begin a handoff conversation. The fields describe a record, while the save and duplicate-check guidance hint at behavior that still needs a clear rule.",
             "I would work through the form with the engineer: which values can change, what should remain after a failed save and where the person goes next. That discussion connects the design to the behavior someone has to build."
           ],
           "image": "orkest-edit-lead"
@@ -158,7 +158,7 @@
         {
           "heading": "Review a real example instead of a generic checklist",
           "paragraphs": [
-            "The Orkest create-lead form is a useful review object because it exposes specific dependencies: an owner, an initial state and a score calculated after saving. The handoff conversation should resolve those behaviors, including what remains after failure. It should not stop at whether the fields match the artboard."
+            "The Sajilo create-lead form is a useful review object because it exposes specific dependencies: an owner, an initial state and a score calculated after saving. The handoff conversation should resolve those behaviors, including what remains after failure. It should not stop at whether the fields match the artboard."
           ],
           "image": "orkest-lead-capture"
         },
@@ -182,7 +182,7 @@
       ],
       "related": [
         [
-          "/project-orkest",
+          "/project-sajilo-hq",
           "A form with explicit dependencies"
         ],
         [
@@ -280,7 +280,7 @@
         {
           "heading": "Turn a visible promise into a release check",
           "paragraphs": [
-            "The current Orkest lead-detail panel says conversion should preserve history and create a contact and opportunity. That gives a handoff checklist a concrete question: after conversion, can the reviewer trace the new records back to the lead and its activity?",
+            "The current Sajilo lead-detail panel says conversion should preserve history and create a contact and opportunity. That gives a handoff checklist a concrete question: after conversion, can the reviewer trace the new records back to the lead and its activity?",
             "The panel shows the intended rule. A release check still needs a valid record, a failed attempt and a repeated action so the team can verify what actually persists."
           ],
           "image": "orkest-conversion-readiness"
@@ -355,7 +355,7 @@
         {
           "heading": "Use the desktop screen to name the priorities",
           "paragraphs": [
-            "The Orkest list keeps ownership views, search and filters near the records. The filter design below adds another part of that task: choosing which records to see.",
+            "The Sajilo list keeps ownership views, search and filters near the records. The filter design below adds another part of that task: choosing which records to see.",
             "These are desktop examples. A mobile specification still needs to say how the filter panel opens, how the current criteria remain visible and where focus returns when it closes."
           ],
           "images": [
@@ -380,8 +380,8 @@
       ],
       "related": [
         [
-          "/project-orkest",
-          "Orkest record and table design"
+          "/project-sajilo-hq",
+          "Sajilo record and table design"
         ],
         [
           "/blog/saas-dashboard-filter-ux",
@@ -403,7 +403,7 @@
         {
           "heading": "Give criteria and scope distinct jobs",
           "paragraphs": [
-            "In Orkest, All leads, My leads and Unassigned describe ownership. Filters narrow the records further. Keeping those jobs separate helps a person understand why a lead is or is not in the list.",
+            "In Sajilo, All leads, My leads and Unassigned describe ownership. Filters narrow the records further. Keeping those jobs separate helps a person understand why a lead is or is not in the list.",
             "The controls should also explain their effect. After a filter changes, the person needs to see the active criteria and make sense of the resulting records."
           ],
           "image": "orkest-lead-filters"
@@ -412,7 +412,7 @@
           "heading": "Separate a recurring view from a temporary condition",
           "paragraphs": [
             "A recurring view answers a familiar question such as which leads belong to me. A filter narrows that view with conditions such as status or date. A saved view may combine both, but the distinction should still be understandable.",
-            "The Orkest design separates All leads, My leads and Unassigned from search and Filters. That is visible evidence of the hierarchy, not proof of the open panel's behavior. The design review still needs to decide how conditions combine and persist."
+            "The Sajilo design separates All leads, My leads and Unassigned from search and Filters. That is visible evidence of the hierarchy, not proof of the open panel's behavior. The design review still needs to decide how conditions combine and persist."
           ],
           "image": "orkest-lead-list"
         },
@@ -457,7 +457,7 @@
         {
           "heading": "Help someone recover from a filter problem",
           "paragraphs": [
-            "The additional Orkest states show the filter with a problem and the later confirmation. They give a review something concrete to follow instead of treating the panel as finished after the default state.",
+            "The additional Sajilo states show the filter with a problem and the later confirmation. They give a review something concrete to follow instead of treating the panel as finished after the default state.",
             "If the query returns no records, preserve the criteria and offer a clear way to change or reset them. An empty result should not make someone wonder whether the whole system has no data."
           ],
           "links": [
@@ -488,8 +488,8 @@
       ],
       "related": [
         [
-          "/project-orkest",
-          "The Orkest CRM example"
+          "/project-sajilo-hq",
+          "The Sajilo CRM example"
         ],
         [
           "/blog/saas-dashboard-empty-state-ux-guide",
@@ -520,7 +520,7 @@
           "heading": "Distinguish three different concepts",
           "paragraphs": [
             "A role describes a responsibility or access context. Ownership describes a relationship to a record. A view organizes a question someone regularly asks. Mixing those concepts produces interfaces where a label such as My leads appears to promise an authorization boundary that may not exist.",
-            "In the Orkest CRM design, All leads, My leads and Unassigned are visible views. They show an ownership model, not evidence that the backend enforces who can read or change a record."
+            "In the Sajilo CRM design, All leads, My leads and Unassigned are visible views. They show an ownership model, not evidence that the backend enforces who can read or change a record."
           ],
           "image": "orkest-lead-list"
         },
@@ -603,7 +603,7 @@
           "Multi-role fintech design"
         ],
         [
-          "/project-orkest",
+          "/project-sajilo-hq",
           "CRM ownership views"
         ],
         [

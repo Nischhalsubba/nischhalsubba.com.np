@@ -17,7 +17,7 @@ const base = (process.env.AUDIT_BASE_URL || 'http://127.0.0.1:4173').replace(/\/
 const output = process.env.AUDIT_OUTPUT || 'tests/seo-evidence/results';
 fs.mkdirSync(output, { recursive:true });
 const caseStudies = process.argv.includes('--case-studies');
-const routes = caseStudies ? JSON.parse(fs.readFileSync(new URL('../../src/content/portfolio-editorial.json', import.meta.url), 'utf8')).projects.map(/** Callback contract: Select each retained case route. Inputs: project metadata. Side effects: none. Returns: canonical path. */ project => '/project-' + project.slug) : process.argv.includes('--home-only') ? ['/'] : ['/', '/projects', '/project-orkest', '/services', '/blog/', '/blog/figma-handoff-notes-for-developers'];
+const routes = caseStudies ? JSON.parse(fs.readFileSync(new URL('../../src/content/portfolio-editorial.json', import.meta.url), 'utf8')).projects.map(/** Callback contract: Select each retained case route. Inputs: project metadata. Side effects: none. Returns: canonical path. */ project => '/project-' + project.slug) : process.argv.includes('--home-only') ? ['/'] : ['/', '/projects', '/project-sajilo-hq', '/services', '/blog/', '/blog/figma-handoff-notes-for-developers'];
 const failures = []; const accessibility = []; const performance = [];
 if (!process.argv.includes('--performance-only')) {
 // CHROME_PATH permits system Chromium in managed environments; CI retains the pinned Playwright browser.
@@ -54,7 +54,7 @@ try {
           await figure.screenshot({path:path.join(output,`screen-${identity}.png`)});
         }
       }
-      if ((caseStudies || route.includes('project-orkest')) && width===390 && await page.locator('.workspace-evidence-figure').count()) {
+      if ((caseStudies || route.includes('project-sajilo-hq')) && width===390 && await page.locator('.workspace-evidence-figure').count()) {
         const figure = page.locator('.workspace-evidence-figure').first(); await figure.scrollIntoViewIfNeeded();
         await figure.locator('button').click(); await page.locator('#mediaPreview').waitFor({state:'visible'});
         assert.equal(new URL(await page.locator('#mediaPreview img').getAttribute('src'), base).href, new URL(await figure.locator('img').getAttribute('src'), base).href, 'Expansion must load the largest approved derivative');

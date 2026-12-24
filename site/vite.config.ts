@@ -170,8 +170,8 @@ const projectSeo: Record<string, SeoEntry> = {
       ['Is this a finished commercial product?', 'The portfolio frames it as an ongoing design and product exploration, not a finished commercial product.']
     ]
   },
-  '/project-orkest.html': {
-    name: 'Orkest HQ',
+  '/project-sajilo-hq.html': {
+    name: 'Sajilo HQ',
     type: 'Modular SaaS UX architecture case study',
     focus: 'CRM, Sales, Inventory, Finance, and shared workspace UX for modular business software.',
     role: 'UX architecture and product flow direction for a modular SaaS business platform.',
@@ -180,10 +180,10 @@ const projectSeo: Record<string, SeoEntry> = {
     schemaType: 'CreativeWork',
     related: [['SaaS UX service', '/saas-ux-designer.html'], ['Figma Design Systems', '/figma-design-systems.html'], ['Design systems article', '/blog/blog-design-systems-front-end.html']],
     faqs: [
-      ['What is Orkest HQ?', 'Orkest HQ is a modular SaaS platform concept covering CRM, Sales, Inventory, Finance, and shared workspace areas.'],
-      ['What was Nischhal’s role in Orkest?', 'Nischhal structured UX direction for the modular business platform and its core module flow.'],
-      ['What UX problem does Orkest address?', 'It addresses how small-scale business software can organize multiple workflows without overwhelming users.'],
-      ['Why is Orkest relevant to SaaS UX?', 'It shows modular information architecture, dashboard thinking, role-based workflows, and business-process clarity.']
+      ['What is Sajilo HQ?', 'Sajilo HQ is a modular SaaS platform concept covering CRM, Sales, Inventory, Finance, and shared workspace areas.'],
+      ['What was Nischhal’s role in Sajilo?', 'Nischhal structured UX direction for the modular business platform and its core module flow.'],
+      ['What UX problem does Sajilo address?', 'It addresses how small-scale business software can organize multiple workflows without overwhelming users.'],
+      ['Why is Sajilo relevant to SaaS UX?', 'It shows modular information architecture, dashboard thinking, role-based workflows, and business-process clarity.']
     ]
   },
   '/project-splashnode.html': {
@@ -357,7 +357,7 @@ const blogSeo: Record<string, SeoEntry> = {
     parentName: 'Writing',
     parentUrl: '/blog/',
     schemaType: 'Article',
-    related: [['Figma Design Systems', '/figma-design-systems.html'], ['Masteriyo case study', '/project-masteriyo.html'], ['Orkest case study', '/project-orkest.html']],
+    related: [['Figma Design Systems', '/figma-design-systems.html'], ['Masteriyo case study', '/project-masteriyo.html'], ['Sajilo case study', '/project-sajilo-hq.html']],
     faqs: [
       ['What is a front-end-aware design system?', 'It is a design system that considers components, states, accessibility, responsive behavior, and implementation constraints.'],
       ['Why are tokens important?', 'Tokens turn visual decisions like color, spacing, typography, radius, and motion into reusable design and code language.'],
@@ -500,7 +500,7 @@ export default defineConfig(   /** Callback contract: Perform the local callback
           projectMasteriyo: page('project-masteriyo.html'),
           projectZapp: page('project-zapp.html'),
           projectNeverwinterParser: page('project-neverwinter-parser.html'),
-          projectOrkest: page('project-orkest.html'),
+          projectSajiloHq: page('project-sajilo-hq.html'),
           projectConfidentialEnterpriseEtlPlatform: page('project-confidential-enterprise-etl-platform.html'),
           projectSplashnode: page('project-splashnode.html'),
           projectGridLabs: page('project-grid-labs.html'),

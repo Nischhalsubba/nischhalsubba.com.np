@@ -17,7 +17,7 @@
           "heading": "Define the component beyond its default frame",
           "paragraphs": [
             "Take an input. Its contract includes label, help, value, error, disabled behavior and content constraints, not only its height and border. The surrounding form owns some decisions, such as validation timing and submission state. Keeping those responsibilities distinct prevents a reusable input from accumulating unrelated product logic.",
-            "In the Orkest create-lead design, the visible form provides a concrete place to discuss that boundary. A reusable control can display an error, but the business rule that decides whether a lead is valid is not proved by the control's appearance."
+            "In the Sajilo create-lead design, the visible form provides a concrete place to discuss that boundary. A reusable control can display an error, but the business rule that decides whether a lead is valid is not proved by the control's appearance."
           ],
           "image": "orkest-lead-capture"
         },
@@ -124,7 +124,7 @@
         {
           "heading": "Use an actual product form to set the boundary",
           "paragraphs": [
-            "The Orkest edit-lead form is a useful example because the record fields and save guidance have a clear job. It gives the team something concrete to compare with the create-lead and conversion views.",
+            "The Sajilo edit-lead form is a useful example because the record fields and save guidance have a clear job. It gives the team something concrete to compare with the create-lead and conversion views.",
             "Build the shared rule from those responsibilities, then document the differences that need to remain. The aim is to make another form easier to design and build."
           ],
           "images": [
@@ -148,7 +148,7 @@
         {
           "heading": "Use a small product panel to test the boundary",
           "paragraphs": [
-            "Orkest combines a readiness message with a conversion action in the panel below. The panel can share text and action styling with other tasks, while the CRM owns the rule for readiness and the records that conversion creates.",
+            "Sajilo combines a readiness message with a conversion action in the panel below. The panel can share text and action styling with other tasks, while the CRM owns the rule for readiness and the records that conversion creates.",
             "That is a useful limit for a small library: reuse the presentation without embedding one product workflow in a generic component."
           ],
           "image": "orkest-conversion-readiness"
@@ -285,7 +285,7 @@
         {
           "heading": "Let the project screen carry part of the explanation",
           "paragraphs": [
-            "The Orkest module directory below gives context for a CRM case: this record workflow sits inside a larger workspace. The detail page can then explain why ownership views and filters have their own place.",
+            "The Sajilo module directory below gives context for a CRM case: this record workflow sits inside a larger workspace. The detail page can then explain why ownership views and filters have their own place.",
             "Keep the contribution and outcome limits clear, but do not make every paragraph sound like a disclaimer. Put the useful screen beside the decision it helps the reader understand."
           ],
           "images": [
@@ -413,7 +413,7 @@
           "heading": "Inspect contribution, artifact and boundary together",
           "paragraphs": [
             "A strong case should explain what the designer did and provide a relevant artifact. It should also say what the artifact cannot establish. A Figma prototype can show an interaction model; it does not prove revenue, research quality or production adoption.",
-            "In my portfolio, Orkest supplies CRM hierarchy and shared-system discussion, piHub supplies multi-role financial workflow context, and Yarsha supplies a messaging-and-wallet design context. Those are distinct examples to inspect, not interchangeable labels on the same template.",
+            "In my portfolio, Sajilo supplies CRM hierarchy and shared-system discussion, piHub supplies multi-role financial workflow context, and Yarsha supplies a messaging-and-wallet design context. Those are distinct examples to inspect, not interchangeable labels on the same template.",
             "The dated portfolio homepage below is a first-party introduction, not independent validation of every claim. Use it to find the case studies, then inspect the actual artifact, contribution and outcome limits together. For experience duration, check the role chronology and overlapping dates in the résumé rather than adding simultaneous jobs as separate years."
           ],
           "publicCapture": "portfolio-published-baseline"
@@ -481,7 +481,7 @@
           "Web3 product design services"
         ],
         [
-          "/project-orkest",
+          "/project-sajilo-hq",
           "Enterprise SaaS case"
         ],
         [

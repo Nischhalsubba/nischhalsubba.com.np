@@ -182,12 +182,12 @@ const intents = {
     canonical: '/project-neverwinter-parser.html',
     image: DEFAULT_IMAGE,
   },
-  'project-orkest.html': {
+  'project-sajilo-hq.html': {
     type: 'CreativeWork',
     intent: 'SaaS dashboard UX architecture case study',
-    title: 'Orkest HQ SaaS Dashboard UX Architecture Case Study | Nischhal Raj Subba',
-    description: 'Orkest HQ case study covering UX architecture for a modular SaaS platform with CRM, sales, inventory, finance and shared workspace modules.',
-    canonical: '/project-orkest.html',
+    title: 'Sajilo HQ SaaS Dashboard UX Architecture Case Study | Nischhal Raj Subba',
+    description: 'Sajilo HQ case study covering UX architecture for a modular SaaS platform with CRM, sales, inventory, finance and shared workspace modules.',
+    canonical: '/project-sajilo-hq.html',
     image: `${SITE}/assets/images/project-orkest-cover.svg`,
   },
   'project-splashnode.html': {

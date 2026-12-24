@@ -50,7 +50,7 @@ const markup = `<main id="main-content" class="container nrs-spacious-page nrs-a
     </header>
     <div class="nrs-editorial-list">
       <article class="nrs-editorial-row"><span class="nrs-row-index">Now</span><h3>Complex product design and systems</h3><p>Multi-role workflows, SaaS dashboards, fintech trust states, Web3 interactions, design systems and implementation-ready handoff.</p></article>
-      <article class="nrs-editorial-row"><span class="nrs-row-index">Recent</span><h3>Product and platform work</h3><p>Projects including Yarsha, piHub, Orkest HQ, Mokshya, Zapp Today, Masteriyo and enterprise software work.</p></article>
+      <article class="nrs-editorial-row"><span class="nrs-row-index">Recent</span><h3>Product and platform work</h3><p>Projects including Yarsha, piHub, Sajilo HQ, Mokshya, Zapp Today, Masteriyo and enterprise software work.</p></article>
       <article class="nrs-editorial-row"><span class="nrs-row-index">Base</span><h3>Agency and product-team foundations</h3><p>Experience across Gurzu, Diagonal Softwares, ThemeGrill, ESR Tech, Tegzy and other collaborative product environments.</p></article>
     </div>
   </section>

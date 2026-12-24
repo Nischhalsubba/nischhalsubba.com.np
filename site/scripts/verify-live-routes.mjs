@@ -17,7 +17,7 @@ const routes = [
   '/website-ux-design', '/figma-design-systems', '/ux-audit',
   '/project-yarsha', '/project-mokshya', '/project-hamro-idea', '/project-morajaa',
   '/project-pihub', '/project-masteriyo', '/project-zapp', '/project-neverwinter-parser',
-  '/project-orkest', '/project-splashnode', '/project-grid-labs',
+  '/project-sajilo-hq', '/project-splashnode', '/project-grid-labs',
   '/project-zakra-furniture', '/project-designerex', '/project-sassboilerplate',
 ];
 

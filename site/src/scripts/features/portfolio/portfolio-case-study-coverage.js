@@ -57,8 +57,8 @@ const ADDITIONAL_PROJECTS = {
     evidence: ['Desktop app interface', 'Combat log parsing flow', 'Encounter dashboard examples'],
     reflection: 'This project shows how I think about interface clarity in data-heavy tools and gaming contexts where users need fast, trustworthy interpretation.',
   },
-  '/project-orkest.html': {
-    title: 'Orkest HQ',
+  '/project-sajilo-hq.html': {
+    title: 'Sajilo HQ',
     summary: 'Structured UX direction for a modular business platform covering CRM, Sales, Inventory, Finance, and shared workspace areas.',
     snapshot: {
       Product: 'Modular SaaS/business platform',
@@ -68,7 +68,7 @@ const ADDITIONAL_PROJECTS = {
       Platform: 'Web app / dashboard',
       Scope: 'Information architecture, modules, dashboard structure, interface patterns',
     },
-    context: 'Orkest HQ is framed as a modular business platform with multiple operational areas. The design challenge was to create structure across modules without making every area feel like a separate product.',
+    context: 'Sajilo HQ is framed as a modular business platform with multiple operational areas. The design challenge was to create structure across modules without making every area feel like a separate product.',
     role: 'I worked on UX direction and product-architecture thinking across CRM, Sales, Inventory, Finance, and shared workspace areas.',
     problem: 'Modular SaaS products can become hard to navigate when each module has its own data, actions, and mental model. The product needed clearer shared patterns and module-level hierarchy.',
     decisions: [

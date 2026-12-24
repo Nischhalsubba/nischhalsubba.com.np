@@ -44,7 +44,7 @@ const asset = (prefix, fallback = '/assets/images/portrait.png') => {
 const images = {
   yarsha: asset('project-yarsha-cover-'), mokshya: asset('project-mokshya-cover-'),
   pihub: asset('project-pihub-cover-'), hamro: asset('project-hamro-idea-cover-'),
-  masteriyo: asset('project-masteriyo-cover-'), orkest: asset('project-orkest-cover-'),
+  masteriyo: asset('project-masteriyo-cover-'), 'sajilo-hq': asset('project-orkest-cover-'),
   splashnode: asset('project-splashnode-cover-'), morajaa: asset('project-morajaa-cover-'),
 };
 const navItems = [['home','/','Home'],['work','/projects','Work'],['services','/services','Services'],['about','/about','About'],['writing','/blog/','Writing'],['contact','/contact','Contact']];

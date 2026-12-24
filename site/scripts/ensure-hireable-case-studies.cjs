@@ -238,13 +238,13 @@ const projects = {
     ],
     signals: ['Product-team collaboration', 'Complex authoring UX', 'Design-system consistency']
   },
-  'orkest': {
-    title: 'Orkest HQ',
+  'sajilo-hq': {
+    title: 'Sajilo HQ',
     domain: 'Modular SaaS platform',
     audience: 'Business teams, operators, and administrators working across CRM, sales, inventory, and finance',
     summary: 'UX architecture for a modular business platform spanning CRM, Sales, Inventory, Finance, and shared workspace areas, with a focus on predictable navigation and usable information density.',
     brief: [
-      'Orkest needed to connect several business modules without collapsing them into one generic admin interface. Users should be able to move between areas predictably, but each module still has different tasks, data, and local actions.',
+      'Sajilo needed to connect several business modules without collapsing them into one generic admin interface. Users should be able to move between areas predictably, but each module still has different tasks, data, and local actions.',
       'The core design problem was the system model: deciding what should remain globally consistent, what belongs to a module, what belongs to a specific record or task, and how much information should be visible at scan level.'
     ],
     role: [

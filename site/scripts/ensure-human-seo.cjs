@@ -82,7 +82,7 @@ const projectTitles = {
   'project-yarsha.html': 'Yarsha: Web3 Messaging & Wallet UX | Nischhal Raj Subba',
   'project-mokshya.html': 'Mokshya.io: Web3 Protocol Website | Nischhal Raj Subba',
   'project-pihub.html': 'piHub: Fintech Product UX | Nischhal Raj Subba',
-  'project-orkest.html': 'Orkest HQ: Modular SaaS Product Design | Nischhal Raj Subba',
+  'project-sajilo-hq.html': 'Sajilo HQ: Modular SaaS Product Design | Nischhal Raj Subba',
   'project-neverwinter-parser.html': 'Neverwinter Live Parser: Data Product Case Study | Nischhal Raj Subba',
   'project-masteriyo.html': 'Masteriyo: LMS Product Design | Nischhal Raj Subba',
   'project-zapp.html': 'Zapp Today: Logistics Product Design | Nischhal Raj Subba',
@@ -97,10 +97,10 @@ const projectTitles = {
 
 const serviceProofRoute = {
   '/projects': '/project-yarsha',
-  '/services': '/project-orkest',
+  '/services': '/project-sajilo-hq',
   '/product-design-nepal': '/project-pihub',
   '/web3-ux-designer': '/project-yarsha',
-  '/saas-ux-designer': '/project-orkest',
+  '/saas-ux-designer': '/project-sajilo-hq',
   '/website-ux-design': '/project-hamro-idea',
   '/figma-design-systems': '/project-masteriyo',
   '/ux-audit': '/project-pihub',

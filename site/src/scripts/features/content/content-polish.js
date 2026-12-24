@@ -36,8 +36,8 @@ const projectCopy = {
     meta: ['Desktop tool', 'Product + front-end'],
     summary: 'Designed and built an ongoing Windows tool that turns raw combat logs into readable encounter insights, status feedback, and performance-oriented UI.',
   },
-  '/project-orkest.html': {
-    title: 'Orkest HQ',
+  '/project-sajilo-hq.html': {
+    title: 'Sajilo HQ',
     meta: ['Modular SaaS', 'UX architecture'],
     summary: 'Explored UX structure for a modular business platform across CRM, sales, inventory, finance, and shared workspace patterns.',
   },

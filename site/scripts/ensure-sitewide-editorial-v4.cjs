@@ -22,11 +22,11 @@ const stylePath = path.join(base, 'style.css');
 const siteUrl = 'https://nischhalsubba.com.np';
 
 const projectOrder = [
-  'yarsha', 'mokshya', 'pihub', 'orkest', 'neverwinter-parser', 'masteriyo',
+  'yarsha', 'mokshya', 'pihub', 'sajilo-hq', 'neverwinter-parser', 'masteriyo',
   'zapp', 'designerex', 'hamro-idea', 'morajaa', 'splashnode', 'grid-labs',
   'zakra-furniture', 'sassboilerplate',
 ];
-const featuredProjects = new Set(['yarsha', 'mokshya', 'pihub', 'orkest', 'neverwinter-parser', 'masteriyo']);
+const featuredProjects = new Set(['yarsha', 'mokshya', 'pihub', 'sajilo-hq', 'neverwinter-parser', 'masteriyo']);
 
 const projects = {
   yarsha: {
@@ -71,12 +71,12 @@ const projects = {
     outcome: 'The system treats status, requirements and next actions as one product problem. Shared patterns create consistency across roles while allowing the actual workflow to change when the user, permission or financial task changes.',
     strengths: ['Fintech state architecture', 'Multi-role UX', 'Forms and recovery design'],
   },
-  orkest: {
-    title: 'Orkest HQ', domain: 'Modular SaaS platform',
+  'sajilo-hq': {
+    title: 'Sajilo HQ', domain: 'Modular SaaS platform',
     card: 'A shared product grammar for CRM, Sales, Inventory and Finance, designed so the modules feel related without pretending their operational jobs are identical.',
     deck: 'A SaaS architecture problem solved from shared rules outward, not screen by screen.',
     problemTitle: 'Consistency only helps when the work is actually the same.',
-    problem: 'Orkest brings several business modules into one platform. Navigation, records, tables, permissions and actions need enough consistency to feel like one product, but CRM, inventory and finance do not represent the same task model. The design work began by deciding what should repeat and where intentional difference was more useful than visual uniformity.',
+    problem: 'Sajilo brings several business modules into one platform. Navigation, records, tables, permissions and actions need enough consistency to feel like one product, but CRM, inventory and finance do not represent the same task model. The design work began by deciding what should repeat and where intentional difference was more useful than visual uniformity.',
     contribution: 'My scope covered UX architecture across the shared workspace and module structure: navigation levels, dashboards, tables, record views, information density, reusable patterns and the rules for when a module should depart from the shared grammar.',
     decisions: [['Define the product grammar first', 'Navigation, record structure, table behavior and action hierarchy are shared where they reduce relearning.'], ['Let the task justify the exception', 'A module can depart from the common pattern when the operational job genuinely needs different information or sequencing.'], ['Design density deliberately', 'High-volume operational views favor scanning, while record and action states make priority and consequence clearer.']],
     experienceTitle: 'A system with shared primitives and explicit exceptions',
@@ -236,7 +236,7 @@ const services = {
     intro: 'I help software teams turn incomplete requirements, dense workflows and inconsistent interfaces into product experiences people can understand and teams can build. The work can start with one difficult flow or extend across a larger product system.',
     problem: 'Useful when the product has real states, permissions, roles, data or technical constraints and the design work needs to resolve more than visual polish.',
     deliverables: ['Product flows and information architecture', 'High-fidelity responsive interface design', 'Interactive and state-complete prototypes', 'Reusable components and design-system decisions', 'Developer handoff, implementation notes and UI QA'],
-    cases: ['pihub', 'orkest', 'masteriyo'],
+    cases: ['pihub', 'sajilo-hq', 'masteriyo'],
   },
   'web3-ux-designer': {
     title: 'Web3 UX Designer for Wallet and Transaction Flows',
@@ -256,7 +256,7 @@ const services = {
     intro: 'I design workflow-heavy software around what each role needs to understand and do next. That usually means working through navigation, information density, permissions, forms, states and the exceptions that create real operational friction.',
     problem: 'Useful when a dashboard has accumulated features, different roles need different views or important states are buried inside tables and forms.',
     deliverables: ['Dashboard and workspace architecture', 'Role and permission-aware journeys', 'Tables, filters, records and bulk actions', 'Forms, review states and recovery paths', 'Reusable patterns and design-system rules'],
-    cases: ['orkest', 'pihub', 'masteriyo'],
+    cases: ['sajilo-hq', 'pihub', 'masteriyo'],
   },
   'figma-design-systems': {
     title: 'Figma Design Systems for Product Teams',
@@ -266,7 +266,7 @@ const services = {
     intro: 'I build practical Figma systems around the decisions a product repeats: typography, spacing, components, states, responsive behavior and interaction rules. The goal is not a larger library. It is a shared language design and engineering can actually use.',
     problem: 'Useful when screens drift, teams rebuild the same component repeatedly or implementation depends on designers explaining the file from memory.',
     deliverables: ['Foundations and semantic tokens', 'Component variants and interaction states', 'Responsive behavior and content rules', 'Usage guidance and contribution conventions', 'Developer handoff and UI QA'],
-    cases: ['orkest', 'masteriyo', 'hamro-idea'],
+    cases: ['sajilo-hq', 'masteriyo', 'hamro-idea'],
   },
   'ux-audit': {
     title: 'UX Audit for Software Products and Websites',
@@ -458,7 +458,7 @@ function asset(prefix, fallback = '') {
 
 const coverPrefix = {
   yarsha: 'project-yarsha-cover-', mokshya: 'project-mokshya-cover-', pihub: 'project-pihub-cover-',
-  masteriyo: 'project-masteriyo-cover-', orkest: 'project-orkest-cover-', 'hamro-idea': 'project-hamro-idea-cover-',
+  masteriyo: 'project-masteriyo-cover-', 'sajilo-hq': 'project-orkest-cover-', 'hamro-idea': 'project-hamro-idea-cover-',
   morajaa: 'project-morajaa-cover-', splashnode: 'project-splashnode-cover-',
 };
 
@@ -606,7 +606,7 @@ function workCard(slug) {
  * Returns: Computed result consumed by the caller; explicit early-return branches define fallback behavior.
  */
 function renderHome() {
-  const featured = ['yarsha', 'mokshya', 'pihub', 'orkest'];
+  const featured = ['yarsha', 'mokshya', 'pihub', 'sajilo-hq'];
   return `<main id="main-content" class="agent-main nrs-editorial-home"><section class="agent-hero"><div class="agent-frame agent-hero-grid"><div class="agent-hero-copy"><span class="agent-kicker" data-agent-reveal>Lead product designer at Idealaya · Kathmandu, Nepal · Remote</span><h1 class="agent-display agent-hero-title" data-agent-reveal>I turn complicated product logic into interfaces people can act on.</h1><div class="agent-hero-support" data-agent-reveal><p class="agent-lead">I’m Nischhal Raj Subba. For 7+ years I’ve worked across SaaS, Web3, fintech, enterprise software and product websites, from early product structure through interface systems and implementation handoff.</p><div class="agent-actions"><a class="agent-btn agent-btn--primary" href="/projects">View selected work</a><a class="agent-btn" href="/about">Experience and approach</a></div></div></div><aside class="agent-hero-side" aria-label="Design approach visualization" data-agent-reveal><div class="agent-system-figure"><canvas class="agent-three-canvas" aria-hidden="true"></canvas><p class="agent-system-label">My job is usually the same: find the product logic, expose the important state and make the next decision easier.</p></div><div class="agent-hero-foot"><span>7+ years</span><span>SaaS · Web3 · Fintech</span><span>Design ↔ implementation</span></div></aside></div></section><section class="agent-section" id="selected-work" aria-labelledby="selected-work-heading"><div class="agent-frame"><header class="agent-section-head" data-agent-reveal><span class="agent-kicker">Selected case studies</span><h2 class="agent-section-title" id="selected-work-heading">The work, with the difficult decisions left in.</h2></header><div class="agent-project-list">${featured.map(projectRow).join('')}</div><div class="agent-actions agent-actions--section-end"><a class="agent-btn" href="/projects">See all project work</a></div></div></section><section class="agent-section agent-section--inverse" aria-labelledby="practice-heading"><div class="agent-frame"><header class="agent-section-head"><span class="agent-kicker">What I bring</span><h2 class="agent-section-title" id="practice-heading">Product thinking that survives implementation.</h2></header><div class="agent-capabilities"><article class="agent-capability"><span class="agent-meta">01 · Structure</span><div><h3>Find the real product problem.</h3><p>Clarify roles, states, constraints and decision points before visual polish makes a weak flow look finished.</p></div></article><article class="agent-capability"><span class="agent-meta">02 · Interface</span><div><h3>Make important information easy to act on.</h3><p>Use hierarchy, density, content and interaction states to make complex work feel deliberate rather than crowded.</p></div></article><article class="agent-capability"><span class="agent-meta">03 · Systems</span><div><h3>Reuse decisions, not just components.</h3><p>Build patterns that create consistency while leaving room for workflows that genuinely need to behave differently.</p></div></article><article class="agent-capability"><span class="agent-meta">04 · Delivery</span><div><h3>Close the gap between design and build.</h3><p>Document responsive behavior, states and implementation intent, then stay close enough to QA the real interface.</p></div></article></div></div></section><section class="agent-section nrs-home-experience"><div class="agent-frame"><div class="nrs-home-experience-head"><span class="agent-kicker">Selected experience</span><h2>Agency breadth, product depth and enough front-end proximity to know where handoff breaks.</h2></div><div class="nrs-home-experience-list"><article><span>2025–Present</span><strong>Idealaya</strong><p>Leading design for a confidential enterprise ETL platform (name withheld under NDA) — data integration into an enterprise asset management system.</p></article><article><span>2024–25</span><strong>Mokshya Protocol</strong><p>Web3 product and website design, including wallet-native interaction and technical storytelling.</p></article><article><span>2023</span><strong>Tegzy</strong><p>Lead UX work with a focus on design-system consistency and design-to-development handoff.</p></article></div><a class="agent-btn" href="/about">See the full experience story</a></div></section><section class="agent-section agent-section--compact"><div class="agent-frame agent-contact-strip"><h2>Hiring for a product designer, or trying to untangle a difficult product problem?</h2><div class="agent-actions"><a class="agent-btn agent-btn--primary" href="/contact">Send the context</a><a class="agent-btn" href="/assets/resume.pdf" data-resume-download>View resume</a></div></div></section></main>`;
 }
 
@@ -637,7 +637,7 @@ function renderProjects() {
 function renderServices() {
   const items = [
     ['Product UX', 'Clarify roles, journeys, states and decision points before adding more screens.', '/product-design-nepal', '/project-pihub', 'piHub'],
-    ['SaaS UX', 'Structure dashboards, permissions, tables, forms and operational workflows around the work each role needs to do.', '/saas-ux-designer', '/project-orkest', 'Orkest HQ'],
+    ['SaaS UX', 'Structure dashboards, permissions, tables, forms and operational workflows around the work each role needs to do.', '/saas-ux-designer', '/project-sajilo-hq', 'Sajilo HQ'],
     ['Web3 + fintech UX', 'Make wallet, verification and transaction flows clear before users approve sensitive or irreversible actions.', '/web3-ux-designer', '/project-yarsha', 'Yarsha'],
     ['Design systems', 'Create components, states, tokens and usage rules that reduce repeated decisions across design and engineering.', '/figma-design-systems', '/project-masteriyo', 'Masteriyo'],
     ['Website UX', 'Explain technical products and B2B services with stronger information architecture, proof and responsive hierarchy.', '/website-ux-design', '/project-morajaa', 'Morajaa'],

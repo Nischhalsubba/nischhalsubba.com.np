@@ -70,11 +70,11 @@ window.NRS_PROJECTS = [
     links: []
   },
   {
-    id: "orkest",
-    title: "Orkest HQ",
-    href: "project-orkest.html",
+    id: "sajilo-hq",
+    title: "Sajilo HQ",
+    href: "project-sajilo-hq.html",
     thumbnail: "assets/images/project-orkest-cover.svg",
-    alt: "Orkest finance dashboard interface showing chart of accounts and account details",
+    alt: "Sajilo finance dashboard interface showing chart of accounts and account details",
     category: "saas product ux",
     meta: ["Modular SaaS", "UX Architecture"],
     summary: "Structured UX direction for a modular business platform covering CRM, Sales, Inventory, Finance, and shared workspace areas.",

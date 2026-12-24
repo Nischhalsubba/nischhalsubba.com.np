@@ -19,16 +19,16 @@ const base = process.argv.includes('--dist') ? path.join(root, 'dist') : root;
 const stylePath = path.join(base, 'style.css');
 
 const projectOrder = [
-  'yarsha', 'mokshya', 'pihub', 'orkest', 'neverwinter-parser', 'masteriyo',
+  'yarsha', 'mokshya', 'pihub', 'sajilo-hq', 'neverwinter-parser', 'masteriyo',
   'zapp', 'designerex', 'hamro-idea', 'morajaa', 'splashnode', 'grid-labs',
   'zakra-furniture', 'sassboilerplate',
 ];
-const featured = new Set(['yarsha', 'mokshya', 'pihub', 'orkest', 'neverwinter-parser', 'masteriyo']);
+const featured = new Set(['yarsha', 'mokshya', 'pihub', 'sajilo-hq', 'neverwinter-parser', 'masteriyo']);
 const projectTitles = {
   yarsha: 'Yarsha',
   mokshya: 'Mokshya.io',
   pihub: 'piHub',
-  orkest: 'Orkest HQ',
+  'sajilo-hq': 'Sajilo HQ',
   'neverwinter-parser': 'Neverwinter Live Parser',
   masteriyo: 'Masteriyo',
   zapp: 'Zapp Today',

@@ -18,13 +18,13 @@
           "heading": "The difficult moment is often between screens",
           "paragraphs": [
             "A lead looks qualified. An application looks complete. A delivery looks close to finished. None of those states tells us, by itself, who should act next. When I review an operational workflow, I follow responsibility as carefully as I follow navigation. The useful question is: what can this person decide now, and what information will the next person need?",
-            "The examples here come from my portfolio designs for Orkest, piHub and Zapp. I use them to explain design decisions and the questions I would resolve before implementation. They are sample-data design screens, not evidence of measured business results."
+            "The examples here come from my portfolio designs for Sajilo, piHub and Zapp. I use them to explain design decisions and the questions I would resolve before implementation. They are sample-data design screens, not evidence of measured business results."
           ]
         },
         {
           "heading": "First, make ownership visible before asking for action",
           "paragraphs": [
-            "In Orkest, the lead list separates All leads, My leads and Unassigned. That distinction matters before a score or a conversion action: a record without an owner is a different operational problem from an owned record that is not ready. Keeping ownership near search and filters makes it part of the working context.",
+            "In Sajilo, the lead list separates All leads, My leads and Unassigned. That distinction matters before a score or a conversion action: a record without an owner is a different operational problem from an owned record that is not ready. Keeping ownership near search and filters makes it part of the working context.",
             "The trade-off is density. Adding every signal to the list would make comparison harder. I would keep the list focused on triage, then use the detail view for the supporting information needed to convert. A useful review task is to ask someone to find a qualified but unassigned lead and explain what they would do next. That is an evaluation proposal, not a result from a completed study."
           ],
           "image": "orkest-lead-list"
@@ -64,8 +64,8 @@
       ],
       "related": [
         [
-          "/project-orkest",
-          "Orkest: lead ownership and conversion"
+          "/project-sajilo-hq",
+          "Sajilo: lead ownership and conversion"
         ],
         [
           "/project-pihub",

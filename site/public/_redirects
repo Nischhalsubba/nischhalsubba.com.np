@@ -76,8 +76,11 @@
 /project-zapp/  /project-zapp  301
 /project-neverwinter-parser.html  /project-neverwinter-parser  301
 /project-neverwinter-parser/  /project-neverwinter-parser  301
-/project-orkest.html  /project-orkest  301
-/project-orkest/  /project-orkest  301
+/project-sajilo-hq.html  /project-sajilo-hq  301
+/project-sajilo-hq/  /project-sajilo-hq  301
+/project-orkest.html  /project-sajilo-hq  301
+/project-orkest/  /project-sajilo-hq  301
+/project-orkest  /project-sajilo-hq  301
 /project-confidential-enterprise-etl-platform.html  /project-confidential-enterprise-etl-platform  301
 /project-confidential-enterprise-etl-platform/  /project-confidential-enterprise-etl-platform  301
 /work/confidential-enterprise-etl-platform  /project-confidential-enterprise-etl-platform  301

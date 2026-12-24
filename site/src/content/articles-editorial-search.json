@@ -23,7 +23,7 @@
         {
           "heading": "Write a test for the detail the inspector cannot show",
           "paragraphs": [
-            "Take the Orkest lead filter as an example. Select an owner, apply the filter, open a lead and return to the list. Should the owner selection persist? Write the agreed behavior beside the frame. Then test the same sequence with zero matches and with an interrupted request. Those outcomes need different messages and different recovery actions."
+            "Take the Sajilo lead filter as an example. Select an owner, apply the filter, open a lead and return to the list. Should the owner selection persist? Write the agreed behavior beside the frame. Then test the same sequence with zero matches and with an interrupted request. Those outcomes need different messages and different recovery actions."
           ],
           "image": "orkest-lead-filter-confirmation"
         }
@@ -34,8 +34,8 @@
           "Write the behavior note beside the frame"
         ],
         [
-          "/project-orkest",
-          "See the Orkest lead workflow"
+          "/project-sajilo-hq",
+          "See the Sajilo lead workflow"
         ],
         [
           "https://help.figma.com/hc/en-us/articles/15023124644247-Guide-to-Dev-Mode-in-Figma",

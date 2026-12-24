@@ -25,10 +25,10 @@ function figure(id) {
   return `<figure class="workspace-evidence-figure${largest.width < 600 ? ' workspace-evidence-mobile' : ''}" data-evidence-image="${escape(id)}"><img src="${escape(largest.src)}" srcset="${image.variants.map(item => `${escape(item.src)} ${item.width}w`).join(', ')}" sizes="${largest.width < 600 ? `(max-width: 460px) calc(100vw - 48px), ${largest.width}px` : '(max-width: 768px) calc(100vw - 48px), (max-width: 1200px) calc(100vw - 80px), 1000px'}" width="${largest.width}" height="${largest.height}" loading="lazy" decoding="async" alt="${escape(image.alt)}"><figcaption>${escape(image.caption)}</figcaption></figure><p class="workspace-evidence-source"><a href="${escape(source)}" target="_blank" rel="noopener noreferrer">Inspect the original Figma frame (access may be required)</a></p>`;
 }
 const sections = {
-  'project-orkest.html': { title:'CRM decisions in the current design', paragraphs:[
+  'project-sajilo-hq.html': { title:'CRM decisions in the current design', paragraphs:[
     'The leads screen separates ownership views from search and filters. “All leads”, “My leads” and “Unassigned” answer different questions without changing the table’s underlying record model. Labeled statuses keep qualification visible alongside ownership.',
     'The create-lead screen groups contact information and qualification, then explains capture, qualification, assignment and conversion in a side panel. Its note that a lead score is calculated after saving makes a dependency visible before the user commits.',
-    'These are current-labeled design artifacts from the supplied Orkest file. They demonstrate interface decisions; they do not establish production adoption, research findings or a measured improvement. Validation should test whether people understand ownership, required information and the next step.'
+    'These are current-labeled design artifacts from the supplied Sajilo file. They demonstrate interface decisions; they do not establish production adoption, research findings or a measured improvement. Validation should test whether people understand ownership, required information and the next step.'
   ], images:['orkest-lead-list','orkest-lead-capture'] },
   'project-pihub.html': { title:'Application status as comparison evidence', paragraphs:[
     'The creditor design keeps submitted applications in a table with service, industry, timing and explicit status. “Approved” and “Awaiting Approval” remain readable text rather than color alone. This helps explain the intended status model without presenting the mock rows as financial results.',
@@ -43,19 +43,19 @@ const sections = {
     'The frame communicates the result, but it does not explain whether the query can be broadened or what Invite will do. Those are useful validation questions rather than claims that the design has already solved recovery. This is contact-search evidence, separate from wallet or transaction-signing behavior.'
   ], images:['yarsha-contact-empty'] },
   'blog/figma-handoff-notes-for-developers.html': { title:'A handoff note tied to an actual form', paragraphs:[
-    'In the Orkest create-lead design below, the interface says required information is marked and the score is calculated after saving. A useful handoff must resolve what the image leaves open: which fields the server requires, when duplicate email checking runs, whether a draft can omit required values, and what remains after a failed save.',
+    'In the Sajilo create-lead design below, the interface says required information is marked and the score is calculated after saving. A useful handoff must resolve what the image leaves open: which fields the server requires, when duplicate email checking runs, whether a draft can omit required values, and what remains after a failed save.',
     'Write acceptance criteria around those decisions. For example: a failed save preserves entered values; an invalid field receives a text error; focus moves to an error summary only when it helps recovery; and a successful draft is distinguished from a created lead. These are proposed checks for implementation, not claims that the screenshot proves them.'
   ], images:['orkest-lead-capture'] },
   'blog/saas-dashboard-filter-ux.html': { title:'Separate ownership views from filter conditions', paragraphs:[
-    'The Orkest CRM design places All leads, My leads and Unassigned beside search and a Filters action. That hierarchy distinguishes a recurring ownership question from a temporary record condition. It also gives a review a concrete starting point: can someone tell which view is active before interpreting an empty result?',
+    'The Sajilo CRM design places All leads, My leads and Unassigned beside search and a Filters action. That hierarchy distinguishes a recurring ownership question from a temporary record condition. It also gives a review a concrete starting point: can someone tell which view is active before interpreting an empty result?',
     'The screenshot does not show the open filter panel, active filter chips or persistence rules. Do not infer those states from a closed button. During handoff, specify how combined conditions are displayed, how Clear all behaves, and whether changing an ownership view preserves or resets filters.'
   ], images:['orkest-lead-list'] },
   'blog/blog-good-handoff.html': { title:'Use a screen to expose unanswered behavior', paragraphs:[
-    'A polished form can still leave important decisions unresolved. The Orkest example names contact details, qualification, an owner and an initial status. Before implementation, clarify which values a draft requires, who can assign an owner and what happens if creating the lead fails.',
+    'A polished form can still leave important decisions unresolved. The Sajilo example names contact details, qualification, an owner and an initial status. Before implementation, clarify which values a draft requires, who can assign an owner and what happens if creating the lead fails.',
     'Keep these decisions next to the relevant frame and assign an owner to each open question. A screenshot is evidence of layout and visible content; a short state contract supplies behavior. Review both together instead of treating export delivery as a completed handoff.'
   ], images:['orkest-lead-capture'] },
   'blog/role-based-saas-dashboard-ux.html': { title:'A view is not an authorization boundary', paragraphs:[
-    'All leads, My leads and Unassigned are visible choices in the Orkest CRM design. They organize work by ownership, but the presence of a view does not prove who may read, edit or export a record.',
+    'All leads, My leads and Unassigned are visible choices in the Sajilo CRM design. They organize work by ownership, but the presence of a view does not prove who may read, edit or export a record.',
     'Document visibility and action permissions separately. Check a direct record URL, an export action and a stale session after access changes. These are implementation review scenarios; the design image cannot verify server authorization.'
   ], images:['orkest-lead-list'] },
   'blog/saas-dashboard-empty-state-ux-guide.html': { title:'Name the cause before choosing the action', paragraphs:[
@@ -66,16 +66,16 @@ const sections = {
   ], images:['yarsha-contact-empty'], related:'/blog/saas-dashboard-empty-states-product-clarity', relatedLabel:'Compare empty-state causes across a product' },
 };
 const reading = {
-  'project-orkest.html': [['SaaS dashboard UX checklist','/blog/saas-dashboard-ux-checklist'],['Role-based dashboard UX','/blog/role-based-saas-dashboard-ux'],['SaaS product design','/saas-ux-designer']],
+  'project-sajilo-hq.html': [['SaaS dashboard UX checklist','/blog/saas-dashboard-ux-checklist'],['Role-based dashboard UX','/blog/role-based-saas-dashboard-ux'],['SaaS product design','/saas-ux-designer']],
   'project-yarsha.html': [['Wallet connection UX','/blog/web3-wallet-connection-ux'],['Transaction review UX','/blog/transaction-review-ux-crypto-apps'],['Web3 product design','/web3-ux-designer']],
   'project-pihub.html': [['Reviewing product workflows before a redesign','/blog/ux-audit-checklist-before-redesign'],['UX audit service','/ux-audit']],
   'project-zapp.html': [['Reviewing mobile journeys before a redesign','/blog/ux-audit-checklist-before-redesign'],['Product design services','/services']],
   'project-masteriyo.html': [['Design systems and front-end constraints','/blog/blog-design-systems-front-end'],['Useful design handoff','/blog/blog-good-handoff']],
   'project-neverwinter-parser.html': [['Gaming interface clarity','/blog/blog-gaming-interface-clarity'],['Dashboard review checklist','/blog/saas-dashboard-ux-checklist']],
   'project-sassboilerplate.html': [['Design systems and front-end structure','/blog/blog-design-systems-front-end'],['Design-to-development handoff','/blog/figma-handoff-notes-for-developers']],
-  'saas-ux-designer.html': [['A focused empty-result review','/blog/saas-dashboard-empty-state-ux-guide'],['Compare empty-state causes','/blog/saas-dashboard-empty-states-product-clarity'],['Orkest CRM design evidence','/project-orkest']],
+  'saas-ux-designer.html': [['A focused empty-result review','/blog/saas-dashboard-empty-state-ux-guide'],['Compare empty-state causes','/blog/saas-dashboard-empty-states-product-clarity'],['Sajilo CRM design evidence','/project-sajilo-hq']],
   'about.html': [['Working with a product designer in Nepal','/product-design-nepal'],['Hiring for SaaS and Web3 work','/blog/hire-product-designer-nepal-saas-web3']],
-  'services.html': [['Product design from Nepal','/product-design-nepal'],['Review my SaaS work','/project-orkest']],
+  'services.html': [['Product design from Nepal','/product-design-nepal'],['Review my SaaS work','/project-sajilo-hq']],
 };
 for (const slug of ['mokshya','hamro-idea','morajaa','splashnode','grid-labs','zakra-furniture','designerex']) reading[`project-${slug}.html`] = [['Website UX for software and service businesses','/website-ux-design'],['Website review checklist','/blog/website-ux-checklist-software-companies'],['Service website clarity','/blog/blog-service-websites']];
 /** Function contract: applyEvidence

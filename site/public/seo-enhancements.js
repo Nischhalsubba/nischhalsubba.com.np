@@ -62,7 +62,7 @@
       process: ['Understand roles and repeated tasks', 'Map the dashboard hierarchy', 'Design key flows and states', 'Simplify navigation and actions', 'Prepare developer-ready notes'],
       faqs: [
         ['What does a SaaS UX designer focus on?', 'A SaaS UX designer focuses on dashboards, workflows, navigation, data clarity, roles, and repeated task efficiency.'],
-        ['Which SaaS projects are relevant?', 'Orkest HQ and Masteriyo LMS are relevant public portfolio examples.'],
+        ['Which SaaS projects are relevant?', 'Sajilo HQ and Masteriyo LMS are relevant public portfolio examples.'],
         ['Why is SaaS UX important?', 'Good SaaS UX reduces confusion in complex workflows and helps users complete business tasks faster.']
       ]
     },

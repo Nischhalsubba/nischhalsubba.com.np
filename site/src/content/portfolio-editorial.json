@@ -3,13 +3,14 @@
   "basis": "Existing owner-authored portfolio scope, repository artifacts and individually reviewed Figma exports. Design intent is not a measured outcome.",
   "projects": [
     {
-      "slug": "orkest",
-      "title": "Orkest HQ",
+      "slug": "sajilo-hq",
+      "live": { "url": "/contact", "label": "Private preview on request ↗", "note": "Sajilo HQ — interactive build available privately; ask for access" },
+      "title": "Sajilo HQ",
       "category": "Enterprise SaaS · CRM and shared workspace patterns",
       "role": "UX architecture and product design",
       "summary": "Helping a CRM user find the right lead, add what is missing and move the record forward.",
       "context": [
-        "Orkest combines CRM, sales, inventory and finance in one workspace. I worked on its navigation, record lists and forms. The challenge was to make a large product feel familiar without making every module work in exactly the same way.",
+        "Sajilo combines CRM, sales, inventory and finance in one workspace. I worked on its navigation, record lists and forms. The challenge was to make a large product feel familiar without making every module work in exactly the same way.",
         "I focused this story on leads. Someone needs to find the right record, understand who owns it and decide whether it is ready to become a contact and an opportunity. That sequence gave the CRM screens a practical order."
       ],
       "constraints": [
@@ -91,7 +92,7 @@
         "Find an unassigned lead, apply a filter and switch ownership views. Can the person explain which records are now included?",
         "Follow a failed save into retry and conversion. Check that ownership, input and record history survive each transition."
       ],
-      "scopeNote": "Original CRM design screens with sample data. These explain my design contribution; server validation, permissions and cross-module synchronization require implementation testing.",
+      "scopeNote": "Original CRM design screens with sample data. These explain my design contribution; server validation, permissions and cross-module synchronization require implementation testing. Screens are from the design phase; the product has since been renamed Sajilo HQ, so in-screen branding may differ.",
       "heroEvidence": "orkest-lead-list"
     },
     {
@@ -167,7 +168,7 @@
           "Separate views from permissions"
         ],
         [
-          "/project-orkest",
+          "/project-sajilo-hq",
           "Related enterprise workflow work"
         ],
         [

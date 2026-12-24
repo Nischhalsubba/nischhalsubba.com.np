@@ -83,7 +83,7 @@ const articles = {
       ['Design zero results as feedback', ['An empty filtered result should distinguish no matching records from no records at all. Show which conditions produced the result and provide an obvious way to broaden or clear the query.', 'This is especially important when permissions can also remove records from view.']],
       ['Save views when the work repeats', ['Saved views are valuable when teams revisit meaningful combinations of filters, sorting and columns. Name them around the job, not the implementation.', 'A good saved view reduces setup while preserving enough transparency for users to understand why the dataset looks different.']],
     ],
-    related: [['/saas-ux-designer', 'SaaS dashboard UX'], ['/project-orkest', 'Orkest HQ case study']],
+    related: [['/saas-ux-designer', 'SaaS dashboard UX'], ['/project-sajilo-hq', 'Sajilo HQ case study']],
   },
   'role-based-saas-dashboard-ux': {
     title: 'Role-Based SaaS Dashboard UX Without Duplicating the Product',
@@ -174,7 +174,7 @@ const articles = {
       ['States and recovery', ['Review loading, empty, error, permission, stale data and destructive-action feedback. The dashboard should explain whether the user can recover and whether their previous work is safe.', 'These states usually matter more to trust than another chart animation.']],
       ['Responsive behavior', ['At narrow widths, protect task priority rather than mechanically stacking every desktop block. Decide what becomes a drawer, what can hide and which actions must remain visible.', 'Test real content at 375, 768 and common desktop widths rather than relying on one ideal mobile frame.']],
     ],
-    related: [['/saas-ux-designer', 'SaaS UX design'], ['/project-orkest', 'Orkest HQ case study']],
+    related: [['/saas-ux-designer', 'SaaS UX design'], ['/project-sajilo-hq', 'Sajilo HQ case study']],
   },
   'web3-wallet-ux-checklist': {
     title: 'A Web3 Wallet UX Checklist for Safer Transaction Flows',

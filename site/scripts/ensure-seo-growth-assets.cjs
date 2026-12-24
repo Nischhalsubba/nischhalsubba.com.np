@@ -176,7 +176,7 @@ const articles = [
       ['Design empty and error states', 'A dashboard with no data should explain what happened and what to do next. Error states should identify the problem and recovery path without dumping technical noise on the user.'],
       ['Connect metrics to actions', 'If a metric is shown, users should know why it matters and what action it supports. Otherwise it is just decorative anxiety.'],
     ],
-    links: [['Orkest SaaS UX case study', '/project-orkest.html'], ['SaaS UX design service', '/saas-ux-designer.html'], ['View selected work', '/projects.html']],
+    links: [['Sajilo SaaS UX case study', '/project-sajilo-hq.html'], ['SaaS UX design service', '/saas-ux-designer.html'], ['View selected work', '/projects.html']],
   },
   {
     slug: 'fintech-verification-ux.html',
@@ -340,7 +340,7 @@ const projectSeo = {
   'project-zapp.html': ['Logistics mobile app UX case study', '/product-design-nepal.html'],
   'project-masteriyo.html': ['WordPress LMS product design contribution', '/saas-ux-designer.html'],
   'project-neverwinter-parser.html': ['Gaming analytics desktop app UI case study', '/product-design-nepal.html'],
-  'project-orkest.html': ['SaaS dashboard UX architecture case study', '/saas-ux-designer.html'],
+  'project-sajilo-hq.html': ['SaaS dashboard UX architecture case study', '/saas-ux-designer.html'],
   'project-splashnode.html': ['Technical platform website UX case study', '/website-ux-design.html'],
   'project-grid-labs.html': ['Hosting landing page UI case study', '/website-ux-design.html'],
   'project-zakra-furniture.html': ['WordPress furniture starter website design case study', '/website-ux-design.html'],

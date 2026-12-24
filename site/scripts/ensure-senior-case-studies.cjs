@@ -93,12 +93,12 @@ const cases = {
     success: ['Creators can move through setup without losing track of what is required to publish.', 'Learners can identify progress and the next action quickly.', 'Shared patterns reduce learning cost without forcing creator and learner experiences to behave the same way.'],
     strengths: ['Collaborative product design', 'Complex authoring UX', 'Design-system discipline']
   },
-  orkest: {
-    title: 'Orkest HQ',
+  'sajilo-hq': {
+    title: 'Sajilo HQ',
     domain: 'Modular SaaS platform',
     audience: 'Business teams, operators, and administrators working across CRM, sales, inventory, and finance',
     deck: 'I designed the architecture behind a multi-module SaaS product so CRM, Sales, Inventory, and Finance could share a system without becoming the same interface with different labels.',
-    situation: 'Orkest is a platform problem before it is a screen problem. Multiple business modules share navigation, components, permissions, and data conventions, but each module represents a different operational job. The challenge was defining what should repeat and what should be allowed to differ.',
+    situation: 'Sajilo is a platform problem before it is a screen problem. Multiple business modules share navigation, components, permissions, and data conventions, but each module represents a different operational job. The challenge was defining what should repeat and what should be allowed to differ.',
     remit: 'My scope focused on UX architecture and product design across the shared workspace and module structure: navigation levels, dashboards, tables, record views, information density, reusable patterns, and the rules for intentional variation.',
     constraints: ['CRM, Sales, Inventory, and Finance share infrastructure but not task models.', 'Operational users need enough information for fast scanning without drowning in secondary detail.', 'A design system becomes a liability when consistency is enforced where the business task genuinely differs.'],
     moves: [['Define the product grammar first', 'Navigation, hierarchy, actions, and state conventions are established before individual modules are polished.'], ['Make location predictable', 'Global, module-level, and record-level actions live in consistent layers so users can build spatial memory.'], ['Design density around decisions', 'Tables and dashboards expose the information required for scanning, then move secondary detail into deliberate inspection.'], ['Document the exceptions', 'Variation is part of the system: when a workflow needs to break a shared pattern, the reason is explicit.']],
