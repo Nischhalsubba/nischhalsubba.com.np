@@ -8,4 +8,4 @@ The historical build pipeline still composes and validates retained editorial pa
 
 `validate:legacy` preserves the prior full validation suite against the retained baseline. `validate` then installs the new homepage and checks its actual final output with the new homepage audit and route smoke tests. Legacy-only browser theme/menu/button assertions apply to retained pages; the workspace homepage has its own browser contract because it has a different toolbar, motion system and intentionally dark appearance.
 
-This approved design supersedes the earlier hero-only visual invariants in deployment-safety.md. It uses the supplied résumé's 7+ years and Kathmandu wording, the owner's existing portrait, 14 case studies, certifications instead of unverified testimonials, and custom quotes instead of invented prices.
+This approved design supersedes the earlier hero-only visual invariants in deployment-safety.md. It uses the supplied résumé's 7+ years and Kathmandu wording, the owner's existing portrait, 15 case studies, certifications instead of unverified testimonials, and custom quotes instead of invented prices.
