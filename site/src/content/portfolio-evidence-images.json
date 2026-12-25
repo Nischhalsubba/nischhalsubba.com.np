@@ -5,11 +5,11 @@
     "fileKey": "dRPI1NQ1uEFJTgdGKSwoaL",
     "nodeId": "114:30",
     "source": "artifacts/figma-exports/zapp/dRPI1NQ1uEFJTgdGKSwoaL/4-5/114-30.png",
-    "source_sha256": "687068a4c358ea78c5df15c544278ddf8bd540ab0bb5d731be692ba10a270694",
+    "source_sha256": "742603e315e9d8d97080c734656e8e2c0d11782bc5bce869591b52116e83c43b",
     "alt": "Zapp customer account-entry screen offers create-account and sign-in routes with explanatory labels.",
     "caption": "Zapp customer account-entry screen offers create-account and sign-in routes with explanatory labels. Full original Figma frame; design content is sample data.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; HIRES_REEXPORT_2026_12_24",
     "presentation": "Complete mobile screen",
     "variants": [
       {
@@ -18,6 +18,27 @@
         "height": 874,
         "bytes": 14812,
         "sha256": "008fb155a75b392ba1b0ec697f44b3a7149fa04d3976d7249dd9366663973487"
+      },
+      {
+        "src": "/assets/images/evidence/zapp-account-entry-480-a3404ada7f5f.svg",
+        "width": 480,
+        "height": 1044,
+        "bytes": 19553,
+        "sha256": "a3404ada7f5f0b9c2c92ad3c3dfab04c3d60ac6bf2e916406fae27610ccc6e43"
+      },
+      {
+        "src": "/assets/images/evidence/zapp-account-entry-800-432a1e501465.svg",
+        "width": 800,
+        "height": 1739,
+        "bytes": 36069,
+        "sha256": "432a1e501465778f9dd8991e90a2fd1db245e77957b1acb661e117484ff57ca5"
+      },
+      {
+        "src": "/assets/images/evidence/zapp-account-entry-1206-8b4d557af994.svg",
+        "width": 1206,
+        "height": 2622,
+        "bytes": 56212,
+        "sha256": "8b4d557af9940d140319c9376a902574c87755a961072d7b580153153d691ced"
       }
     ],
     "socialSrc": "/assets/images/evidence/zapp-account-entry-social-684a468a493b.png"
@@ -65,11 +86,11 @@
     "fileKey": "dRPI1NQ1uEFJTgdGKSwoaL",
     "nodeId": "113:153",
     "source": "artifacts/figma-exports/zapp/dRPI1NQ1uEFJTgdGKSwoaL/4-5/113-153.png",
-    "source_sha256": "84ac196696bd8b6d30d6a538d066e98d70cc6a1bf2143e9ded2b10f0567072d3",
+    "source_sha256": "b5d671645dba5ba3a0c9d2a2100ef62a14837b0e78149cf530cfe00faa06c715",
     "alt": "Zapp customer parcel-details screen groups package types, a contents field and the action to choose a delivery service.",
     "caption": "Zapp customer parcel-details screen groups package types, a contents field and the action to choose a delivery service. Full original Figma frame; design content is sample data.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; HIRES_REEXPORT_2026_12_24",
     "presentation": "Complete mobile screen",
     "variants": [
       {
@@ -78,6 +99,27 @@
         "height": 874,
         "bytes": 17336,
         "sha256": "d9eccd9e41f7da5437bc5c2747180fdd3ac6bf62407073421ead3ec9b32291bd"
+      },
+      {
+        "src": "/assets/images/evidence/zapp-parcel-details-480-1aaa9f53a026.svg",
+        "width": 480,
+        "height": 1044,
+        "bytes": 23505,
+        "sha256": "1aaa9f53a026882d2d18925d4a3c9655ee21c74126644c46d7e5e7187472c75f"
+      },
+      {
+        "src": "/assets/images/evidence/zapp-parcel-details-800-98bb408e1d42.svg",
+        "width": 800,
+        "height": 1739,
+        "bytes": 42605,
+        "sha256": "98bb408e1d420324345c45bb0c15fc80344a97abcacb4430dc6ce01289ae73b2"
+      },
+      {
+        "src": "/assets/images/evidence/zapp-parcel-details-1206-1f2b0274cdf0.svg",
+        "width": 1206,
+        "height": 2622,
+        "bytes": 69740,
+        "sha256": "1f2b0274cdf09c3f685367320c3f435bfb3debe9d1c1290e968286544e75aa2a"
       }
     ],
     "socialSrc": "/assets/images/evidence/zapp-parcel-details-social-b5d329371935.png"
@@ -153,11 +195,11 @@
     "fileKey": "dRPI1NQ1uEFJTgdGKSwoaL",
     "nodeId": "19:149",
     "source": "artifacts/figma-exports/zapp/dRPI1NQ1uEFJTgdGKSwoaL/4-7/19-149.png",
-    "source_sha256": "489a4e4ddf5c3376078b8e74e5599d1e99fa6e66594195eae0bba8d2ef8a370d",
+    "source_sha256": "62dbae985a6233b547750314a3257e737735d8ae3cbf3aacd931fbefb21f1ac2",
     "alt": "Zapp driver screen distinguishes a confirmed pickup from the next drop-off and offers arrival and intermediate-stop issue actions.",
     "caption": "Zapp driver screen distinguishes a confirmed pickup from the next drop-off and offers arrival and intermediate-stop issue actions. Full original Figma frame; design content is sample data.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; HIRES_REEXPORT_2026_12_24",
     "presentation": "Complete mobile screen",
     "variants": [
       {
@@ -166,6 +208,27 @@
         "height": 874,
         "bytes": 23600,
         "sha256": "40c7ba3e9540ef15be5147d36d8c276f5c887d385d1ae183e533f2c546b3fe02"
+      },
+      {
+        "src": "/assets/images/evidence/zapp-driver-next-stop-480-9e85a1b96f82.svg",
+        "width": 480,
+        "height": 1044,
+        "bytes": 33313,
+        "sha256": "9e85a1b96f8244430a711ca81635d5d9e2831e5a426fc66140228eecca3adcb5"
+      },
+      {
+        "src": "/assets/images/evidence/zapp-driver-next-stop-800-8406d0bbabc4.svg",
+        "width": 800,
+        "height": 1739,
+        "bytes": 59617,
+        "sha256": "8406d0bbabc4d3971c8e4cc60d9ebb64467552f48177118a098cd9c762824c8c"
+      },
+      {
+        "src": "/assets/images/evidence/zapp-driver-next-stop-1206-aafcc0544870.svg",
+        "width": 1206,
+        "height": 2622,
+        "bytes": 91380,
+        "sha256": "aafcc0544870e28558e54f18fb538b320e034e8e18864214ee2e00f1e7642b72"
       }
     ],
     "socialSrc": "/assets/images/evidence/zapp-driver-next-stop-social-e87b5d97b250.png"
@@ -361,11 +424,11 @@
     "fileKey": "dRPI1NQ1uEFJTgdGKSwoaL",
     "nodeId": "20:26",
     "source": "artifacts/figma-exports/zapp/dRPI1NQ1uEFJTgdGKSwoaL/4-7/20-26.png",
-    "source_sha256": "11fb4db28ef295cdfaf336e0e41bb3bc6447eee192e15dcfff48a5af1caf148f",
+    "source_sha256": "23a6462cf5137949974ca9ad1e4d6b1f401daef85bff2aa3716986cb16188afa",
     "alt": "Zapp driver completion screen closes the demonstrated handoff and offers a return to availability.",
     "caption": "Zapp driver completion screen closes the demonstrated handoff and offers a return to availability. Full original Figma frame; design content is sample data.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; HIRES_REEXPORT_2026_12_24",
     "presentation": "Complete mobile screen",
     "variants": [
       {
@@ -374,6 +437,27 @@
         "height": 874,
         "bytes": 18520,
         "sha256": "ed4d663d85fc0c6133f111a7d9ce8a5b850a7d52e87f4190efdd97ae80b678b1"
+      },
+      {
+        "src": "/assets/images/evidence/zapp-delivery-complete-480-0fad29b506b4.svg",
+        "width": 480,
+        "height": 1044,
+        "bytes": 26429,
+        "sha256": "0fad29b506b400fe01248e86bc55e34453058524f4cd182fdf812ca55cb9fb62"
+      },
+      {
+        "src": "/assets/images/evidence/zapp-delivery-complete-800-857402d1999f.svg",
+        "width": 800,
+        "height": 1739,
+        "bytes": 46793,
+        "sha256": "857402d1999f217898ebf800f99f84e4396ee7086327018750c075f804c0b945"
+      },
+      {
+        "src": "/assets/images/evidence/zapp-delivery-complete-1206-c8eba09244ea.svg",
+        "width": 1206,
+        "height": 2622,
+        "bytes": 72508,
+        "sha256": "c8eba09244ea90eb811af2bc0db03c4875603dea114a23ff9e5e24a2061a87d4"
       }
     ],
     "socialSrc": "/assets/images/evidence/zapp-delivery-complete-social-07a0c6ba3da7.png"
@@ -1172,11 +1256,11 @@
     "fileKey": "dRPI1NQ1uEFJTgdGKSwoaL",
     "nodeId": "113:2",
     "source": "artifacts/figma-exports/zapp/dRPI1NQ1uEFJTgdGKSwoaL/4-5/113-2.png",
-    "source_sha256": "a87f0e1903ca66ab1e9eb04f29bc684c899e7d5b03cdd8d917c6566d64cc3b06",
+    "source_sha256": "01dc6e3c307661c897e4a7910974cb213d2d09ded79660aef68339e422eda185",
     "alt": "Zapp customer home introduces package booking, pickup and destination entry and an active delivery card.",
     "caption": "Zapp customer home introduces package booking, pickup and destination entry and an active delivery card. Full original Figma frame; design content is sample data.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; HIRES_REEXPORT_2026_12_24",
     "presentation": "Complete mobile screen",
     "variants": [
       {
@@ -1185,6 +1269,27 @@
         "height": 874,
         "bytes": 30554,
         "sha256": "7fc35a4351f6d8f7e0a8099b9f85ff8ebd7185ade81f73d2fa085cae0590b67f"
+      },
+      {
+        "src": "/assets/images/evidence/zapp-home-480-d7a709bd07b3.svg",
+        "width": 480,
+        "height": 1044,
+        "bytes": 40669,
+        "sha256": "d7a709bd07b350561fd3c170f67ca16a5fa9f4f1f450f34056f8541ef8293b1f"
+      },
+      {
+        "src": "/assets/images/evidence/zapp-home-800-1815edd7fc7c.svg",
+        "width": 800,
+        "height": 1739,
+        "bytes": 73621,
+        "sha256": "1815edd7fc7c852e66adf9cdeb72b099228117743bf590ad2efd0c7619749c99"
+      },
+      {
+        "src": "/assets/images/evidence/zapp-home-1206-25f7a8b9cd65.svg",
+        "width": 1206,
+        "height": 2622,
+        "bytes": 114072,
+        "sha256": "25f7a8b9cd65836a9a335aa13684d14fe41d980ddaf14e00afcebf7eb0a66dca"
       }
     ],
     "socialSrc": "/assets/images/evidence/zapp-home-social-d436840bd865.png"
@@ -1195,11 +1300,11 @@
     "fileKey": "dRPI1NQ1uEFJTgdGKSwoaL",
     "nodeId": "114:49",
     "source": "artifacts/figma-exports/zapp/dRPI1NQ1uEFJTgdGKSwoaL/4-5/114-49.png",
-    "source_sha256": "b097bac5dfc9bf3a91fbdc7cc14a2ea4b25b21219d013dfb5ae13aa905f0d3de",
+    "source_sha256": "f630902c6d2e2ac057f99114bd34490cacad6aa9a7681db4f184edcd9401cfbd",
     "alt": "Zapp account creation groups name, mobile and email before the agreement action.",
     "caption": "Zapp account creation groups name, mobile and email before the agreement action. Full original Figma frame; design content is sample data.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; HIRES_REEXPORT_2026_12_24",
     "presentation": "Complete mobile screen",
     "variants": [
       {
@@ -1208,6 +1313,27 @@
         "height": 874,
         "bytes": 15862,
         "sha256": "31f72a5731a411b75539ea5ff165a829cf5f096aa37a95aa8cc3294381c4d96b"
+      },
+      {
+        "src": "/assets/images/evidence/zapp-signup-480-f6462a1795f4.svg",
+        "width": 480,
+        "height": 1044,
+        "bytes": 21893,
+        "sha256": "f6462a1795f426affbc6a2ec889aa12efb92708dc620c19835ad0ee126fea728"
+      },
+      {
+        "src": "/assets/images/evidence/zapp-signup-800-dd5f9fa1de66.svg",
+        "width": 800,
+        "height": 1739,
+        "bytes": 40913,
+        "sha256": "dd5f9fa1de66473eaabc3f72837631ec383aa21a04849c1245caab76efce599a"
+      },
+      {
+        "src": "/assets/images/evidence/zapp-signup-1206-b6a1175ab58e.svg",
+        "width": 1206,
+        "height": 2622,
+        "bytes": 63916,
+        "sha256": "b6a1175ab58e198d1b3be2ba188e72d3a64ecfc8aab5ed750a1aecd687d12392"
       }
     ],
     "socialSrc": "/assets/images/evidence/zapp-signup-social-9c9e47794dbc.png"
@@ -1218,11 +1344,11 @@
     "fileKey": "dRPI1NQ1uEFJTgdGKSwoaL",
     "nodeId": "114:117",
     "source": "artifacts/figma-exports/zapp/dRPI1NQ1uEFJTgdGKSwoaL/4-5/114-117.png",
-    "source_sha256": "03c6e37928f9aa918c687b4efd3875559f7884fa82dcd6479d25d40aaa98cc55",
+    "source_sha256": "de891fe7c3f13c13d38f2e687e1520c7061ac7e414318fff905f750423c1a8bb",
     "alt": "Zapp verification code screen keeps code entry, resend timing and help together.",
     "caption": "Zapp verification code screen keeps code entry, resend timing and help together. Full original Figma frame; design content is sample data.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; HIRES_REEXPORT_2026_12_24",
     "presentation": "Complete mobile screen",
     "variants": [
       {
@@ -1231,6 +1357,27 @@
         "height": 874,
         "bytes": 14118,
         "sha256": "6cd34db2efd32c4370f867fd0081de9740e7a898215f6b9921ab5018e4fbe992"
+      },
+      {
+        "src": "/assets/images/evidence/zapp-verification-480-be6d6d517f52.svg",
+        "width": 480,
+        "height": 1044,
+        "bytes": 18769,
+        "sha256": "be6d6d517f520dca0fed05866c8be1893c5190a7767cb7983ca7473db29322cf"
+      },
+      {
+        "src": "/assets/images/evidence/zapp-verification-800-add9fb069277.svg",
+        "width": 800,
+        "height": 1739,
+        "bytes": 35057,
+        "sha256": "add9fb069277514c8c2d66fcc0284599da65ec945ca750731a02e83622f4cec0"
+      },
+      {
+        "src": "/assets/images/evidence/zapp-verification-1206-94beb2aac557.svg",
+        "width": 1206,
+        "height": 2622,
+        "bytes": 55148,
+        "sha256": "94beb2aac557eb610f3deb9020747b05f1b4e45987eeea0c649d515d89287665"
       }
     ],
     "socialSrc": "/assets/images/evidence/zapp-verification-social-22b4e94af769.png"
@@ -1241,11 +1388,11 @@
     "fileKey": "dRPI1NQ1uEFJTgdGKSwoaL",
     "nodeId": "115:75",
     "source": "artifacts/figma-exports/zapp/dRPI1NQ1uEFJTgdGKSwoaL/4-5/115-75.png",
-    "source_sha256": "031cdb749fc0e235fc9a15bc76e127a8055ac0ee06a68c2067ff1a6eac584d4d",
+    "source_sha256": "4107528e2d2b8c9a57c6aef6ea135848040467603e9cd52ba72d018bc447180d",
     "alt": "Zapp service selection explains delivery timing choices beside a route summary before vehicle selection.",
     "caption": "Zapp service selection explains delivery timing choices beside a route summary before vehicle selection. Full original Figma frame; design content is sample data.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; HIRES_REEXPORT_2026_12_24",
     "presentation": "Complete mobile screen",
     "variants": [
       {
@@ -1254,6 +1401,27 @@
         "height": 874,
         "bytes": 21226,
         "sha256": "bb1104439a887aa34079cb15dcac98873bf71d6667e7bc02a926fefdda53af15"
+      },
+      {
+        "src": "/assets/images/evidence/zapp-service-selection-480-1dfd334639de.svg",
+        "width": 480,
+        "height": 1044,
+        "bytes": 27769,
+        "sha256": "1dfd334639de5c668262a8eecb49c08f458fef44f1f20dd1f4257f56a63d16f6"
+      },
+      {
+        "src": "/assets/images/evidence/zapp-service-selection-800-39821e35129f.svg",
+        "width": 800,
+        "height": 1739,
+        "bytes": 52065,
+        "sha256": "39821e35129f84715c0a88dd011f63b9c21840162db875abdaa13389700a56d4"
+      },
+      {
+        "src": "/assets/images/evidence/zapp-service-selection-1206-73492e68aa9f.svg",
+        "width": 1206,
+        "height": 2622,
+        "bytes": 82484,
+        "sha256": "73492e68aa9fbcbafc357fed427ec187482560e48d6030c6fcaf82a6c5e9abe7"
       }
     ],
     "socialSrc": "/assets/images/evidence/zapp-service-selection-social-a78f47a1eebe.png"
@@ -2208,12 +2376,12 @@
     "fileKey": "dRPI1NQ1uEFJTgdGKSwoaL",
     "nodeId": "113:72",
     "source": "artifacts/story-originals-2026-11-06/zapp-pickup-address.png",
-    "source_sha256": "60dca6e4c7115a968ba773ff58bc8f413ed32765b43888c701682565d8bf9089",
+    "source_sha256": "7e60e1f93916543acb44246e539f55b0f38941c0c44a0a2ceb01cea9fdac30b8",
     "capturedAt": "2026-11-06T10:49:48.138546+00:00",
     "alt": "Zapp pickup-location design with address search, landmark search and current-location choices.",
     "caption": "Pickup entry offers several ways to describe a collection point. Map content is illustrative; real lookup requires integration. Complete original Figma frame; sample design data.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; HIRES_REEXPORT_2026_12_24",
     "presentation": "Complete original screen; proportional resize; no crop or redaction",
     "variants": [
       {
@@ -2222,6 +2390,27 @@
         "height": 874,
         "bytes": 22792,
         "sha256": "166afee7b839c617f243fab35bc154f524de8212c0da83e3c38ab4db664799f8"
+      },
+      {
+        "src": "/assets/images/evidence/zapp-pickup-address-480-912c9f069d67.svg",
+        "width": 480,
+        "height": 1044,
+        "bytes": 29929,
+        "sha256": "912c9f069d67cdf055932490d5ea8a455874242d8937ce8fc6f964ca94f9e562"
+      },
+      {
+        "src": "/assets/images/evidence/zapp-pickup-address-800-a65ad3dfc87d.svg",
+        "width": 800,
+        "height": 1739,
+        "bytes": 55361,
+        "sha256": "a65ad3dfc87d8abeb971b2a65aee347a101108fa5cb009333f2cf75e3216e5a2"
+      },
+      {
+        "src": "/assets/images/evidence/zapp-pickup-address-1206-18e6d41bf7df.svg",
+        "width": 1206,
+        "height": 2622,
+        "bytes": 84728,
+        "sha256": "18e6d41bf7df0c7510818415a972a3cdaa1134e493c277068faf930eed44fcff"
       }
     ],
     "socialSrc": "/assets/images/evidence/zapp-pickup-address-social-1f29def8b48b.png"
@@ -2232,12 +2421,12 @@
     "fileKey": "dRPI1NQ1uEFJTgdGKSwoaL",
     "nodeId": "113:193",
     "source": "artifacts/story-originals-2026-11-06/zapp-quote-review.png",
-    "source_sha256": "a9d75110365c6ecf98b6ec7413abcda0283498e311a24c3c1e0bd2d594291359",
+    "source_sha256": "3b0157225f1518ecaeff9342bbdcb5129e6a153e1e2b7b3724f109ddbf0763de",
     "capturedAt": "2026-11-06T10:49:48.120259+00:00",
     "alt": "Zapp delivery-review design showing sample pickup, recipient, parcel, vehicle and estimated price.",
     "caption": "A delivery review brings the request together before payment. Prices are sample estimates; dispatch and payment are not verified. Complete original Figma frame; sample design data.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; HIRES_REEXPORT_2026_12_24",
     "presentation": "Complete original screen; proportional resize; no crop or redaction",
     "variants": [
       {
@@ -2246,6 +2435,27 @@
         "height": 874,
         "bytes": 23774,
         "sha256": "a61b954f0ce7cefcfadaf4d680194f6a8673ce5589592c46c79a67427ff93ea7"
+      },
+      {
+        "src": "/assets/images/evidence/zapp-quote-review-480-a2270dd91c0e.svg",
+        "width": 480,
+        "height": 1044,
+        "bytes": 33413,
+        "sha256": "a2270dd91c0e9c0e1d63d9603e99dbb7c244670d74fe505f97ad21d8cc57948e"
+      },
+      {
+        "src": "/assets/images/evidence/zapp-quote-review-800-0e38a116e102.svg",
+        "width": 800,
+        "height": 1739,
+        "bytes": 60657,
+        "sha256": "0e38a116e102d3057342be1b1bc42a7025a9e9cce854a0767b1c7972a5463430"
+      },
+      {
+        "src": "/assets/images/evidence/zapp-quote-review-1206-6dcba3eca842.svg",
+        "width": 1206,
+        "height": 2622,
+        "bytes": 97936,
+        "sha256": "6dcba3eca84276f258ae5b71d49c2187897d85c0913aa94c82efc367fde693b5"
       }
     ],
     "socialSrc": "/assets/images/evidence/zapp-quote-review-social-4aa1fb13eced.png"
