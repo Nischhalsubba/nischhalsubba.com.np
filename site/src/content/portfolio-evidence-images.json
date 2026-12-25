@@ -4290,5 +4290,349 @@
       }
     ],
     "socialSrc": "/assets/images/evidence/sajilo-module-directory-social-48f7094db4f5.svg"
+  },
+  {
+    "id": "neverwinter-party-overview",
+    "project": "Neverwinter Live Parser",
+    "source": "artifacts/live-captures/neverwinter/neverwinter-party-overview.png",
+    "source_sha256": "bd918273654f15e5d82f63874a660434bb0e006200514bd0537c215aceb63d5b",
+    "alt": "Party overview of a recorded Neverwinter combat log: entire tracked session, two encounters, top damage player and session totals for damage, healing and damage taken.",
+    "caption": "Party overview keeps the session scope explicit — entire tracked session, source file, encounter count and top contributor — before any single number is read. Captured from the public browser build analyzing a synthetic sample combat log with invented players and two boss encounters; not real gameplay or player results.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "SYNTHETIC_SAMPLE_LOG_PUBLIC_BROWSER_BUILD_CAPTURE_2026_12_25; INVENTED_PLAYERS_NO_REAL_GAMEPLAY",
+    "presentation": "Interactive build capture",
+    "capturedAt": "2026-12-25",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/neverwinter-party-overview-480-ce83438dd95a.svg",
+        "width": 480,
+        "height": 333,
+        "bytes": 19934,
+        "sha256": "ce83438dd95ad12a0270815dd1c7ec5d87477727c9705b167f81058c896a8293"
+      },
+      {
+        "src": "/assets/images/evidence/neverwinter-party-overview-800-8f50a573049a.svg",
+        "width": 800,
+        "height": 556,
+        "bytes": 45470,
+        "sha256": "8f50a573049ac54bbbdeb00e6184ef17936c9474cb88df25b3831d7e76389f27"
+      },
+      {
+        "src": "/assets/images/evidence/neverwinter-party-overview-1240-59f6db5e80cb.svg",
+        "width": 1240,
+        "height": 861,
+        "bytes": 82789,
+        "sha256": "59f6db5e80cbb118531caac9fbba14151b632ea813c0eda79fe0c1e1871e3574"
+      },
+      {
+        "src": "/assets/images/evidence/neverwinter-party-overview-1920-c861ab860650.svg",
+        "width": 1920,
+        "height": 1333,
+        "bytes": 147184,
+        "sha256": "c861ab860650a0abc19017facca2e00bdf1036b4bf028e830478ba52427d47b0"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/neverwinter-party-overview-social-107adfdd7be5.svg"
+  },
+  {
+    "id": "neverwinter-player-overview",
+    "project": "Neverwinter Live Parser",
+    "source": "artifacts/live-captures/neverwinter/neverwinter-player-overview.png",
+    "source_sha256": "19b94469fb22fb89d26b278fbb22f67644ec6205d5a3be981436836ac4e57026",
+    "alt": "Player overview for a sample Ranger focused on encounter one of two, showing total damage, DPS, combat duration, hits, crit rate and flank rate.",
+    "caption": "Encounter focus stays attached to the player totals: the selected first encounter (03:47) scopes damage, DPS, crit and flank rates. Captured from the public browser build analyzing a synthetic sample combat log with invented players and two boss encounters; not real gameplay or player results.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "SYNTHETIC_SAMPLE_LOG_PUBLIC_BROWSER_BUILD_CAPTURE_2026_12_25; INVENTED_PLAYERS_NO_REAL_GAMEPLAY",
+    "presentation": "Interactive build capture",
+    "capturedAt": "2026-12-25",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/neverwinter-player-overview-480-191500c04014.svg",
+        "width": 480,
+        "height": 333,
+        "bytes": 17674,
+        "sha256": "191500c04014656346552c0f15c8e8ecb092d59ddbc8789a904057117581b422"
+      },
+      {
+        "src": "/assets/images/evidence/neverwinter-player-overview-800-933414132850.svg",
+        "width": 800,
+        "height": 556,
+        "bytes": 40130,
+        "sha256": "933414132850262ac56883b1b61506c9393d2d9d60ffa43406817e830c18f5e2"
+      },
+      {
+        "src": "/assets/images/evidence/neverwinter-player-overview-1240-f94ad6fdc574.svg",
+        "width": 1240,
+        "height": 861,
+        "bytes": 72777,
+        "sha256": "f94ad6fdc574e13aa3737d8686a279e78c00c30103c0b984e012cdf52b55d82e"
+      },
+      {
+        "src": "/assets/images/evidence/neverwinter-player-overview-1920-848a27cc6780.svg",
+        "width": 1920,
+        "height": 1333,
+        "bytes": 125076,
+        "sha256": "848a27cc67805dbe538db316cd0a802473b9d002c317f17aa6128f53ec21f95c"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/neverwinter-player-overview-social-a84330054ffd.svg"
+  },
+  {
+    "id": "neverwinter-timeline-powers",
+    "project": "Neverwinter Live Parser",
+    "source": "artifacts/live-captures/neverwinter/neverwinter-timeline-powers.png",
+    "source_sha256": "09435a496edb02811d88f47680068c86bf695cdb98506f7ecabf6545852b9bb6",
+    "alt": "Timeline and powers view with a DPS flow-over-time chart for the selected player and encounter.",
+    "caption": "The timeline turns the same encounter into a time-bucketed DPS flow, so peaks can be questioned against when powers landed. Captured from the public browser build analyzing a synthetic sample combat log with invented players and two boss encounters; not real gameplay or player results.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "SYNTHETIC_SAMPLE_LOG_PUBLIC_BROWSER_BUILD_CAPTURE_2026_12_25; INVENTED_PLAYERS_NO_REAL_GAMEPLAY",
+    "presentation": "Interactive build capture",
+    "capturedAt": "2026-12-25",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/neverwinter-timeline-powers-480-823ba565c76d.svg",
+        "width": 480,
+        "height": 333,
+        "bytes": 18566,
+        "sha256": "823ba565c76d319b0768a1768ae171d30355c1cd1872790c044dba1582bbba7d"
+      },
+      {
+        "src": "/assets/images/evidence/neverwinter-timeline-powers-800-2e1776e8f87e.svg",
+        "width": 800,
+        "height": 556,
+        "bytes": 42286,
+        "sha256": "2e1776e8f87e7cc89e72363ac7d7464f443602c2e897b9e7a25119c6268f331c"
+      },
+      {
+        "src": "/assets/images/evidence/neverwinter-timeline-powers-1240-307e66c2d50a.svg",
+        "width": 1240,
+        "height": 861,
+        "bytes": 75945,
+        "sha256": "307e66c2d50a874efee0b89f20d50b39f08ca0b179d6f479baf428dc069da060"
+      },
+      {
+        "src": "/assets/images/evidence/neverwinter-timeline-powers-1920-c943ed9cd75f.svg",
+        "width": 1920,
+        "height": 1333,
+        "bytes": 131940,
+        "sha256": "c943ed9cd75fd5a7f18342ae5665e887c69b1705dfb36dc8bf8c234f499c2449"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/neverwinter-timeline-powers-social-0b51c4a64d53.svg"
+  },
+  {
+    "id": "neverwinter-damage-out",
+    "project": "Neverwinter Live Parser",
+    "source": "artifacts/live-captures/neverwinter/neverwinter-damage-out.png",
+    "source_sha256": "0ce16bfe5d4ae6fdf5190c1e642285cc386e6ccfde9fd59a65d52eb4f758ad98",
+    "alt": "Damage-out breakdown grouping outgoing damage by power with hits, crit rate and share of total.",
+    "caption": "Damage out groups parsed hits by power — Rapid Shot, Hindering Shot and Constricting Arrow — with hits and crit rate beside each total. Captured from the public browser build analyzing a synthetic sample combat log with invented players and two boss encounters; not real gameplay or player results.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "SYNTHETIC_SAMPLE_LOG_PUBLIC_BROWSER_BUILD_CAPTURE_2026_12_25; INVENTED_PLAYERS_NO_REAL_GAMEPLAY",
+    "presentation": "Interactive build capture",
+    "capturedAt": "2026-12-25",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/neverwinter-damage-out-480-0fde86ba30d5.svg",
+        "width": 480,
+        "height": 333,
+        "bytes": 18118,
+        "sha256": "0fde86ba30d56fe5c6cb2fd02f2e58afa76b4fe31c2940738d7ffb8d138f3c18"
+      },
+      {
+        "src": "/assets/images/evidence/neverwinter-damage-out-800-40b72633d5c4.svg",
+        "width": 800,
+        "height": 556,
+        "bytes": 41666,
+        "sha256": "40b72633d5c4ae03e6c678d7662c7f6e9c1852c15eabbe582b934316d207794c"
+      },
+      {
+        "src": "/assets/images/evidence/neverwinter-damage-out-1240-4e7f31c29c21.svg",
+        "width": 1240,
+        "height": 861,
+        "bytes": 75885,
+        "sha256": "4e7f31c29c21319525eb637a25085e8cd0899ffab6276751642bcd9b28bfca40"
+      },
+      {
+        "src": "/assets/images/evidence/neverwinter-damage-out-1920-f90bbe72ad83.svg",
+        "width": 1920,
+        "height": 1333,
+        "bytes": 132184,
+        "sha256": "f90bbe72ad83c84eb84c5acb9a6153e3d68faa7fb8f1bbcba72f581f23814486"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/neverwinter-damage-out-social-ed8e63026ce1.svg"
+  },
+  {
+    "id": "neverwinter-healing",
+    "project": "Neverwinter Live Parser",
+    "source": "artifacts/live-captures/neverwinter/neverwinter-healing.png",
+    "source_sha256": "73aea8ae0af13f862f6e52fb563725af892e6593b940cb4e1ec5a39c457f1e2c",
+    "alt": "Healing view for a sample Paladin showing total healing done, HPS, critical frequency and the outgoing healing breakdown by power.",
+    "caption": "Healing gets the same treatment as damage: total, HPS, critical frequency and a per-power breakdown for the sample healer. Captured from the public browser build analyzing a synthetic sample combat log with invented players and two boss encounters; not real gameplay or player results.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "SYNTHETIC_SAMPLE_LOG_PUBLIC_BROWSER_BUILD_CAPTURE_2026_12_25; INVENTED_PLAYERS_NO_REAL_GAMEPLAY",
+    "presentation": "Interactive build capture",
+    "capturedAt": "2026-12-25",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/neverwinter-healing-480-9e7210cb3696.svg",
+        "width": 480,
+        "height": 333,
+        "bytes": 18118,
+        "sha256": "9e7210cb3696cc90e283d72a23e9bf77aa6bd81933285e0536304bcedf97cce8"
+      },
+      {
+        "src": "/assets/images/evidence/neverwinter-healing-800-27e3b265e58f.svg",
+        "width": 800,
+        "height": 556,
+        "bytes": 41454,
+        "sha256": "27e3b265e58f81f3eb7eb8068dfae0aaa731cce328fe52fa8242479faf0aa13f"
+      },
+      {
+        "src": "/assets/images/evidence/neverwinter-healing-1240-12ccd0df4b56.svg",
+        "width": 1240,
+        "height": 861,
+        "bytes": 76473,
+        "sha256": "12ccd0df4b5613f1b24662b1e4b693698b2035b8d0b1445b1c3a8e1610831b14"
+      },
+      {
+        "src": "/assets/images/evidence/neverwinter-healing-1920-30b4834b7b73.svg",
+        "width": 1920,
+        "height": 1333,
+        "bytes": 133412,
+        "sha256": "30b4834b7b7380fcbd477d3a570c1fd442a331e8396cedfca310c76b2bf875a5"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/neverwinter-healing-social-b771bcaf432d.svg"
+  },
+  {
+    "id": "neverwinter-damage-taken",
+    "project": "Neverwinter Live Parser",
+    "source": "artifacts/live-captures/neverwinter/neverwinter-damage-taken.png",
+    "source_sha256": "bc1aa704d463c210718ffc0dbc0babcedb5eccfefe13bdc5262b3a569c0db741",
+    "alt": "Damage-taken view for a sample Fighter showing incoming damage, deaths, flank exposure and encounter-by-encounter intake pressure.",
+    "caption": "Damage taken is shown as encounter-by-encounter intake pressure for the sample tank, not a single unexplained total. Captured from the public browser build analyzing a synthetic sample combat log with invented players and two boss encounters; not real gameplay or player results.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "SYNTHETIC_SAMPLE_LOG_PUBLIC_BROWSER_BUILD_CAPTURE_2026_12_25; INVENTED_PLAYERS_NO_REAL_GAMEPLAY",
+    "presentation": "Interactive build capture",
+    "capturedAt": "2026-12-25",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/neverwinter-damage-taken-480-af55bf88b5c9.svg",
+        "width": 480,
+        "height": 333,
+        "bytes": 18302,
+        "sha256": "af55bf88b5c9e52bc0e35ab468a0fc7b00c3478a36ef68a05b3f2497aed3e1ec"
+      },
+      {
+        "src": "/assets/images/evidence/neverwinter-damage-taken-800-d1ea4dd99711.svg",
+        "width": 800,
+        "height": 556,
+        "bytes": 41658,
+        "sha256": "d1ea4dd99711aff72372084b1113d28e71ca4590bfdc4a855ca97d0481296668"
+      },
+      {
+        "src": "/assets/images/evidence/neverwinter-damage-taken-1240-abf199cd80d8.svg",
+        "width": 1240,
+        "height": 861,
+        "bytes": 75857,
+        "sha256": "abf199cd80d80225ee45da4fcd49f88460ae7044e56824869582b40ab50c964a"
+      },
+      {
+        "src": "/assets/images/evidence/neverwinter-damage-taken-1920-8b20f644de35.svg",
+        "width": 1920,
+        "height": 1333,
+        "bytes": 132968,
+        "sha256": "8b20f644de35bc952c5d5646d4811cfe7ca2fac4da46d094879ab132c786cb60"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/neverwinter-damage-taken-social-8ac257f3c1d3.svg"
+  },
+  {
+    "id": "neverwinter-highest-hit",
+    "project": "Neverwinter Live Parser",
+    "source": "artifacts/live-captures/neverwinter/neverwinter-highest-hit.png",
+    "source_sha256": "00f5c9eac67b49fb9a8c53d4be36fe60e2d5c83b8413fe2faf57462755124989",
+    "alt": "Highest-hit view listing the largest single-hit damage events, tracked hit sources and critical peaks for the selected player.",
+    "caption": "Highest hit isolates the largest single events (642.6K Cordon of Arrows in the sample) from sustained totals. Captured from the public browser build analyzing a synthetic sample combat log with invented players and two boss encounters; not real gameplay or player results.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "SYNTHETIC_SAMPLE_LOG_PUBLIC_BROWSER_BUILD_CAPTURE_2026_12_25; INVENTED_PLAYERS_NO_REAL_GAMEPLAY",
+    "presentation": "Interactive build capture",
+    "capturedAt": "2026-12-25",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/neverwinter-highest-hit-480-610305aceb2a.svg",
+        "width": 480,
+        "height": 333,
+        "bytes": 18694,
+        "sha256": "610305aceb2ae70aecb60d8c3b8da8c0ad12ac3cda83e78e8b9b99177e84743f"
+      },
+      {
+        "src": "/assets/images/evidence/neverwinter-highest-hit-800-e074eb92a302.svg",
+        "width": 800,
+        "height": 556,
+        "bytes": 42886,
+        "sha256": "e074eb92a302e4d19759d529c8bc34885f66c02006bda3bcf411b98d65177b62"
+      },
+      {
+        "src": "/assets/images/evidence/neverwinter-highest-hit-1240-3ad33f3a6dcd.svg",
+        "width": 1240,
+        "height": 861,
+        "bytes": 78337,
+        "sha256": "3ad33f3a6dcd2d3d1b30f076f4f2b9290dee717968b41315184e621fcd40ae43"
+      },
+      {
+        "src": "/assets/images/evidence/neverwinter-highest-hit-1920-44b35ce3d551.svg",
+        "width": 1920,
+        "height": 1333,
+        "bytes": 136428,
+        "sha256": "44b35ce3d551c85e69d244d1b9c48698e7b89462f5ad9505a4a1e3ffa2a54733"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/neverwinter-highest-hit-social-11652a02e084.svg"
+  },
+  {
+    "id": "neverwinter-artifact-damage",
+    "project": "Neverwinter Live Parser",
+    "source": "artifacts/live-captures/neverwinter/neverwinter-artifact-damage.png",
+    "source_sha256": "4460b3e5b52f70c726e1003765c574cdbec793c87b8881224ae9406bf27328b9",
+    "alt": "Artifact damage view showing artifact uses, the best twenty-second window after activation and average burst.",
+    "caption": "Artifact damage measures the twenty seconds after each Broken Halo activation in the sample log, separating burst windows from overall DPS. Captured from the public browser build analyzing a synthetic sample combat log with invented players and two boss encounters; not real gameplay or player results.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "SYNTHETIC_SAMPLE_LOG_PUBLIC_BROWSER_BUILD_CAPTURE_2026_12_25; INVENTED_PLAYERS_NO_REAL_GAMEPLAY",
+    "presentation": "Interactive build capture",
+    "capturedAt": "2026-12-25",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/neverwinter-artifact-damage-480-cbf4c3fbb984.svg",
+        "width": 480,
+        "height": 333,
+        "bytes": 18098,
+        "sha256": "cbf4c3fbb984dcc9ebcac5af2a2bd197a0f41ef6c0421b1e5d598e9411d5b5d2"
+      },
+      {
+        "src": "/assets/images/evidence/neverwinter-artifact-damage-800-5d134d53dea6.svg",
+        "width": 800,
+        "height": 556,
+        "bytes": 41286,
+        "sha256": "5d134d53dea6af454c69b44cad73a136947e23fe52431e76ecc0e50aa162765e"
+      },
+      {
+        "src": "/assets/images/evidence/neverwinter-artifact-damage-1240-1dd57ab60d86.svg",
+        "width": 1240,
+        "height": 861,
+        "bytes": 74673,
+        "sha256": "1dd57ab60d86211d350bae937fec0c8f232944980d3f84b30300a2358f69bd57"
+      },
+      {
+        "src": "/assets/images/evidence/neverwinter-artifact-damage-1920-78e1dcbb6486.svg",
+        "width": 1920,
+        "height": 1333,
+        "bytes": 131216,
+        "sha256": "78e1dcbb6486cf89722913d9dff097dca8e8876cdf2f88a00a284985f97ec6e4"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/neverwinter-artifact-damage-social-792b653444b9.svg"
   }
 ]

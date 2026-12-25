@@ -90,10 +90,10 @@
     "sourceUrl": "https://raw.githubusercontent.com/themegrill/themegrill-demo-pack/master/resources/zakra/zakra-furniture/screenshot.jpg",
     "referenceUrl": "https://zakratheme.com/starter-sites/",
     "referenceLabel": "View the official Zakra catalog",
-    "sourceLinkLabel": "Inspect ThemeGrill\u2019s source screenshot",
+    "sourceLinkLabel": "Inspect ThemeGrill’s source screenshot",
     "originalLinkLabel": "Open the complete original JPEG",
     "previewHeading": "Official desktop catalog reference",
-    "evidenceLabel": "Official desktop catalog screenshot \u00b7 credited source",
+    "evidenceLabel": "Official desktop catalog screenshot · credited source",
     "capturedAt": "2026-11-05T17:36:06.791Z",
     "browserVerificationViewport": {
       "width": 1440,
@@ -243,7 +243,7 @@
       "failedResources": [],
       "mobile": "Chooser component fits the 390px viewport; underlying side-by-side demo table overflows 57px. No whole-source-page mobile conformance claim."
     },
-    "roleBoundary": "Independent capture of the public development-example chooser, not Nischhal\u2019s design. No wallet selected, account connected, signing performed or transaction sent. Burner Wallet is the shown development option, not a recommendation or security result.",
+    "roleBoundary": "Independent capture of the public development-example chooser, not Nischhal’s design. No wallet selected, account connected, signing performed or transaction sent. Burner Wallet is the shown development option, not a recommendation or security result.",
     "alt": "Wallet Adapter development-example chooser says Connect a wallet on Solana to continue and offers its Burner Wallet demo option.",
     "caption": "Public Wallet Adapter React UI development example, independently captured on 5 November 2026; Apache-2.0. This unconnected chooser is an external reference, not my design. No wallet was selected or transaction sent.",
     "variants": [
@@ -334,7 +334,7 @@
       "height": 900
     },
     "previewHeading": "Public browser setup state",
-    "evidenceLabel": "Public browser setup state",
+    "evidenceLabel": "Public browser build analyzing a synthetic sample combat log · sample data",
     "sourceLinkLabel": "Open the actual public source",
     "originalLinkLabel": "Open the complete original viewport",
     "permission": "OWNER_REQUESTED_PUBLIC_PROJECT_CAPTURE",
@@ -441,7 +441,7 @@
     "permission": "OWNER_REQUESTED_PUBLIC_PROJECT_CAPTURE",
     "sourceLinkLabel": "Open the current portfolio (may differ from this dated view)",
     "originalLinkLabel": "Open the complete original published-site viewport",
-    "roleBoundary": "Dated first-party portfolio homepage reference from the verified published baseline. It is not independent proof of historical product authorship, r\u00e9sum\u00e9 duration or a newly deployed review branch.",
+    "roleBoundary": "Dated first-party portfolio homepage reference from the verified published baseline. It is not independent proof of historical product authorship, résumé duration or a newly deployed review branch.",
     "alt": "Published Nischhal portfolio homepage showing the approved dark visual identity, portrait, name, product designer role and opening portfolio introduction.",
     "caption": "My published portfolio homepage, captured in the 5 November 2026 production-browser batch. This dated first-party reference shows the approved presentation before the current review changes; it is not independent proof of experience or historical project authorship.",
     "variants": [
@@ -515,8 +515,8 @@
       "visualScope": "Static native issuer record reference, with complete original composition retained."
     },
     "roleBoundary": "Issuer historical 2023 Product Designer / UX Top 10 listing. The observed row does not establish an exact numeric place. Screenshot shows the issuer UI and other public winners; it is a reference to recognition, not my product design.",
-    "alt": "Detail of Nischhal Raj Subba\u2019s row in Uxcel\u2019s historical winner list, showing the UX category and Top 10 label.",
-    "caption": "Uxcel\u2019s 2023 Product Designer Hall of Fame, independently captured on 5 November 2026. Nischhal Raj Subba\u2019s row is labelled Top 10. Complete row detail shown.",
+    "alt": "Detail of Nischhal Raj Subba’s row in Uxcel’s historical winner list, showing the UX category and Top 10 label.",
+    "caption": "Uxcel’s 2023 Product Designer Hall of Fame, independently captured on 5 November 2026. Nischhal Raj Subba’s row is labelled Top 10. Complete row detail shown.",
     "originalLinkLabel": "Open the complete original issuer-page capture",
     "sourceLinkLabel": "Verify the official issuer record",
     "variants": [
@@ -924,11 +924,11 @@
     "sourceSha256": "694e52d15f0396b966613459152d863b82ec81a9afaab370dfdb6ff8e7236e51",
     "fullOriginalSha256": "664489fc3161dde716be978b11093a046ff44fa7f4f9f5719435d80cd60f0e61",
     "permission": "OWNER_REQUESTED_STATIC_PUBLIC_REFERENCE",
-    "roleBoundary": "Current public-site context only. Nischhal\u2019s historical browsing/listing contribution does not establish authorship of this current interface or its product photography. No checkout, payment, inventory or delivery outcome was tested.",
+    "roleBoundary": "Current public-site context only. Nischhal’s historical browsing/listing contribution does not establish authorship of this current interface or its product photography. No checkout, payment, inventory or delivery outcome was tested.",
     "sourceCreator": "Designerex current public website; underlying imagery remains credited to its respective owners.",
     "sourceDiagnostics": "Observed rendered public page and captured unaltered browser bytes. No transaction or responsive/mobile behavior is certified.",
     "alt": "Current Designerex browsing reference with a filter sidebar and garment cards; historical contribution is discussed separately.",
-    "caption": "Current Designerex dress-browsing page, independently captured 6 November 2026. Reference only; historical contribution is described separately. Current UI and product imagery are not claimed as Nischhal\u2019s original work. Checkout and payments were not tested.",
+    "caption": "Current Designerex dress-browsing page, independently captured 6 November 2026. Reference only; historical contribution is described separately. Current UI and product imagery are not claimed as Nischhal’s original work. Checkout and payments were not tested.",
     "variants": [
       {
         "src": "/assets/images/site-captures/designerex-current-listing-20261106-833ae4eb5324-640.webp",
@@ -985,11 +985,11 @@
     "sourceSha256": "d90824b24ebd2dc182218988ced5de31c45edc2aea9475a80b97d47a17ffa0ff",
     "fullOriginalSha256": "4a3324c3f9b2a032afef8f48ea006dd8af051e13515111441479227a2edc18aa",
     "permission": "OWNER_REQUESTED_STATIC_PUBLIC_REFERENCE",
-    "roleBoundary": "Current public-site context only. Nischhal\u2019s historical browsing/listing contribution does not establish authorship of this current interface or its product photography. No checkout, payment, inventory or delivery outcome was tested.",
+    "roleBoundary": "Current public-site context only. Nischhal’s historical browsing/listing contribution does not establish authorship of this current interface or its product photography. No checkout, payment, inventory or delivery outcome was tested.",
     "sourceCreator": "Designerex current public website; underlying imagery remains credited to its respective owners.",
     "sourceDiagnostics": "Observed rendered public page and captured unaltered browser bytes. No transaction or responsive/mobile behavior is certified.",
     "alt": "Current Designerex homepage reference with its dress-rental hero and featured listings; not proof of historical authorship.",
-    "caption": "Current Designerex public homepage, independently captured 6 November 2026. Reference only; historical contribution is described separately. Current UI and product imagery are not claimed as Nischhal\u2019s original work. Checkout and payments were not tested.",
+    "caption": "Current Designerex public homepage, independently captured 6 November 2026. Reference only; historical contribution is described separately. Current UI and product imagery are not claimed as Nischhal’s original work. Checkout and payments were not tested.",
     "variants": [
       {
         "src": "/assets/images/site-captures/designerex-current-home-20261106-c285686ee648-640.webp",

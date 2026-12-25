@@ -1231,7 +1231,12 @@
             "That example makes the interface requirement clear: the selected encounter changes the meaning of the summary. The screen should keep that context available instead of silently substituting a broader total."
           ],
           "leadIn": "A number first needs enough context to be interpreted.",
-          "tradeoff": "A compact total needs a clear scope."
+          "tradeoff": "A compact total needs a clear scope.",
+          "images": [
+            "neverwinter-party-overview",
+            "neverwinter-player-overview",
+            "neverwinter-timeline-powers"
+          ]
         },
         {
           "heading": "Let the overview lead into a specific question",
@@ -1240,7 +1245,12 @@
             "The tests distinguish applied damage from base magnitude and cover grouping player-owned summons and companions. An overview needs enough context for someone to understand those groupings before investigating further."
           ],
           "leadIn": "With the context established, the overview should lead into a specific question.",
-          "tradeoff": "The summary should stay readable while keeping its underlying assumptions inspectable."
+          "tradeoff": "The summary should stay readable while keeping its underlying assumptions inspectable.",
+          "images": [
+            "neverwinter-damage-out",
+            "neverwinter-healing",
+            "neverwinter-damage-taken"
+          ]
         },
         {
           "heading": "Make incomplete data visible",
@@ -1254,11 +1264,15 @@
             "label": "Malformed-input contract from the actual parser test, excerpt",
             "text": "expect(result.kind).toBe(\"issue\");\nif (result.kind === \"issue\") {\n  expect(result.issue.reason).toMatch(/separator|field count/i);\n  expect(result.event.eventType).toBe(\"unknown\");\n}",
             "source": "https://github.com/Nischhalsubba/neverwinter-live-parser/blob/main/app/src/core/parser/parseLine.test.ts"
-          }
+          },
+          "images": [
+            "neverwinter-highest-hit",
+            "neverwinter-artifact-damage"
+          ]
         }
       ],
-      "delivery": "The public repository exposes parser, aggregation and view-model fixtures. The browser setup reference shows how the tool introduces its log dependency.",
-      "outcome": "The design and source explain how encounter context should stay connected to the summary. The Windows app and parser accuracy were not independently executed in this portfolio review.",
+      "delivery": "The public browser build shows recorded-log analysis end to end: a synthetic sample combat log with invented players parses into two encounters, a party overview and per-player detail views for damage, healing, damage taken, highest hits and artifact windows. The public repository exposes the parser, aggregation and view-model fixtures behind those numbers.",
+      "outcome": "The design and source explain how encounter context stays connected to the summary, and the browser build demonstrates that flow on sample data. Live Windows monitoring and parser accuracy against real gameplay logs were not independently executed in this portfolio review.",
       "related": [
         [
           "/blog/blog-gaming-interface-clarity",
@@ -1273,7 +1287,7 @@
           "Related developer tooling"
         ]
       ],
-      "updatedAt": "2026-11-06",
+      "updatedAt": "2026-12-25",
       "journey": {
         "question": "How can a combat summary make complex events readable without hiding the assumptions behind its numbers?",
         "opening": "I organized the story from the summary back to its supporting data. The public source provides concrete examples of the rules behind that relationship.",
@@ -1306,7 +1320,14 @@
         "Trace one displayed metric back to known combat events and the documented calculation rule.",
         "Use empty, malformed and interrupted log fixtures before evaluating parsing correctness, session recovery or speed."
       ],
-      "scopeNote": "Personal project, separate from ownership of Neverwinter. Public browser view is an idle setup state; fixture values are examples, not player results or live telemetry."
+      "scopeNote": "Personal project, separate from ownership of Neverwinter. Screens were captured on 25 December 2026 from the public browser build analyzing a synthetic sample combat log with invented players; they are not real gameplay, player results or live telemetry. Live folder monitoring and auto-detect require the Electron desktop app.",
+      "heroEvidence": "neverwinter-party-overview",
+      "evidenceLabel": "Public browser build analyzing a synthetic sample combat log · sample data",
+      "live": {
+        "url": "https://neverwinter-live-parser.vercel.app/",
+        "label": "Open the live parser ↗",
+        "note": "Neverwinter Live Parser — public browser build; recorded-log analysis runs in the browser, live folder monitoring needs the Electron desktop app"
+      }
     },
     {
       "slug": "sassboilerplate",
