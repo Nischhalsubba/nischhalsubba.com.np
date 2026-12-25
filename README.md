@@ -12,6 +12,10 @@
 
 </div>
 
+![Nischhal Raj Subba — Portfolio](https://raw.githubusercontent.com/Nischhalsubba/Nischhalsubba/main/assets/card-portfolio.png)
+
+**Role:** Design & build — Nischhal Raj Subba, Freelance Lead Product Designer · **Status:** Live · [nischhalsubba.com.np](https://nischhalsubba.com.np)
+
 ## Overview
 
 This repository powers Nischhal Raj Subba's professional product-design presence: case studies, capability framing, writing, structured profile data, and contact paths. The market focus is intentionally narrow: **complex SaaS and fintech workflows, scalable design systems, and stronger continuity between product design and engineering**.

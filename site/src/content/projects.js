@@ -120,7 +120,7 @@ export const projects = [
     category: "Enterprise SaaS · CRM and shared workspace patterns",
     year: '2025',
     role: "UX architecture and product design",
-    tags: ["Enterprise SaaS","CRM","Workflow UX","Design systems"],
+    tags: ["Enterprise SaaS","CRM","Workflow UX","Design systems","Live demo"],
     cover: '/assets/images/project-sajilo-hq-cover.svg',
     summary: "A shared interface language for business software, with CRM screens that make ownership, qualification and the next action easier to inspect.",
     featured: false,

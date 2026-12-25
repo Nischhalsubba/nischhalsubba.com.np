@@ -5,9 +5,9 @@
     {
       "slug": "sajilo-hq",
       "live": {
-        "url": "/contact",
-        "label": "Private preview on request ↗",
-        "note": "Sajilo HQ — interactive build available privately; ask for access"
+        "url": "https://sajilo-hq.vercel.app",
+        "label": "Live demo ↗",
+        "note": "Sajilo HQ — live interactive demo with mock data"
       },
       "title": "Sajilo HQ",
       "category": "Enterprise SaaS · CRM and shared workspace patterns",
