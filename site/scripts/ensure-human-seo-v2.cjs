@@ -23,7 +23,7 @@ const personId = `${site}/#nischhal-raj-subba`;
 const websiteId = `${site}/#website`;
 
 const coreMeta = {
-  '/': ['Nischhal Raj Subba | Lead Product Designer', 'Product designer based in Nepal. I work on complex SaaS, Web3, fintech and software products, from product structure and interface design to design systems and handoff.'],
+  '/': ['Nischhal Raj Subba | Freelance Lead Product Designer', 'Freelance Lead Product Designer based in Nepal, working remotely worldwide across enterprise SaaS, fintech and Web3. Complex workflows, design systems and implementation-ready UX.'],
   '/projects': ['Product Design Case Studies | Nischhal Raj Subba', 'Selected case studies showing the product problems, constraints, design decisions and evidence behind my work across SaaS, Web3, fintech and software.'],
   '/services': ['Product Design Services | Nischhal Raj Subba', 'Product design support for teams that need clearer workflows, stronger interfaces, practical design systems, UX audits or better design-to-engineering handoff.'],
   '/about': ['About Nischhal Raj Subba | Product Designer', 'I am a product designer based in Nepal with 7+ years across product teams, agencies and front-end collaboration. Read about my experience, approach and working style.'],
@@ -387,7 +387,7 @@ function structuredData(route, title, description, image, html) {
   const graph = [
     { '@type': 'WebSite', '@id': websiteId, url: `${site}/`, name: 'Nischhal Raj Subba' },
     {
-      '@type': 'Person', '@id': personId, name: 'Nischhal Raj Subba', jobTitle: 'Lead Product Designer', url: `${site}/`, image: portrait,
+      '@type': 'Person', '@id': personId, name: 'Nischhal Raj Subba', jobTitle: 'Freelance Lead Product Designer', url: `${site}/`, image: portrait,
       address: { '@type': 'PostalAddress', addressLocality: 'Kathmandu', addressCountry: 'NP' },
       sameAs: ['https://www.linkedin.com/in/nischhal/', 'https://www.behance.net/nischhal', 'https://github.com/Nischhalsubba', 'https://app.uxcel.com/ux/nischhal'],
     },

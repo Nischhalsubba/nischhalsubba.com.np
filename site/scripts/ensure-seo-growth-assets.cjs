@@ -120,7 +120,7 @@ function articleSchema(article) {
       '@id': `${SITE}/#nischhal-raj-subba`,
       name: 'Nischhal Raj Subba',
       url: `${SITE}/about.html`,
-      jobTitle: 'Product Designer',
+      jobTitle: 'Freelance Lead Product Designer',
     },
     publisher: {
       '@type': 'Person',
@@ -284,7 +284,7 @@ function mediaKitPage() {
     '@id': `${SITE}/media-kit.html#profile`,
     url: `${SITE}/media-kit.html`,
     name: 'Nischhal Raj Subba media kit and proof links',
-    about: { '@id': `${SITE}/#nischhal-raj-subba`, '@type': 'Person', name: 'Nischhal Raj Subba', jobTitle: 'Product Designer' },
+    about: { '@id': `${SITE}/#nischhal-raj-subba`, '@type': 'Person', name: 'Nischhal Raj Subba', jobTitle: 'Freelance Lead Product Designer' },
   })}</script>`;
 
   return `${head({ title: 'Media Kit & Proof Links | Nischhal Raj Subba', description: 'Official media kit, short bio, long bio, proof links, resume, portfolio, social profiles and citation guidance for Nischhal Raj Subba, Product Designer in Nepal.', canonical: '/media-kit.html', type: 'profile', schema })}

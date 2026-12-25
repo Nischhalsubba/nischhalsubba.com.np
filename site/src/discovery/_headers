@@ -15,6 +15,11 @@
   Content-Disposition: attachment; filename="Nischhal-Raj-Subba-Resume.pdf"
   X-Robots-Tag: noindex
 
+/workspace-home/assets/resume.pdf
+  Content-Type: application/pdf
+  Content-Disposition: attachment; filename="Nischhal-Raj-Subba-Resume.pdf"
+  X-Robots-Tag: noindex
+
 # The application runtime deliberately uses stable, unhashed JavaScript URLs.
 # These must never be cached across deploy generations or one page can mix old
 # and new runtime modules. HTML and CSS keep Cloudflare's ETag revalidation.

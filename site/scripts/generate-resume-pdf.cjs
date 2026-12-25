@@ -49,7 +49,7 @@ const pages = [
   [
     'PROJECTS',
     '',
-    'Confidential Enterprise ETL Platform (name withheld under NDA), Aug 2025 to Present',
+    'Confidential Enterprise ETL Platform (name withheld under NDA), Aug 2025 to Dec 2025',
     '- Designed workflow-heavy UX for enterprise data integration and automation.',
     '- Established layout patterns for complex screens: navigation, tables, panels, and system states.',
     '- Delivered high-fidelity prototypes and UI specifications to support consistent implementation.',
@@ -84,7 +84,7 @@ const pages = [
   [
     'EXPERIENCE',
     '',
-    'Idealaya - Product Designer, Remote/Kathmandu, Aug 2025 to Dec 2025',
+    'Idealaya - Lead Product Designer, Remote/Kathmandu, Aug 2025 to Dec 2025',
     '- Led UI/UX for enterprise web software, prioritizing clarity, consistency, and scalable patterns.',
     '- Delivered high-fidelity prototypes and implementation-ready UI specifications for web experiences.',
     '- Built and maintained a design system to standardize components and improve cross-screen consistency.',

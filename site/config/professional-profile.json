@@ -1,12 +1,12 @@
 {
   "name": "Nischhal Raj Subba",
-  "title": "Lead Product Designer at Idealaya",
-  "positioning": "Lead Product Designer at Idealaya for complex SaaS and fintech products, specializing in complex workflows, design systems, and design-to-engineering delivery.",
+  "title": "Freelance Lead Product Designer",
+  "positioning": "Freelance Lead Product Designer for complex SaaS and fintech products, specializing in complex workflows, design systems, and design-to-engineering delivery.",
   "location": "Nepal",
   "remote": true,
   "email": "hinischalsubba@gmail.com",
   "website": "https://nischhalsubba.com.np/",
-  "summary": "Lead product designer at Idealaya with 7+ years across SaaS, fintech, Web3, enterprise software, learning products, design systems and implementation-aware product work. I turn complex workflows into clear, trustworthy products that teams can actually ship.",
+  "summary": "I'm Nischhal Raj Subba, a Freelance Lead Product Designer based in Nepal and working remotely worldwide. I design enterprise SaaS, fintech and Web3 products — complex workflows, permissions, data-heavy interfaces and scalable Figma design systems. Previously Lead Product Designer at Idealaya (Aug–Dec 2025), leading design for a confidential enterprise ETL platform (details under NDA). #1 Designer, Uxcel Global Rankings 2024. Portfolio: nischhalsubba.com.np I turn complex workflows into clear, trustworthy products that teams can actually ship.",
   "specialties": [
     "Complex SaaS and multi-role workflows",
     "Fintech trust, verification and transaction UX",
@@ -25,10 +25,16 @@
   ],
   "experience": [
     {
+      "company": "Freelance",
+      "role": "Freelance Lead Product Designer",
+      "dates": "Jan 2026 – Present",
+      "summary": "Freelance lead product design for enterprise SaaS, fintech and Web3 teams — complex workflows, permissions, data-heavy interfaces and scalable Figma design systems. Available for new projects."
+    },
+    {
       "company": "Idealaya",
       "role": "Lead Product Designer",
-      "dates": "Aug 2025 – Present",
-      "summary": "Lead Product Designer at Idealaya leading design for a confidential enterprise ETL platform (name withheld under NDA) — data integration into an enterprise asset management system; enterprise design system, four themes. Enterprise workflows for connections, mapping, jobs, data quality, releases, and audit."
+      "dates": "Aug 2025 – Dec 2025",
+      "summary": "Previously Lead Product Designer at Idealaya, leading design for a confidential enterprise ETL platform (name withheld under NDA) — data integration into an enterprise asset management system; enterprise design system, four themes. Enterprise workflows for connections, mapping, jobs, data quality, releases, and audit."
     },
     {
       "company": "Mokshya Protocol",

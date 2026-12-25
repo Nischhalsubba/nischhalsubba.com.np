@@ -20,8 +20,8 @@ const site = 'https://nischhalsubba.com.np';
 const required = {
   'index.html': {
     canonical: `${site}/`,
-    titleMustInclude: ['Nischhal Raj Subba', 'Lead Product Designer'],
-    descriptionMustInclude: ['Lead product designer', 'Nepal', 'SaaS'],
+    titleMustInclude: ['Nischhal Raj Subba', 'Freelance Lead Product Designer'],
+    descriptionMustInclude: ['Freelance Lead Product Designer', 'Nepal', 'SaaS'],
     robotsMustInclude: ['index', 'follow'],
   },
   'product-design-nepal.html': {

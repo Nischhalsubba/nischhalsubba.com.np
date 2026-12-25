@@ -386,7 +386,7 @@ function upsertSearchIntentSchema(html, config) {
       '@id': `${SITE}/#nischhal-raj-subba`,
       name: 'Nischhal Raj Subba',
       url: `${SITE}/about.html`,
-      jobTitle: 'Product Designer',
+      jobTitle: 'Freelance Lead Product Designer',
     },
   };
 

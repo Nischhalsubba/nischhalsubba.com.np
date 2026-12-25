@@ -5,7 +5,7 @@ This file is the source of truth for public-facing identity and profile copy acr
 ## Canonical identity
 
 **Display name:** Nischhal Raj Subba  
-**Primary role:** Lead Product Designer at Idealaya  
+**Primary role:** Freelance Lead Product Designer  
 **Location:** Kathmandu, Nepal · Remote  
 **Primary domains:** SaaS · Fintech · Web3 · Complex software  
 **Differentiators:** Design systems · Complex workflows · Accessibility · Design-to-engineering delivery
@@ -23,11 +23,11 @@ Lead Product Designer turning complex product logic into clear workflows, scalab
 
 ### Short bio
 
-Lead Product Designer at Idealaya based in Kathmandu, working across SaaS, fintech, Web3, and complex software. I design workflows, interfaces, design systems, and implementation-ready product experiences, with particular attention to high-trust states, accessibility, and design-to-engineering continuity.
+Freelance Lead Product Designer based in Nepal, working remotely worldwide across SaaS, fintech, Web3, and complex software. I design workflows, interfaces, design systems, and implementation-ready product experiences, with particular attention to high-trust states, accessibility, and design-to-engineering continuity.
 
 ### Extended bio
 
-I’m Nischhal Raj Subba, a Lead Product Designer at Idealaya based in Kathmandu, Nepal. My work focuses on products that become difficult when roles, permissions, data, transactions, system states, and implementation constraints collide.
+I’m Nischhal Raj Subba, a Freelance Lead Product Designer based in Nepal. Previously Lead Product Designer at Idealaya (Aug–Dec 2025). My work focuses on products that become difficult when roles, permissions, data, transactions, system states, and implementation constraints collide.
 
 I work across product strategy, UX research, information architecture, interaction design, accessible UI, prototyping, design systems, and developer handoff. Front-end knowledge helps me make decisions that are practical to build, easier to document, and more resilient once shipped.
 
@@ -55,7 +55,7 @@ Lead Product Designer | SaaS, Fintech & Web3 | Design Systems | Complex Workflow
 
 ### LinkedIn About
 
-I’m a Lead Product Designer at Idealaya based in Kathmandu, working across SaaS, fintech, Web3, and complex software.
+I’m a Freelance Lead Product Designer based in Nepal, working remotely worldwide across SaaS, fintech, Web3, and complex software.
 
 I’m most useful when a product has become structurally difficult: multi-role workflows, permissions, dense information, transactions, system states, reusable components, or a design-to-engineering handoff that is losing important context.
 

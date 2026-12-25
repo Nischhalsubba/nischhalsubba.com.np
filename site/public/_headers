@@ -31,9 +31,15 @@
   Cache-Control: public, max-age=300, must-revalidate
 
 /assets/resume.pdf
+  X-Robots-Tag: noindex
   Content-Type: application/pdf
   Content-Disposition: attachment; filename="Nischhal-Raj-Subba-Resume.pdf"
   Cache-Control: no-store, no-cache, must-revalidate, proxy-revalidate
+
+/workspace-home/assets/resume.pdf
+  Content-Type: application/pdf
+  Content-Disposition: attachment; filename="Nischhal-Raj-Subba-Resume.pdf"
+  X-Robots-Tag: noindex
 
 /assets/*
   Cache-Control: public, max-age=31536000, immutable

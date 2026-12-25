@@ -2,7 +2,7 @@
 
 # nischhalsubba.com.np
 
-**The source repository for Nischhal Raj Subba, Lead Product Designer at Idealaya focused on complex SaaS, fintech, design systems, and design-to-engineering delivery.**
+**The source repository for Nischhal Raj Subba, Freelance Lead Product Designer focused on complex SaaS, fintech, design systems, and design-to-engineering delivery.**
 
 ![Top language](https://img.shields.io/github/languages/top/Nischhalsubba/nischhalsubba.com.np?style=flat-square)
 ![Last commit](https://img.shields.io/github/last-commit/Nischhalsubba/nischhalsubba.com.np?style=flat-square)

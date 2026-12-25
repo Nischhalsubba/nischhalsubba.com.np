@@ -19,7 +19,7 @@ const markup = `<main id="main-content" class="container nrs-spacious-page nrs-a
     <div class="nrs-page-hero__title">
       <p class="eyebrow">About</p>
       <h1 id="about-title" class="hero-title">I design clear product experiences for complicated software.</h1>
-      <p class="body-large">I am Nischhal Raj Subba, a Lead Product Designer at Idealaya based in Nepal. I focus on complex SaaS and fintech products, design systems, and design-to-engineering delivery, with additional experience across Web3, mobile products, websites and enterprise software.</p>
+      <p class="body-large">I am Nischhal Raj Subba, a Freelance Lead Product Designer based in Nepal and working remotely worldwide. Previously Lead Product Designer at Idealaya (Aug–Dec 2025). I focus on complex SaaS and fintech products, design systems, and design-to-engineering delivery, with additional experience across Web3, mobile products, websites and enterprise software.</p>
       ${actions}
     </div>
     <aside class="nrs-page-hero__aside" aria-label="Professional summary">
@@ -49,7 +49,7 @@ const markup = `<main id="main-content" class="container nrs-spacious-page nrs-a
       <h2 id="about-experience" class="section-title">A practical path through agencies, product teams and interface systems.</h2>
     </header>
     <div class="nrs-editorial-list">
-      <article class="nrs-editorial-row"><span class="nrs-row-index">Now</span><h3>Complex product design and systems</h3><p>Multi-role workflows, SaaS dashboards, fintech trust states, Web3 interactions, design systems and implementation-ready handoff.</p></article>
+      <article class="nrs-editorial-row"><span class="nrs-row-index">Now</span><h3>Freelance Lead Product Designer · Jan 2026–Present</h3><p>Multi-role workflows, SaaS dashboards, fintech trust states, Web3 interactions, design systems and implementation-ready handoff.</p></article>
       <article class="nrs-editorial-row"><span class="nrs-row-index">Recent</span><h3>Product and platform work</h3><p>Projects including Yarsha, piHub, Sajilo HQ, Mokshya, Zapp Today, Masteriyo and enterprise software work.</p></article>
       <article class="nrs-editorial-row"><span class="nrs-row-index">Base</span><h3>Agency and product-team foundations</h3><p>Experience across Gurzu, Diagonal Softwares, ThemeGrill, ESR Tech, Tegzy and other collaborative product environments.</p></article>
     </div>

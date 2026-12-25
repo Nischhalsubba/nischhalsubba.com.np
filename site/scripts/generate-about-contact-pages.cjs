@@ -97,7 +97,7 @@ const aboutSchema = `<script type="application/ld+json">${JSON.stringify({
   name: 'Nischhal Raj Subba',
   url: 'https://nischhalsubba.com.np/about.html',
   email,
-  jobTitle: 'Product Designer',
+  jobTitle: 'Freelance Lead Product Designer',
   worksFor: { '@type': 'Organization', name: 'Independent' },
   knowsAbout: ['Product design', 'UX design', 'UI design', 'Design systems', 'Web3 UX', 'SaaS dashboards', 'Fintech workflows', 'Website UX', 'Front-end-aware handoff'],
   sameAs: ['https://www.behance.net/nischhal', 'https://app.uxcel.com/ux/nischhal', 'https://linkedin.com/in/nischhal/']

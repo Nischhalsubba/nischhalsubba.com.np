@@ -25,7 +25,7 @@ const websiteId = `${site}/#website`;
 
 const coreMeta = {
   '/': {
-    title: 'Nischhal Raj Subba | Lead Product Designer',
+    title: 'Nischhal Raj Subba | Freelance Lead Product Designer',
     description: 'Product designer based in Nepal. I work on complex SaaS, Web3, fintech and software products, from product structure and interface design to design systems and handoff.',
   },
   '/projects': {
@@ -430,7 +430,7 @@ function schema(route, title, description, image, html) {
       '@type': 'Person',
       '@id': personId,
       name: 'Nischhal Raj Subba',
-      jobTitle: 'Lead Product Designer',
+      jobTitle: 'Freelance Lead Product Designer',
       url: `${site}/`,
       image: portrait,
       address: { '@type': 'PostalAddress', addressLocality: 'Kathmandu', addressCountry: 'NP' },

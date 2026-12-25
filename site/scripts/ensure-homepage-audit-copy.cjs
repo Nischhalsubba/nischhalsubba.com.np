@@ -64,7 +64,7 @@ function entitySchema(canonical) {
         alternateName: 'Nischhal',
         url: `${SITE}/about.html`,
         image: `${SITE}/assets/images/portrait.png`,
-        jobTitle: 'Product Designer',
+        jobTitle: 'Freelance Lead Product Designer',
         email: `mailto:${email}`,
         address: {
           '@type': 'PostalAddress',

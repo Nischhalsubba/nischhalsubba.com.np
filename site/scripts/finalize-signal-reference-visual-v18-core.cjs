@@ -48,7 +48,7 @@ if (heroStart < 0 || nextSection < 0) throw new Error('[hero-photo-v19] Stable h
 const hero = `<section class="nrs-uploaded-hero-v19" aria-labelledby="nrs-uploaded-hero-title">
   <div class="nrs-uploaded-hero-inner">
     <div class="nrs-uploaded-hero-copy">
-      <div class="nrs-uploaded-kicker">Lead product designer at Idealaya · Kathmandu, Nepal · Remote</div>
+      <div class="nrs-uploaded-kicker">Freelance Lead Product Designer · Nepal · Remote worldwide</div>
       <h1 id="nrs-uploaded-hero-title">I turn complicated product logic into interfaces people can act on.</h1>
       <div class="nrs-uploaded-hero-support">
         <p class="nrs-uploaded-lead">I’m Nischhal Raj Subba. For 7+ years I’ve worked across SaaS, Web3, fintech, enterprise software and product websites, from early product structure through interface systems and implementation handoff.</p>

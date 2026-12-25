@@ -21,8 +21,8 @@ const site = 'https://nischhalsubba.com.np';
 
 const meta = {
   '/': {
-    title: 'Nischhal Raj Subba | Lead Product Designer',
-    description: 'Lead product designer at Idealaya based in Nepal, working across SaaS, Web3, fintech and complex software. I design workflows, interfaces, design systems and implementation-ready product experiences.',
+    title: 'Nischhal Raj Subba | Freelance Lead Product Designer',
+    description: 'Freelance Lead Product Designer based in Nepal, working remotely worldwide across enterprise SaaS, fintech and Web3. Complex workflows, design systems and implementation-ready UX.',
   },
   '/projects': {
     title: 'Product Design Case Studies | Nischhal Raj Subba',
@@ -33,7 +33,7 @@ const meta = {
     description: 'Product design support for SaaS, Web3, fintech and software teams: workflow design, interface systems, UX audits, design systems, prototyping and developer-ready handoff.',
   },
   '/about': {
-    title: 'About Nischhal Raj Subba | Lead Product Designer',
+    title: 'About Nischhal Raj Subba | Freelance Lead Product Designer',
     description: 'I’m a product designer based in Nepal with 7+ years across product teams, agencies and front-end collaboration. Read about my experience, approach and working style.',
   },
   '/contact': {
@@ -169,8 +169,8 @@ function patchStructuredData(html, route, pageMeta) {
         }
         if (type === 'Person') {
           node.name = 'Nischhal Raj Subba';
-          node.jobTitle = 'Lead Product Designer';
-          node.description = 'Lead product designer at Idealaya based in Nepal, working across SaaS, Web3, fintech and complex software products.';
+          node.jobTitle = 'Freelance Lead Product Designer';
+          node.description = 'I\'m Nischhal Raj Subba, a Freelance Lead Product Designer based in Nepal and working remotely worldwide. I design enterprise SaaS, fintech and Web3 products — complex workflows, permissions, data-heavy interfaces and scalable Figma design systems. Previously Lead Product Designer at Idealaya (Aug–Dec 2025), leading design for a confidential enterprise ETL platform (details under NDA). #1 Designer, Uxcel Global Rankings 2024. Portfolio: nischhalsubba.com.np';
           node.url = `${site}/`;
           node.image = `${site}/assets/images/portrait.png`;
         }

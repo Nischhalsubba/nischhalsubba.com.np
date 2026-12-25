@@ -230,7 +230,7 @@ function buildSchema(data) {
     schema.provider = {
       '@type': 'Person',
       name: 'Nischhal Raj Subba',
-      jobTitle: 'UX/UI Product Designer',
+      jobTitle: 'Freelance Lead Product Designer',
       url: `${site}/`,
       address: { '@type': 'PostalAddress', addressCountry: 'NP' },
     };
@@ -242,7 +242,7 @@ function buildSchema(data) {
     schema.mainEntity = {
       '@type': 'Person',
       name: 'Nischhal Raj Subba',
-      jobTitle: 'UX/UI Product Designer',
+      jobTitle: 'Freelance Lead Product Designer',
       url: `${site}/`,
       email: 'mailto:hinischalsubba@gmail.com',
       address: { '@type': 'PostalAddress', addressCountry: 'NP' },
