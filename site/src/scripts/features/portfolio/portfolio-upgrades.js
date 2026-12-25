@@ -275,7 +275,7 @@ function improveProjectCards() {
   document.querySelectorAll('.project-card[href]').forEach( /** Callback contract: Apply the enclosing side-effect operation to the current collection item. Inputs: `card` Side effects: No direct external side effect beyond invoked dependencies. Returns: Undefined; this callback is side-effect-only. */ (card) => {
     if (card.querySelector('.nrs-project-role-badge')) return;
     const href = card.getAttribute('href') || '';
-    const role = href.includes('masteriyo') || href.includes('designerex') ? 'Design contribution' : href.includes('sassboilerplate') || href.includes('neverwinter') ? 'Designed + built' : 'Product design';
+    const role = href.includes('masteriyo') ? 'Design contribution' : href.includes('neverwinter') ? 'Designed + built' : 'Product design';
     card.querySelector('.card-content')?.insertAdjacentHTML('afterbegin', `<span class="nrs-project-role-badge">${role}</span>`);
   });
 }

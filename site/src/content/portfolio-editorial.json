@@ -691,9 +691,9 @@
     {
       "slug": "mokshya",
       "live": {
-        "url": "https://mokshya.io/",
+        "url": "https://mokshya.ai/",
         "label": "Live product ↗",
-        "note": "Mokshya.io — live website"
+        "note": "Mokshya — live website (mokshya.io now redirects to mokshya.ai)"
       },
       "title": "Mokshya.io",
       "category": "AI/Web3 R&D lab · Website communication",
@@ -716,7 +716,11 @@
             "I treated the headline and description as a pair. The visual opening can attract attention, but the next sentence needs to help someone explain the offer in their own words."
           ],
           "leadIn": "Begin with the actual words and hierarchy visible in the retained design.",
-          "tradeoff": "A broad introduction needs a specific follow-up before it can support a useful decision."
+          "tradeoff": "A broad introduction needs a specific follow-up before it can support a useful decision.",
+          "images": [
+            "mokshya-hero",
+            "mokshya-why-now"
+          ]
         },
         {
           "heading": "Separate exploring from starting a project",
@@ -725,7 +729,12 @@
             "The distinction matters because a visitor should be able to learn before committing to an inquiry. A project-ready visitor should also have a direct route forward."
           ],
           "leadIn": "Once the proposition is visible, the visitor needs a next step that matches their intent.",
-          "tradeoff": "Two actions are useful when their labels make the difference between them clear."
+          "tradeoff": "Two actions are useful when their labels make the difference between them clear.",
+          "images": [
+            "mokshya-services",
+            "mokshya-method",
+            "mokshya-scan-cta-footer"
+          ]
         },
         {
           "heading": "Let the presentation support the explanation",
@@ -734,7 +743,11 @@
             "For the next review, I would inspect the actual destinations and narrow-screen layout. The retained desktop image gives a useful view of the composition, but those behaviors need the working site."
           ],
           "leadIn": "The presentation can invite confidence without becoming the evidence for a technical claim.",
-          "tradeoff": "Visual polish can introduce a technical business; specific work and accurate relationship labels have to support its claims."
+          "tradeoff": "Visual polish can introduce a technical business; specific work and accurate relationship labels have to support its claims.",
+          "images": [
+            "mokshya-blog-how-we-work",
+            "mokshya-mobile-hero"
+          ]
         }
       ],
       "delivery": "The retained homepage shows the opening, navigation and two main actions within my website communication contribution.",
@@ -753,7 +766,7 @@
           "Related content architecture work"
         ]
       ],
-      "updatedAt": "2026-11-06",
+      "updatedAt": "2026-12-25",
       "journey": {
         "question": "How can an AI/Web3 lab introduce its work and offer a useful next step without asking visitors to trust an unsupported claim?",
         "opening": "I focused on the opening sequence: introduce the lab, explain the offer in more concrete terms and give each visitor a useful next step.",
@@ -768,253 +781,9 @@
         "Ask a first-time visitor to explain the lab’s offer from the category label, headline and supporting sentence, then identify the next route they would choose.",
         "Inspect the actual Explore, Experiments and Start a project destinations when a working source is available; check the evidence behind each capability and relationship claim."
       ],
-      "scopeNote": "Owner-retained historical desktop screenshot. Original capture date, current destinations and technical capability claims remain unverified."
-    },
-    {
-      "slug": "designerex",
-      "title": "Designerex",
-      "category": "Luxury fashion rental marketplace",
-      "role": "Design contribution within a broader marketplace",
-      "summary": "Giving fashion-rental browsing enough practical detail to help someone compare garments.",
-      "context": [
-        "My contribution to Designerex focused on browsing and listing patterns within the wider marketplace. Garment photography attracts attention, while size, availability and rental information help someone decide whether an item fits their plans.",
-        "The design challenge was the relationship between those two jobs. The catalogue needs room for the clothes without making practical information hard to find."
-      ],
-      "constraints": [
-        "Garment photographs vary in proportion and visual weight.",
-        "Comparable rental details need consistent placement.",
-        "Subtle navigation and filters still need clear interaction feedback."
-      ],
-      "decisions": [
-        {
-          "heading": "Let the photograph introduce the garment",
-          "body": [
-            "The image is the natural starting point in a fashion catalogue. Keeping practical details in a consistent area beneath it lets the photograph stay prominent while the renter begins to compare.",
-            "A card cannot carry every rental condition. I focused the browsing pattern on the information someone needs to decide whether an item is worth opening."
-          ],
-          "leadIn": "The first job of the listing is to invite a closer look.",
-          "tradeoff": "Too much metadata overwhelms the photographs; too little makes every comparison require another page."
-        },
-        {
-          "heading": "Keep comparable details in predictable places",
-          "body": [
-            "A renter should not have to search a different part of each card for the same kind of information. Stable placement and labels make repeated listings useful as a comparison tool.",
-            "The detail page can then carry the fuller explanation. I would review the pattern with long garment names, different image proportions and unavailable options, since those are where a neat catalogue can become hard to use."
-          ],
-          "leadIn": "Interest is not enough to choose a rental; comparable details become the priority.",
-          "tradeoff": "Consistency helps scanning, while the detail view gives each listing the room it needs."
-        },
-        {
-          "heading": "Preserve the browsing context",
-          "body": [
-            "Filters and navigation should help someone work through the catalogue and return to the place they left. The quiet visual treatment can support that work without hiding the controls.",
-            "Keyboard focus, active-filter feedback and the route back from a listing would be part of my next review. A premium-looking grid still needs predictable behavior."
-          ],
-          "leadIn": "As the person moves into detail and back, interaction must protect the work they have already done.",
-          "tradeoff": "Subtle controls need enough contrast and feedback to remain easy to use."
-        }
-      ],
-      "delivery": "This case describes my contribution to browsing and listing design. The dated homepage and catalogue captures show the current public marketplace as supporting context.",
-      "outcome": "The design work concerns image-led discovery and practical comparison. I do not claim ownership of the whole marketplace or measured booking improvements.",
-      "related": [
-        [
-          "/website-ux-design",
-          "Website and marketplace UX"
-        ],
-        [
-          "/project-zakra-furniture",
-          "Content variation in a catalogue"
-        ],
-        [
-          "/blog/beautiful-interface-poor-ux",
-          "When polish hides a decision problem"
-        ]
-      ],
-      "updatedAt": "2026-11-06",
-      "journey": {
-        "question": "How can fashion discovery stay expressive while making rental decisions dependable?",
-        "opening": "I organized the story around the move from noticing a garment to comparing it. The repeated card pattern carries the essentials, while deeper detail supports a closer decision.",
-        "steps": [
-          "Let the photograph introduce the garment",
-          "Keep comparable details in predictable places",
-          "Preserve the browsing context"
-        ],
-        "reflection": "The photograph starts the interest. A dependable listing pattern helps someone decide whether that interest fits their actual plans."
-      },
-      "evaluation": [
-        "Ask a renter to compare two garments for occasion, size, price and availability without relying on memory.",
-        "Review a long garment name, an unavailable date and a missing photograph to check whether the rental decision remains understandable."
-      ],
-      "publicReference": {
-        "url": "https://designerex.com.au/",
-        "label": "Visit the current Designerex marketplace",
-        "note": "Current public marketplace browsing/homepage references captured 6 November 2026. Historical contribution is described separately; current interface, imagery and checkout outcomes are not claimed as Nischhal’s work."
-      },
-      "scopeNote": "Current public-site captures are reference only, captured 6 November 2026. They are separate from my historical contribution; current interface authorship, photography and checkout outcomes are not claimed."
-    },
-    {
-      "slug": "splashnode",
-      "title": "Splashnode",
-      "category": "Technical platform · Website design and frontend",
-      "role": "Website designer and frontend contributor",
-      "summary": "Explaining a technical platform through the work a prospective buyer needs to do.",
-      "context": [
-        "I worked on website design and frontend implementation for Splashnode. The existing project material describes content, device and data-management capabilities. The website needed to make those capabilities understandable to a prospective buyer.",
-        "The challenge was explaining where the platform fits before asking someone to work through a long feature list."
-      ],
-      "constraints": [
-        "Technical capabilities need a recognizable use case.",
-        "Introductory content and deeper detail have different jobs.",
-        "The frontend must preserve hierarchy as copy and viewport size change."
-      ],
-      "decisions": [
-        {
-          "heading": "Connect a capability to a task",
-          "body": [
-            "A feature name becomes more useful when someone can connect it to work they recognize. I organized the explanation around the use case before adding the supporting capability detail.",
-            "That gives the opening a different job from the deeper sections. The introduction establishes relevance; the rest of the page helps someone evaluate the fit."
-          ],
-          "leadIn": "Begin with the buyer’s task rather than a wall of feature names.",
-          "tradeoff": "Short explanations help a first scan, while technical buyers still need access to meaningful detail."
-        },
-        {
-          "heading": "Keep the next step easy to find",
-          "body": [
-            "A visitor may want more detail, an example or a conversation. I treated action placement as part of the reading order, so the next step follows the information that makes it useful.",
-            "The page should make it possible to keep evaluating the offer without repeatedly interrupting the reader with the same inquiry request."
-          ],
-          "leadIn": "Once the capability is relevant, the visitor needs a way to investigate further.",
-          "tradeoff": "Calls to action need enough visibility without competing with every explanation."
-        },
-        {
-          "heading": "Work through the layout in code",
-          "body": [
-            "Frontend work let me review the composition with real text lengths, wrapping and navigation behavior. Those constraints help reveal whether a section still makes sense outside the initial design frame.",
-            "I kept the visual hierarchy and reusable page patterns connected to that implementation work. The retained preview shows the website’s visual context."
-          ],
-          "leadIn": "The reading sequence then has to work outside the ideal desktop artboard.",
-          "tradeoff": "Reusable sections need to tolerate content changes, not just match the first arrangement."
-        }
-      ],
-      "delivery": "The contribution joins website information hierarchy, responsive composition and frontend structure.",
-      "outcome": "This case describes the website work. Operational reliability and commercial outcomes of the underlying platform are outside the evidence available here.",
-      "related": [
-        [
-          "/website-ux-design",
-          "Technical website UX"
-        ],
-        [
-          "/blog/blog-service-websites",
-          "Service communication"
-        ],
-        [
-          "/project-hamro-idea",
-          "Another design-to-code website"
-        ]
-      ],
-      "updatedAt": "2026-11-06",
-      "journey": {
-        "question": "How can a technical platform website help a buyer connect capabilities to a real use case?",
-        "opening": "I connected capability explanations to a reading path: understand the use case, inspect the relevant detail and find a sensible next step.",
-        "steps": [
-          "Connect a capability to a task",
-          "Keep the next step easy to find",
-          "Work through the layout in code"
-        ],
-        "reflection": "Working with the content in the browser makes hierarchy a practical design decision. The page has to explain the offer after the ideal text lengths change."
-      },
-      "evaluation": [
-        "Ask a buyer to connect one platform capability to a task in their own work, then find an appropriate evaluation step.",
-        "Review the page with real copy lengths and narrow viewports; check that the use-case explanation still leads naturally into capability detail."
-      ],
-      "scopeNote": "Historical owner-retained website preview. Original capture date and current platform capability are not independently verified."
-    },
-    {
-      "slug": "grid-labs",
-      "title": "Grid Labs",
-      "category": "Hosting and infrastructure · Static website",
-      "role": "Website and frontend design contribution",
-      "summary": "Making hosting plans easier to compare without turning the page into a wall of specifications.",
-      "context": [
-        "Grid Labs is a hosting and infrastructure website. I worked on its commercial hierarchy, plan presentation, domain-search affordance and static frontend.",
-        "A prospective customer needs to understand which service fits and how plans differ. The challenge was putting those decisions ahead of the full specification list."
-      ],
-      "constraints": [
-        "Plan attributes need consistent labels, units and billing periods.",
-        "Stacked cards make direct comparison harder on narrow screens.",
-        "A static site must be clear about what its actions actually provide."
-      ],
-      "decisions": [
-        {
-          "heading": "Keep plan differences in a stable order",
-          "body": [
-            "Equivalent plan details need the same labels, order and units. That lets someone compare the differences instead of remembering where each attribute appeared on the previous card.",
-            "Technical detail still has a place, but the attributes that change the choice deserve more attention. Current prices and commercial terms belong with the service owner; the historical site is used here to discuss the pattern."
-          ],
-          "leadIn": "Start by making equivalent plan attributes genuinely comparable.",
-          "tradeoff": "Giving every specification equal weight makes the information harder to compare."
-        },
-        {
-          "heading": "Help comparison survive a narrow layout",
-          "body": [
-            "Stacking cards preserves their content, but it makes comparison depend more on memory. Repeated attribute labels help someone connect the same detail across plans.",
-            "I would review a narrow layout with two plans that differ in one important way. If finding that difference depends on remembering an offscreen card, the comparison needs more support."
-          ],
-          "leadIn": "That structure faces its hardest test when the plans no longer fit side by side.",
-          "tradeoff": "A layout can fit the screen while still making the decision harder."
-        },
-        {
-          "heading": "Make the next step honest",
-          "body": [
-            "The domain-search field suggests a useful task, but the website in this case is a static implementation. Its destination and response need to match that scope.",
-            "The same applies to purchase actions. The page can help someone understand a plan without implying that account creation, billing and provisioning are all part of the demonstrated work."
-          ],
-          "leadIn": "Choosing a plan then leads beyond the limits of the static website.",
-          "tradeoff": "An attractive action needs a clear destination and an accurate promise."
-        }
-      ],
-      "delivery": "A commercial website and static frontend, with the focus on service hierarchy, plan comparison and maintainable page structure.",
-      "outcome": "The work makes the plan-comparison decisions visible. It does not establish a live hosting-management, billing or provisioning service.",
-      "related": [
-        [
-          "/website-ux-design",
-          "Website UX and implementation"
-        ],
-        [
-          "/blog/website-ux-checklist-software-companies",
-          "Website evaluation checklist"
-        ],
-        [
-          "/project-splashnode",
-          "Technical product storytelling"
-        ]
-      ],
-      "updatedAt": "2026-11-06",
-      "journey": {
-        "question": "How can a hosting buyer compare plans without carrying every specification in memory?",
-        "opening": "I focused the page on choosing a service, comparing its plans and understanding what happens after the next action.",
-        "steps": [
-          "Keep plan differences in a stable order",
-          "Help comparison survive a narrow layout",
-          "Make the next step honest"
-        ],
-        "reflection": "The label and unit beside a number are part of the comparison. Consistent detail often helps more than another highlighted specification."
-      },
-      "evaluation": [
-        "Ask a buyer to choose between adjacent plans and explain which specification drove that choice.",
-        "Repeat the comparison on a narrow screen with longer plan labels; preserve units and distinctions without requiring horizontal page scrolling."
-      ],
-      "artifacts": [
-        [
-          "https://nischhalsubba.github.io/Grid-Labs-Hosting/",
-          "Explore the Grid Labs hosting website"
-        ],
-        [
-          "https://github.com/Nischhalsubba/Grid-Labs-Hosting",
-          "Inspect the implementation"
-        ]
-      ],
-      "scopeNote": "Historical design material and a dated public static-site reference. Offers may be out of date; domain lookup, billing and provisioning were not verified."
+      "scopeNote": "Screens were captured from the live site (mokshya.ai) on 25 December 2026. My Product Designer role was Mar 2024–Jul 2025 and the live design may have evolved since, so not every pixel shown is claimed as my work. No scan was run and no form was submitted during capture.",
+      "heroEvidence": "mokshya-hero",
+      "evidenceLabel": "Live site capture · mokshya.ai, 25 December 2026 · design may have evolved since my Mar 2024–Jul 2025 role"
     },
     {
       "slug": "hamro-idea",
@@ -1126,89 +895,6 @@
       "heroEvidence": "hamro-idea-home"
     },
     {
-      "slug": "zakra-furniture",
-      "title": "Zakra Furniture",
-      "category": "WordPress and Elementor · Furniture starter site",
-      "role": "Storefront UI and template design contribution",
-      "summary": "Designing a furniture starter site that can still work after the demo content changes.",
-      "context": [
-        "A furniture starter site serves both a shopper and the person maintaining the catalogue. I contributed storefront hierarchy, reusable sections, product cards, typography and spacing for the WordPress/Elementor context.",
-        "The challenge was keeping an image-led catalogue coherent when photographs, product names and the amount of content vary."
-      ],
-      "constraints": [
-        "Furniture photography varies in crop and aspect ratio.",
-        "Product names and catalogue size change after the demo is delivered.",
-        "Site owners need editing freedom with clear spacing and type rules."
-      ],
-      "decisions": [
-        {
-          "heading": "Give product photographs room to vary",
-          "body": [
-            "Furniture images differ in proportions and visual weight. A repeatable image area helps the catalogue read as one collection, but its crop rule needs care.",
-            "A fixed crop can create a neat rhythm while hiding part of a product. Containing the whole image preserves the object but can leave uneven space. I would choose the rule against varied product photography, not only the ideal demo images."
-          ],
-          "leadIn": "The first source of variation is the photography itself.",
-          "tradeoff": "The most even grid is not always the clearest view of the product."
-        },
-        {
-          "heading": "Keep each product card easy to read",
-          "body": [
-            "Product names and decision details need predictable positions. A longer name or a missing optional detail should not make a card feel like a different component.",
-            "For the reusable template, I would check wrapping, missing images, different product counts and narrow layouts. Those are normal content conditions for a site owner."
-          ],
-          "leadIn": "A stable image treatment still leaves the rest of the product card to handle change.",
-          "tradeoff": "A stable card pattern needs room for ordinary variation."
-        },
-        {
-          "heading": "Make editing part of the design",
-          "body": [
-            "A site owner needs to know which sections can be repeated, removed or rearranged. Simple spacing and type rules help preserve the page while leaving useful editing freedom.",
-            "That is why I describe the contribution as a starter-site interface and its content behavior. The initial storefront is one example of how the template can be used."
-          ],
-          "leadIn": "Those repeated cards belong to sections a site owner needs to edit over time.",
-          "tradeoff": "Too much freedom can produce visual drift; overly rigid sections make routine editing harder."
-        }
-      ],
-      "delivery": "A reusable storefront interface and CMS-aware content patterns, shown with the official published starter-site reference.",
-      "outcome": "The case explains catalogue and template decisions. Checkout, stock accuracy, fulfillment and sales performance were not verified.",
-      "related": [
-        [
-          "/website-ux-design",
-          "Reusable website UX"
-        ],
-        [
-          "/project-designerex",
-          "Another image-led browsing problem"
-        ],
-        [
-          "/blog/blog-design-systems-front-end",
-          "Content contracts for reusable UI"
-        ]
-      ],
-      "updatedAt": "2026-11-06",
-      "journey": {
-        "question": "How can a furniture starter site remain coherent after a site owner replaces the demo content?",
-        "opening": "I treated the storefront as a reusable pattern. The demonstration needs to look good, and the rules need to survive ordinary catalogue editing.",
-        "steps": [
-          "Give product photographs room to vary",
-          "Keep each product card easy to read",
-          "Make editing part of the design"
-        ],
-        "reflection": "A useful template has to survive its second set of content. Long names and varied photographs belong in the design review from the start."
-      },
-      "evaluation": [
-        "Replace demo content with long product names, inconsistent photograph proportions and missing descriptions; check that the catalogue hierarchy survives.",
-        "Ask a site owner to edit a category and product card, then inspect the result on a narrow screen without manually repairing the layout."
-      ],
-      "artifacts": [
-        [
-          "https://zakratheme.com/starter-sites/#/preview/zakra-furniture",
-          "View Zakra Furniture starter-site preview"
-        ]
-      ],
-      "scopeNote": "Official Zakra Furniture reference with upstream attribution. My contribution is the scoped storefront/template work, not ownership of Zakra or a complete ecommerce backend."
-    },
-    {
       "slug": "neverwinter-parser",
       "title": "Neverwinter Live Parser",
       "category": "Personal tooling · Combat-log information design",
@@ -1283,7 +969,7 @@
           "Reviewing dense dashboards"
         ],
         [
-          "/project-sassboilerplate",
+          "/projects#experiments",
           "Related developer tooling"
         ]
       ],
@@ -1328,102 +1014,6 @@
         "label": "Open the live parser ↗",
         "note": "Neverwinter Live Parser — public browser build; recorded-log analysis runs in the browser, live folder monitoring needs the Electron desktop app"
       }
-    },
-    {
-      "slug": "sassboilerplate",
-      "title": "SassBoilerplate",
-      "category": "Archived frontend learning · Sass and build workflow",
-      "role": "Frontend learning and starter-workflow adaptation",
-      "summary": "Learning how a small Sass codebase connects to a build workflow.",
-      "context": [
-        "SassBoilerplate is an earlier learning archive based on JR Cologne’s Gulp Starter Kit. My contribution was learning and adaptation around that starter, with its original author and MIT license retained.",
-        "The source offers a simple way to explain what I was working through: where styles begin, how imports connect and what the build tasks do with them."
-      ],
-      "constraints": [
-        "The original starter-kit authorship and MIT attribution must remain clear.",
-        "The archive has a small actual import structure.",
-        "Historical dependencies need review before use with a current runtime."
-      ],
-      "decisions": [
-        {
-          "heading": "Start at the stylesheet entry point",
-          "leadIn": "The entry point gives the first concrete place to inspect the workflow.",
-          "body": [
-            "The archived app.sass imports _includes, which imports base/_base. That gives the styles a short dependency path that is easy to inspect.",
-            "Source comments explain that empty helper, module, partial and global placeholders were removed. The remaining structure is small, so there is no need to describe a larger component or token architecture that is not there."
-          ],
-          "tradeoff": "Folders are useful when they have a responsibility, not simply because a starter can include them.",
-          "code": {
-            "label": "Actual entry and shared import, excerpted from the learning archive",
-            "text": "// app.sass\n@import '_includes'\n\n// _includes.sass\n@import 'base/_base'",
-            "source": "https://github.com/Nischhalsubba/sassBoilerplate/blob/master/archive/src/assets/sass/_includes.sass"
-          }
-        },
-        {
-          "heading": "Understand what each build task owns",
-          "leadIn": "After locating the Sass source, the next question is how it becomes browser output.",
-          "body": [
-            "The Sass task reads Sass and SCSS, handles compilation and errors, adds prefixes, minifies the result and writes source maps. Other tasks handle templates, JavaScript, images and copied dependencies.",
-            "Reading those responsibilities helped connect source organization with the output. It also shows why a modern migration has to check the historical toolchain as well as the stylesheet files."
-          ],
-          "tradeoff": "Separate tasks make the workflow easier to follow, while older dependencies can still limit whether it runs today."
-        },
-        {
-          "heading": "Keep the learning archive in context",
-          "leadIn": "The last decision is how to present and reuse the work responsibly.",
-          "body": [
-            "The README credits JR Cologne and the upstream kit, with the MIT license. It also records historical tooling requirements that need review before any current use.",
-            "I include the archive to explain the learning and adaptation. It is not a new framework or a maintained package release."
-          ],
-          "tradeoff": "An archive can explain how the work developed without presenting old tooling as a current recommendation."
-        }
-      ],
-      "delivery": "A public learning archive with inspectable Sass imports, named build tasks and upstream attribution.",
-      "outcome": "The source explains the relationship between stylesheet organization and build responsibilities. The historical dependencies were not installed or executed for this case.",
-      "related": [
-        [
-          "/figma-design-systems",
-          "Design-to-implementation systems"
-        ],
-        [
-          "/blog/blog-design-systems-front-end",
-          "Design systems and frontend responsibilities"
-        ],
-        [
-          "/project-neverwinter-parser",
-          "Related personal tooling"
-        ]
-      ],
-      "updatedAt": "2026-11-06",
-      "journey": {
-        "question": "What did a small starter workflow teach me about making frontend structure understandable?",
-        "opening": "The walkthrough follows the files from the Sass entry point to the generated output. It stays with the structure that is actually present in the archive.",
-        "steps": [
-          "Start at the stylesheet entry point",
-          "Understand what each build task owns",
-          "Keep the learning archive in context"
-        ],
-        "reflection": "A small working dependency path is easier to maintain than a large folder structure with no clear responsibilities."
-      },
-      "artifacts": [
-        [
-          "https://github.com/Nischhalsubba/sassBoilerplate/blob/master/archive/README.md",
-          "Read the archive status and upstream attribution"
-        ],
-        [
-          "https://github.com/Nischhalsubba/sassBoilerplate/blob/master/archive/gulpfile.js",
-          "Inspect the actual named build tasks"
-        ],
-        [
-          "https://github.com/Nischhalsubba/sassBoilerplate/blob/master/archive/src/assets/sass/app.sass",
-          "Follow the Sass entry point"
-        ]
-      ],
-      "evaluation": [
-        "Ask a developer unfamiliar with the archive to locate the source styles, build entry point and generated output.",
-        "Review upstream attribution and dependency age before deciding what can be learned from the structure or reused in a maintained project."
-      ],
-      "scopeNote": "Historical adaptation of JR Cologne’s MIT-licensed starter kit. Upstream authorship is retained; the archive is not a new framework or a current dependency recommendation."
     }
   ]
 }

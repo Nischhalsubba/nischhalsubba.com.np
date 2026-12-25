@@ -47,13 +47,8 @@ const projectMeta = {
   '/project-neverwinter-parser': ['Neverwinter Live Parser: Data Product Case Study | Nischhal Raj Subba'],
   '/project-masteriyo': ['Masteriyo: LMS Product Design | Nischhal Raj Subba'],
   '/project-zapp': ['Zapp Today: Logistics Product Design | Nischhal Raj Subba'],
-  '/project-designerex': ['Designerex: Fashion Marketplace UX | Nischhal Raj Subba'],
   '/project-hamro-idea': ['Hamro Idea: Software Studio Website | Nischhal Raj Subba'],
   '/project-morajaa': ['Morajaa: B2B Consulting Website UX | Nischhal Raj Subba'],
-  '/project-splashnode': ['Splashnode: Technical Platform Website | Nischhal Raj Subba'],
-  '/project-grid-labs': ['Grid Labs: Hosting Website Design | Nischhal Raj Subba'],
-  '/project-zakra-furniture': ['Zakra Furniture: Ecommerce Template UX | Nischhal Raj Subba'],
-  '/project-sassboilerplate': ['SassBoilerplate: Front-End Starter System | Nischhal Raj Subba'],
 };
 
 const proofRoute = {

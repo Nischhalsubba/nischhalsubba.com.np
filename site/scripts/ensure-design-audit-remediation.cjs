@@ -20,8 +20,7 @@ const stylePath = path.join(base, 'style.css');
 
 const projectOrder = [
   'yarsha', 'mokshya', 'pihub', 'sajilo-hq', 'neverwinter-parser', 'masteriyo',
-  'zapp', 'designerex', 'hamro-idea', 'morajaa', 'splashnode', 'grid-labs',
-  'zakra-furniture', 'sassboilerplate',
+  'zapp', 'hamro-idea', 'morajaa',
 ];
 const featured = new Set(['yarsha', 'mokshya', 'pihub', 'sajilo-hq', 'neverwinter-parser', 'masteriyo']);
 const projectTitles = {
@@ -32,13 +31,8 @@ const projectTitles = {
   'neverwinter-parser': 'Neverwinter Live Parser',
   masteriyo: 'Masteriyo',
   zapp: 'Zapp Today',
-  designerex: 'Designerex',
   'hamro-idea': 'Hamro Idea',
   morajaa: 'Morajaa',
-  splashnode: 'Splashnode',
-  'grid-labs': 'Grid Labs',
-  'zakra-furniture': 'Zakra Furniture',
-  sassboilerplate: 'SassBoilerplate',
 };
 
 
@@ -349,7 +343,7 @@ function repairWorkPage() {
   const featuredCards = sorted.filter(   /** Callback contract: Decide whether the current item remains in the filtered result consumed by the enclosing operation. Inputs: `[slug]` Side effects: No direct external side effect beyond invoked dependencies. Returns: Boolean predicate result consumed by the enclosing collection lookup/filter. */ ([slug]) => featured.has(slug)).map(   /** Callback contract: Transform the current item into the representation consumed by the enclosing collection operation. Inputs: `[, card]` Side effects: No direct external side effect beyond invoked dependencies. Returns: Computed expression result consumed by the enclosing operation. */ ([, card]) => card).join('');
   const archiveCards = sorted.filter(   /** Callback contract: Decide whether the current item remains in the filtered result consumed by the enclosing operation. Inputs: `[slug]` Side effects: No direct external side effect beyond invoked dependencies. Returns: Boolean predicate result consumed by the enclosing collection lookup/filter. */ ([slug]) => !featured.has(slug)).map(   /** Callback contract: Transform the current item into the representation consumed by the enclosing collection operation. Inputs: `[, card]` Side effects: No direct external side effect beyond invoked dependencies. Returns: Computed expression result consumed by the enclosing operation. */ ([, card]) => card).join('');
   const featuredSection = `<section class="agent-section nrs-work-featured"><div class="agent-frame"><div class="nrs-work-group-head"><span class="agent-meta">Start here</span><h2>Six case studies that show the range.</h2><p>Product systems, technical storytelling, data-heavy work and collaborative product design. These are the fastest route to how I think.</p></div><div class="nrs-work-grid">${featuredCards}</div></div></section>`;
-  const archiveSection = `<section class="agent-section nrs-work-archive-section"><div class="agent-frame"><details class="nrs-work-archive"><summary><span><b>Additional work</b><small>${sorted.length - featured.size} more projects across websites, marketplaces, logistics and front-end systems.</small></span><span aria-hidden="true">+</span></summary><div class="nrs-work-grid">${archiveCards}</div></details></div></section>`;
+  const archiveSection = `<section class="agent-section nrs-work-archive-section"><div class="agent-frame"><details class="nrs-work-archive"><summary><span><b>Additional work</b><small>${sorted.length - featured.size} more projects across logistics and service websites.</small></span><span aria-hidden="true">+</span></summary><div class="nrs-work-grid">${archiveCards}</div></details></div></section>`;
   const rebuilt = `<main id="main-content" class="agent-main nrs-projects-editorial nrs-audit-remediated-work">${hero}${featuredSection}${archiveSection}${close}</main>`;
   html = html.replace(main, rebuilt);
   fs.writeFileSync(file, html, 'utf8');
@@ -492,7 +486,6 @@ function appendStyles() {
 .agent-portfolio .nrs-work-card--text-only { grid-template-rows: 1fr; min-height: 22rem; }
 .agent-portfolio .nrs-work-card[data-project-slug='hamro-idea'] img,
 .agent-portfolio .nrs-work-card[data-project-slug='morajaa'] img,
-.agent-portfolio .nrs-work-card[data-project-slug='splashnode'] img { object-position: center top; }
 .agent-portfolio .nrs-service-rows article,
 .agent-portfolio .agent-service-row,
 .agent-portfolio .agent-service-item { position: relative; }

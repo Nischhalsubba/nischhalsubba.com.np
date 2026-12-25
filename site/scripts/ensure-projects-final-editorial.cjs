@@ -133,25 +133,6 @@ const projects = {
     outcomes: ['Modules feel related without being flattened into one admin template.', 'Global, module, and record-level actions have clearer boundaries.', 'Dense operational surfaces follow deliberate information priorities.', 'The reusable system includes principled variation, not only repetition.'],
     strengths: ['SaaS architecture', 'Scalable design systems', 'Dense operational UI']
   },
-  splashnode: {
-    title: 'Splashnode', group: 'Websites + storytelling', domain: 'Technical platform website + front-end', cardLabel: 'Technical website · Front-end',
-    cardSummary: 'A technical product website designed and built around a clear capability model, helping buyers understand how content, devices, and data fit together before diving into feature detail.',
-    audience: 'Platform buyers evaluating content, device, and data-management capabilities',
-    deck: 'A technical product website that turns a dense feature set into a product model a buyer can understand, scan, and then explore in depth.',
-    briefTitle: 'Turn a feature inventory into a product people can explain',
-    brief: 'Splashnode had enough technical capability to overwhelm a first-time visitor. Content, devices, and data management make sense internally as feature groups, but a buyer first needs to understand how those capabilities combine to solve a practical job. The website needed to establish that model before introducing deeper product detail.',
-    contribution: 'I designed and coded the website experience: information hierarchy, capability grouping, responsive composition, interaction polish, semantic structure, and the front-end implementation that determined whether the final site still behaved like the design.',
-    constraints: ['First-time visitors need orientation before technical depth becomes useful.', 'Responsive layouts must preserve the explanation order even when the composition changes.', 'Implementation choices affect performance, semantics, maintainability, and perceived quality.'],
-    decisions: [['Organize around buyer jobs', 'Capabilities are grouped by what teams are trying to manage rather than by an internal feature inventory.'], ['Make the model scannable first', 'Visitors can understand the relationship between content, devices, and data before opening deeper detail.'], ['Protect the story on mobile', 'Composition changes at smaller widths, but the explanation sequence does not.'], ['Use implementation as design QA', 'Real content, spacing, browser behavior, and semantics are tested during the build rather than after it.']],
-    modelTitle: 'Orientation first, technical depth second',
-    model: ['The opening establishes what the platform helps teams manage.', 'Capability groups create a coherent mental model.', 'Deeper product detail supports technical evaluation after orientation.', 'Calls to action match different stages of buyer intent.'],
-    edgeTitle: 'A website that still works when the browser gets involved',
-    edge: ['Technical copy that becomes much longer than the ideal design frame.', 'Capability grids that collapse without changing the intended reading order.', 'Implementation choices that affect perceived polish, semantics, and performance.'],
-    delivery: 'Because I also implemented the front end, responsive rules and interaction behavior were delivered as working code rather than left to interpretation. Design decisions could be tested against actual content and browser constraints.',
-    outcomeTitle: 'A clearer product story with less design-to-build translation loss',
-    outcomes: ['The platform is easier to understand as a connected system rather than a feature list.', 'Technical detail has a clear place after initial orientation.', 'Responsive behavior preserves the product narrative.', 'Design decisions survive into implementation more faithfully.'],
-    strengths: ['Design plus implementation', 'Technical product storytelling', 'Responsive systems thinking']
-  },
   morajaa: {
     title: 'Morajaa', group: 'Websites + storytelling', domain: 'B2B consulting website', cardLabel: 'B2B · Information architecture',
     cardSummary: 'A consulting website organized around the way prospects recognize business problems, connecting services, sectors, credibility, and enquiry without relying on internal consulting terminology.',
@@ -190,82 +171,6 @@ const projects = {
     outcomes: ['Combat data is organized around encounter questions instead of event streams.', 'Summary and diagnostic views have distinct jobs.', 'Comparison patterns make context and units explicit.', 'The interface stays aligned with what the parser can actually support.'],
     strengths: ['Data-heavy product design', 'Analytical hierarchy', 'Technical constraint awareness']
   },
-  'grid-labs': {
-    title: 'Grid Labs', group: 'Websites + storytelling', domain: 'Hosting service landing experience', cardLabel: 'Commercial website · Front-end',
-    cardSummary: 'A hosting landing experience stripped back to the buyer decisions that matter: service fit, plan comparison, included value, domain intent, and enough trust to continue.',
-    audience: 'Visitors comparing hosting, domain, and service options',
-    deck: 'A hosting page designed around buyer decisions rather than a wall of plans, badges, specifications, and promotional noise.',
-    briefTitle: 'Make comparison easier than the hosting terminology',
-    brief: 'Hosting pages often expose every possible technical detail before a visitor has decided what they actually need. The useful journey is simpler: identify the service, compare options, understand what is included, and decide whether to continue. The project focused on that commercial decision rather than pretending the static page was a full hosting platform.',
-    contribution: 'I worked on service hierarchy, pricing comparison, domain-search affordance, trust content, responsive layout, and the lightweight front-end structure for the marketing experience.',
-    constraints: ['Technical terminology can obscure a straightforward purchase decision.', 'Pricing becomes hard to compare when plans use inconsistent information order.', 'A static landing experience should not imply account functionality it does not provide.'],
-    decisions: [['Prioritize the buyer questions', 'Service type, price, included value, and trust appear before secondary technical detail.'], ['Standardize the comparison', 'Plans use the same information order so users can compare without memorizing another card.'], ['Use trust after clarity', 'Reassurance supports an understood offer instead of trying to replace explanation.'], ['Keep implementation proportional', 'The front end stays lightweight because the project is a landing experience, not a hidden SaaS platform.']],
-    modelTitle: 'A shorter route from intent to comparison',
-    model: ['Service selection narrows intent.', 'Plan comparison makes trade-offs visible.', 'Domain and supporting tools clarify the next commercial step.', 'Trust and contact help the visitor continue with confidence.'],
-    edgeTitle: 'Scope discipline is also a design decision',
-    edge: ['Search controls that look functional should not promise unavailable account features.', 'Pricing cards need to remain comparable when copy lengths differ.', 'Technical detail should remain available without dominating the initial decision.'],
-    delivery: 'I kept the static implementation deliberately simple: predictable sections, responsive rules, and reusable patterns without introducing a component architecture more complex than the site required.',
-    outcomeTitle: 'A commercial page that asks less memory from the buyer',
-    outcomes: ['The page follows the purchase decision more closely.', 'Pricing and service options are easier to compare consistently.', 'Trust content reinforces a clear offer instead of competing with it.', 'The implementation remains honest about the project scope.'],
-    strengths: ['Commercial hierarchy', 'Responsive front-end craft', 'Scope discipline']
-  },
-  'zakra-furniture': {
-    title: 'Zakra Furniture', group: 'Websites + storytelling', domain: 'WordPress / Elementor starter-site design', cardLabel: 'Commerce · WordPress',
-    cardSummary: 'A furniture starter site designed for two users at once: shoppers browsing image-led products and site owners who need to update the catalogue without breaking the page.',
-    audience: 'Furniture shoppers and site owners maintaining catalogue content',
-    deck: 'An image-led furniture experience designed to stay coherent after real products, real copy, and real CMS edits replace the perfect demo content.',
-    briefTitle: 'Design the template for the person who will edit it later',
-    brief: 'Furniture discovery benefits from strong imagery, but a useful catalogue still needs categories, product information, and comparison cues. A starter site adds a second user: the site owner maintaining content. The design had to survive different images, copy lengths, and catalogue sizes rather than only working with carefully selected demo content.',
-    contribution: 'I focused on category discovery, product cards, flexible section patterns, typography, spacing, responsive behavior, and editor-aware decisions for WordPress and Elementor.',
-    constraints: ['Product photography varies widely in crop, aspect ratio, and visual weight.', 'Starter-site sections need to tolerate changing quantities of content.', 'Site owners need editing freedom without having to redesign the page each time.'],
-    decisions: [['Let imagery lead without removing structure', 'Photography gets priority while categories and labels keep browsing understandable.'], ['Design for content variance', 'Blocks tolerate different product counts and copy lengths instead of depending on perfect demo content.'], ['Keep useful metadata nearby', 'Practical product information supports comparison without competing with the image.'], ['Treat editability as usability', 'Section rules are simple enough for ordinary CMS updates by non-designers.']],
-    modelTitle: 'A visual catalogue with enough structure to stay usable',
-    model: ['Category cues create the first browsing layer.', 'Product cards combine discovery with practical detail.', 'Flexible sections adapt to surrounding business content.', 'Responsive behavior preserves image priority without sacrificing readability.'],
-    edgeTitle: 'The template still has to work after handoff',
-    edge: ['Images with inconsistent crops or proportions.', 'Product names and descriptions that exceed demo lengths.', 'Section counts changing as the catalogue grows.'],
-    delivery: 'The system was designed for a CMS, so image behavior, repeatable blocks, typography rules, and spacing conventions mattered as much as the initial composition. The page needed to remain coherent after real content replaced the demo.',
-    outcomeTitle: 'A starter site built for content change, not a frozen screenshot',
-    outcomes: ['Visual browsing has clearer category structure.', 'Product cards balance photography with useful decision information.', 'Sections can absorb normal catalogue and copy changes.', 'The design remains manageable for non-designer site owners.'],
-    strengths: ['CMS-aware design', 'Image-led commerce UX', 'Reusable template systems']
-  },
-  designerex: {
-    title: 'Designerex', group: 'Product systems', domain: 'Luxury fashion rental marketplace', cardLabel: 'Marketplace · Fashion',
-    cardSummary: 'A marketplace design contribution balancing luxury product photography with stable listing information, comparison patterns, and interaction conventions that support practical rental decisions.',
-    audience: 'People browsing and comparing designer fashion rentals',
-    deck: 'Marketplace patterns that let luxury photography carry the emotion while practical rental information stays consistent enough for fast comparison.',
-    briefTitle: 'Support desire and decision at the same time',
-    brief: 'Luxury marketplaces need products to feel desirable without making comparison difficult. Photography should dominate the experience, but rental confidence still depends on stable, practical information. Too much premium styling can increase visual polish while slowing down the task.',
-    contribution: 'This was a design contribution within a broader product. I focused on browsing and listing patterns, visual hierarchy, the relationship between imagery and metadata, and interaction conventions that fit the existing marketplace rather than claiming end-to-end ownership.',
-    constraints: ['Photography should lead without hiding practical rental information.', 'Comparison becomes slower when listing details move or change format between cards.', 'Premium visual treatment can introduce interaction noise that competes with the products.'],
-    decisions: [['Use photography as the lead, not the whole interface', 'Core listing information remains consistently available alongside the visual content.'], ['Make repeated patterns genuinely repeat', 'Stable positions and labels reduce the mental work of comparing several listings.'], ['Keep premium styling restrained', 'Polish supports desirability without adding unnecessary interaction.'], ['Be precise about contribution', 'The case reflects the part of the marketplace I actually worked on rather than inflating team work into individual ownership.']],
-    modelTitle: 'Browse visually, compare consistently',
-    model: ['Browse emphasizes visual discovery.', 'Listing metadata supports quick comparison.', 'Product detail carries depth that would make the grid too dense.', 'Interaction remains secondary to the fashion itself.'],
-    edgeTitle: 'Premium does not have to mean precious',
-    edge: ['Large imagery without consistent metadata placement.', 'Listing variations that create awkward empty or overloaded card states.', 'Hover and motion that should never become necessary for core information.'],
-    delivery: 'The work was prepared to fit an existing product context, using reusable listing patterns and consistent hierarchy that a larger team could review and extend without introducing a parallel design language.',
-    outcomeTitle: 'A more stable comparison experience inside a visually rich marketplace',
-    outcomes: ['Listing patterns support more consistent comparison.', 'Premium presentation and practical information are better balanced.', 'Repeated interactions reduce relearning between products.', 'The portfolio scope accurately reflects a team contribution.'],
-    strengths: ['Marketplace UX', 'Luxury visual hierarchy', 'Accurate team attribution']
-  },
-  sassboilerplate: {
-    title: 'SassBoilerplate', group: 'Tools + front-end', domain: 'Front-end developer utility', cardLabel: 'Developer experience · Sass',
-    cardSummary: 'A lightweight Sass starter focused on predictable file responsibilities, fewer repeated setup decisions, and a low cost of removing conventions when a project needs something different.',
-    audience: 'Developers starting small static front-end projects',
-    deck: 'A small front-end utility built around a deliberately boring idea: the starter should remove repeated work without becoming another framework to learn.',
-    briefTitle: 'Standardize the setup without standardizing every future project',
-    brief: 'Boilerplate is useful only when it removes repeated decisions without becoming maintenance debt. The project was a developer-experience exercise: which file structure, defaults, and naming conventions are valuable enough to repeat, and which assumptions should stay out because future projects may not need them?',
-    contribution: 'I defined the Sass structure, file responsibilities, naming conventions, imports, and default workflow for small static front-end projects. The emphasis was legibility and maintenance rather than maximizing tooling.',
-    constraints: ['Unused boilerplate quickly becomes maintenance debt.', 'Folder conventions help only when another developer can understand what belongs where.', 'Small static projects do not need enterprise-level complexity by default.'],
-    decisions: [['Give styles predictable homes', 'Responsibilities are separated so changes do not accumulate in one large stylesheet.'], ['Keep defaults intentionally small', 'Repeated setup is automated without assuming every project needs the same component system.'], ['Make removal cheap', 'Conventions stay loosely coupled enough to replace when a project has different needs.'], ['Optimize for the next developer', 'The structure should be understandable without a verbal tour from its author.']],
-    modelTitle: 'A starter that stays out of the way',
-    model: ['A new project begins from a known structure.', 'Imports and responsibilities remain predictable as styles grow.', 'Unused layers can be removed without unraveling the setup.', 'Documentation and naming explain the workflow without hidden conventions.'],
-    edgeTitle: 'The real test is the second project, not the first',
-    edge: ['A project that needs only half the provided structure.', 'Another developer taking over without knowing the original conventions.', 'A starter that grows until deleting it becomes harder than using it.'],
-    delivery: 'For a developer utility, the repository itself is the handoff. Structure, naming, and documentation need to communicate intent clearly enough that another developer can adopt, modify, or remove the starter without relying on tribal knowledge.',
-    outcomeTitle: 'Less setup, less hidden coupling',
-    outcomes: ['Small projects begin from a repeatable Sass structure.', 'Style responsibilities are easier to locate and maintain.', 'The starter reduces repeated setup without overcommitting future projects.', 'The workflow stays easy to adapt or remove.'],
-    strengths: ['Front-end systems thinking', 'Developer experience', 'Maintainability over novelty']
-  },
   zapp: {
     title: 'Zapp Today', group: 'Product systems', domain: 'Logistics product', cardLabel: 'Logistics · Multi-role product',
     cardSummary: 'A shared delivery lifecycle translated into different customer, driver, and operations experiences, with special attention to status consistency and the exceptions that create real support work.',
@@ -287,7 +192,7 @@ const projects = {
   }
 };
 
-const groupOrder = ['Product systems', 'Websites + storytelling', 'Tools + front-end'];
+const groupOrder = ['Product systems', 'Websites + storytelling'];
 
 
 /**
@@ -514,7 +419,6 @@ function renderProjectsMain() {
     const descriptions = {
       'Product systems': 'Multi-role products, state-heavy workflows, data interfaces, and systems where the hard work sits between the screens.',
       'Websites + storytelling': 'Websites where information architecture, positioning, responsive behavior, and implementation carry as much weight as visual polish.',
-      'Tools + front-end': 'Smaller technical work that shows how I think about maintainability, developer experience, and sensible scope.',
     };
     return `<section class="agent-section nrs-work-group"><div class="agent-frame"><div class="nrs-work-group-head"><span class="agent-meta">0${index + 1} · ${esc(group)}</span><h2>${esc(group)}</h2><p>${esc(descriptions[group])}</p></div><div class="nrs-work-grid">${entries.map( /** Callback contract: Transform the current item into the representation consumed by the enclosing collection operation. Inputs: `[slug, item]` Side effects: No direct external side effect beyond invoked dependencies. Returns: Computed expression result consumed by the enclosing operation. */ ([slug, item]) => renderWorkCard(slug, item)).join('')}</div></div></section>`;
   }).join('');

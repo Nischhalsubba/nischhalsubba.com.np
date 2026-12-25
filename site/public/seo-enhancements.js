@@ -73,7 +73,7 @@
       process: ['Clarify the business and audience', 'Structure the website around user intent', 'Rewrite page hierarchy and CTAs', 'Connect services to proof and case studies', 'Prepare responsive design and handoff notes'],
       faqs: [
         ['What is website UX design?', 'Website UX design shapes content, navigation, hierarchy, trust signals, and conversion paths so visitors understand and act.'],
-        ['Which website projects are relevant?', 'Hamro Idea, Morajaa, Splashnode, and Grid Labs are relevant examples.'],
+        ['Which website projects are relevant?', 'Hamro Idea, Morajaa, and Mokshya are relevant examples.'],
         ['How does SEO connect with website UX?', 'Good headings, useful page structure, internal links, and specific service copy help both users and search engines.']
       ]
     },

@@ -5,9 +5,6 @@
   "project-hamro-idea.html": {
     "description": "Connecting a Nepal-based studio's positioning, services, project proof and contact path in one maintainable website."
   },
-  "project-zakra-furniture.html": {
-    "description": "An image-led catalogue designed to remain coherent when real content replaces the demo."
-  },
   "blog/saas-dashboard-empty-state-ux-guide.html": {
     "description": "Before writing an empty-state headline, identify what the interface actually knows. The next action should follow the cause, not a reusable illustration."
   },
@@ -29,20 +26,8 @@
   "project-mokshya.html": {
     "description": "Explore Nischhal Raj Subba’s website UX work for Mokshya.io, an AI and Web3 lab, including how visitors discover the lab’s work and start a project enquiry."
   },
-  "project-designerex.html": {
-    "description": "Balancing image-led fashion discovery with the stable rental information needed to compare listings."
-  },
-  "project-splashnode.html": {
-    "description": "Explaining content, device and data-management capabilities through a website whose design and implementation can inform each other."
-  },
-  "project-grid-labs.html": {
-    "description": "A hosting offer organized around service fit, plan comparison and a clear route to the next commercial step."
-  },
   "project-neverwinter-parser.html": {
     "description": "Turning an event stream into an inspectable summary without making clean numbers look more certain than the underlying data."
-  },
-  "project-sassboilerplate.html": {
-    "description": "A frontend learning archive of Sass imports and a Gulp build workflow, with attribution to JR Cologne’s original starter kit."
   },
   "blog/ux-audit-evidence-before-redesign.html": {
     "description": "A useful audit connects an observed problem to a task and a decision. Screenshots, analytics and opinions contribute different kinds of evidence; they should not be treated as interchangeable."

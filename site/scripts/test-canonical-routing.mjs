@@ -26,7 +26,8 @@ for (const [from, to] of Object.entries(manifest.redirects)) {
   for (const method of ['GET', 'HEAD']) {
     const response = await worker.fetch(new Request(`https://nischhalsubba.com.np${from}?source=legacy&name=a%20b`, {method}), env);
     assert.equal(response.status, 301, from);
-    assert.equal(response.headers.get('location'), `https://nischhalsubba.com.np${to}?source=legacy&name=a%20b`, from);
+    const [toPath, toHash] = to.split('#');
+    assert.equal(response.headers.get('location'), `https://nischhalsubba.com.np${toPath}?source=legacy&name=a%20b${toHash ? '#' + toHash : ''}`, from);
     assert.ok(!manifest.redirects[to], `${from}: redirect chain`);
     checked++;
   }

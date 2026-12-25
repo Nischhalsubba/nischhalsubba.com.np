@@ -9,12 +9,7 @@
     ['Masteriyo LMS', 'EdTech Design Contribution', '/project-masteriyo.html'],
     ['Zapp Today', 'Logistics Mobile App', '/project-zapp.html'],
     ['Sajilo HQ', 'Modular SaaS UX', '/project-sajilo-hq.html'],
-    ['Splashnode', 'Website Design + Front-End', '/project-splashnode.html'],
     ['Neverwinter Live Parser', 'Gaming UX + Desktop Tool', '/project-neverwinter-parser.html'],
-    ['Grid Labs Hosting', 'Hosting Landing Page', '/project-grid-labs.html'],
-    ['Zakra Furniture', 'WordPress Starter Website', '/project-zakra-furniture.html'],
-    ['Designerex', 'Marketplace Design Contribution', '/project-designerex.html'],
-    ['sassBoilerplate', 'Front-End Workflow Toolkit', '/project-sassboilerplate.html']
   ];
 
   const BLOGS = [
