@@ -264,14 +264,14 @@
   {
     "id": "masteriyo-first-content",
     "project": "Masteriyo",
-    "fileKey": "hBVZ96hJzIPNvrFwvmY8Wh",
+    "fileKey": "zXGUb3uUnyWBsDwSnKRrpW",
     "nodeId": "277:1275",
-    "source": "artifacts/figma-exports/masteriyo/hBVZ96hJzIPNvrFwvmY8Wh/277-1231/277-1275.png",
-    "source_sha256": "2e1169e5d39b666dac24f19c590e5d35e570ceab4fc5168e9e44cc4b4075952d",
+    "source": "artifacts/figma-exports/masteriyo/zXGUb3uUnyWBsDwSnKRrpW/277-1231/277-1275.png",
+    "source_sha256": "313a5452c4ebfd4ec3bba6b881522aa0afd2d6c8be43b95a8dad045ae0e7b610",
     "alt": "Masteriyo empty course builder offers Add Section, Add Assignment and Add Quiz, with a separate documentation link.",
-    "caption": "Masteriyo empty course builder offers Add Section, Add Assignment and Add Quiz, with a separate documentation link. Full original Figma frame; design content is sample data.",
+    "caption": "Masteriyo empty course builder offers Add Section, Add Assignment and Add Quiz, with a separate documentation link. Full Figma frame at 2x; course, lesson, quiz and file content shown is sample data, not verified results.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; HIRES_REEXPORT_2026_12_25; PLACEHOLDER_COPY_FIXED_IN_DUPLICATE",
     "presentation": "Complete original screen",
     "variants": [
       {
@@ -294,6 +294,34 @@
         "height": 658,
         "bytes": 16092,
         "sha256": "7890942ded3a2f7c943672737b7da86087f0aab9c69cb5adae66fe385fbbaf69"
+      },
+      {
+        "src": "/assets/images/evidence/masteriyo-first-content-480-87309ade4f49.svg",
+        "width": 480,
+        "height": 255,
+        "bytes": 4494,
+        "sha256": "87309ade4f49b404b8c96b35989099257508275d094713b9789114497dfa0e6b"
+      },
+      {
+        "src": "/assets/images/evidence/masteriyo-first-content-800-40957191389b.svg",
+        "width": 800,
+        "height": 425,
+        "bytes": 9446,
+        "sha256": "40957191389bd84bd679a38736276b1c42088eefdcfd933e71089d2da78a9e80"
+      },
+      {
+        "src": "/assets/images/evidence/masteriyo-first-content-1240-4c8524067053.svg",
+        "width": 1240,
+        "height": 658,
+        "bytes": 17189,
+        "sha256": "4c8524067053cc6526a16f436cff2f97fdc808ab1a1dcfcf46a5520f94303a5f"
+      },
+      {
+        "src": "/assets/images/evidence/masteriyo-first-content-1920-8e0ae2a22448.svg",
+        "width": 1920,
+        "height": 1019,
+        "bytes": 30208,
+        "sha256": "8e0ae2a224486c4036b03cb5174290120c78aa73409b9a1d32850b46695dc077"
       }
     ],
     "socialSrc": "/assets/images/evidence/masteriyo-first-content-social-d9acb3cff0bc.png"
@@ -301,14 +329,14 @@
   {
     "id": "masteriyo-course-outline",
     "project": "Masteriyo",
-    "fileKey": "hBVZ96hJzIPNvrFwvmY8Wh",
+    "fileKey": "zXGUb3uUnyWBsDwSnKRrpW",
     "nodeId": "277:1310",
-    "source": "artifacts/figma-exports/masteriyo/hBVZ96hJzIPNvrFwvmY8Wh/277-1231/277-1310.png",
-    "source_sha256": "86872f4c815d46ab829165e402a6c52027e8e4180c34b1949964e204fef41d9d",
+    "source": "artifacts/figma-exports/masteriyo/zXGUb3uUnyWBsDwSnKRrpW/277-1231/277-1310.png",
+    "source_sha256": "32cae667de4d9e7d722e17a4452b72390aff308e9d249fa88ef1675f87b1020f",
     "alt": "Masteriyo course outline groups lessons inside an Introduction section, with reorder, edit, duplicate and delete controls.",
-    "caption": "Masteriyo course outline groups lessons inside an Introduction section, with reorder, edit, duplicate and delete controls. Full original Figma frame; design content is sample data.",
+    "caption": "Masteriyo course outline groups lessons inside an Introduction section, with reorder, edit, duplicate and delete controls. Full Figma frame at 2x; course, lesson, quiz and file content shown is sample data, not verified results.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; HIRES_REEXPORT_2026_12_25; PLACEHOLDER_COPY_FIXED_IN_DUPLICATE",
     "presentation": "Complete original screen",
     "variants": [
       {
@@ -331,6 +359,34 @@
         "height": 652,
         "bytes": 15888,
         "sha256": "fe6e2a5f042b5fced1626de9706b4a1c4287fe77116fb5b46f29b0ab0a617b0d"
+      },
+      {
+        "src": "/assets/images/evidence/masteriyo-course-outline-480-4d0116b8607a.svg",
+        "width": 480,
+        "height": 252,
+        "bytes": 5510,
+        "sha256": "4d0116b8607a5561b339486c5a4f6f5d741b5d1bd7a53f2e5cba69366c9df5d2"
+      },
+      {
+        "src": "/assets/images/evidence/masteriyo-course-outline-800-c16ad1b96129.svg",
+        "width": 800,
+        "height": 420,
+        "bytes": 11134,
+        "sha256": "c16ad1b961297d542ae5b06e1dcbb7bf08b92bcafb9ce0e487e1cb66c0fc8df2"
+      },
+      {
+        "src": "/assets/images/evidence/masteriyo-course-outline-1240-3fabde5ead75.svg",
+        "width": 1240,
+        "height": 652,
+        "bytes": 19953,
+        "sha256": "3fabde5ead757b4a0adbf54db7e8ae2903cf4dba373e4cfc0ac5ccb28aef498c"
+      },
+      {
+        "src": "/assets/images/evidence/masteriyo-course-outline-1920-ef4dd768ee9c.svg",
+        "width": 1920,
+        "height": 1009,
+        "bytes": 34172,
+        "sha256": "ef4dd768ee9c05552c11847abc7f535ccf4ca4c70e09b77ff765811e2d09a509"
       }
     ],
     "socialSrc": "/assets/images/evidence/masteriyo-course-outline-social-65210bc28ea4.png"
@@ -338,14 +394,14 @@
   {
     "id": "masteriyo-quiz-setup",
     "project": "Masteriyo",
-    "fileKey": "hBVZ96hJzIPNvrFwvmY8Wh",
+    "fileKey": "zXGUb3uUnyWBsDwSnKRrpW",
     "nodeId": "277:1579",
-    "source": "artifacts/figma-exports/masteriyo/hBVZ96hJzIPNvrFwvmY8Wh/277-1231/277-1579.png",
-    "source_sha256": "ecc0a469cfbb68119df4e330b50f62ba4ab876c682750d03a899b2861ee9415e",
+    "source": "artifacts/figma-exports/masteriyo/zXGUb3uUnyWBsDwSnKRrpW/277-1231/277-1579.png",
+    "source_sha256": "596b73b80ac783f47d1fba2f7998bdc92966a900ed2204d982fe8c0e53350ad4",
     "alt": "Masteriyo Add New Quiz form separates Info, Questions and Settings and offers Next and Cancel actions.",
-    "caption": "Masteriyo Add New Quiz form separates Info, Questions and Settings and offers Next and Cancel actions. Full original Figma frame; design content is sample data.",
+    "caption": "Masteriyo Add New Quiz form separates Info, Questions and Settings and offers Next and Cancel actions. Full Figma frame at 2x; course, lesson, quiz and file content shown is sample data, not verified results.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; HIRES_REEXPORT_2026_12_25; PLACEHOLDER_COPY_FIXED_IN_DUPLICATE",
     "presentation": "Complete original screen",
     "variants": [
       {
@@ -368,6 +424,34 @@
         "height": 791,
         "bytes": 15434,
         "sha256": "a429324e54991836c6aa7b050fe10fcd9f90ae36868ccf14622f44f72905c106"
+      },
+      {
+        "src": "/assets/images/evidence/masteriyo-quiz-setup-480-50fb6345447c.svg",
+        "width": 480,
+        "height": 306,
+        "bytes": 4338,
+        "sha256": "50fb6345447ccf2732cfbc7b5a1186d5388f9e9c0b956d7ce82d8cd8f51d40f8"
+      },
+      {
+        "src": "/assets/images/evidence/masteriyo-quiz-setup-800-7fb2b8a04b4c.svg",
+        "width": 800,
+        "height": 510,
+        "bytes": 9562,
+        "sha256": "7fb2b8a04b4c9710a517114f7d58f2dfca16935c8b6572c627f743e0732a8a13"
+      },
+      {
+        "src": "/assets/images/evidence/masteriyo-quiz-setup-1240-bcf8b56d2cdc.svg",
+        "width": 1240,
+        "height": 791,
+        "bytes": 17685,
+        "sha256": "bcf8b56d2cdc628c3622797ff73f3ade60dded359a779527d3f40cd37ab594bb"
+      },
+      {
+        "src": "/assets/images/evidence/masteriyo-quiz-setup-1920-471801133167.svg",
+        "width": 1920,
+        "height": 1225,
+        "bytes": 32356,
+        "sha256": "471801133167a1a39324d53516f1d12ac31da8ab8c804818d36fd246aa48f75c"
       }
     ],
     "socialSrc": "/assets/images/evidence/masteriyo-quiz-setup-social-8c9debdf8a87.png"
@@ -375,14 +459,14 @@
   {
     "id": "masteriyo-question-editor",
     "project": "Masteriyo",
-    "fileKey": "hBVZ96hJzIPNvrFwvmY8Wh",
+    "fileKey": "zXGUb3uUnyWBsDwSnKRrpW",
     "nodeId": "277:3142",
-    "source": "artifacts/figma-exports/masteriyo/hBVZ96hJzIPNvrFwvmY8Wh/277-1231/277-3142.png",
-    "source_sha256": "8b1e5da42da23d15cf2273cae3cb43f0ceaed7bcd3419276134202599b9d2f49",
+    "source": "artifacts/figma-exports/masteriyo/zXGUb3uUnyWBsDwSnKRrpW/277-1231/277-3142.png",
+    "source_sha256": "e65ba6f61cee8f7f7c99f3e38f3cace12ece6119e4d288e21e50c8c486c1c00f",
     "alt": "Masteriyo quiz editor keeps a question list above the expanded true-or-false editor, with answer selection and required and randomize settings.",
-    "caption": "Masteriyo quiz editor keeps a question list above the expanded true-or-false editor, with answer selection and required and randomize settings. Full original Figma frame; design content is sample data.",
+    "caption": "Masteriyo quiz editor keeps a question list above the expanded true-or-false editor, with answer selection and required and randomize settings. Full Figma frame at 2x; course, lesson, quiz and file content shown is sample data, not verified results.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; HIRES_REEXPORT_2026_12_25; PLACEHOLDER_COPY_FIXED_IN_DUPLICATE",
     "presentation": "Complete original screen",
     "variants": [
       {
@@ -405,6 +489,34 @@
         "height": 1521,
         "bytes": 36780,
         "sha256": "091fcee9523fe540bd7fe92fe7d067a1fc9547579fb2b7e89e3688b7e2c27d58"
+      },
+      {
+        "src": "/assets/images/evidence/masteriyo-question-editor-480-9c90faaa2240.svg",
+        "width": 480,
+        "height": 589,
+        "bytes": 10982,
+        "sha256": "9c90faaa2240d39adad1554b1058077dfb978a9a66da3eaf6e7510f5ecc32b90"
+      },
+      {
+        "src": "/assets/images/evidence/masteriyo-question-editor-800-a7865b928169.svg",
+        "width": 800,
+        "height": 981,
+        "bytes": 24206,
+        "sha256": "a7865b9281697ae45bcd9ddd95843011e4b0ee4ddc39284b9075ff35f6246719"
+      },
+      {
+        "src": "/assets/images/evidence/masteriyo-question-editor-1240-f4922dab3457.svg",
+        "width": 1240,
+        "height": 1521,
+        "bytes": 42300,
+        "sha256": "f4922dab34571bfea30a23f563c8d0f90b8b2dcbd58a4fa917a87b4b7513b6f3"
+      },
+      {
+        "src": "/assets/images/evidence/masteriyo-question-editor-1920-3c5cd9b7153d.svg",
+        "width": 1920,
+        "height": 2355,
+        "bytes": 75212,
+        "sha256": "3c5cd9b7153dd06d9a0752f41ea4a7d789b79e303f398c3c1420142e88e61d03"
       }
     ],
     "socialSrc": "/assets/images/evidence/masteriyo-question-editor-social-02476d57803b.png"
@@ -1615,14 +1727,14 @@
   {
     "id": "masteriyo-course-details",
     "project": "Masteriyo",
-    "fileKey": "hBVZ96hJzIPNvrFwvmY8Wh",
+    "fileKey": "zXGUb3uUnyWBsDwSnKRrpW",
     "nodeId": "277:1232",
-    "source": "artifacts/figma-exports/masteriyo/hBVZ96hJzIPNvrFwvmY8Wh/277-1231/277-1232.png",
-    "source_sha256": "f46a6a3d44ffabbe4ada41379ea503dd6271d0c7ffc1c5968ef66422700817e5",
+    "source": "artifacts/figma-exports/masteriyo/zXGUb3uUnyWBsDwSnKRrpW/277-1231/277-1232.png",
+    "source_sha256": "7c6b4e77087e2408e07c9816d3acf1308c5c212d1e6588d7cd3a0ac92da9fb08",
     "alt": "Masteriyo course creation starts with a course title and description before content building.",
-    "caption": "Masteriyo course creation starts with a course title and description before content building. Full original Figma frame; design content is sample data.",
+    "caption": "Masteriyo course creation starts with a course title and description before content building. Full Figma frame at 2x; course, lesson, quiz and file content shown is sample data, not verified results.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; HIRES_REEXPORT_2026_12_25; PLACEHOLDER_COPY_FIXED_IN_DUPLICATE",
     "presentation": "Complete original screen",
     "variants": [
       {
@@ -1645,6 +1757,34 @@
         "height": 658,
         "bytes": 19514,
         "sha256": "defb2d59fa74e9d00605f50ec379ade848069a4e5a8952f812b9cdeec698594c"
+      },
+      {
+        "src": "/assets/images/evidence/masteriyo-course-details-480-2df2d5daf263.svg",
+        "width": 480,
+        "height": 255,
+        "bytes": 6458,
+        "sha256": "2df2d5daf2632588fe6d76a0aa0a8d9ab5322cefe7516aa0e520dfce8150289a"
+      },
+      {
+        "src": "/assets/images/evidence/masteriyo-course-details-800-03d4898f8be0.svg",
+        "width": 800,
+        "height": 425,
+        "bytes": 13286,
+        "sha256": "03d4898f8be0019f853eaeb3b39a806fc15061d60065e30ec5e447448853c635"
+      },
+      {
+        "src": "/assets/images/evidence/masteriyo-course-details-1240-867c3fd7548f.svg",
+        "width": 1240,
+        "height": 658,
+        "bytes": 24785,
+        "sha256": "867c3fd7548fecfa26d1176489a37c19b7b26ab76c7cc897e940a35c81eff3f7"
+      },
+      {
+        "src": "/assets/images/evidence/masteriyo-course-details-1920-5d2d9fe946d6.svg",
+        "width": 1920,
+        "height": 1019,
+        "bytes": 42620,
+        "sha256": "5d2d9fe946d69d17afe06f6b96ccc6ddbcc11e84d06491c85eeb7db6f66af9ff"
       }
     ],
     "socialSrc": "/assets/images/evidence/masteriyo-course-details-social-ef9f29c6251a.png"
@@ -1652,14 +1792,14 @@
   {
     "id": "masteriyo-section-editor",
     "project": "Masteriyo",
-    "fileKey": "hBVZ96hJzIPNvrFwvmY8Wh",
+    "fileKey": "zXGUb3uUnyWBsDwSnKRrpW",
     "nodeId": "277:1401",
-    "source": "artifacts/figma-exports/masteriyo/hBVZ96hJzIPNvrFwvmY8Wh/277-1231/277-1401.png",
-    "source_sha256": "711a4f570ad3c591b6e4faa0e15feae866477f4c416af69765aaacb06865092c",
+    "source": "artifacts/figma-exports/masteriyo/zXGUb3uUnyWBsDwSnKRrpW/277-1231/277-1401.png",
+    "source_sha256": "00f97848f451f06ff69bbd3a1e40d8f886e497372082e9d8baca0efcb99722b4",
     "alt": "Masteriyo section editing keeps section-level settings beside the course outline.",
-    "caption": "Masteriyo section editing keeps section-level settings beside the course outline. Full original Figma frame; design content is sample data.",
+    "caption": "Masteriyo section editing keeps section-level settings beside the course outline. Full Figma frame at 2x; course, lesson, quiz and file content shown is sample data, not verified results.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; HIRES_REEXPORT_2026_12_25; PLACEHOLDER_COPY_FIXED_IN_DUPLICATE",
     "presentation": "Complete original screen",
     "variants": [
       {
@@ -1682,6 +1822,34 @@
         "height": 1247,
         "bytes": 23530,
         "sha256": "5c9e85e121176b0408cb156668ecbe7d7d70ada87ede33d2e380d93242131740"
+      },
+      {
+        "src": "/assets/images/evidence/masteriyo-section-editor-480-792fee829a86.svg",
+        "width": 480,
+        "height": 483,
+        "bytes": 7306,
+        "sha256": "792fee829a86841edcebd310e355d10b6ac819d64b7fd73c9988b4eafbb2d892"
+      },
+      {
+        "src": "/assets/images/evidence/masteriyo-section-editor-800-8272352742ae.svg",
+        "width": 800,
+        "height": 804,
+        "bytes": 15542,
+        "sha256": "8272352742aeb1bb51f594f75576368f9838842e14fe3d19a79d0474ed34f778"
+      },
+      {
+        "src": "/assets/images/evidence/masteriyo-section-editor-1240-2ac17a02ba01.svg",
+        "width": 1240,
+        "height": 1247,
+        "bytes": 30084,
+        "sha256": "2ac17a02ba014f5550fa71d8866bc29b53ebe9be0281621da9116cf2a2b4d045"
+      },
+      {
+        "src": "/assets/images/evidence/masteriyo-section-editor-1920-cd2063da978e.svg",
+        "width": 1920,
+        "height": 1931,
+        "bytes": 51296,
+        "sha256": "cd2063da978ef20f23cf25f43867e02c328170b0b30c116d96e3f0aa9c789bf8"
       }
     ],
     "socialSrc": "/assets/images/evidence/masteriyo-section-editor-social-05fc5d713f2d.png"
@@ -1689,14 +1857,14 @@
   {
     "id": "masteriyo-lesson-editor",
     "project": "Masteriyo",
-    "fileKey": "hBVZ96hJzIPNvrFwvmY8Wh",
+    "fileKey": "zXGUb3uUnyWBsDwSnKRrpW",
     "nodeId": "277:1508",
-    "source": "artifacts/figma-exports/masteriyo/hBVZ96hJzIPNvrFwvmY8Wh/277-1231/277-1508.png",
-    "source_sha256": "528be3ce9c32a26c7eb7a4cd90443d311ee169b1c8550aa3d2e34e23a47e88b8",
+    "source": "artifacts/figma-exports/masteriyo/zXGUb3uUnyWBsDwSnKRrpW/277-1231/277-1508.png",
+    "source_sha256": "acedd04c66d553b7df7de0c67b1c5404c07ef77201f39bb9fec02b4856b2d443",
     "alt": "Masteriyo lesson editor groups content, attachments and lesson-specific settings.",
-    "caption": "Masteriyo lesson editor groups content, attachments and lesson-specific settings. Full original Figma frame; design content is sample data.",
+    "caption": "Masteriyo lesson editor groups content, attachments and lesson-specific settings. Full Figma frame at 2x; course, lesson, quiz and file content shown is sample data, not verified results.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; HIRES_REEXPORT_2026_12_25; PLACEHOLDER_COPY_FIXED_IN_DUPLICATE",
     "presentation": "Complete original screen",
     "variants": [
       {
@@ -1719,6 +1887,34 @@
         "height": 1498,
         "bytes": 38410,
         "sha256": "fd2ca4a959d452bae6b3f3dbe537f8484e1a557d96fc2ba9375ec4d1231834e2"
+      },
+      {
+        "src": "/assets/images/evidence/masteriyo-lesson-editor-480-1421ad90660b.svg",
+        "width": 480,
+        "height": 580,
+        "bytes": 10662,
+        "sha256": "1421ad90660bf66e2c50921db6f0ee83f5e1bd9437c2527b4b27a44f264eb161"
+      },
+      {
+        "src": "/assets/images/evidence/masteriyo-lesson-editor-800-db01e87b8575.svg",
+        "width": 800,
+        "height": 966,
+        "bytes": 24570,
+        "sha256": "db01e87b8575ba9e393f68f0b8fc60fe021cc85cdb469cd803f674504a42115c"
+      },
+      {
+        "src": "/assets/images/evidence/masteriyo-lesson-editor-1240-4ea1c749ae78.svg",
+        "width": 1240,
+        "height": 1498,
+        "bytes": 45624,
+        "sha256": "4ea1c749ae78bc780ad63fcca652ca5d4ddb83f4ecbc116dbf58d8a3f306915a"
+      },
+      {
+        "src": "/assets/images/evidence/masteriyo-lesson-editor-1920-13e119579246.svg",
+        "width": 1920,
+        "height": 2319,
+        "bytes": 81028,
+        "sha256": "13e119579246269c20d7ffe3e3885354be05b2af27d1451e12bfdffcf8b49f1b"
       }
     ],
     "socialSrc": "/assets/images/evidence/masteriyo-lesson-editor-social-716c7d608ce6.png"
@@ -1726,14 +1922,14 @@
   {
     "id": "masteriyo-multiple-choice",
     "project": "Masteriyo",
-    "fileKey": "hBVZ96hJzIPNvrFwvmY8Wh",
+    "fileKey": "zXGUb3uUnyWBsDwSnKRrpW",
     "nodeId": "289:2042",
-    "source": "artifacts/figma-exports/masteriyo/hBVZ96hJzIPNvrFwvmY8Wh/277-1231/289-2042.png",
-    "source_sha256": "abc5315b0f9f958ae4ceada5f7e3d7a78f082550a5cf31c477ac261ef07bea2b",
+    "source": "artifacts/figma-exports/masteriyo/zXGUb3uUnyWBsDwSnKRrpW/277-1231/289-2042.png",
+    "source_sha256": "05eed42adf6c31144af49fb9f6cdf6a69fd8897acc3c3580bafd501bc3aca722",
     "alt": "Masteriyo multiple-choice question design keeps answers, correct-answer selection and question settings together.",
-    "caption": "Masteriyo multiple-choice question design keeps answers, correct-answer selection and question settings together. Full original Figma frame; design content is sample data.",
+    "caption": "Masteriyo multiple-choice question design keeps answers, correct-answer selection and question settings together. Full Figma frame at 2x; course, lesson, quiz and file content shown is sample data, not verified results.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; HIRES_REEXPORT_2026_12_25; PLACEHOLDER_COPY_FIXED_IN_DUPLICATE",
     "presentation": "Complete original screen",
     "variants": [
       {
@@ -1756,6 +1952,34 @@
         "height": 1612,
         "bytes": 41542,
         "sha256": "439b00a1d8a437d20d7612c54266d866621a1f7ecbda49d8ef33caffcb0036b5"
+      },
+      {
+        "src": "/assets/images/evidence/masteriyo-multiple-choice-480-4ebeefe4f13c.svg",
+        "width": 480,
+        "height": 624,
+        "bytes": 13046,
+        "sha256": "4ebeefe4f13cf88f3711f85ea62c0d0485b8c0e6c51e658a914e07f0197ba473"
+      },
+      {
+        "src": "/assets/images/evidence/masteriyo-multiple-choice-800-22f81bb5746c.svg",
+        "width": 800,
+        "height": 1040,
+        "bytes": 27825,
+        "sha256": "22f81bb5746c464028a5c1cb7ece3734e758ed0437f1228912e060b095496172"
+      },
+      {
+        "src": "/assets/images/evidence/masteriyo-multiple-choice-1240-089a1e69fe95.svg",
+        "width": 1240,
+        "height": 1612,
+        "bytes": 49828,
+        "sha256": "089a1e69fe95caf72f75946e6f39bbb1eb8586b7f78b3efc46c632ccb1f76fc9"
+      },
+      {
+        "src": "/assets/images/evidence/masteriyo-multiple-choice-1920-b3faeb404120.svg",
+        "width": 1920,
+        "height": 2496,
+        "bytes": 87868,
+        "sha256": "b3faeb4041205e119074ddb4769d9ac467530af498d45a05e2aba54fab072ee4"
       }
     ],
     "socialSrc": "/assets/images/evidence/masteriyo-multiple-choice-social-2a93fd82f8a9.png"
