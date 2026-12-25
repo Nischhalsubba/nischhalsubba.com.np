@@ -51,7 +51,7 @@ const serviceMap = new Map([
   ['Design systems', ['/figma-design-systems', '/project-sajilo-hq', 'Sajilo HQ']],
   ['Website UX', ['/website-ux-design', '/project-morajaa', 'Morajaa']],
   ['UX audit', ['/ux-audit', '/project-neverwinter-parser', 'Neverwinter Live Parser']],
-  ['Design-to-dev', ['/product-design-nepal', '/project-splashnode', 'Splashnode']],
+  ['Design-to-dev', ['/product-design-nepal', '/project-hamro-idea', 'Hamro Idea']],
 ]);
 
 

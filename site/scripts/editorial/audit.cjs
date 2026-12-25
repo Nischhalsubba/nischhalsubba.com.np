@@ -1,7 +1,7 @@
 /**
  * @fileoverview Editorial release contract for retained case studies and writing.
  * Purpose: Detect missing routes, misplaced project screenshots and inconsistent author/date metadata.
- * Responsibilities: Verify forty-one rewritten bodies, meaningful artifact provenance and accessible structured content.
+ * Responsibilities: Verify thirty-six rewritten bodies, meaningful artifact provenance and accessible structured content.
  * Execution context: Node validation after the final workspace installers.
  * Connected files: render.cjs, portfolio-editorial.json, articles-editorial*.json, portfolio-evidence-images.json.
  * Maintenance: This is a content integrity check, not proof of client claims, editorial excellence or WCAG certification.
@@ -14,7 +14,7 @@ const publicCaptures = require('../public-site-captures.cjs');
 const root = path.resolve(__dirname, '../..');
 const images = JSON.parse(fs.readFileSync(path.join(root, 'src/content/portfolio-evidence-images.json'), 'utf8'));
 const inventory = JSON.parse(fs.readFileSync(path.join(root, 'dist/workspace-inner/seo-inventory.json'), 'utf8'));
-assert.equal(projects.length, 14);
+assert.equal(projects.length, 9);
 assert.equal(articles.length, 32);
 assert.equal(new Set(articles.map(article => article.intent)).size, articles.length, 'Retained articles need distinct declared intents');
 assert.equal(new Set(articles.map(article => article.slug)).size, articles.length);
@@ -84,4 +84,4 @@ for (const data of [...projects, ...articles]) {
   }
 }
 assert.deepEqual([...used].sort(), images.map(image => image.id).sort(), 'No orphan curated assets');
-console.log(`[editorial] 14 project bodies, 32 distinct article intents, source-matched images, author/date/schema and semantic tables passed.`);
+console.log(`[editorial] 9 project bodies, 32 distinct article intents, source-matched images, author/date/schema and semantic tables passed.`);

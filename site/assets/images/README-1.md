@@ -18,14 +18,9 @@ Do not upload NDA/confidential enterprise screenshots or confidential project as
 - `project-morajaa-cover.svg`
 - `project-neverwinter-parser-cover.svg`
 - `project-orkest-cover.svg`
-- `project-splashnode-cover.svg`
 - `project-zapp-cover.svg`
 - `project-masteriyo-cover.svg`
 - `project-pihub-cover.svg`
-- `project-grid-labs-cover.svg`
-- `project-zakra-furniture-cover.svg`
-- `project-designerex-cover.svg`
-- `project-sassboilerplate-cover.svg`
 
 ## Blog Cover Assets
 - `blog-web3-products.svg`

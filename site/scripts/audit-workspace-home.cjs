@@ -58,7 +58,7 @@ for (const record of recognition.historical.filter(item => item.year === 2024)) 
   assert.equal(record.verificationEvidence.issuedOn, '2025-01-10');
   assert.ok(fs.existsSync(path.resolve(__dirname, '../..', record.verificationEvidence.publicSummary)), 'Keep the sanitized issuer-verification record.');
 }
-assert.equal(config.work.length, 15);
+assert.equal(config.work.length, 10);
 assert.equal(config.testimonials.filter(item => item.badge && recognition.assets.some(asset => asset.src === item.img)).length, 3, 'Use the three original issuer badges');
 assert.doesNotMatch(html, /gap 24 · scroll snap/, 'Remove internal layout annotations from credentials');
 assert.ok(config.pricing.every(service => service.p === 0), 'Do not invent rates.');
@@ -70,4 +70,4 @@ for (const item of config.work) {
 for (const entry of config.testimonials) assert.ok(entry.url, 'Credential needs a destination.');
 assert.ok(fs.existsSync(path.join(dist, 'contact.html')), 'Keep first-party contact route.');
 assert.ok(fs.existsSync(path.join(dist, 'blog/index.html')), 'Keep writing archive.');
-console.log(`[workspace-home] ${inline} inline scripts, 15 case studies, local assets, identity and retained-route boundaries passed.`);
+console.log(`[workspace-home] ${inline} inline scripts, 10 case studies, local assets, identity and retained-route boundaries passed.`);

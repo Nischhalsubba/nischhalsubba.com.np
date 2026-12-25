@@ -176,14 +176,10 @@ const CARD_COPY = {
   'Morajaa': ['B2B consulting website', 'Designed service pages, sector pages, and guided inquiry paths for a consulting website with clearer business communication.'],
   'Neverwinter Live Parser': ['Desktop tool', 'Designed and developed an ongoing Windows desktop tool that turns Neverwinter combat logs into readable encounter and performance insights.'],
   'Sajilo HQ': ['Modular SaaS', 'Structured UX direction for a modular business platform covering CRM, Sales, Inventory, Finance, and shared workspace areas.'],
-  'Splashnode': ['Website and front-end', 'Designed and coded a website for a content, device, and data management platform, translating technical features into clearer web pages.'],
   'Zapp Today': ['Logistics app', 'Designed customer and driver app flows from wireframes to prototype for a logistics and delivery product.'],
   'Masteriyo LMS': ['EdTech contribution', 'Contributed to Figma design work for a WordPress LMS product as part of a multi-designer product team.'],
   'piHub': ['Fintech app experience', 'Worked on fintech app flows around investor workflows, credit requests, verification, profile management, and dashboard clarity.'],
   'Grid Labs Hosting': ['Hosting landing page', 'Created a Bootstrap-based static landing page with domain search, hosting service cards, pricing tabs, and contact UI.'],
-  'Zakra Furniture': ['WordPress starter site', 'Designed and built a furniture starter website using Zakra and Elementor, focused on clean product presentation and reusable sections.'],
-  'Designerex': ['Marketplace contribution', 'Contributed design work for a luxury fashion marketplace experience, focused on product discovery and listing presentation.'],
-  'sassBoilerplate': ['Front-end tool', 'Created a Sass starter structure for organizing reusable CSS patterns and front-end styling work.'],
 };
 
 

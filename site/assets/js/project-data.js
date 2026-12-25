@@ -81,17 +81,6 @@ window.NRS_PROJECTS = [
     links: []
   },
   {
-    id: "splashnode",
-    title: "Splashnode",
-    href: "project-splashnode.html",
-    thumbnail: "assets/images/project-splashnode-cover.svg",
-    alt: "Splashnode dashboard and website interface showing digital display software platform",
-    category: "website frontend",
-    meta: ["Website Design", "Front-End Build"],
-    summary: "Designed and coded a website for a content, device, and data management platform, translating technical capabilities into a clearer web experience.",
-    links: []
-  },
-  {
     id: "zapp",
     title: "Zapp Today",
     href: "project-zapp.html",
@@ -166,49 +155,5 @@ window.NRS_PROJECTS = [
         url: "https://embed.figma.com/proto/HILxD1DKnfALKo4Q5L1IfE/Pihub?node-id=2-2821&p=f&viewport=25%2C237%2C0.12&scaling=min-zoom&content-scaling=fixed&page-id=1%3A3&embed-host=share"
       }
     ]
-  },
-  {
-    id: "grid-labs",
-    title: "Grid Labs Hosting",
-    href: "project-grid-labs.html",
-    thumbnail: "assets/images/project-grid-labs-cover.svg",
-    alt: "Grid Labs Hosting landing page mockup with domain search pricing tabs and service cards",
-    category: "website frontend",
-    meta: ["Hosting Landing Page", "Static Front-End"],
-    summary: "Created a Bootstrap-based static landing page with domain search, hosting service cards, pricing tabs, service sections, and contact UI.",
-    links: []
-  },
-  {
-    id: "zakra-furniture",
-    title: "Zakra Furniture",
-    href: "project-zakra-furniture.html",
-    thumbnail: "assets/images/project-zakra-furniture-cover.svg",
-    alt: "Zakra Furniture WordPress starter website mockup with product sections",
-    category: "website wordpress frontend",
-    meta: ["WordPress Starter", "Elementor Build"],
-    summary: "Designed and built a furniture starter website using Zakra and Elementor, focused on clean product presentation and reusable business sections.",
-    links: []
-  },
-  {
-    id: "designerex",
-    title: "Designerex",
-    href: "project-designerex.html",
-    thumbnail: "assets/images/project-designerex-cover.svg",
-    alt: "Designerex luxury fashion marketplace mockup showing product listing cards",
-    category: "marketplace contribution",
-    meta: ["Marketplace", "Design Contribution"],
-    summary: "Contributed design work to a luxury fashion rental marketplace as part of a broader product design effort.",
-    links: []
-  },
-  {
-    id: "sassboilerplate",
-    title: "sassBoilerplate",
-    href: "project-sassboilerplate.html",
-    thumbnail: "assets/images/project-sassboilerplate-cover.svg",
-    alt: "sassBoilerplate front-end workflow starter code and file structure mockup",
-    category: "frontend developer",
-    meta: ["Front-End Toolkit", "Developer Workflow"],
-    summary: "Created a front-end starter project to speed up static website development and organize styling/build workflow.",
-    links: []
   }
 ];

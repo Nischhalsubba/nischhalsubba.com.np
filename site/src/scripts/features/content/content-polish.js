@@ -41,11 +41,6 @@ const projectCopy = {
     meta: ['Modular SaaS', 'UX architecture'],
     summary: 'Explored UX structure for a modular business platform across CRM, sales, inventory, finance, and shared workspace patterns.',
   },
-  '/project-splashnode.html': {
-    title: 'Splashnode',
-    meta: ['Technical website', 'Front-end build'],
-    summary: 'Designed and coded a website that explains content, device, and data management capabilities through clearer service hierarchy and presentation.',
-  },
   '/project-zapp.html': {
     title: 'Zapp Today',
     meta: ['Delivery app', 'Mobile product design'],
@@ -60,26 +55,6 @@ const projectCopy = {
     title: 'piHub',
     meta: ['Fintech workflows', 'App experience'],
     summary: 'Worked on investor-facing fintech workflows including applications, credit requests, verification steps, profile management, and status-heavy product states.',
-  },
-  '/project-grid-labs.html': {
-    title: 'Grid Labs Hosting',
-    meta: ['Hosting landing page', 'Static front-end'],
-    summary: 'Created a static landing page with domain search, service cards, pricing states, service sections, and contact UI for a hosting concept.',
-  },
-  '/project-zakra-furniture.html': {
-    title: 'Zakra Furniture',
-    meta: ['WordPress starter', 'Elementor build'],
-    summary: 'Designed and built a furniture starter website using Zakra and Elementor, focused on clean product presentation and reusable business sections.',
-  },
-  '/project-designerex.html': {
-    title: 'Designerex',
-    meta: ['Marketplace', 'Design contribution'],
-    summary: 'Contributed product design work to a luxury fashion rental marketplace within a broader team context, with focus on listing and browsing clarity.',
-  },
-  '/project-sassboilerplate.html': {
-    title: 'sassBoilerplate',
-    meta: ['Front-end toolkit', 'Developer workflow'],
-    summary: 'Built a front-end starter workflow to organize static website development, Sass structure, and repeatable implementation patterns.',
   },
 };
 

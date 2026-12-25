@@ -17,8 +17,7 @@ const routes = [
   '/website-ux-design', '/figma-design-systems', '/ux-audit',
   '/project-yarsha', '/project-mokshya', '/project-hamro-idea', '/project-morajaa',
   '/project-pihub', '/project-masteriyo', '/project-zapp', '/project-neverwinter-parser',
-  '/project-sajilo-hq', '/project-splashnode', '/project-grid-labs',
-  '/project-zakra-furniture', '/project-designerex', '/project-sassboilerplate',
+  '/project-sajilo-hq',
 ];
 
 const redirects = new Map([
@@ -28,6 +27,9 @@ const redirects = new Map([
   ['/project-detail', '/projects'], ['/project-detail.html', '/projects'],
   ['/project-archive', '/projects'], ['/project-archive.html', '/projects'],
   ['/media-kit', '/about'], ['/media-kit.html', '/about'],
+  ['/project-designerex', '/projects'], ['/project-splashnode', '/projects'],
+  ['/project-grid-labs', '/projects'], ['/project-zakra-furniture', '/projects'],
+  ['/project-sassboilerplate', '/projects'],
 ]);
 
 const errors = [];

@@ -23,8 +23,7 @@ const siteUrl = 'https://nischhalsubba.com.np';
 
 const projectOrder = [
   'yarsha', 'mokshya', 'pihub', 'sajilo-hq', 'neverwinter-parser', 'masteriyo',
-  'zapp', 'designerex', 'hamro-idea', 'morajaa', 'splashnode', 'grid-labs',
-  'zakra-furniture', 'sassboilerplate',
+  'zapp', 'hamro-idea', 'morajaa',
 ];
 const featuredProjects = new Set(['yarsha', 'mokshya', 'pihub', 'sajilo-hq', 'neverwinter-parser', 'masteriyo']);
 
@@ -127,20 +126,6 @@ const projects = {
     outcome: 'The design separates information priority by role without allowing status language to drift between them. That gives the product a stronger foundation for tracking, support and exception handling.',
     strengths: ['Multi-role service design', 'Operational state modeling', 'Exception and recovery UX'],
   },
-  designerex: {
-    title: 'Designerex', domain: 'Luxury fashion rental marketplace',
-    card: 'Marketplace design work balancing luxury photography with stable rental information, comparison patterns and practical decision support.',
-    deck: 'A marketplace where desire starts the browse, but structured information has to close the decision.',
-    problemTitle: 'Luxury presentation cannot come at the cost of comparison.',
-    problem: 'Fashion rental relies heavily on photography and brand perception, but users still need consistent information about size, availability, rental terms and the practical differences between listings. The interface had to preserve the emotional quality of the catalogue without making every decision depend on opening another page.',
-    contribution: 'I contributed interface and marketplace UX patterns around listing presentation, browsing, comparison and the relationship between photography and rental information.',
-    decisions: [['Let photography lead, not monopolize', 'Imagery carries the emotional weight while the information required to compare remains stable and visible.'], ['Standardize the decision details', 'Key rental attributes use consistent placement so users do not have to relearn each listing.'], ['Keep interaction conventions quiet', 'Filtering, navigation and actions support the catalogue rather than competing visually with it.']],
-    experienceTitle: 'Browse emotionally, compare rationally',
-    experience: ['Photography creates interest.', 'Stable listing information supports comparison.', 'Availability and rental detail reduce uncertainty.', 'Clear actions move the user from browsing into intent.'],
-    outcomeTitle: 'A premium marketplace that still behaves like a useful product',
-    outcome: 'The work shows how visual brand character and decision clarity can coexist when the interface assigns them different jobs instead of asking decoration to carry information.',
-    strengths: ['Marketplace UX', 'Visual hierarchy', 'Comparison design'],
-  },
   'hamro-idea': {
     title: 'Hamro Idea', domain: 'Software studio brand + website',
     card: 'A software-studio rebrand and multi-page website designed and built as one system, from positioning and service architecture to responsive implementation and search structure.',
@@ -168,62 +153,6 @@ const projects = {
     outcomeTitle: 'A consulting offer that is easier to enter',
     outcome: 'The site makes a broad professional-services business more navigable without flattening it into generic service cards. The structure is designed to help the right visitor self-select and arrive at contact with more useful context.',
     strengths: ['B2B information architecture', 'Service positioning', 'Lead-path design'],
-  },
-  splashnode: {
-    title: 'Splashnode', domain: 'Technical platform website',
-    card: 'A website for a content, device and data-management platform, translating technical capability into a clearer buyer-facing story and responsive front-end.',
-    deck: 'Technical product storytelling with the design and implementation close enough to correct each other.',
-    problemTitle: 'Capabilities are not a story until the buyer can understand the outcome.',
-    problem: 'Splashnode combines content, device and data-management capabilities. Listing those features would describe the platform without helping a prospective buyer understand where it fits. The website needed a hierarchy that moved from use case and value into technical capability without losing credibility.',
-    contribution: 'I designed and coded the website experience, shaping section hierarchy, capability explanation, responsive behavior and front-end implementation.',
-    decisions: [['Translate capability into consequence', 'Technical features are explained through the problem they solve before deeper detail appears.'], ['Keep the buyer path visible', 'The page gives people enough orientation to understand the offer and a clear route toward evaluation or contact.'], ['Let implementation test the composition', 'Responsive behavior and real browser constraints refine the design instead of being treated as a downstream task.']],
-    experienceTitle: 'From capability to use case to confidence',
-    experience: ['The opening establishes the platform outcome.', 'Use cases make capability concrete.', 'Technical detail supports evaluation.', 'Calls to action appear after enough context has been earned.'],
-    outcomeTitle: 'A technical website that explains before it asks',
-    outcome: 'The design gives platform capabilities a clearer narrative structure and demonstrates my design-to-front-end workflow on a technical B2B product.',
-    strengths: ['Technical product storytelling', 'Responsive web design', 'Front-end implementation'],
-  },
-  'grid-labs': {
-    title: 'Grid Labs', domain: 'Hosting and infrastructure website',
-    card: 'Commercial website design focused on plan comparison, buyer questions and making technical hosting choices easier to scan.',
-    deck: 'A hosting offer structured around the decisions a buyer needs to make, not the number of specifications the company can list.',
-    problemTitle: 'Technical detail only helps when it answers a buying question.',
-    problem: 'Hosting pages can become specification walls. Grid Labs needed to make plans comparable, establish what changes between tiers and help visitors understand which option fits without hiding the technical information serious buyers still need.',
-    contribution: 'I worked on commercial hierarchy, plan presentation, comparison patterns, responsive layout and the balance between technical specification and purchase-oriented explanation.',
-    decisions: [['Make plan differences obvious', 'The hierarchy emphasizes the few attributes that actually change the buying decision.'], ['Separate headline value from technical detail', 'Core differences stay scannable while deeper specifications remain available for serious evaluation.'], ['Keep comparison usable on small screens', 'Responsive behavior protects the relationship between plan, price and included capability.']],
-    experienceTitle: 'A decision path, not a feature dump',
-    experience: ['Understand the category and intended buyer.', 'Compare the meaningful differences between plans.', 'Inspect deeper technical detail when needed.', 'Move toward the plan or conversation that fits.'],
-    outcomeTitle: 'A commercial page that makes technical choice easier',
-    outcome: 'The work demonstrates how information hierarchy can support a buying decision without removing the technical depth that gives the offer credibility.',
-    strengths: ['Commercial UX', 'Plan comparison', 'Technical content hierarchy'],
-  },
-  'zakra-furniture': {
-    title: 'Zakra Furniture', domain: 'Furniture ecommerce template',
-    card: 'A CMS-aware furniture storefront balancing image-led browsing with reusable catalogue patterns that can survive real content and non-designer editing.',
-    deck: 'An ecommerce template designed for the content that arrives after the perfect mockup.',
-    problemTitle: 'The design had to survive the CMS, not just the artboard.',
-    problem: 'Furniture browsing is visual, but a reusable WordPress template has to work with different image crops, product names, category sizes and content entered by people who are not redesigning the page every time. The interface needed enough structure to keep the catalogue coherent under ordinary content variation.',
-    contribution: 'I worked on image-led catalogue hierarchy, reusable storefront sections, product-card behavior and template rules that support real CMS content.',
-    decisions: [['Give photography predictable space', 'Image treatment stays consistent enough for the catalogue to feel intentional even when source photography varies.'], ['Keep product information comparable', 'Names, categories and decision details follow stable patterns instead of moving with each card.'], ['Design the template for change', 'Spacing, type rules and reusable blocks account for longer copy and evolving catalogue content.']],
-    experienceTitle: 'A storefront that remains coherent after launch',
-    experience: ['Category structure supports visual browsing.', 'Product cards balance image and useful detail.', 'Reusable sections absorb normal content variation.', 'Template rules reduce accidental visual drift.'],
-    outcomeTitle: 'A starter designed for real catalogue content',
-    outcome: 'The work is less about one frozen homepage and more about building enough visual rules for a CMS-driven storefront to keep behaving after the demo content disappears.',
-    strengths: ['CMS-aware design', 'Image-led commerce UX', 'Reusable template systems'],
-  },
-  sassboilerplate: {
-    title: 'SassBoilerplate', domain: 'Front-end developer utility',
-    card: 'A small Sass starter focused on predictable structure, low setup cost and conventions that are easy for another developer to understand or remove.',
-    deck: 'A deliberately small developer-experience project about making structure useful without turning it into a framework.',
-    problemTitle: 'A starter should remove repetition, not create dependency.',
-    problem: 'Boilerplates often grow until developers have to learn the starter before they can build the actual project. This one focused on the opposite: a predictable Sass structure, clear responsibilities and as little hidden coupling as possible.',
-    contribution: 'I shaped the file architecture, naming conventions and documentation around a lightweight front-end workflow that another developer could adopt, modify or discard without tribal knowledge.',
-    decisions: [['Keep the structure legible', 'A developer should be able to infer where styles belong without reading a long setup guide.'], ['Avoid clever coupling', 'The starter does not require future projects to preserve abstractions they do not need.'], ['Make removal as easy as adoption', 'A useful starter should not punish a team for outgrowing it.']],
-    experienceTitle: 'Small structure, explicit responsibility',
-    experience: ['Start from a predictable file hierarchy.', 'Keep responsibilities easy to locate.', 'Document only the conventions that matter.', 'Allow the starter to shrink or disappear as the project changes.'],
-    outcomeTitle: 'Less repeated setup without a miniature framework',
-    outcome: 'The project is intentionally modest. It demonstrates developer-experience thinking, maintainability and a preference for systems that earn their complexity.',
-    strengths: ['Front-end systems thinking', 'Developer experience', 'Maintainability over novelty'],
   },
 };
 
@@ -286,7 +215,7 @@ const services = {
     intro: 'I design product and service websites around the questions a serious visitor needs answered: what is this, is it relevant to me, why should I believe it and what should I do next? Visual design supports that sequence instead of replacing it.',
     problem: 'Useful when a technical product is hard to explain, a service catalogue reflects the company more than the buyer, or the site looks polished but leaves the next step vague.',
     deliverables: ['Positioning and page hierarchy', 'Information architecture and content sequence', 'Responsive interface design', 'Proof, case-study and trust patterns', 'Conversion paths and implementation-ready handoff'],
-    cases: ['mokshya', 'morajaa', 'splashnode', 'hamro-idea'],
+    cases: ['mokshya', 'morajaa', 'hamro-idea'],
   },
 };
 
@@ -459,7 +388,7 @@ function asset(prefix, fallback = '') {
 const coverPrefix = {
   yarsha: 'project-yarsha-cover-', mokshya: 'project-mokshya-cover-', pihub: 'project-pihub-cover-',
   masteriyo: 'project-masteriyo-cover-', 'sajilo-hq': 'project-sajilo-hq-cover-', 'hamro-idea': 'project-hamro-idea-cover-',
-  morajaa: 'project-morajaa-cover-', splashnode: 'project-splashnode-cover-',
+  morajaa: 'project-morajaa-cover-',
 };
 
 
@@ -622,7 +551,7 @@ function renderHome() {
 function renderProjects() {
   const featured = projectOrder.filter(   /** Callback contract: Decide whether the current item remains in the filtered result consumed by the enclosing operation. Inputs: `slug` Side effects: No direct external side effect beyond invoked dependencies. Returns: Boolean predicate result consumed by the enclosing collection lookup/filter. */ (slug) => featuredProjects.has(slug));
   const archive = projectOrder.filter(   /** Callback contract: Decide whether the current item remains in the filtered result consumed by the enclosing operation. Inputs: `slug` Side effects: No direct external side effect beyond invoked dependencies. Returns: Boolean predicate result consumed by the enclosing collection lookup/filter. */ (slug) => !featuredProjects.has(slug));
-  return `<main id="main-content" class="agent-main nrs-projects-editorial nrs-editorial-work"><header class="agent-page-hero"><div class="agent-frame agent-page-hero-grid"><div><span class="agent-kicker">Product design case studies</span><h1>Work that shows the decisions behind the interface.</h1></div><div class="nrs-work-intro"><p>I’ve worked across mobile products, workflow-heavy SaaS, Web3, fintech, technical websites and design systems. The case studies focus on what I owned, what made the problem difficult and how the product logic changed.</p><p>No invented conversion lifts. No fictional research rounds. If a result is not public, I describe the design outcome I can actually defend.</p></div></div></header><section class="agent-section nrs-work-featured"><div class="agent-frame"><div class="nrs-work-group-head"><span class="agent-meta">Start here</span><h2>Seven projects that show the range.</h2><p>These cases are the fastest way to evaluate my product judgment across high-stakes states, complex workflows, technical storytelling and collaborative systems work.</p></div><div class="nrs-work-grid"><a class="nrs-work-card" href="/project-confidential-enterprise-etl-platform"><div class="nrs-work-card-media"><img src="/assets/images/confidential-etl/01-overview.svg" alt="Confidential Enterprise ETL Platform case study preview" loading="lazy" decoding="async"></div><div class="nrs-work-card-copy"><span class="agent-meta">Enterprise SaaS · ETL</span><h3>Confidential Enterprise ETL Platform</h3><p>Lead design for a confidential enterprise ETL platform — visual mapping, validation, exception review, reconciliation, and governance. Details under NDA.</p><span class="nrs-work-card-link">Read the case <span aria-hidden="true">↗</span></span></div></a>${featured.map(workCard).join('')}</div></div></section><section class="agent-section nrs-work-archive-section"><div class="agent-frame"><details class="nrs-work-archive"><summary><span><b>Additional work</b><small>${archive.length} more projects across logistics, marketplaces, websites, ecommerce and front-end systems.</small></span><span aria-hidden="true">+</span></summary><div class="nrs-work-grid">${archive.map(workCard).join('')}</div></details></div></section><section class="agent-section agent-section--inverse nrs-work-close"><div class="agent-frame nrs-work-close-grid"><div><span class="agent-meta">What to look for</span><h2>I’m most useful when the product has more complexity than the interface should reveal.</h2></div><div><p>That can mean states and permissions in SaaS, trust and signing in Web3, dense financial workflows, technical product storytelling or simply a handoff that needs fewer unanswered questions.</p><a class="agent-btn" href="/contact">Discuss a role or product</a></div></div></section></main>`;
+  return `<main id="main-content" class="agent-main nrs-projects-editorial nrs-editorial-work"><header class="agent-page-hero"><div class="agent-frame agent-page-hero-grid"><div><span class="agent-kicker">Product design case studies</span><h1>Work that shows the decisions behind the interface.</h1></div><div class="nrs-work-intro"><p>I’ve worked across mobile products, workflow-heavy SaaS, Web3, fintech, technical websites and design systems. The case studies focus on what I owned, what made the problem difficult and how the product logic changed.</p><p>No invented conversion lifts. No fictional research rounds. If a result is not public, I describe the design outcome I can actually defend.</p></div></div></header><section class="agent-section nrs-work-featured"><div class="agent-frame"><div class="nrs-work-group-head"><span class="agent-meta">Start here</span><h2>Seven projects that show the range.</h2><p>These cases are the fastest way to evaluate my product judgment across high-stakes states, complex workflows, technical storytelling and collaborative systems work.</p></div><div class="nrs-work-grid"><a class="nrs-work-card" href="/project-confidential-enterprise-etl-platform"><div class="nrs-work-card-media"><img src="/assets/images/confidential-etl/01-overview.svg" alt="Confidential Enterprise ETL Platform case study preview" loading="lazy" decoding="async"></div><div class="nrs-work-card-copy"><span class="agent-meta">Enterprise SaaS · ETL</span><h3>Confidential Enterprise ETL Platform</h3><p>Lead design for a confidential enterprise ETL platform — visual mapping, validation, exception review, reconciliation, and governance. Details under NDA.</p><span class="nrs-work-card-link">Read the case <span aria-hidden="true">↗</span></span></div></a>${featured.map(workCard).join('')}</div></div></section><section class="agent-section nrs-work-archive-section"><div class="agent-frame"><details class="nrs-work-archive"><summary><span><b>Additional work</b><small>${archive.length} more projects across logistics and service websites.</small></span><span aria-hidden="true">+</span></summary><div class="nrs-work-grid">${archive.map(workCard).join('')}</div></details></div></section><section id="experiments" class="agent-section nrs-work-experiments"><div class="agent-frame"><div class="nrs-work-group-head"><span class="agent-meta">Experiments</span><h2>Smaller experiments and learning archives.</h2><p>Not case studies: smaller pieces of front-end learning kept for what they show about structure, scope and honest attribution.</p></div><div class="nrs-work-grid"><a class="nrs-work-card nrs-work-card--text-only" href="https://github.com/Nischhalsubba/sassBoilerplate" target="_blank" rel="noopener noreferrer"><div class="nrs-work-card-copy"><span class="agent-meta">Front-end learning archive · Sass + Gulp</span><h3>SassBoilerplate</h3><p>An earlier learning archive based on JR Cologne’s Gulp Starter Kit, kept for what it shows about Sass file responsibilities and build-task boundaries. Upstream authorship and the MIT license are retained, and the historical dependencies need review before any current use.</p><span class="nrs-work-card-link">View the archive on GitHub <span aria-hidden="true">↗</span></span></div></a></div></div></section><section class="agent-section agent-section--inverse nrs-work-close"><div class="agent-frame nrs-work-close-grid"><div><span class="agent-meta">What to look for</span><h2>I’m most useful when the product has more complexity than the interface should reveal.</h2></div><div><p>That can mean states and permissions in SaaS, trust and signing in Web3, dense financial workflows, technical product storytelling or simply a handoff that needs fewer unanswered questions.</p><a class="agent-btn" href="/contact">Discuss a role or product</a></div></div></section></main>`;
 }
 
 
@@ -826,7 +755,7 @@ applyPage('/', renderHome(), {
 });
 applyPage('/projects', renderProjects(), {
   title: 'Product Design Case Studies | Nischhal Raj Subba',
-  description: 'Product design case studies covering SaaS, Web3, fintech, logistics, marketplaces, technical websites and implementation-aware interface systems.',
+  description: 'Product design case studies covering SaaS, Web3, fintech, logistics, technical websites and implementation-aware interface systems.',
   canonical: `${siteUrl}/projects`, type: 'CollectionPage',
 });
 applyPage('/services', renderServices(), {

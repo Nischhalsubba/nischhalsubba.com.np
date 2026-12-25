@@ -190,46 +190,6 @@ const intents = {
     canonical: '/project-sajilo-hq.html',
     image: `${SITE}/assets/images/project-sajilo-hq-cover.svg`,
   },
-  'project-splashnode.html': {
-    type: 'CreativeWork',
-    intent: 'Technical platform website UX and front-end case study',
-    title: 'Splashnode Technical Platform Website UX Case Study | Nischhal Raj Subba',
-    description: 'Splashnode case study covering technical platform website UX, feature explanation, responsive layouts and front-end implementation-aware design.',
-    canonical: '/project-splashnode.html',
-    image: `${SITE}/assets/images/project-splashnode-cover.svg`,
-  },
-  'project-grid-labs.html': {
-    type: 'CreativeWork',
-    intent: 'Hosting landing page UI and front-end case study',
-    title: 'Grid Labs Hosting Landing Page UI Case Study | Nischhal Raj Subba',
-    description: 'Grid Labs Hosting case study covering a static landing page for hosting services with domain search UI, service cards, pricing tabs and contact sections.',
-    canonical: '/project-grid-labs.html',
-    image: DEFAULT_IMAGE,
-  },
-  'project-zakra-furniture.html': {
-    type: 'CreativeWork',
-    intent: 'WordPress Elementor furniture starter site design case study',
-    title: 'Zakra Furniture WordPress Starter Site Case Study | Nischhal Raj Subba',
-    description: 'Zakra Furniture case study covering a WordPress and Elementor starter website with reusable furniture business sections and product presentation layouts.',
-    canonical: '/project-zakra-furniture.html',
-    image: DEFAULT_IMAGE,
-  },
-  'project-designerex.html': {
-    type: 'CreativeWork',
-    intent: 'Fashion marketplace product discovery UI contribution case study',
-    title: 'Designerex Fashion Marketplace UI Contribution | Nischhal Raj Subba',
-    description: 'Designerex case study covering contribution work for marketplace discovery, product listing presentation and premium fashion browsing UI.',
-    canonical: '/project-designerex.html',
-    image: DEFAULT_IMAGE,
-  },
-  'project-sassboilerplate.html': {
-    type: 'CreativeWork',
-    intent: 'Sass front-end starter structure case study',
-    title: 'sassBoilerplate Front-End Structure Case Study | Nischhal Raj Subba',
-    description: 'sassBoilerplate case study covering a reusable Sass starter structure for organizing front-end styling work, static website setup and maintainable CSS patterns.',
-    canonical: '/project-sassboilerplate.html',
-    image: DEFAULT_IMAGE,
-  },
 };
 
 const blogIntents = {

@@ -72,7 +72,7 @@ function renderProject(data, oldMain) {
   const updated = data.updatedAt || '2026-11-03';
   const capture = publicCaptures.forRoute('/project-' + data.slug);
   const hasImages = data.decisions.some(decision => decision.image || decision.images?.length);
-  const codeProject = ['neverwinter-parser', 'sassboilerplate'].includes(data.slug);
+  const codeProject = ['neverwinter-parser'].includes(data.slug);
   const breadcrumb = oldMain.match(/<nav\b[^>]*class="[^"]*nrs-case-breadcrumb[^"]*"[^>]*>[\s\S]*?<\/nav>/)?.[0] || '';
   const continuation = oldMain.match(/<nav\b[^>]*class="[^"]*nrs-case-next[^"]*"[^>]*>[\s\S]*?<\/nav>/)?.[0] || '';
   const previousCover = capture || hasImages || codeProject ? '' : (oldMain.match(/<figure\b[^>]*class="[^"]*agent-case-cover[^\"]*"[^>]*>[\s\S]*?<\/figure>/)?.[0] || '');

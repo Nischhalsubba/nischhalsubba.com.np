@@ -185,86 +185,6 @@ const projectSeo: Record<string, SeoEntry> = {
       ['What UX problem does Sajilo address?', 'It addresses how small-scale business software can organize multiple workflows without overwhelming users.'],
       ['Why is Sajilo relevant to SaaS UX?', 'It shows modular information architecture, dashboard thinking, role-based workflows, and business-process clarity.']
     ]
-  },
-  '/project-splashnode.html': {
-    name: 'Splashnode',
-    type: 'Website design and front-end build case study',
-    focus: 'Website design for a content, device, and data management platform, with front-end implementation.',
-    role: 'Designed and coded the marketing website, translating technical capabilities into clearer page structure.',
-    parentName: 'Projects',
-    parentUrl: '/projects.html',
-    schemaType: 'CreativeWork',
-    related: [['Website UX service', '/website-ux-design.html'], ['Service website article', '/blog/blog-service-websites.html'], ['Good handoff article', '/blog/blog-good-handoff.html']],
-    faqs: [
-      ['What is Splashnode?', 'Splashnode is a website project for a content, device, and data management platform.'],
-      ['What was Nischhal’s role in Splashnode?', 'Nischhal designed and coded the website experience.'],
-      ['What was the UX focus?', 'The focus was translating technical product capabilities into clearer website sections and visitor-facing explanations.'],
-      ['Why is Splashnode relevant to website UX?', 'It shows how technical products need clear page hierarchy, service explanation, and credible presentation.']
-    ]
-  },
-  '/project-grid-labs.html': {
-    name: 'Grid Labs Hosting',
-    type: 'Hosting landing page and static front-end case study',
-    focus: 'Domain search, hosting service cards, pricing sections, testimonials, and static landing page UX.',
-    role: 'Static front-end landing page direction for a hosting-service website experience.',
-    parentName: 'Projects',
-    parentUrl: '/projects.html',
-    schemaType: 'CreativeWork',
-    related: [['Website UX service', '/website-ux-design.html'], ['UX audit service', '/ux-audit.html'], ['All projects', '/projects.html']],
-    faqs: [
-      ['What is Grid Labs Hosting?', 'Grid Labs Hosting is a static hosting landing page project.'],
-      ['What UX areas does it include?', 'It includes domain search, hosting service cards, pricing tabs, testimonials, and contact sections.'],
-      ['What was the design focus?', 'The focus was organizing hosting information into scannable sections that support visitor decisions.'],
-      ['Why is it relevant to website design?', 'It shows service landing page structure, pricing clarity, and conversion-focused layout.']
-    ]
-  },
-  '/project-zakra-furniture.html': {
-    name: 'Zakra Furniture',
-    type: 'WordPress starter website case study',
-    focus: 'Furniture starter website design and build using Zakra and Elementor.',
-    role: 'Designed and built a WordPress starter website focused on clean product presentation and reusable business sections.',
-    parentName: 'Projects',
-    parentUrl: '/projects.html',
-    schemaType: 'CreativeWork',
-    related: [['Website UX service', '/website-ux-design.html'], ['Product Design Nepal', '/product-design-nepal.html'], ['All projects', '/projects.html']],
-    faqs: [
-      ['What is Zakra Furniture?', 'Zakra Furniture is a WordPress starter website project for furniture product presentation.'],
-      ['What tools were used?', 'The project used WordPress, the Zakra theme, and Elementor for page building.'],
-      ['What was the design focus?', 'The design focused on clean product sections, reusable business layouts, and simple furniture website structure.'],
-      ['Why is this relevant?', 'It shows practical WordPress website setup, starter template thinking, and small-business page structure.']
-    ]
-  },
-  '/project-designerex.html': {
-    name: 'Designerex WordPress Exploration',
-    type: 'WordPress theme adaptation and website exploration',
-    focus: 'WordPress portfolio exploration, theme customization, layout adaptation, and implementation learning.',
-    role: 'Theme adaptation and layout exploration using WordPress, Zakra, Elementor, and Tutor LMS Pro.',
-    parentName: 'Projects',
-    parentUrl: '/projects.html',
-    schemaType: 'CreativeWork',
-    related: [['Website UX service', '/website-ux-design.html'], ['Figma Design Systems', '/figma-design-systems.html'], ['All projects', '/projects.html']],
-    faqs: [
-      ['What is Designerex?', 'Designerex is a WordPress exploration focused on portfolio layout adaptation and theme customization.'],
-      ['What tools were used?', 'WordPress, Zakra, Elementor, Tutor LMS Pro, WP Portfolio, WPForms, Fluent Forms, Easy Table of Contents, and SureCart were used.'],
-      ['What was the purpose?', 'The project explored how WordPress theme systems and plugin stacks can support portfolio-style websites.'],
-      ['Is Designerex a full product case study?', 'It is best understood as an implementation and theme-adaptation exploration rather than a full product case study.']
-    ]
-  },
-  '/project-sassboilerplate.html': {
-    name: 'Sass Boilerplate',
-    type: 'Front-end starter architecture exploration',
-    focus: 'SCSS folder structure, tokens, variables, component partials, and maintainable front-end organization.',
-    role: 'Front-end architecture exploration for scalable SCSS starter structure.',
-    parentName: 'Projects',
-    parentUrl: '/projects.html',
-    schemaType: 'CreativeWork',
-    related: [['Figma Design Systems', '/figma-design-systems.html'], ['Good handoff article', '/blog/blog-good-handoff.html'], ['All projects', '/projects.html']],
-    faqs: [
-      ['What is Sass Boilerplate?', 'Sass Boilerplate is a front-end starter architecture exploration for organizing SCSS projects.'],
-      ['What does it include?', 'It includes folder structure, variables, token thinking, component partials, and maintainable SCSS conventions.'],
-      ['Why is it relevant to design systems?', 'Design systems need consistent implementation rules, and a Sass architecture helps translate UI decisions into maintainable styles.'],
-      ['Is this a user-facing product?', 'No. It is a front-end architecture exploration rather than a user-facing product.']
-    ]
   }
 };
 
@@ -293,7 +213,7 @@ const blogSeo: Record<string, SeoEntry> = {
     parentName: 'Writing',
     parentUrl: '/blog/',
     schemaType: 'Article',
-    related: [['Figma Design Systems', '/figma-design-systems.html'], ['Sass Boilerplate project', '/project-sassboilerplate.html'], ['UX audit service', '/ux-audit.html']],
+    related: [['Figma Design Systems', '/figma-design-systems.html'], ['Sass Boilerplate project', '/projects#experiments'], ['UX audit service', '/ux-audit.html']],
     faqs: [
       ['What is design handoff?', 'Design handoff is the process of giving developers the layout, states, behavior, content rules, and assets needed to build the interface.'],
       ['What makes handoff good?', 'Good handoff includes responsive rules, component states, interaction notes, empty states, error states, and QA expectations.'],
@@ -501,12 +421,7 @@ export default defineConfig(   /** Callback contract: Perform the local callback
           projectZapp: page('project-zapp.html'),
           projectNeverwinterParser: page('project-neverwinter-parser.html'),
           projectSajiloHq: page('project-sajilo-hq.html'),
-          projectConfidentialEnterpriseEtlPlatform: page('project-confidential-enterprise-etl-platform.html'),
-          projectSplashnode: page('project-splashnode.html'),
-          projectGridLabs: page('project-grid-labs.html'),
-          projectZakraFurniture: page('project-zakra-furniture.html'),
-          projectDesignerex: page('project-designerex.html'),
-          projectSassboilerplate: page('project-sassboilerplate.html')
+          projectConfidentialEnterpriseEtlPlatform: page('project-confidential-enterprise-etl-platform.html')
         }
       }
     },

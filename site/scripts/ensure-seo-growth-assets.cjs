@@ -341,11 +341,6 @@ const projectSeo = {
   'project-masteriyo.html': ['WordPress LMS product design contribution', '/saas-ux-designer.html'],
   'project-neverwinter-parser.html': ['Gaming analytics desktop app UI case study', '/product-design-nepal.html'],
   'project-sajilo-hq.html': ['SaaS dashboard UX architecture case study', '/saas-ux-designer.html'],
-  'project-splashnode.html': ['Technical platform website UX case study', '/website-ux-design.html'],
-  'project-grid-labs.html': ['Hosting landing page UI case study', '/website-ux-design.html'],
-  'project-zakra-furniture.html': ['WordPress furniture starter website design case study', '/website-ux-design.html'],
-  'project-designerex.html': ['Fashion marketplace UI contribution case study', '/product-design-nepal.html'],
-  'project-sassboilerplate.html': ['Sass front-end starter structure case study', '/figma-design-systems.html'],
 };
 
 /**

@@ -336,11 +336,6 @@ function tagProjectCardsByDepth() {
       'project-masteriyo.html',
       'project-neverwinter-parser.html',
       'project-sajilo-hq.html',
-      'project-splashnode.html',
-      'project-grid-labs.html',
-      'project-zakra-furniture.html',
-      'project-designerex.html',
-      'project-sassboilerplate.html',
     ].some(   /** Callback contract: Evaluate whether the current item satisfies the enclosing existential condition. Inputs: `slug` Side effects: No direct external side effect beyond invoked dependencies. Returns: Boolean predicate result consumed by the enclosing collection lookup/filter. */ (slug) => href.includes(slug));
 
     if (!hasFullRuntimeStudy || card.querySelector('.nrs-card-depth')) return;

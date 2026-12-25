@@ -75,12 +75,11 @@ const reading = {
   'project-zapp.html': [['Reviewing mobile journeys before a redesign','/blog/ux-audit-checklist-before-redesign'],['Product design services','/services']],
   'project-masteriyo.html': [['Design systems and front-end constraints','/blog/blog-design-systems-front-end'],['Useful design handoff','/blog/blog-good-handoff']],
   'project-neverwinter-parser.html': [['Gaming interface clarity','/blog/blog-gaming-interface-clarity'],['Dashboard review checklist','/blog/saas-dashboard-ux-checklist']],
-  'project-sassboilerplate.html': [['Design systems and front-end structure','/blog/blog-design-systems-front-end'],['Design-to-development handoff','/blog/figma-handoff-notes-for-developers']],
   'saas-ux-designer.html': [['A focused empty-result review','/blog/saas-dashboard-empty-state-ux-guide'],['Compare empty-state causes','/blog/saas-dashboard-empty-states-product-clarity'],['Sajilo CRM design evidence','/project-sajilo-hq']],
   'about.html': [['Working with a product designer in Nepal','/product-design-nepal'],['Hiring for SaaS and Web3 work','/blog/hire-product-designer-nepal-saas-web3']],
   'services.html': [['Product design from Nepal','/product-design-nepal'],['Review my SaaS work','/project-sajilo-hq']],
 };
-for (const slug of ['mokshya','hamro-idea','morajaa','splashnode','grid-labs','zakra-furniture','designerex']) reading[`project-${slug}.html`] = [['Website UX for software and service businesses','/website-ux-design'],['Website review checklist','/blog/website-ux-checklist-software-companies'],['Service website clarity','/blog/blog-service-websites']];
+for (const slug of ['mokshya','hamro-idea','morajaa']) reading[`project-${slug}.html`] = [['Website UX for software and service businesses','/website-ux-design'],['Website review checklist','/blog/website-ux-checklist-software-companies'],['Service website clarity','/blog/blog-service-websites']];
 /** Function contract: applyEvidence
  * Purpose: Append substantive, frame-grounded evidence to its relevant retained route.
  * Inputs: main HTML and relative output filename. Side effects: none. Returns: final main HTML.

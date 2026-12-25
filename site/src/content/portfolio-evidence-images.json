@@ -4858,5 +4858,292 @@
       }
     ],
     "socialSrc": "/assets/images/evidence/neverwinter-artifact-damage-social-792b653444b9.svg"
+  },
+  {
+    "id": "mokshya-hero",
+    "project": "Mokshya.io",
+    "source": "artifacts/live-captures/mokshya/mokshya-hero.png",
+    "source_sha256": "5bb23faddee499701a490336d578de0f96ea5f4509727ee9dde58772ce95c9c0",
+    "alt": "Mokshya homepage hero: 'Find your old cryptography. Replace it.' with a domain input and 'Get your free grade' button on a dark background",
+    "caption": "The comprehension bet in one screen — a two-verb headline (find / replace) instead of quantum jargon, one sub-line naming the real difficulty (locating RSA and elliptic curves), and the free grade as the single primary action. Captured from the live site 2026-12-25; the live design may have evolved since my Mar 2024–Jul 2025 role.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "LIVE_SITE_CAPTURE_2026_12_25_MOKSHYA_AI; DESIGN_MAY_HAVE_EVOLVED_SINCE_ROLE_MAR_2024_JUL_2025; NO_PERSONAL_DATA_OR_THIRD_PARTY_LOGOS",
+    "presentation": "Live site capture",
+    "capturedAt": "2026-12-25",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/mokshya-hero-480-d2e2b7ff60f4.svg",
+        "width": 480,
+        "height": 333,
+        "bytes": 12590,
+        "sha256": "d2e2b7ff60f417cf427336e3f415c95bcf88278ecb9d2f05a5e5f84089fdc424"
+      },
+      {
+        "src": "/assets/images/evidence/mokshya-hero-800-fc346b663291.svg",
+        "width": 800,
+        "height": 556,
+        "bytes": 24926,
+        "sha256": "fc346b66329183add7f76b64030b3b1ff1b3e44dcec8d90a89e206e5600a2636"
+      },
+      {
+        "src": "/assets/images/evidence/mokshya-hero-1240-2acd75119097.svg",
+        "width": 1240,
+        "height": 861,
+        "bytes": 42217,
+        "sha256": "2acd7511909757c7689e6b1d59ce29a0f0e5c80e966109c1222f0c62c7333d69"
+      },
+      {
+        "src": "/assets/images/evidence/mokshya-hero-1920-881262e6c7db.svg",
+        "width": 1920,
+        "height": 1333,
+        "bytes": 72232,
+        "sha256": "881262e6c7dbe208c607a9dba9a3e68f737b34795e2aa145cc950066382962a9"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/mokshya-hero-social-43cc01b5a9d1.svg"
+  },
+  {
+    "id": "mokshya-why-now",
+    "project": "Mokshya.io",
+    "source": "artifacts/live-captures/mokshya/mokshya-why-now.png",
+    "source_sha256": "01e66681be943aefa4b94511950f4cf5a8341b39bef610156a20871aadcaa556",
+    "alt": "'Nothing is broken today. The deadlines are set.' — three columns on harvest-now-decrypt-later, published deadlines, and algorithms not being the hard part",
+    "caption": "Urgency without fear-selling: the section answers \"why act if nothing is broken?\" with three plain-language reasons before any service is mentioned — comprehension before conversion. Captured from the live site 2026-12-25; may have evolved since my role ended Jul 2025.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "LIVE_SITE_CAPTURE_2026_12_25_MOKSHYA_AI; DESIGN_MAY_HAVE_EVOLVED_SINCE_ROLE_MAR_2024_JUL_2025; NO_PERSONAL_DATA_OR_THIRD_PARTY_LOGOS",
+    "presentation": "Live site capture",
+    "capturedAt": "2026-12-25",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/mokshya-why-now-480-68340138f6be.svg",
+        "width": 480,
+        "height": 333,
+        "bytes": 13398,
+        "sha256": "68340138f6be23aae83f83d48ec22aa4e9e4dbbc806a6291b7f5e1c93abd7814"
+      },
+      {
+        "src": "/assets/images/evidence/mokshya-why-now-800-f0e7e8c6bb8c.svg",
+        "width": 800,
+        "height": 556,
+        "bytes": 30206,
+        "sha256": "f0e7e8c6bb8c8ab51f3dc4a264a4214ab9af7f6479a1ce7bfe17439f83c2f27e"
+      },
+      {
+        "src": "/assets/images/evidence/mokshya-why-now-1240-2c944c8ede69.svg",
+        "width": 1240,
+        "height": 861,
+        "bytes": 54925,
+        "sha256": "2c944c8ede69a1a79f4894ff223c5b830d58f5185dcb8ffe5e3670e01cb5f00b"
+      },
+      {
+        "src": "/assets/images/evidence/mokshya-why-now-1920-6c347e9c2de2.svg",
+        "width": 1920,
+        "height": 1333,
+        "bytes": 97600,
+        "sha256": "6c347e9c2de2661f8e9548d8d5a13cd5ea0237578d097fcd508de7aac2c1e8a2"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/mokshya-why-now-social-12c015c1695d.svg"
+  },
+  {
+    "id": "mokshya-services",
+    "project": "Mokshya.io",
+    "source": "artifacts/live-captures/mokshya/mokshya-services.png",
+    "source_sha256": "d88eaa0b5d9c03b441595ecec20c97a3d18d7729b233b163b5fe60ed844f4786",
+    "alt": "'See it. Change it. Keep it that way.' — eight services grouped under See, Change and Keep columns",
+    "caption": "Information architecture as messaging: eight services compressed into a See → Change → Keep story a non-specialist can repeat, instead of a flat service catalogue. Captured from the live site 2026-12-25; may have evolved since my role ended Jul 2025.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "LIVE_SITE_CAPTURE_2026_12_25_MOKSHYA_AI; DESIGN_MAY_HAVE_EVOLVED_SINCE_ROLE_MAR_2024_JUL_2025; NO_PERSONAL_DATA_OR_THIRD_PARTY_LOGOS",
+    "presentation": "Live site capture",
+    "capturedAt": "2026-12-25",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/mokshya-services-480-0834b92644e3.svg",
+        "width": 480,
+        "height": 333,
+        "bytes": 9702,
+        "sha256": "0834b92644e3a5a49663a27cbbd96ae59f2c15d55663c90959529bdc0a167e64"
+      },
+      {
+        "src": "/assets/images/evidence/mokshya-services-800-89a949a86219.svg",
+        "width": 800,
+        "height": 556,
+        "bytes": 21390,
+        "sha256": "89a949a86219de2c2f96a0dd8f4ad73a6fef71ee502cdc375cf826ee655dbb92"
+      },
+      {
+        "src": "/assets/images/evidence/mokshya-services-1240-6b0282feae31.svg",
+        "width": 1240,
+        "height": 861,
+        "bytes": 37945,
+        "sha256": "6b0282feae31dc50826cd01a5cfd6e53197e9ff5c973f3cceb794b9c6f5f944c"
+      },
+      {
+        "src": "/assets/images/evidence/mokshya-services-1920-d4e366b7de36.svg",
+        "width": 1920,
+        "height": 1333,
+        "bytes": 67476,
+        "sha256": "d4e366b7de36f01c310d787b219abcbf1c2b63ccc6b9100456a249479b073172"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/mokshya-services-social-1144157bed01.svg"
+  },
+  {
+    "id": "mokshya-method",
+    "project": "Mokshya.io",
+    "source": "artifacts/live-captures/mokshya/mokshya-method.png",
+    "source_sha256": "ae3e39f4abf756fe3be1872dfb965966dcb48e7a9d23e240745372a51440407c",
+    "alt": "'Six steps. The same every time.' — Discover, Classify, Rank, Check vendors, Plan, Prove shown as one arrow chain",
+    "caption": "The whole engagement reduced to six named steps in a single line — process transparency as the trust device for a topic buyers can't easily verify themselves. Captured from the live site 2026-12-25; may have evolved since my role ended Jul 2025.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "LIVE_SITE_CAPTURE_2026_12_25_MOKSHYA_AI; DESIGN_MAY_HAVE_EVOLVED_SINCE_ROLE_MAR_2024_JUL_2025; NO_PERSONAL_DATA_OR_THIRD_PARTY_LOGOS",
+    "presentation": "Live site capture",
+    "capturedAt": "2026-12-25",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/mokshya-method-480-ec1474df4b76.svg",
+        "width": 480,
+        "height": 333,
+        "bytes": 9206,
+        "sha256": "ec1474df4b766a293d2ad6c8b5ebdbccc1cbc0b4fa30f2328580b2f70ecadf52"
+      },
+      {
+        "src": "/assets/images/evidence/mokshya-method-800-1f9d55d43cee.svg",
+        "width": 800,
+        "height": 556,
+        "bytes": 19598,
+        "sha256": "1f9d55d43ceea6b33b755b28d782f2b52d42d9c46b103ba776754ce6ebbc6f98"
+      },
+      {
+        "src": "/assets/images/evidence/mokshya-method-1240-7881c3a809e1.svg",
+        "width": 1240,
+        "height": 861,
+        "bytes": 32981,
+        "sha256": "7881c3a809e18f773139d102db83c4a92713596506a2ffc28f5f3d785078bfc9"
+      },
+      {
+        "src": "/assets/images/evidence/mokshya-method-1920-f95f1aecfb65.svg",
+        "width": 1920,
+        "height": 1333,
+        "bytes": 56360,
+        "sha256": "f95f1aecfb655a63ec3222d6972aacb5c7a49331ebee2ee5ff0c78679e12f3f5"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/mokshya-method-social-0f3f27471354.svg"
+  },
+  {
+    "id": "mokshya-blog-how-we-work",
+    "project": "Mokshya.io",
+    "source": "artifacts/live-captures/mokshya/mokshya-blog-how-we-work.png",
+    "source_sha256": "63d800347fff4ac972dc64d6af3b63c232236a1ed782f8dc53ba9d5ae4e7b1b9",
+    "alt": "'Read before you plan.' blog list above the statement 'We are an engineering firm, not a research lab… we will never call a system unbreakable.'",
+    "caption": "Education as the funnel: \"Read before you plan\" plus an explicit anti-hype promise (\"never call a system unbreakable\") positions honesty as the differentiator in a fear-driven market. Captured from the live site 2026-12-25; may have evolved since my role ended Jul 2025.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "LIVE_SITE_CAPTURE_2026_12_25_MOKSHYA_AI; DESIGN_MAY_HAVE_EVOLVED_SINCE_ROLE_MAR_2024_JUL_2025; NO_PERSONAL_DATA_OR_THIRD_PARTY_LOGOS",
+    "presentation": "Live site capture",
+    "capturedAt": "2026-12-25",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/mokshya-blog-how-we-work-480-4fcd400da46a.svg",
+        "width": 480,
+        "height": 333,
+        "bytes": 14102,
+        "sha256": "4fcd400da46a85a70799e71c9994488b149c17a2bff10b9d38038e7fe098279d"
+      },
+      {
+        "src": "/assets/images/evidence/mokshya-blog-how-we-work-800-06b3ba570abf.svg",
+        "width": 800,
+        "height": 556,
+        "bytes": 28310,
+        "sha256": "06b3ba570abfe6f918cbc8be6ddfaf66394dcb4eea5c1ae98a55ffa49ac4c9b7"
+      },
+      {
+        "src": "/assets/images/evidence/mokshya-blog-how-we-work-1240-a06010a39a7f.svg",
+        "width": 1240,
+        "height": 861,
+        "bytes": 47877,
+        "sha256": "a06010a39a7f82eb9870e9111da917d813cd78ee51dff5f6831f81ce355413e0"
+      },
+      {
+        "src": "/assets/images/evidence/mokshya-blog-how-we-work-1920-b6cd018d8ec4.svg",
+        "width": 1920,
+        "height": 1333,
+        "bytes": 76260,
+        "sha256": "b6cd018d8ec498055e01bfd2ead2276f1b9eeb0000f0bdb79676136d7948a125"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/mokshya-blog-how-we-work-social-743a6757e205.svg"
+  },
+  {
+    "id": "mokshya-scan-cta-footer",
+    "project": "Mokshya.io",
+    "source": "artifacts/live-captures/mokshya/mokshya-scan-cta-footer.png",
+    "source_sha256": "88c15459d82d95f54e121b0819e924b99bc5702ea23decaf2ee42fa7b3918e6b",
+    "alt": "'Start with your own grade.' free-scan call to action above the Mokshya footer with full sitemap links",
+    "caption": "The page closes by returning to the same low-commitment entry point as the hero — your own grade — with \"talk to an engineer\" as the human fallback; the footer doubles as a plain-language sitemap. Captured from the live site 2026-12-25; may have evolved since my role ended Jul 2025.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "LIVE_SITE_CAPTURE_2026_12_25_MOKSHYA_AI; DESIGN_MAY_HAVE_EVOLVED_SINCE_ROLE_MAR_2024_JUL_2025; NO_PERSONAL_DATA_OR_THIRD_PARTY_LOGOS",
+    "presentation": "Live site capture",
+    "capturedAt": "2026-12-25",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/mokshya-scan-cta-footer-480-5b5a311e9c9a.svg",
+        "width": 480,
+        "height": 333,
+        "bytes": 8150,
+        "sha256": "5b5a311e9c9a7543d5602e62af3386dab9c8dfba240ec15b46f69df320a92335"
+      },
+      {
+        "src": "/assets/images/evidence/mokshya-scan-cta-footer-800-b2b625a6e3f4.svg",
+        "width": 800,
+        "height": 556,
+        "bytes": 18202,
+        "sha256": "b2b625a6e3f40f983f5ba04936412f0e4ad1cc88dea5f1d39673cc36f57a58c1"
+      },
+      {
+        "src": "/assets/images/evidence/mokshya-scan-cta-footer-1240-af3d0e2bd399.svg",
+        "width": 1240,
+        "height": 861,
+        "bytes": 33601,
+        "sha256": "af3d0e2bd399ccad899eb6383725fefde24c40989124b2e9328a70b205e47039"
+      },
+      {
+        "src": "/assets/images/evidence/mokshya-scan-cta-footer-1920-414593183ae6.svg",
+        "width": 1920,
+        "height": 1333,
+        "bytes": 60548,
+        "sha256": "414593183ae6f5b79087823f1c350deb339117a6aecbc420f6e982427853c2f2"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/mokshya-scan-cta-footer-social-f9e2bd53faa9.svg"
+  },
+  {
+    "id": "mokshya-mobile-hero",
+    "project": "Mokshya.io",
+    "source": "artifacts/live-captures/mokshya/mokshya-mobile-hero.png",
+    "source_sha256": "d16c59e261316178a3e41e8d7c7698772be6f92981179ac6fcb5a6b77689b2a1",
+    "alt": "Mokshya homepage on mobile: stacked headline, explanation, full-width domain input and 'Get your free grade' button",
+    "caption": "The same find/replace message and single action survive the small screen intact — headline, one explanation, one button, no competing CTAs. Captured from the live site 2026-12-25; may have evolved since my role ended Jul 2025.",
+    "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
+    "privacy_review": "LIVE_SITE_CAPTURE_2026_12_25_MOKSHYA_AI; DESIGN_MAY_HAVE_EVOLVED_SINCE_ROLE_MAR_2024_JUL_2025; NO_PERSONAL_DATA_OR_THIRD_PARTY_LOGOS",
+    "presentation": "Live site capture",
+    "capturedAt": "2026-12-25",
+    "variants": [
+      {
+        "src": "/assets/images/evidence/mokshya-mobile-hero-480-604f39a22b2e.svg",
+        "width": 480,
+        "height": 1039,
+        "bytes": 42937,
+        "sha256": "604f39a22b2ea773d313b0c315c67276fd3c2e2e15e15724690cc92f16af6697"
+      },
+      {
+        "src": "/assets/images/evidence/mokshya-mobile-hero-780-79d65f3acd2c.svg",
+        "width": 780,
+        "height": 1688,
+        "bytes": 76825,
+        "sha256": "79d65f3acd2c7373d381664c8ad4228f8639d158d4c1d8e0d4a9b6a8115812e7"
+      }
+    ],
+    "socialSrc": "/assets/images/evidence/mokshya-mobile-hero-social-19f3008c1ca8.svg"
   }
 ]

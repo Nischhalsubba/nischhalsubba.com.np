@@ -35,10 +35,6 @@ const PROJECT_IMAGES = {
     src: '/assets/images/project-sajilo-hq-cover.svg',
     alt: 'Sajilo HQ modular SaaS dashboard UX case study cover',
   },
-  '/project-splashnode.html': {
-    src: '/assets/images/project-splashnode-cover.svg',
-    alt: 'Splashnode technical website design and front-end case study cover',
-  },
   '/project-zapp.html': {
     src: '/assets/images/project-zapp-cover.svg',
     alt: 'Zapp Today delivery and scheduling mobile app case study cover',
@@ -50,22 +46,6 @@ const PROJECT_IMAGES = {
   '/project-pihub.html': {
     src: '/assets/images/project-pihub-cover.svg',
     alt: 'piHub fintech workflow and app experience case study cover',
-  },
-  '/project-grid-labs.html': {
-    src: '/assets/images/project-grid-labs-cover.svg',
-    alt: 'Grid Labs Hosting landing page and static front-end case study cover',
-  },
-  '/project-zakra-furniture.html': {
-    src: '/assets/images/project-zakra-furniture-cover.svg',
-    alt: 'Zakra Furniture WordPress starter website case study cover',
-  },
-  '/project-designerex.html': {
-    src: '/assets/images/project-designerex-cover.svg',
-    alt: 'Designerex luxury fashion marketplace design contribution case study cover',
-  },
-  '/project-sassboilerplate.html': {
-    src: '/assets/images/project-sassboilerplate-cover.svg',
-    alt: 'sassBoilerplate front-end toolkit and developer workflow case study cover',
   },
 };
 
