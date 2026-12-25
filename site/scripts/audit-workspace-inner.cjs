@@ -26,7 +26,7 @@ for (const route of inventory) {
   assert.equal((html.match(/<h1\b/g) || []).length, 1, route.file + ': one h1');
   assert.match(html, /class="skip-link"/);
   assert.match(html, /id="pill"/);
-  assert.match(html, /href="\/workspace-inner\/inner.css(\?[^"]*)?"/);
+  assert.match(html, /href="\/(workspace-inner\/inner.css|bundle-(inner|case|pages)-part1.css)(\?[^"]*)?"/);
   assert.match(html, /src="\/workspace-inner\/inner.js(\?[^"]*)?"/);
   assert.doesNotMatch(html, /(?:src|href)="\/(?:style\.css|script\.js)/);
   const main = html.match(/<main\b[\s\S]*?<\/main>/)[0];

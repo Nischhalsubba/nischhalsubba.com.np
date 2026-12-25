@@ -70,8 +70,10 @@ updateClock();
 setInterval(updateClock, 1000);
 
 if (document.querySelector('#contact-form')) {
-  const { initContactForm } = await import('/src/scripts/features/forms/contact-form.js');
-  initContactForm();
+  try {
+    const { initContactForm } = await import('/src/scripts/features/forms/contact-form.js');
+    initContactForm();
+  } catch { /* Native form POST remains as the fallback if the module is unavailable. */ }
 }
 
 /** Function contract: sizeWorkspace

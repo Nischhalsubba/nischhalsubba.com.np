@@ -25,7 +25,7 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
 .agent-main p,.agent-main li,.agent-main dd{font:400 16.5px/1.75 var(--sans);color:var(--soft)}
 .agent-main strong{color:var(--fg);font-weight:550}
 .agent-main a:not([class]){color:var(--blue);text-underline-offset:5px}
-.mono,.sec-label,.agent-kicker,.eyebrow{font:11px/1.6 var(--mono)!important;
+.mono,.sec-label,.agent-kicker,.eyebrow{font:12px/1.6 var(--mono)!important;
   letter-spacing:.1em;text-transform:uppercase;color:var(--muted)!important}
 
 /* ---- hero: left aligned, facts as hairline rows ---- */
@@ -716,7 +716,7 @@ figure.ed-browser{max-width:1120px}
   color:var(--fg)!important;max-width:460px!important;margin:0 0 40px}
 .flagship-case.case-etl .fs-etl-role{grid-area:role;border-top:1px solid var(--line);
   border-bottom:1px solid var(--line);padding:16px 0 14px;margin:0 0 36px!important;
-  font:11px/1.8 var(--mono)!important;letter-spacing:.08em;text-transform:uppercase;
+  font:12px/1.8 var(--mono)!important;letter-spacing:.08em;text-transform:uppercase;
   color:var(--muted)!important;max-width:440px}
 .flagship-case.case-etl .hero-actions{grid-area:actions;align-self:start;
   margin:0!important}

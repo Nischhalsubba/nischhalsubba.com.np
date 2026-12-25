@@ -164,10 +164,10 @@ function assertHtml(route, relativePath) {
   if (!workspace && /fonts\.googleapis\.com|fonts\.gstatic\.com/i.test(html)) fail(`${route} (${relativePath}) still loads remote Google Fonts.`);
   if (/i\.imgur\.com\/oFHdPUS/i.test(html)) fail(`${route} (${relativePath}) still loads the external portrait.`);
 
-  const hasWorkspaceStyles = stylesheets.some(h=>h.split('?')[0]==='/workspace-home/personal.css') || stylesheets.some(h=>h.split('?')[0]==='/preview/home-inline.css') /* preview-port: personal.css is bundled into home-inline.css */ || /<style data-workspace-inline="\/workspace-home\/personal\.css">[\s\S]+?<\/style>/.test(html);
+  const hasWorkspaceStyles = stylesheets.some(h=>h.split('?')[0]==='/workspace-home/personal.css') || stylesheets.some(h=>h.split('?')[0]==='/preview/home-inline.css') || stylesheets.some(h=>h.split('?')[0]==='/bundle-home-part1.css') /* preview-port: personal.css is bundled into home-inline.css */ || /<style data-workspace-inline="\/workspace-home\/personal\.css">[\s\S]+?<\/style>/.test(html);
   if (workspaceHome && (!html.includes('/workspace-home/personal.js') || !hasWorkspaceStyles)) fail(`${route} is missing the workspace runtime or stylesheet.`);
   if (workspaceHome && /(?:src|href)=["']https:\/\/fonts\.(?:googleapis|gstatic)\.com/i.test(html)) fail(`${route} loads a remote font resource.`);
-  if (workspaceInner && (!html.includes('/workspace-inner/inner.js') || !stylesheets.some(h=>h.split('?')[0]==='/workspace-inner/inner.css'))) fail(`${route} is missing the shared inner-page system.`);
+  if (workspaceInner && (!html.includes('/workspace-inner/inner.js') || !stylesheets.some(h=>['/workspace-inner/inner.css'].includes(h.split('?')[0])||/^\/bundle-(inner|case|pages)-part1\.css$/.test(h.split('?')[0])))) fail(`${route} is missing the shared inner-page system.`);
   const canonical = html.match(/<link\s+[^>]*rel=["']canonical["'][^>]*href=["']([^"']+)/i)?.[1];
   if (!canonical) fail(`${route} (${relativePath}) has no canonical URL.`);
   if (canonical?.endsWith('.html')) fail(`${route} (${relativePath}) has a .html canonical URL.`);

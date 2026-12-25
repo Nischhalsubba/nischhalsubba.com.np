@@ -111,3 +111,109 @@
   },{rootMargin:'100px'}).observe(work);
   cull();
 })();
+
+/* ===== TOP FIXES 2026-12-25: first-party analytics, sticky mobile CTA, type floor =====
+   Analytics: no cookies, no fingerprint, no third party. Events POST to the
+   existing first-party /api/analytics Worker endpoint (structured logs).
+   Only sends on the production host; elsewhere events queue on
+   window.__pvEvents for verification. Respects Do Not Track. */
+(function () {
+  var host = location.hostname;
+  var prod = host === 'nischhalsubba.com.np' || host === 'www.nischhalsubba.com.np';
+  var dnt = navigator.doNotTrack === '1' || window.doNotTrack === '1';
+  window.__pvEvents = window.__pvEvents || [];
+  function context() {
+    var p = location.pathname;
+    if (p === '/') return 'homepage';
+    if (/^\/project-/.test(p)) return 'case_study';
+    if (/^\/blog\//.test(p)) return 'article';
+    if (p === '/contact') return 'contact';
+    if (/service|designer|ux-design|figma|audit/.test(p)) return 'service';
+    return 'first_party';
+  }
+  function track(event) {
+    var payload = { event: event, path: location.pathname, context: context() };
+    window.__pvEvents.push(payload);
+    if (!prod || dnt) return;
+    try {
+      var body = JSON.stringify(payload);
+      if (navigator.sendBeacon) navigator.sendBeacon('/api/analytics', new Blob([body], { type: 'application/json' }));
+      else fetch('/api/analytics', { method: 'POST', headers: { 'content-type': 'application/json' }, body: body, keepalive: true }).catch(function () {});
+    } catch (e) { /* analytics must never break the page */ }
+  }
+  window.pvTrack = track;
+  track('page_view');
+  if (/^\/project-/.test(location.pathname)) track('project_view');
+
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a,button');
+    if (!a) return;
+    var href = a.getAttribute && (a.getAttribute('href') || '');
+    if (a.classList.contains('pv-demo-play') || a.classList.contains('pv-demo-open')) track('demo_open');
+    else if (/anytutor\.ai\/experts/.test(href)) track('booking_click');
+    else if (/resume|cv/i.test(href) && /\.pdf($|\?)/.test(href)) track('resume_download');
+    else if (/^https?:\/\//.test(href) && href.indexOf(location.host) === -1 && !/vercel\.app/.test(href)) track('external_profile_click');
+  }, true);
+
+  var form = document.querySelector('#contact-form');
+  if (form) {
+    var started = false;
+    form.addEventListener('focusin', function () { if (!started) { started = true; track('contact_start'); } });
+    form.addEventListener('submit', function () { track('contact_submit'); });
+  }
+
+  if (/^\/project-/.test(location.pathname)) {
+    var sent90 = false;
+    addEventListener('scroll', function () {
+      if (sent90) return;
+      var max = document.documentElement.scrollHeight - innerHeight;
+      if (max > 0 && scrollY / max > 0.9) { sent90 = true; track('scroll_depth'); }
+    }, { passive: true });
+  }
+
+  /* Sticky mobile CTA (home / projects / cases / services), dismissible */
+  var p = location.pathname;
+  var showSticky = p === '/' || p === '/projects' || /^\/project-/.test(p) || p === '/services';
+  var dismissed = false;
+  try { dismissed = sessionStorage.getItem('pv-cta-dismissed') === '1'; } catch (e) {}
+  if (showSticky && !dismissed && !document.querySelector('.pv-sticky-cta')) {
+    var bar = document.createElement('div');
+    bar.className = 'pv-sticky-cta';
+    bar.setAttribute('role', 'complementary');
+    bar.setAttribute('aria-label', 'Start a project');
+    bar.innerHTML = '<span class="pv-avail"><i></i>Available</span>' +
+      '<a class="pv-cta-btn pv-cta-primary" href="/contact">Start a project</a>' +
+      '<a class="pv-cta-btn pv-cta-ghost" href="https://anytutor.ai/experts/expert-816" target="_blank" rel="noopener">Book intro</a>' +
+      '<button class="pv-sticky-x" type="button" aria-label="Dismiss">×</button>';
+    document.body.appendChild(bar);
+    bar.querySelector('.pv-sticky-x').addEventListener('click', function () {
+      bar.classList.remove('is-on');
+      try { sessionStorage.setItem('pv-cta-dismissed', '1'); } catch (e) {}
+      setTimeout(function () { bar.remove(); }, 500);
+    });
+    var nearEnd = false;
+    var endEl = document.querySelector('#contact, footer');
+    if (endEl && 'IntersectionObserver' in window) {
+      new IntersectionObserver(function (es) { nearEnd = es[0].isIntersecting; update(); }).observe(endEl);
+    }
+    function update() { bar.classList.toggle('is-on', scrollY > 600 && !nearEnd); }
+    addEventListener('scroll', update, { passive: true });
+    update();
+  }
+
+  /* Type floor: real-content text below 12px -> 12px. Decorative Figma-panel
+     mimicry, nav tiles, kbd hints and aria-hidden subtrees are exempt. */
+  function floorType() {
+    var els = document.querySelectorAll('body *:not(script):not(style)');
+    for (var i = 0; i < els.length; i++) {
+      var el = els[i];
+      if (el.children.length || !el.textContent.trim()) continue;
+      if (el.closest('[aria-hidden="true"],nav,.fg-panel,.tb-bar,kbd,.workspace-zoom,.pv-sticky-cta')) continue;
+      var size = parseFloat(getComputedStyle(el).fontSize);
+      if (size && size < 12) el.style.setProperty('font-size','12px','important');
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', floorType);
+  else floorType();
+  addEventListener('load', function () { setTimeout(floorType, 800); });
+})();

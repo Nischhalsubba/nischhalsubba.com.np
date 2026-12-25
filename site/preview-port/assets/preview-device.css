@@ -37,7 +37,7 @@ body.pv-identity :focus-visible{outline:2px solid var(--blue);outline-offset:3px
 .pv-identity .agent-main a:not([class]){color:var(--blue);text-underline-offset:5px}
 .pv-identity .mono,.pv-identity .sec-label,.pv-identity .agent-kicker,
 .pv-identity .eyebrow,.pv-identity .agent-meta{
-  font:11px/1.6 var(--mono)!important;letter-spacing:.1em;text-transform:uppercase;
+  font:12px/1.6 var(--mono)!important;letter-spacing:.1em;text-transform:uppercase;
   color:var(--muted)!important}
 .pv-identity .agent-main h2{font-family:var(--title)!important;font-weight:550;
   letter-spacing:-.025em;line-height:1.18;text-transform:none!important;

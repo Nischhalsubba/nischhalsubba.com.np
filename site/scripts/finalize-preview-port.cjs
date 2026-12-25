@@ -19,10 +19,11 @@ const pages = [];
     else if (entry.name.endsWith('.html')) pages.push(path.join(rel, entry.name));
   }
 })(path.join(src, 'pages'), '');
-if (pages.length !== 55) throw new Error(`preview-port: expected 55 pages, found ${pages.length}`);
+const sitemapPages = pages.filter(p => p !== '404.html');
+if (sitemapPages.length !== 55) throw new Error(`preview-port: expected 55 sitemap pages, found ${sitemapPages.length}`);
 for (const page of pages) {
   const html = fs.readFileSync(path.join(src, 'pages', page), 'utf8');
-  if (/noindex/i.test(html)) throw new Error(`preview-port: ${page} contains noindex`);
+  if (page !== '404.html' && /noindex/i.test(html)) throw new Error(`preview-port: ${page} contains noindex`);
   if (/MAS DataHub|Orkest/i.test(html)) throw new Error(`preview-port: ${page} contains a retired/confidential name`);
   fs.mkdirSync(path.dirname(path.join(dist, page)), { recursive: true });
   fs.writeFileSync(path.join(dist, page), html);

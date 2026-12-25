@@ -17,7 +17,11 @@ import { onRequestOptions, onRequestPost } from '../functions/api/contact.js';
 import { LEGACY_REDIRECTS } from './generated/legacy-redirects.js';
 
 const ANALYTICS_EVENTS = new Set([
+  'page_view',
   'project_view',
+  'demo_open',
+  'booking_click',
+  'scroll_depth',
   'resume_download',
   'contact_start',
   'contact_submit',
@@ -141,7 +145,7 @@ async function recordAnalytics(request) {
   let pathName = '/';
   try {
     const candidate = new URL(String(payload?.path || '/'), 'https://portfolio.invalid').pathname;
-    if (ANALYTICS_PATHS.has(candidate)) pathName = candidate;
+    if (ANALYTICS_PATHS.has(candidate) || (/^\/[a-z0-9\-\/]*$/.test(candidate) && candidate.length < 120)) pathName = candidate;
   } catch { /* Unknown paths are aggregated at the root, never logged verbatim. */ }
   const context = ANALYTICS_CONTEXTS.has(payload?.context) ? payload.context : 'unknown';
   const metric = event === 'performance_metric' && ANALYTICS_METRICS.has(payload?.metric) ? payload.metric : '';

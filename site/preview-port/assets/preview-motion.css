@@ -154,3 +154,48 @@ footer a,.editorial-toc a,.pv-related a,.pv-demo-open{display:inline-flex;align-
 .tb-t,.tb-logo{min-width:44px;min-height:44px}
 /* navbar active tile: center the 36px visual tile inside the 44px hit area (was top-left, icon off-center by 4px) */
 .tb-tools .tb-act{width:36px;height:36px;transform:translate(calc(var(--ax,0px) + 4px),4px)}
+.tb-mp a[aria-current="page"]{background:linear-gradient(90deg,rgba(13,153,255,.2),rgba(13,153,255,0));box-shadow:inset 2px 0 0 #0D99FF}
+.tb-mp a[aria-current="page"] em{color:#0D99FF}
+
+/* ===== TOP FIXES 2026-12-25: hero CTA, sticky mobile CTA, a11y floor, 404 ===== */
+/* Hero conversion: availability + primary/secondary beside View case studies */
+.pv-hero-cta{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.pv-avail{display:inline-flex;align-items:center;gap:8px;font:12px/1.4 var(--mono,monospace);letter-spacing:.08em;text-transform:uppercase;color:#CFCFD5}
+.pv-avail i{width:8px;height:8px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 0 rgba(61,220,132,.55);animation:pvPulse 2.4s infinite}
+@keyframes pvPulse{0%{box-shadow:0 0 0 0 rgba(61,220,132,.55)}70%{box-shadow:0 0 0 9px rgba(61,220,132,0)}100%{box-shadow:0 0 0 0 rgba(61,220,132,0)}}
+.pv-cta-btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:999px;font:600 14px/1.2 Manrope,system-ui,sans-serif;text-decoration:none;transition:transform .3s var(--pm-ease,ease),box-shadow .3s,border-color .3s}
+.pv-cta-primary{background:#0D99FF;color:#04121f;box-shadow:0 8px 28px rgba(13,153,255,.35)}
+.pv-cta-primary:hover{transform:translateY(-2px);box-shadow:0 12px 34px rgba(13,153,255,.45)}
+.pv-cta-ghost{border:1px solid rgba(255,255,255,.28);color:#F2F2F5;background:rgba(7,7,10,.35)}
+.pv-cta-ghost:hover{transform:translateY(-2px);border-color:#FF6E28}
+@media(max-width:720px){.pv-hero-cta{order:3;width:100%}.pv-avail{width:100%}}
+/* Sticky mobile CTA: appears after hero, hides at contact/footer, dismissible */
+.pv-sticky-cta{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:90;display:none;align-items:center;gap:8px;padding:10px 12px;border:1px solid rgba(255,255,255,.16);border-radius:16px;background:rgba(10,10,14,.92);backdrop-filter:blur(14px);box-shadow:0 18px 44px rgba(0,0,0,.5);transform:translateY(140%);transition:transform .45s var(--pm-ease,ease)}
+.pv-sticky-cta.is-on{transform:none}
+.pv-sticky-cta .pv-avail{flex:1;min-width:0}
+.pv-sticky-cta .pv-cta-btn{padding:10px 14px;white-space:nowrap}
+.pv-sticky-x{flex:none;width:44px;height:44px;border:0;border-radius:12px;background:transparent;color:#A9A9B2;font-size:18px;cursor:pointer}
+@media(max-width:720px){.pv-sticky-cta{display:flex}}
+@media(max-width:430px){.pv-sticky-cta .pv-avail{display:none}.pv-sticky-cta .pv-cta-btn{flex:1;justify-content:center;padding-inline:8px}}
+/* A11y floor: real-content labels never below 12px (JS floors the rest) */
+.mono,.agent-kicker,.ed-step-index,.fs-strip-meta,.fs-phase,.pv-badge,.pv-index,.agent-meta,.eyebrow,.pillchip,.tx-lbl,.pv-toc-num,.pv-j-num,figcaption{font-size:12px}
+.pv-badge{line-height:1.5}
+/* Tap targets >=44px for real controls (inline text links keep inline exception) */
+.workspace-zoom{min-height:44px;padding-inline:16px}
+.tb-mb,.sh-rb,.sh-lk{min-width:44px;min-height:44px}
+.sh-rb,.sh-lk{display:inline-flex;align-items:center;justify-content:center}
+.resume-link{display:inline-flex;align-items:center;min-height:44px}
+.bracket-link{display:inline-flex;align-items:center;min-height:44px}
+.workspace-site-links a{min-height:44px;display:inline-flex;align-items:center}
+/* Custom 404 in homepage identity */
+.pv-404{max-width:1440px;margin:0 auto;padding:clamp(48px,9vh,110px) clamp(20px,5vw,64px) 90px}
+.pv-404 .pv-404-code{font-family:Doto,monospace;font-size:clamp(84px,16vw,190px);line-height:.95;color:#F2F2F5;margin:0}
+.pv-404-code b{color:#0D99FF;font-weight:400}.pv-404-code i{color:#FF6E28;font-style:normal}
+.pv-404 h1{font:800 clamp(30px,4.4vw,52px)/1.08 Manrope,system-ui,sans-serif;letter-spacing:-.04em;margin:18px 0 12px;color:#F2F2F5}
+.pv-404 p{max-width:560px;color:#9A9AA4;font-size:17px;line-height:1.65;margin:0 0 28px}
+.pv-404-links{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:44px}
+.pv-404-cases{border-top:1px solid rgba(255,255,255,.12)}
+.pv-404-cases a{display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:56px;padding:10px 2px;border-bottom:1px solid rgba(255,255,255,.12);color:#F2F2F5;text-decoration:none;font:600 17px Manrope,system-ui,sans-serif}
+.pv-404-cases a span{font:12px var(--mono,monospace);letter-spacing:.08em;text-transform:uppercase;color:#0D99FF}
+.pv-404-cases a:hover{color:#0D99FF}
+@media(prefers-reduced-motion:reduce){.pv-avail i{animation:none}.pv-sticky-cta,.pv-cta-btn{transition:none}}
