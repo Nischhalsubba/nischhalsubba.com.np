@@ -387,11 +387,11 @@
     "fileKey": "6SRJo2F3Dhu1js0c7CHwrb",
     "nodeId": "31:1490",
     "source": "artifacts/figma-exports/hamro-idea/6SRJo2F3Dhu1js0c7CHwrb/0-1/31-1490.png",
-    "source_sha256": "6d188f6598eb7db0262675b18f050444f2031bbbd4c6049080c2fe973608b278",
+    "source_sha256": "7093b346ea74c50691730ece50f00bc9ca69a7542561273da06bd33f9c2703eb",
     "alt": "Hamro Idea full contact page combines the contact introduction, message form, newsletter and footer.",
-    "caption": "Hamro Idea full contact page combines the contact introduction, message form, newsletter and footer. Full original Figma frame; design content is sample data.",
+    "caption": "Hamro Idea full contact page combines the contact introduction, message form, newsletter and footer. Full Figma frame at 2x; names, dates, statistics, testimonials and other design content are sample data, not verified results.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; HIRES_REEXPORT_2026_12_25; PLACEHOLDER_COPY_FIXED_IN_DUPLICATE",
     "presentation": "Complete original screen",
     "variants": [
       {
@@ -414,6 +414,34 @@
         "height": 2474,
         "bytes": 178334,
         "sha256": "2feeb192210b3ac0a615003c3d0eb84cf6c4801a375fb8d04c8e3cacfa104984"
+      },
+      {
+        "src": "/assets/images/evidence/hamro-idea-contact-form-480-3c5461635f6c.svg",
+        "width": 480,
+        "height": 958,
+        "bytes": 52686,
+        "sha256": "3c5461635f6c5c5fcbe98031712d1c444a9753954598e060edb2dfc483f08b3c"
+      },
+      {
+        "src": "/assets/images/evidence/hamro-idea-contact-form-800-3b607d0c50e7.svg",
+        "width": 800,
+        "height": 1596,
+        "bytes": 104205,
+        "sha256": "3b607d0c50e7e7bc08f768fca2d55ea15a6156a310ceb71d94a0d9fe06a7cede"
+      },
+      {
+        "src": "/assets/images/evidence/hamro-idea-contact-form-1240-f04edfd66ed3.svg",
+        "width": 1240,
+        "height": 2474,
+        "bytes": 183824,
+        "sha256": "f04edfd66ed3e03ccb9e363d02a5cd4e976919d10aec7e093477980340d09171"
+      },
+      {
+        "src": "/assets/images/evidence/hamro-idea-contact-form-1920-37ed5a09ad56.svg",
+        "width": 1920,
+        "height": 3831,
+        "bytes": 311464,
+        "sha256": "37ed5a09ad566bfde15065b32f43623524eba526e8262b713cda8c383087b5b5"
       }
     ],
     "socialSrc": "/assets/images/evidence/hamro-idea-contact-form-social-9582e95e807b.png"
@@ -1654,11 +1682,11 @@
     "fileKey": "6SRJo2F3Dhu1js0c7CHwrb",
     "nodeId": "2:261",
     "source": "artifacts/figma-exports/hamro-idea/6SRJo2F3Dhu1js0c7CHwrb/0-1/2-261.png",
-    "source_sha256": "3797361b33bbcb8c937cdaf60ee72d926355fe58de348ea69503256c96cd9f64",
+    "source_sha256": "0278d551e843956c795653e1f48e2c074e9439b2da4410542e4a8385ff948fe0",
     "alt": "Hamro Idea historical homepage connects positioning, services, selected-work examples, process and contact.",
-    "caption": "Hamro Idea historical homepage connects positioning, services, selected-work examples, process and contact. Full original Figma frame; design content is sample data.",
+    "caption": "Hamro Idea historical homepage connects positioning, services, selected-work examples, process and contact. Full Figma frame at 2x; names, dates, statistics, testimonials and other design content are sample data, not verified results.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; HIRES_REEXPORT_2026_12_25; PLACEHOLDER_COPY_FIXED_IN_DUPLICATE",
     "presentation": "Complete original screen",
     "variants": [
       {
@@ -1674,6 +1702,34 @@
         "height": 4096,
         "bytes": 316250,
         "sha256": "7ea731ecdd57048b04178b7f6232f4db237a9eb89ef33c43702b271904c5f6cb"
+      },
+      {
+        "src": "/assets/images/evidence/hamro-idea-home-480-e207778d8799.svg",
+        "width": 480,
+        "height": 2464,
+        "bytes": 153993,
+        "sha256": "e207778d8799919856b138be6b80c8bf390b756514f3b6535396bf254d33920e"
+      },
+      {
+        "src": "/assets/images/evidence/hamro-idea-home-800-41eeac85b7ae.svg",
+        "width": 800,
+        "height": 4107,
+        "bytes": 326105,
+        "sha256": "41eeac85b7ae85f11b7c6e3cfa0fd57d54d5631243eb3a49294223e88e661616"
+      },
+      {
+        "src": "/assets/images/evidence/hamro-idea-home-1240-62652a0d36bc.svg",
+        "width": 1240,
+        "height": 6366,
+        "bytes": 600636,
+        "sha256": "62652a0d36bc9956ee39b8c8b1cd41593f715a22720098ff231acc05f27ac532"
+      },
+      {
+        "src": "/assets/images/evidence/hamro-idea-home-1920-120f9d8b7cd6.svg",
+        "width": 1920,
+        "height": 9857,
+        "bytes": 644456,
+        "sha256": "120f9d8b7cd6938fa9cf786aee823f341ebd3756729fa1bad4f402f719995b79"
       }
     ],
     "socialSrc": "/assets/images/evidence/hamro-idea-home-social-c9bf42c75cf8.png"
@@ -1684,11 +1740,11 @@
     "fileKey": "6SRJo2F3Dhu1js0c7CHwrb",
     "nodeId": "31:526",
     "source": "artifacts/figma-exports/hamro-idea/6SRJo2F3Dhu1js0c7CHwrb/0-1/31-526.png",
-    "source_sha256": "c61fd2fe1e097c42939a56569ebd0192e3b7737a45bdcd19953423c086cf0a3c",
+    "source_sha256": "9ecc8bccc383d352167db4bfc9ccc3487dceab133067e2da3c5e3f9b12cd819e",
     "alt": "Hamro Idea historical About page presents studio positioning, team imagery and working principles.",
-    "caption": "Hamro Idea historical About page presents studio positioning, team imagery and working principles. Full original Figma frame; design content is sample data.",
+    "caption": "Hamro Idea historical About page presents studio positioning, team imagery and working principles. Full Figma frame at 2x; names, dates, statistics, testimonials and other design content are sample data, not verified results.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; HIRES_REEXPORT_2026_12_25; PLACEHOLDER_COPY_FIXED_IN_DUPLICATE",
     "presentation": "Complete original screen",
     "variants": [
       {
@@ -1711,6 +1767,34 @@
         "height": 4096,
         "bytes": 264398,
         "sha256": "7190a1b833f836ce6aa00eea2b971733412fff93c13b0170956bdbecd3790d66"
+      },
+      {
+        "src": "/assets/images/evidence/hamro-idea-about-480-9fdd79da7b55.svg",
+        "width": 480,
+        "height": 2235,
+        "bytes": 126361,
+        "sha256": "9fdd79da7b551386fae8fc3cc2aef5a04d373c6afd0e96025766376378fb620f"
+      },
+      {
+        "src": "/assets/images/evidence/hamro-idea-about-800-31949862621f.svg",
+        "width": 800,
+        "height": 3724,
+        "bytes": 251737,
+        "sha256": "31949862621f30eaebf39cb5d02dd9fcf7c35c1b0e47d86cdfe3e095f627d135"
+      },
+      {
+        "src": "/assets/images/evidence/hamro-idea-about-1240-d5e5945e3512.svg",
+        "width": 1240,
+        "height": 5773,
+        "bytes": 431344,
+        "sha256": "d5e5945e3512ee7730cbcb9001f8d0a3021aaa29e6c36aecd92bb538c8c9b5f8"
+      },
+      {
+        "src": "/assets/images/evidence/hamro-idea-about-1920-89d822786ef8.svg",
+        "width": 1920,
+        "height": 8939,
+        "bytes": 600640,
+        "sha256": "89d822786ef8a8786da8306d8b37c54d42bde03f6fff9cf54dac556d3b10de82"
       }
     ],
     "socialSrc": "/assets/images/evidence/hamro-idea-about-social-ad1ab80fb641.png"
@@ -1721,11 +1805,11 @@
     "fileKey": "6SRJo2F3Dhu1js0c7CHwrb",
     "nodeId": "31:1671",
     "source": "artifacts/figma-exports/hamro-idea/6SRJo2F3Dhu1js0c7CHwrb/0-1/31-1671.png",
-    "source_sha256": "963359373b1cf62bcc8c3cf1189a5f4900172b735836364dd3632ae4ac67a9ef",
+    "source_sha256": "97d9b8d749101235e173b487efb475e174eec6e315d85ea04d02d41bb217befa",
     "alt": "Hamro Idea historical services page organizes the studio offer into design and development disciplines.",
-    "caption": "Hamro Idea historical services page organizes the studio offer into design and development disciplines. Full original Figma frame; design content is sample data.",
+    "caption": "Hamro Idea historical services page organizes the studio offer into design and development disciplines. Full Figma frame at 2x; names, dates, statistics, testimonials and other design content are sample data, not verified results.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; HIRES_REEXPORT_2026_12_25; PLACEHOLDER_COPY_FIXED_IN_DUPLICATE",
     "presentation": "Complete original screen",
     "variants": [
       {
@@ -1748,6 +1832,34 @@
         "height": 4096,
         "bytes": 386930,
         "sha256": "b841e913956f2448656392e519d980d456ea5683cf100486981339d51adf6391"
+      },
+      {
+        "src": "/assets/images/evidence/hamro-idea-services-480-6f6cadce7a84.svg",
+        "width": 480,
+        "height": 1966,
+        "bytes": 123665,
+        "sha256": "6f6cadce7a843af8221e04a672fdadd926e9b44a6666ac320a5331e9da10321f"
+      },
+      {
+        "src": "/assets/images/evidence/hamro-idea-services-800-1fcbfd26f60b.svg",
+        "width": 800,
+        "height": 3276,
+        "bytes": 266921,
+        "sha256": "1fcbfd26f60b9c0e95b3ca77e877b7677d234b2f01dc461212a65624edd11406"
+      },
+      {
+        "src": "/assets/images/evidence/hamro-idea-services-1240-e4c74e348923.svg",
+        "width": 1240,
+        "height": 5078,
+        "bytes": 491880,
+        "sha256": "e4c74e3489234a594c326c5dded2b176e1fb5d04eae20264704648603d998e15"
+      },
+      {
+        "src": "/assets/images/evidence/hamro-idea-services-1920-125f244282ff.svg",
+        "width": 1920,
+        "height": 7863,
+        "bytes": 622424,
+        "sha256": "125f244282ff777de5f5024f7eadb1df1cb63ba1b2cf91465bdfeb845208ee2f"
       }
     ],
     "socialSrc": "/assets/images/evidence/hamro-idea-services-social-92824879cd35.png"
@@ -2138,11 +2250,11 @@
     "fileKey": "6SRJo2F3Dhu1js0c7CHwrb",
     "nodeId": "31:953",
     "source": "artifacts/figma-exports/hamro-idea/6SRJo2F3Dhu1js0c7CHwrb/0-1/31-953.png",
-    "source_sha256": "64f2a2813730065a06badb96d411d2bd74adbc6bf91661b35ff1d810820fadb0",
+    "source_sha256": "ec39c027bd1a4309308155fa355d353173dba5894af58c22e43a12ccd1c40df2",
     "alt": "Hamro Idea historical blog index presents article previews and a route into longer design content.",
-    "caption": "Hamro Idea historical blog index presents article previews and a route into longer design content. Complete original Figma frame; design content is sample data.",
+    "caption": "Hamro Idea historical blog index presents article previews and a route into longer design content. Full Figma frame at 2x; names, dates, statistics, testimonials and other design content are sample data, not verified results.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; HIRES_REEXPORT_2026_12_25; PLACEHOLDER_COPY_FIXED_IN_DUPLICATE",
     "presentation": "Complete original screen",
     "variants": [
       {
@@ -2165,6 +2277,34 @@
         "height": 4096,
         "bytes": 378212,
         "sha256": "55e23a6161418796a97e0083902e0a0e85dddd24b771318c9e0dec582d603cff"
+      },
+      {
+        "src": "/assets/images/evidence/hamro-idea-blog-480-ab3db80fd5c0.svg",
+        "width": 480,
+        "height": 1697,
+        "bytes": 103641,
+        "sha256": "ab3db80fd5c01cb4fef00388b90059ea6b90637c07f5bfab9942e4aded0510f0"
+      },
+      {
+        "src": "/assets/images/evidence/hamro-idea-blog-800-8c2aa526197c.svg",
+        "width": 800,
+        "height": 2828,
+        "bytes": 222585,
+        "sha256": "8c2aa526197c1ec331a24a5be4217e37d91a6b96566c2c59d439f93873fdf3e4"
+      },
+      {
+        "src": "/assets/images/evidence/hamro-idea-blog-1240-88cd20e044ab.svg",
+        "width": 1240,
+        "height": 4383,
+        "bytes": 416828,
+        "sha256": "88cd20e044ab0a2a802d0a221d2d4099eaea77a1f14b7bf09594898c27330eb0"
+      },
+      {
+        "src": "/assets/images/evidence/hamro-idea-blog-1920-5943635063c4.svg",
+        "width": 1920,
+        "height": 6787,
+        "bytes": 615140,
+        "sha256": "5943635063c476c195ac62ea63abb0ee2f068424b8f4bb17f356d60d23c1f0d2"
       }
     ],
     "socialSrc": "/assets/images/evidence/hamro-idea-blog-social-dc2e1c61cb77.png"
@@ -2175,11 +2315,11 @@
     "fileKey": "6SRJo2F3Dhu1js0c7CHwrb",
     "nodeId": "31:1238",
     "source": "artifacts/figma-exports/hamro-idea/6SRJo2F3Dhu1js0c7CHwrb/0-1/31-1238.png",
-    "source_sha256": "9d132be415fc020ce90df88efcb42547ab968a35e60f6353b03ce035fba727eb",
+    "source_sha256": "b1056b9b5f4e79d534779c520820bdc9b9ce0ca464c804ddcde6b64b2596173c",
     "alt": "Hamro Idea historical article layout connects a long-form design explanation with related reading.",
-    "caption": "Hamro Idea historical article layout connects a long-form design explanation with related reading. Complete original Figma frame; design content is sample data.",
+    "caption": "Hamro Idea historical article layout connects a long-form design explanation with related reading. Full Figma frame at 2x; names, dates, statistics, testimonials and other design content are sample data, not verified results.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; HIRES_REEXPORT_2026_12_25; PLACEHOLDER_COPY_FIXED_IN_DUPLICATE",
     "presentation": "Complete original screen",
     "variants": [
       {
@@ -2202,6 +2342,34 @@
         "height": 4096,
         "bytes": 338362,
         "sha256": "555705f3ce5d9221fd5a6af51fc1d79b4dee2c459e064c19eb6fa799817e68f0"
+      },
+      {
+        "src": "/assets/images/evidence/hamro-idea-blog-detail-480-f3e32fd07685.svg",
+        "width": 480,
+        "height": 1985,
+        "bytes": 113833,
+        "sha256": "f3e32fd076853632d0f5513d73a4191f3f6c11761d4980ca0d4aae9d1d20d719"
+      },
+      {
+        "src": "/assets/images/evidence/hamro-idea-blog-detail-800-ffba00dd87a6.svg",
+        "width": 800,
+        "height": 3308,
+        "bytes": 259469,
+        "sha256": "ffba00dd87a6f02562e85064ffaa236b4dae72174d5ee038d33dbcd14f3ef31c"
+      },
+      {
+        "src": "/assets/images/evidence/hamro-idea-blog-detail-1240-af5e4b7cd135.svg",
+        "width": 1240,
+        "height": 5128,
+        "bytes": 472104,
+        "sha256": "af5e4b7cd135891cfafd88f0cf669762701a504adb1fcf02d0de069ee758c25c"
+      },
+      {
+        "src": "/assets/images/evidence/hamro-idea-blog-detail-1920-0bb96683ef51.svg",
+        "width": 1920,
+        "height": 7940,
+        "bytes": 634588,
+        "sha256": "0bb96683ef51b0ed15ba7be67e7a6bde76a1ce46af6f1cb4a113a32bc7cb0814"
       }
     ],
     "socialSrc": "/assets/images/evidence/hamro-idea-blog-detail-social-21247294239d.png"
@@ -2212,11 +2380,11 @@
     "fileKey": "6SRJo2F3Dhu1js0c7CHwrb",
     "nodeId": "31:2022",
     "source": "artifacts/figma-exports/hamro-idea/6SRJo2F3Dhu1js0c7CHwrb/0-1/31-2022.png",
-    "source_sha256": "dd8dbba144bad6e1cee9fb3d0e7fa14f67384bd87d4d6998f8e02e0210f49936",
+    "source_sha256": "6fe2d041abb59de73389f5d7f46768d94d495ea9d01de671e241cca72d9bc58b",
     "alt": "Hamro Idea historical project index introduces work through a repeatable project-card structure.",
-    "caption": "Hamro Idea historical project index introduces work through a repeatable project-card structure. Complete original Figma frame; design content is sample data.",
+    "caption": "Hamro Idea historical project index introduces work through a repeatable project-card structure. Full Figma frame at 2x; names, dates, statistics, testimonials and other design content are sample data, not verified results.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; HIRES_REEXPORT_2026_12_25; PLACEHOLDER_COPY_FIXED_IN_DUPLICATE",
     "presentation": "Complete original screen",
     "variants": [
       {
@@ -2239,6 +2407,34 @@
         "height": 4096,
         "bytes": 343846,
         "sha256": "6086bcbd2646c2da1b2fc7185e921e97d0a3df24469a4b18a7d39bfa5682c50a"
+      },
+      {
+        "src": "/assets/images/evidence/hamro-idea-project-list-480-ef1c6ad2e491.svg",
+        "width": 480,
+        "height": 1615,
+        "bytes": 82593,
+        "sha256": "ef1c6ad2e49158369a0ab5569e7e3c3366813d021283b254ead621614c9e5abe"
+      },
+      {
+        "src": "/assets/images/evidence/hamro-idea-project-list-800-686208136d3e.svg",
+        "width": 800,
+        "height": 2692,
+        "bytes": 177805,
+        "sha256": "686208136d3e2c300b696dd51ea1fcfa1708a28fc441619dfcd8d7ba42f5e8f3"
+      },
+      {
+        "src": "/assets/images/evidence/hamro-idea-project-list-1240-82eb0aa4ac6d.svg",
+        "width": 1240,
+        "height": 4173,
+        "bytes": 330204,
+        "sha256": "82eb0aa4ac6df0de55e79aa980880179071882c6d64738b4cdc9daad956a63ac"
+      },
+      {
+        "src": "/assets/images/evidence/hamro-idea-project-list-1920-926bbd83de80.svg",
+        "width": 1920,
+        "height": 6461,
+        "bytes": 570196,
+        "sha256": "926bbd83de8064de7df78d5b77540deabb2038c107f7344d3b9e585694eec6c3"
       }
     ],
     "socialSrc": "/assets/images/evidence/hamro-idea-project-list-social-d67f386256f6.png"
@@ -2249,11 +2445,11 @@
     "fileKey": "6SRJo2F3Dhu1js0c7CHwrb",
     "nodeId": "31:2342",
     "source": "artifacts/figma-exports/hamro-idea/6SRJo2F3Dhu1js0c7CHwrb/0-1/31-2342.png",
-    "source_sha256": "85ff96501e0a59faab249967b1a1656d87fd13ffda9f9f66a6d7f83c0844f732",
+    "source_sha256": "c254c94b290b8473481e8d936c2c76e938b17da085ef22ac4ce8ff1c2b4ea453",
     "alt": "Hamro Idea historical project-detail layout presents a sample software project in greater depth.",
-    "caption": "Hamro Idea historical project-detail layout presents a sample software project in greater depth. Complete original Figma frame; design content is sample data.",
+    "caption": "Hamro Idea historical project-detail layout presents a sample software project in greater depth. Full Figma frame at 2x; names, dates, statistics, testimonials and other design content are sample data, not verified results.",
     "permission": "OWNER_AUTHORIZED_REVIEW_BRANCH",
-    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04",
+    "privacy_review": "OWNER_CONFIRMED_DUMMY_DATA_NO_NDA_2026_11_04; HIRES_REEXPORT_2026_12_25; PLACEHOLDER_COPY_FIXED_IN_DUPLICATE",
     "presentation": "Complete original screen",
     "variants": [
       {
@@ -2276,6 +2472,34 @@
         "height": 4096,
         "bytes": 351168,
         "sha256": "b31bf4d0fcc2f249b1774a65a0663261fb5c05eb438b35d6562820e7c02811a8"
+      },
+      {
+        "src": "/assets/images/evidence/hamro-idea-project-detail-480-e293a94248a5.svg",
+        "width": 480,
+        "height": 2070,
+        "bytes": 146505,
+        "sha256": "e293a94248a543ffcd10a5b259c2e17c11b2b609fda8455f123735de4687eb7d"
+      },
+      {
+        "src": "/assets/images/evidence/hamro-idea-project-detail-800-466089657285.svg",
+        "width": 800,
+        "height": 3451,
+        "bytes": 287825,
+        "sha256": "466089657285c0b09c54597394b99973449c87f1425ce0327066a612aea72008"
+      },
+      {
+        "src": "/assets/images/evidence/hamro-idea-project-detail-1240-c5628942436d.svg",
+        "width": 1240,
+        "height": 5348,
+        "bytes": 508020,
+        "sha256": "c5628942436d6bcc54ab4174d2cc00e83967a6c12c76c90db22591cca3ebbd21"
+      },
+      {
+        "src": "/assets/images/evidence/hamro-idea-project-detail-1920-f3af1c556921.svg",
+        "width": 1920,
+        "height": 8281,
+        "bytes": 620364,
+        "sha256": "f3af1c5569219d069f22919c476a593df8db9f6a12d86c8479da2de9225ff87c"
       }
     ],
     "socialSrc": "/assets/images/evidence/hamro-idea-project-detail-social-13b63ba4b2f9.png"
