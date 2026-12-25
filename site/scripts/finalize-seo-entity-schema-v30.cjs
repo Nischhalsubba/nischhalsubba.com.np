@@ -31,7 +31,9 @@ const verifiedProfiles = [
   'https://app.uxcel.com/ux/nischhal',
   'https://contra.com/nischhal',
   'https://dribbble.com/Nischhal',
-  'https://x.com/imnischhal',
+  'https://x.com/Nischhalsubba',
+  'https://himalayas.app/@nischhalrajsubba',
+  'https://www.producthunt.com/@nischhalsubba',
 ];
 
 /**
