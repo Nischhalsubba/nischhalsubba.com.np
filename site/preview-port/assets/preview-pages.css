@@ -1,0 +1,141 @@
+/* PREVIEW ONLY — Services / Blog / Articles / Landing / Privacy.
+   Same pv-identity frame as Projects/About/Contact (preview-device.css):
+   flat dotted canvas, one gutter, hairlines, Manrope titles, mono labels.
+   No glass, no gradients, no pills. Native scroll. */
+.pv-page .agent-page-hero-grid{grid-template-columns:minmax(0,8fr) minmax(0,4fr)}
+.pv-page .agent-page-hero h1{font-family:var(--title);font-weight:550;letter-spacing:-.035em;
+  line-height:1.08;font-size:clamp(40px,5.4vw,76px)!important;text-transform:none!important;max-width:1020px}
+.pv-page .agent-page-intro{align-self:end;max-width:460px;font-size:16.5px!important;line-height:1.75!important;color:var(--soft)}
+.pv-page .agent-section-head,.pv-page .section-header{max-width:820px;margin-bottom:8px}
+.pv-page .nrs-editorial-list{list-style:none;padding:0;margin:28px 0;display:grid}
+.pv-page .nrs-editorial-list>li{padding:16px 4px;border-top:1px solid var(--line);margin:0!important;font-size:15.5px}
+.pv-page .nrs-editorial-list>li:last-child{border-bottom:1px solid var(--line)}
+.pv-page .agent-btn,.pv-page .workspace-button,.pv-page .agent-service-link,.pv-page .bracket-link{
+  display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 0 6px;
+  border:0;border-bottom:1px solid var(--blue);background:none;color:var(--fg);
+  font:500 15px var(--sans);letter-spacing:0;text-transform:none;text-decoration:none!important}
+.pv-page .agent-btn:hover,.pv-page .workspace-button:hover,.pv-page .agent-service-link:hover{color:var(--blue);background:none;transform:none}
+.pv-page .agent-btn:after,.pv-page .agent-service-link:after,.pv-page .bracket-link:after{content:"↗";font-size:15px;margin-left:2px}
+
+/* ---- SERVICES: numbered hairline index, not glass cards ---- */
+.pv-services .agent-service-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(48px,6vw,96px)}
+.pv-services .agent-service{display:grid;grid-template-columns:56px minmax(0,1fr);gap:8px 20px;
+  padding:34px 4px 30px!important;border:0!important;border-top:1px solid var(--line)!important;
+  background:none!important;backdrop-filter:none;clip-path:none;transition:transform .4s cubic-bezier(.22,1,.36,1)}
+.pv-services .agent-service:before{display:none}
+.pv-services .agent-service:hover{transform:translateX(6px)}
+.pv-services .agent-service>.agent-meta{font-family:var(--dotf)!important;font-weight:900;
+  font-size:16px!important;letter-spacing:.06em;color:var(--blue)!important;padding-top:8px}
+.pv-services .agent-service h2{font-size:clamp(24px,2.4vw,32px);margin:0 0 12px}
+.pv-services .agent-service p{font-size:15.5px;max-width:52ch;margin:0}
+.pv-services .agent-service-actions{display:flex;flex-wrap:wrap;gap:10px 40px;align-items:center;margin-top:22px}
+.pv-services .agent-service-proof{font:11px var(--mono);letter-spacing:.08em;text-transform:uppercase;
+  color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line-strong);padding-bottom:5px}
+.pv-services .agent-service-proof:hover{color:var(--blue);border-bottom-color:var(--blue)}
+
+/* capabilities (services + landing): hairline columns, dotted numerals */
+.pv-page .agent-capabilities{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;
+  border-top:1px solid var(--line);margin-top:32px}
+.pv-page .agent-capability{padding:30px 30px 12px 0!important;border:0!important;background:none!important;
+  backdrop-filter:none;clip-path:none}
+.pv-page .agent-capability+.agent-capability{border-left:1px solid var(--line)!important;padding-left:30px!important}
+.pv-page .agent-capability .agent-meta{font-family:var(--dotf)!important;font-weight:900;
+  font-size:15px!important;letter-spacing:.06em;color:var(--blue)!important}
+.pv-page .agent-capability h3{font-size:23px;margin:18px 0 12px}
+.pv-page .agent-capability p{font-size:15px}
+.pv-page .nrs-service-detail-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);
+  gap:32px clamp(48px,7vw,112px);align-items:start}
+.pv-page .nrs-service-detail-grid h2{margin-top:14px}
+.pv-page .nrs-work-card{display:flex;flex-direction:column;border:0!important;border-top:1px solid var(--line)!important;
+  background:none!important;padding-top:22px;text-decoration:none;transition:transform .45s cubic-bezier(.22,1,.36,1)}
+.pv-page .nrs-work-card:hover{transform:translateY(-3px)}
+.pv-page .nrs-work-card-media{position:relative;overflow:hidden;aspect-ratio:16/10;
+  border:1px solid var(--line);border-radius:10px;background:#0B0B0F!important}
+.pv-page .nrs-work-card-copy{padding:22px 0 0}
+.pv-page .nrs-work-card-copy h3{font-size:clamp(24px,2.2vw,30px);margin:12px 0 10px}
+.pv-page .nrs-work-card:hover h3{color:var(--blue)}
+
+/* ---- BLOG index: dotted short title like Projects, editorial cards ---- */
+.pv-blog .agent-page-hero{padding:84px 0 56px!important}
+.pv-blog .agent-page-hero h1{font-family:var(--dotf);font-weight:900;text-transform:uppercase!important;
+  letter-spacing:.02em;line-height:1.04;font-size:clamp(42px,6vw,88px)!important;max-width:980px}
+.pv-blog .agent-page-intro{max-width:620px;margin-top:26px}
+.pv-blog .workspace-blog-feature{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);
+  gap:32px clamp(48px,6vw,96px);align-items:center;padding:64px 0;border-bottom:1px solid var(--line)}
+.pv-blog .workspace-blog-feature h2{font-size:clamp(30px,3.6vw,48px)}
+.pv-page .workspace-story-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:56px 40px;margin-top:40px}
+.pv-page .workspace-story-card{display:flex;flex-direction:column;border:0!important;
+  border-top:1px solid var(--line)!important;background:none!important;padding-top:22px;
+  text-decoration:none!important;color:var(--fg);transition:transform .45s cubic-bezier(.22,1,.36,1)}
+.pv-page .workspace-story-card:hover{transform:translateY(-3px);border-color:var(--line)!important}
+.pv-page .workspace-story-image{position:relative;overflow:hidden;aspect-ratio:16/10;
+  border:1px solid var(--line);border-radius:10px;background:#0B0B0F;transition:border-color .35s}
+.pv-page .workspace-story-card:hover .workspace-story-image{border-color:rgba(13,153,255,.55)}
+.pv-page .workspace-story-image img{width:100%;height:100%;object-fit:cover;display:block}
+.pv-page .workspace-story-image>span{position:absolute;top:12px;right:14px;color:var(--fg);font-size:16px}
+.pv-page .workspace-story-copy{padding:22px 0 0;display:flex;flex-direction:column;align-items:flex-start}
+.pv-page .workspace-story-copy h3{font-size:clamp(22px,2vw,28px);margin:14px 0 10px}
+.pv-page .workspace-story-card:hover h3{color:var(--blue)}
+.pv-page .workspace-story-copy p{font-size:15px;max-width:52ch;margin:0}
+.pv-blog .pv-index{font:11px var(--mono);color:var(--muted);margin-right:14px}
+
+/* ---- ARTICLE: reading column, hairline TOC, thin evidence frames ---- */
+.pv-article .agent-page-hero{padding:84px 0 48px!important}
+.pv-article .agent-page-hero h1{max-width:980px}
+.pv-article .agent-page-intro{max-width:720px;margin-top:26px;font-size:18px!important}
+.pv-article .editorial-byline{display:flex;gap:10px 32px;flex-wrap:wrap;margin-top:36px;padding-top:18px;
+  border-top:1px solid var(--line);font:11px/1.7 var(--mono);letter-spacing:.08em;
+  text-transform:uppercase;color:var(--muted)}
+.pv-article .editorial-byline a{color:var(--fg);text-decoration:none;border-bottom:1px solid var(--blue);padding-bottom:3px}
+.pv-article .editorial-toc{padding:28px 0 8px;border:0;border-bottom:1px solid var(--line);background:none;max-width:920px}
+.pv-article .editorial-toc ul{list-style:none;padding:0;margin:18px 0 0;display:grid}
+.pv-article .editorial-toc li{border-top:1px solid var(--line);margin:0!important}
+.pv-article .editorial-toc a{display:flex;gap:20px;align-items:baseline;padding:15px 4px;min-height:44px;
+  color:var(--soft);text-decoration:none;font:550 18px/1.4 var(--title);letter-spacing:-.015em}
+.pv-article .editorial-toc a:hover{color:var(--blue)}
+.pv-article .editorial-toc .pv-toc-num{font:11px var(--mono);color:var(--muted);flex:none}
+.pv-article .editorial-section{max-width:920px}
+.pv-article .editorial-section p{max-width:68ch}
+.pv-article .editorial-section p:first-of-type{font-size:18px;line-height:1.7;color:var(--fg)}
+.pv-page .workspace-evidence-figure{margin:36px 0;border:1px solid var(--line);border-radius:10px;
+  overflow:hidden;background:#0B0B0F}
+.pv-page .workspace-evidence-figure img{display:block;width:100%;height:auto}
+.pv-page .workspace-evidence-figure figcaption{padding:14px 18px;color:var(--muted);
+  font:12.5px/1.65 var(--sans);border-top:1px solid var(--line)}
+.pv-article .workspace-evidence-source{font:11px var(--mono);letter-spacing:.08em;
+  text-transform:uppercase;color:var(--muted)}
+
+/* ---- PRIVACY: numbered hairline rows ---- */
+.pv-privacy .nrs-privacy-v4{max-width:920px;display:grid}
+.pv-privacy .nrs-privacy-v4 article{display:grid;grid-template-columns:200px minmax(0,1fr);
+  gap:12px clamp(32px,5vw,72px);padding:34px 4px;border-top:1px solid var(--line)}
+.pv-privacy .nrs-privacy-v4 article:last-child{border-bottom:1px solid var(--line)}
+.pv-privacy .nrs-privacy-v4 .agent-meta{color:var(--warm)!important;padding-top:8px}
+.pv-privacy .nrs-privacy-v4 h2{font-size:26px;margin:0 0 12px}
+.pv-privacy .nrs-privacy-v4 p{font-size:15.5px;max-width:64ch}
+
+/* ---- responsive ---- */
+@media(max-width:1080px){
+  .pv-page .workspace-story-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pv-services .agent-service-grid{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:860px){
+  .pv-page .agent-page-hero-grid{grid-template-columns:minmax(0,1fr);gap:28px}
+  .pv-page .agent-capabilities{grid-template-columns:minmax(0,1fr)}
+  .pv-page .agent-capability{padding:24px 0 6px!important}
+  .pv-page .agent-capability+.agent-capability{border-left:0!important;padding-left:0!important;
+    border-top:1px solid var(--line)}
+  .pv-page .nrs-service-detail-grid{grid-template-columns:minmax(0,1fr)}
+  .pv-blog .workspace-blog-feature{grid-template-columns:minmax(0,1fr);padding:48px 0}
+  .pv-page .workspace-story-grid{grid-template-columns:minmax(0,1fr);gap:44px}
+  .pv-privacy .nrs-privacy-v4 article{grid-template-columns:minmax(0,1fr)}
+  .pv-services .agent-service{grid-template-columns:44px minmax(0,1fr)}
+}
+@media (prefers-reduced-motion:reduce){
+  .pv-page .workspace-story-card,.pv-page .nrs-work-card,.pv-services .agent-service{transition:none}
+  .pv-page .workspace-story-card:hover,.pv-page .nrs-work-card:hover,
+  .pv-services .agent-service:hover{transform:none}
+}
+.pv-privacy .nrs-privacy-v4 .agent-meta{grid-column:1;grid-row:1/span 4}
+.pv-privacy .nrs-privacy-v4 article>*:not(.agent-meta){grid-column:2}
+@media(max-width:860px){.pv-privacy .nrs-privacy-v4 article>*{grid-column:1!important}}

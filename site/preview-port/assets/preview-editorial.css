@@ -1,0 +1,1022 @@
+/* PREVIEW ONLY — editorial detail pages. Homepage tokens, nothing else.
+   No sticky, no reveal, no gradients, no glass, no pills. Native scroll. */
+:root{
+  --bg:#07070A; --fg:#F4F4F2; --muted:#9C9CA6; --soft:#B9B9C0;
+  --line:rgba(255,255,255,.08); --card:rgba(255,255,255,.028);
+  --blue:#0D99FF; --warm:#FF6E28;
+  --sans:'Geist',system-ui,-apple-system,sans-serif;
+  --mono:'Geist Mono',ui-monospace,monospace;
+  --title:'Manrope','Geist',system-ui,sans-serif;
+  --dotf:'Doto','Geist Mono',ui-monospace,monospace;
+  --serif:'Instrument Serif',Georgia,serif;
+}
+html{scroll-behavior:auto!important}
+body{background:var(--bg)!important;color:var(--fg);overflow-x:clip}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background-image:radial-gradient(circle,rgba(255,255,255,.045) 1px,transparent 1.4px);
+  background-size:26px 26px}
+/* kill every motion/scroll effect inherited from inner pages */
+.workspace-progress{display:none!important}
+.workspace-reveal,.workspace-reveal-ready,.agent-main [data-workspace-reveal]{
+  opacity:1!important;transform:none!important;filter:none!important;transition:none!important}
+.agent-main *{transition:none!important;animation:none!important}
+.agent-main{background:transparent!important;max-width:1240px;margin-inline:auto;
+  padding-inline:clamp(20px,5vw,64px)}
+.agent-main p,.agent-main li,.agent-main dd{font:400 16.5px/1.75 var(--sans);color:var(--soft)}
+.agent-main strong{color:var(--fg);font-weight:550}
+.agent-main a:not([class]){color:var(--blue);text-underline-offset:5px}
+.mono,.sec-label,.agent-kicker,.eyebrow{font:11px/1.6 var(--mono)!important;
+  letter-spacing:.1em;text-transform:uppercase;color:var(--muted)!important}
+
+/* ---- hero: left aligned, facts as hairline rows ---- */
+.agent-case-hero,.nrs-case-hero{padding:88px 0 64px!important;position:relative}
+.agent-case-hero:before{display:none!important}
+.agent-main h1,.agent-case-title{font-family:var(--dotf)!important;font-weight:900;
+  text-transform:uppercase;letter-spacing:.02em;line-height:1.05;
+  font-size:clamp(36px,5vw,68px)!important;max-width:920px;margin:20px 0 28px}
+.agent-case-deck,.nrs-case-hero .body-large{font:400 clamp(19px,2vw,23px)/1.55 var(--sans)!important;
+  color:var(--soft)!important;max-width:660px;margin:0 0 48px}
+.agent-case-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 48px;
+  max-width:960px;margin:0 0 40px}
+.agent-case-facts>div{border-top:1px solid var(--line);padding:16px 0 4px}
+.agent-case-facts dt{font:11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.agent-case-facts dd{margin:0;font-size:15px}
+.case-meta-chips{display:flex;flex-wrap:wrap;gap:8px 28px;margin:0 0 36px}
+.case-meta-chips>*{font:11px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);
+  border:0!important;background:none!important;padding:0!important;border-radius:0!important}
+/* demo action: plain text link, no pill, no frame */
+.agent-actions,.hero-actions{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center}
+.agent-main .chbtn{position:static!important;display:inline-flex;align-items:center;gap:10px;
+  height:auto!important;padding:0 0 6px!important;border:0!important;border-bottom:1px solid var(--blue)!important;
+  border-radius:0!important;background:none!important;color:var(--fg)!important;
+  font:500 15px var(--sans)!important;letter-spacing:0!important;text-transform:none!important;
+  clip-path:none!important;box-shadow:none!important}
+.agent-main .chbtn svg.fr{display:none!important}
+.agent-main .chbtn:hover{color:var(--blue)!important;background:none!important}
+.agent-main .chbtn .ar{width:15px;height:15px}
+
+/* ---- lead screen: offset right, quiet ---- */
+.editorial-lead-screen,.case-hero-img-container{margin:24px 0 8px;padding:0 0 72px;
+  border-bottom:1px solid var(--line)}
+.editorial-lead-screen>figure,.case-hero-img-container>figure{margin-left:auto!important}
+.editorial-lead-screen figure.ed-phone{margin-right:12%!important}
+.case-hero-img-container img{border:1px solid var(--line);border-radius:10px}
+
+/* ---- sections: whitespace + hairlines, one text column ---- */
+.agent-section,.section-container{padding:88px 0!important;border-top:1px solid var(--line);
+  background:transparent!important}
+.editorial-lead-screen+.agent-section,.case-hero-img-container+.section-container{border-top:0}
+.agent-main h2{font-family:var(--title)!important;font-weight:550;text-transform:none!important;
+  letter-spacing:-.025em;line-height:1.18;font-size:clamp(28px,3.2vw,40px)!important;
+  max-width:760px;margin:14px 0 28px;color:var(--fg)}
+.agent-main h3{font-family:var(--title);font-weight:600;letter-spacing:-.02em;
+  font-size:21px;line-height:1.3;margin:40px 0 14px;color:var(--fg)}
+.agent-section>p,.section-container>p,.agent-section>ul,.section-container>ul,
+.agent-section>ol,.section-container>ol{max-width:680px}
+.agent-main li+li{margin-top:10px}
+/* the design question, set in the homepage serif — no panel */
+.editorial-question h2,#case-problem h2{font-family:var(--serif)!important;font-weight:400;
+  font-style:italic;letter-spacing:0;line-height:1.3;
+  font-size:clamp(30px,3.6vw,46px)!important;max-width:880px;margin-left:8%}
+.editorial-question .mono,#case-problem .mono{margin-left:8%}
+.editorial-question p{margin-left:8%}
+/* contents: a plain numbered list */
+.editorial-toc{padding:64px 0!important}
+.editorial-toc ol,.editorial-toc ul{list-style:none;padding:0;margin:24px 0 0;max-width:760px;counter-reset:toc}
+.editorial-toc li{counter-increment:toc;border-top:1px solid var(--line);margin:0!important}
+.editorial-toc li:last-child{border-bottom:1px solid var(--line)}
+.editorial-toc a{display:flex;gap:28px;align-items:baseline;padding:18px 4px;
+  color:var(--soft);text-decoration:none;font:500 17px var(--title)}
+.editorial-toc a::before{content:counter(toc,decimal-leading-zero);
+  font:11px var(--mono);color:var(--muted)}
+.editorial-toc a:hover{color:var(--blue)}
+
+/* ---- chapters: copy one side, screens the other, alternating sparingly ---- */
+.ed-chapter{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);
+  gap:clamp(40px,6vw,96px);align-items:start}
+.ed-chapter.ed-alt{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.ed-chapter.ed-alt .ed-copy{order:2}
+.ed-chapter.ed-alt .ed-screens{order:1}
+.ed-copy{max-width:520px}
+.ed-copy h2{font-size:clamp(26px,2.6vw,34px)!important;margin-top:12px}
+.ed-copy p{font-size:16px}
+.editorial-tradeoff{border-left:1px solid var(--warm);padding:2px 0 2px 20px;margin-top:40px;background:none!important;border-top:0!important;border-right:0!important;border-bottom:0!important;border-radius:0!important}
+.editorial-tradeoff p,.editorial-tradeoff li{font-size:14.5px;color:var(--muted)}
+.editorial-tradeoff .mono{color:var(--warm)!important}
+.ed-screens{min-width:0}
+.editorial-screen-sequence{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:56px 40px;align-items:start}
+.editorial-screen-sequence:has(> :only-child){grid-template-columns:minmax(0,1fr)}
+.editorial-screen-step:nth-child(even){margin-top:64px}
+.editorial-screen-sequence:has(> :only-child) .editorial-screen-step{margin-top:0}
+.ed-screens>figure+figure{margin-top:64px}
+
+/* ---- devices: thin frame, flat bar, no glow ---- */
+figure.ed-fig{background:transparent!important;border:0!important;margin:0;width:100%}
+figure.ed-phone{max-width:300px;margin-inline:auto}
+.editorial-lead-screen figure.ed-phone{max-width:320px}
+figure.ed-browser{max-width:920px}
+.ed-device{cursor:zoom-in}
+.ed-phone .ed-device{border:1px solid #2A2A31;border-radius:38px;background:#101014;
+  padding:10px;position:relative}
+.ed-phone .ed-device::before{content:"";position:absolute;top:20px;left:50%;
+  transform:translateX(-50%);width:76px;height:18px;border-radius:999px;background:#101014;z-index:2}
+.ed-phone .ed-device img{display:block;width:100%!important;height:auto!important;border-radius:29px}
+.ed-browser .ed-device{border:1px solid #2A2A31;border-radius:10px;background:#0C0C0F;overflow:hidden}
+.ed-bar{display:flex;align-items:center;gap:6px;padding:10px 14px;
+  border-bottom:1px solid var(--line);font:11px var(--mono);color:var(--muted)}
+.ed-bar i{width:8px;height:8px;border-radius:50%;background:#33333B;display:block}
+.ed-bar span{margin-left:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ed-screen{overflow:hidden;position:relative}
+.ed-browser .ed-screen img{display:block;width:100%!important;height:auto!important;border:0!important;border-radius:0!important}
+.ed-tall .ed-screen{max-height:560px}
+.ed-tall .ed-screen::after{content:"Full page — click to view";
+  position:absolute;left:14px;bottom:14px;padding:6px 10px;background:rgba(7,7,10,.9);
+  border:1px solid var(--line);color:var(--soft);font:11px var(--mono)}
+figure.ed-fig figcaption{font:12px/1.65 var(--mono)!important;color:var(--muted)!important;
+  max-width:440px;margin:16px 0 0!important;padding:0!important;border:0!important;text-align:left}
+.workspace-evidence-source{display:none}
+/* loose figures outside chapters (ETL etc.) */
+.section-container>figure{max-width:920px;margin:48px 0 0}
+.section-container>figure+figure{margin-top:72px}
+.snapshot-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 48px;max-width:960px}
+.snapshot-grid>*{border-top:1px solid var(--line);padding:16px 0;background:none!important;border-radius:0!important}
+
+/* ---- closing: delivered / outcomes / related / next, all hairlines ---- */
+.workspace-story-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px 64px;margin-top:48px}
+.workspace-story-card{background:none!important;border:0!important;border-top:1px solid var(--line)!important;
+  border-radius:0!important;padding:24px 0 0!important}
+.workspace-story-image{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#0C0C0F}
+.workspace-story-image img{display:block;width:100%;height:auto;object-fit:cover;object-position:top center}
+.nrs-case-next>.agent-frame{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 48px}
+.nrs-case-next a{display:flex;flex-direction:column;gap:10px;padding:24px 0;
+  border:0!important;border-top:1px solid var(--line)!important;background:none!important;
+  color:var(--fg);text-decoration:none}
+.nrs-case-next a:hover{color:var(--blue)}
+.nrs-case-next a>span{font:11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.nrs-case-next a>strong{font:550 22px var(--title);letter-spacing:-.02em}
+.prototype-link-list a{color:var(--blue)}
+
+/* ---- lightbox: plain ---- */
+#ed-lightbox{border:1px solid #2A2A31;border-radius:10px;background:#0C0C0F;color:var(--fg);
+  padding:0;max-width:min(1080px,94vw);max-height:92vh}
+#ed-lightbox::backdrop{background:rgba(4,4,6,.9)}
+#ed-lightbox .ed-lb-head{display:flex;justify-content:space-between;align-items:center;gap:16px;
+  padding:14px 18px;border-bottom:1px solid var(--line);font:11px var(--mono);
+  letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+#ed-lightbox button{background:none;border:1px solid var(--line);color:var(--fg);
+  padding:7px 14px;cursor:pointer;font:12px var(--sans);border-radius:0}
+#ed-lightbox .ed-lb-body{overflow:auto;max-height:calc(92vh - 118px);padding:18px;text-align:center}
+#ed-lightbox img{max-width:100%;height:auto}
+#ed-lightbox .ed-lb-cap{padding:0 18px 18px;color:var(--muted);font:12px/1.65 var(--mono)}
+
+@media(max-width:1000px){
+  .ed-chapter,.ed-chapter.ed-alt{grid-template-columns:minmax(0,1fr);gap:48px}
+  .ed-chapter.ed-alt .ed-copy{order:1}.ed-chapter.ed-alt .ed-screens{order:2}
+  .ed-copy{max-width:680px}
+  .agent-case-facts,.snapshot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .nrs-case-next>.agent-frame{grid-template-columns:minmax(0,1fr)}
+  .editorial-question h2,#case-problem h2,.editorial-question .mono,
+  #case-problem .mono,.editorial-question p{margin-left:0}
+  .editorial-lead-screen figure.ed-phone{margin-right:auto!important}
+}
+@media(max-width:680px){
+  .agent-case-hero,.nrs-case-hero{padding:56px 0 44px!important}
+  .agent-section,.section-container{padding:56px 0!important}
+  .agent-case-facts,.snapshot-grid{grid-template-columns:minmax(0,1fr)}
+  .editorial-screen-sequence{gap:40px 20px}
+  .editorial-screen-step:nth-child(even){margin-top:40px}
+  figure.ed-phone{max-width:240px}
+  .workspace-story-grid{grid-template-columns:minmax(0,1fr);gap:40px}
+}
+
+/* ---- scrollytelling: ONLY screenshot-heavy chapters/sections ----
+   Sticky large device, text steps scroll beside it, image crossfades.
+   Native scroll: position:sticky + IntersectionObserver, nothing else.
+   No hijack, no Lenis, no auto-scroll, no progress rail. */
+/* non-scrolly web screens: one large column, never small side-by-side */
+.editorial-screen-sequence:has(figure.ed-browser){grid-template-columns:minmax(0,1fr);gap:64px}
+.editorial-screen-sequence:has(figure.ed-browser) .editorial-screen-step{margin-top:0}
+.ed-scrolly{grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(40px,5vw,80px)}
+.ed-scrolly.ed-alt{grid-template-columns:minmax(0,8fr) minmax(0,4fr)}
+.ed-scrolly .ed-copy{max-width:440px}
+.ed-scrolly .ed-screens{position:sticky;top:88px;align-self:start}
+.ed-stage-inner{position:relative}
+.ed-stage-browser .ed-stage-inner{aspect-ratio:16/10.2}
+.ed-stage-phone .ed-stage-inner{height:min(80vh,780px)}
+.ed-stage figure.ed-fig{position:absolute;inset:0;margin:0;width:100%;height:100%;
+  display:flex;flex-direction:column;align-items:center;opacity:0;pointer-events:none;
+  transition:opacity .45s ease!important}
+.ed-stage figure.ed-fig.is-active{opacity:1;pointer-events:auto}
+.ed-stage figure.ed-fig figcaption{display:none}
+.ed-stage .ed-device{height:100%}
+.ed-stage-browser figure.ed-browser{max-width:none}
+.ed-stage-browser .ed-device{width:100%;display:flex;flex-direction:column}
+.ed-stage-browser .ed-screen{flex:1;min-height:0}
+.ed-stage-browser .ed-screen img{width:100%!important;height:100%!important;
+  object-fit:cover;object-position:top center}
+.ed-stage-phone figure.ed-phone{max-width:none;width:auto}
+.ed-stage-phone .ed-device{aspect-ratio:9/19.2;max-width:100%}
+.ed-stage-phone .ed-screen{height:100%}
+.ed-stage-phone .ed-device img{width:100%!important;height:100%!important;
+  object-fit:cover;object-position:top center}
+.ed-steps{margin-top:4vh}
+.ed-step{min-height:72vh;display:flex;flex-direction:column;justify-content:center;
+  border-top:1px solid var(--line);opacity:.32;transition:opacity .35s ease!important}
+.ed-step.is-active{opacity:1}
+.ed-step .ed-step-index{font:11px var(--mono);letter-spacing:.1em;color:var(--muted);margin:0 0 18px}
+.ed-step.is-active .ed-step-index{color:var(--blue)}
+.ed-step p.ed-step-text{font:500 clamp(19px,1.7vw,22px)/1.55 var(--title);
+  letter-spacing:-.015em;color:var(--fg);margin:0}
+.ed-scrolly .editorial-tradeoff{margin-top:24px}
+@media(prefers-reduced-motion:reduce){
+  .ed-stage figure.ed-fig,.ed-step{transition:none!important}
+}
+@media(max-width:1000px){
+  /* mobile fallback: stacked large images, no sticky, no steps */
+  .ed-scrolly,.ed-scrolly.ed-alt{grid-template-columns:minmax(0,1fr);gap:48px}
+  .ed-scrolly .ed-copy{max-width:680px}
+  .ed-steps{display:none}
+  .ed-scrolly .ed-screens{position:static}
+  .ed-stage-browser .ed-stage-inner,.ed-stage-phone .ed-stage-inner{height:auto;aspect-ratio:auto}
+  .ed-stage figure.ed-fig{position:static;opacity:1;pointer-events:auto;height:auto;
+    width:100%;margin:0 0 56px}
+  .ed-stage figure.ed-fig figcaption{display:block}
+  .ed-stage .ed-device{height:auto}
+  .ed-stage-browser .ed-screen img{height:auto!important;object-fit:initial}
+  .ed-stage-phone figure.ed-phone{max-width:360px;margin-inline:auto}
+  .ed-stage-phone .ed-device{aspect-ratio:auto}
+  .ed-stage-phone .ed-device img{height:auto!important;object-fit:initial}
+}
+/* scrolly fixes: whole screen visible (no cover crop), wider stage */
+.ed-stage-browser .ed-screen{background:#0C0C0F}
+.ed-stage-browser .ed-screen img{object-fit:contain;object-position:center}
+@media(min-width:1300px){.ed-scrolly{margin-inline:-72px}}
+
+/* ---- spacing pass 2026-12-25 (preview only) ----
+   One 8pt scale (8/16/24/32/40/48/56/64), wider container, bigger
+   screenshots, no cavernous gaps. Overrides the values above. */
+.agent-main{max-width:1440px;padding-inline:clamp(20px,4vw,64px)}
+.workspace-filebar{max-width:1440px;width:100%;box-sizing:border-box;
+  padding-inline:clamp(20px,4vw,64px)}
+.agent-main p{margin:0 0 16px}
+.agent-case-hero,.nrs-case-hero{padding:64px 0 48px!important}
+.agent-main h1,.agent-case-title{margin:16px 0 24px}
+.agent-case-deck,.nrs-case-hero .body-large{margin-bottom:40px}
+.agent-case-facts{margin-bottom:32px;gap:0 40px}
+.agent-case-facts>div{padding:16px 0 8px}
+.case-meta-chips{margin-bottom:32px}
+.editorial-lead-screen,.case-hero-img-container{margin:16px 0 0;padding-bottom:56px}
+.editorial-lead-screen figure.ed-browser,.case-hero-img-container>figure{max-width:1120px}
+.editorial-lead-screen figure.ed-phone{max-width:360px;margin-right:8%!important}
+.agent-section,.section-container{padding:64px 0!important}
+.agent-main h2{margin:12px 0 24px}
+.agent-main h3{margin:32px 0 12px}
+.editorial-question h2,#case-problem h2,.editorial-question .mono,
+#case-problem .mono,.editorial-question p{margin-left:0}
+/* contents: no inherited panel, label and list share the left edge,
+   list spans the full container instead of stopping at 760px */
+.editorial-toc{background:transparent!important;border:0!important;
+  padding:56px 0!important}
+.editorial-toc .mono{margin:0 0 8px}
+.editorial-toc ol{max-width:none;margin:0;padding:0;
+  grid-template-columns:repeat(2,minmax(0,1fr));gap:0 64px}
+.editorial-toc li{padding:0!important}
+.editorial-toc a{padding:20px 0;gap:24px}
+/* chapters: screens get the room, copy stays a readable column */
+.ed-chapter{grid-template-columns:minmax(0,4fr) minmax(0,8fr);
+  gap:clamp(40px,4vw,72px)}
+.ed-chapter.ed-alt{grid-template-columns:minmax(0,8fr) minmax(0,4fr)}
+.ed-copy{max-width:440px}
+.ed-copy p{margin-bottom:16px}
+.editorial-tradeoff{margin-top:32px;padding-left:16px}
+.editorial-screen-sequence{gap:48px 32px}
+.editorial-screen-step:nth-child(even){margin-top:48px}
+.ed-screens>figure+figure{margin-top:48px}
+figure.ed-phone{max-width:340px}
+figure.ed-browser{max-width:none}
+.section-container>figure{max-width:1120px;margin-top:40px}
+.section-container>figure+figure{margin-top:56px}
+.snapshot-grid{gap:0 40px;max-width:none}
+.workspace-story-grid{gap:48px 56px;margin-top:40px}
+/* scrolly: break out wider than the text container so the device is
+   ~65-70% of the viewport; steps shorter so text stays near the screen */
+.ed-scrolly{width:min(1680px,calc(100vw - 96px));
+  margin-inline:calc(50% - min(840px,50vw - 48px));
+  grid-template-columns:minmax(300px,360px) minmax(0,1fr);
+  gap:clamp(40px,4vw,72px)}
+.ed-scrolly.ed-alt{grid-template-columns:minmax(0,1fr) minmax(300px,360px)}
+.ed-scrolly .ed-copy{max-width:360px}
+.ed-scrolly .ed-screens{top:112px}
+.ed-stage-browser .ed-stage-inner{aspect-ratio:auto;height:min(78vh,820px)}
+.ed-stage-phone .ed-stage-inner{height:min(84vh,860px)}
+.ed-steps{margin-top:24px}
+.ed-step{min-height:56vh;padding:32px 0}
+.ed-step:first-child{min-height:48vh}
+.ed-step .ed-step-index{margin-bottom:16px}
+@media(max-width:1000px){
+  .ed-chapter,.ed-chapter.ed-alt{grid-template-columns:minmax(0,1fr);gap:40px}
+  .ed-scrolly,.ed-scrolly.ed-alt{width:auto;margin-inline:0;
+    grid-template-columns:minmax(0,1fr)}
+  .ed-stage figure.ed-fig{margin-bottom:48px}
+  .ed-stage-phone figure.ed-phone{max-width:min(82vw,380px)}
+  .editorial-toc ol{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:680px){
+  .agent-case-hero,.nrs-case-hero{padding:48px 0 40px!important}
+  .agent-section,.section-container{padding:48px 0!important}
+  .editorial-toc{padding:40px 0!important}
+  .editorial-lead-screen,.case-hero-img-container{padding-bottom:40px}
+  .editorial-screen-sequence{gap:32px 16px}
+  .editorial-screen-step:nth-child(even){margin-top:32px}
+  figure.ed-phone{max-width:min(78vw,320px)}
+}
+/* breakout must beat parity.css .editorial-section{max-width:100%} */
+.agent-section.ed-scrolly,.section-container.ed-scrolly{max-width:none}
+/* phone sits next to its text instead of floating mid-stage */
+.ed-stage-phone figure.ed-fig{align-items:flex-start}
+.ed-scrolly.ed-alt .ed-stage-phone figure.ed-fig{align-items:flex-end}
+@media(max-width:1000px){.ed-stage-phone figure.ed-fig{align-items:center}}
+/* hero facts span the container; tighter breadcrumb-to-hero gap */
+.agent-case-facts{max-width:none;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.agent-case-hero,.nrs-case-hero{padding-top:40px!important}
+.workspace-filebar{padding-block:16px}
+@media(max-width:680px){.agent-case-hero,.nrs-case-hero{padding-top:32px!important}}
+
+/* ---- mobile-case proportions pass 2026-12-25 (preview only) ----
+   Web and phone screens are different objects and now sized as such:
+   browser = wide landscape (~1248px in scrolly, 1120px elsewhere),
+   phone = tall narrow (~420px active). Mobile cases (Yarsha/Zapp)
+   get a wider text column and a two-phone composition that fills
+   the stage instead of one phone floating in a web-sized stage. */
+figure.ed-phone{max-width:420px}
+figure.ed-browser{max-width:1120px}
+.ed-stage-browser figure.ed-browser{max-width:none}
+
+/* mobile case: text wider and closer, screens fill the rest */
+.ed-mobile-case .agent-case-deck{max-width:760px}
+.ed-mobile-case .ed-chapter:not(.ed-scrolly){
+  grid-template-columns:minmax(0,520px) minmax(0,1fr);gap:64px}
+.ed-mobile-case .ed-chapter.ed-alt:not(.ed-scrolly){
+  grid-template-columns:minmax(0,1fr) minmax(0,520px)}
+.ed-mobile-case .ed-copy{max-width:520px}
+.ed-mobile-case .editorial-screen-sequence{
+  grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 32px}
+.ed-mobile-case .editorial-screen-sequence figure.ed-phone{
+  max-width:360px;width:100%;margin-inline:0}
+.ed-mobile-case .editorial-screen-sequence:has(> :only-child){
+  grid-template-columns:minmax(0,420px)}
+/* lead: trio of phones across the container, not one phone at right */
+.ed-lead-trio{display:flex;align-items:flex-start;gap:56px;
+  justify-content:flex-end}
+.ed-lead-trio figure.ed-phone{margin:0!important;flex:none}
+.ed-lead-trio>figure.ed-phone:first-child{width:420px;max-width:420px}
+.ed-lead-trio .ed-lead-peek{width:348px;max-width:348px;
+  margin-top:72px!important;opacity:.55;pointer-events:none}
+.ed-lead-trio .ed-lead-peek:last-child{width:300px;max-width:300px;
+  margin-top:144px!important;opacity:.35}
+.ed-lead-trio .ed-lead-peek figcaption{display:none}
+
+/* phone scrolly: narrower stage than web, wider text, pair composition.
+   Active phone ~420px next to the text; next screen peeks beside it
+   at ~348px, dimmed and dropped, so the stage is filled. */
+.ed-scrolly-phone{width:min(1440px,calc(100vw - 96px));
+  margin-inline:calc(50% - min(720px,50vw - 48px));
+  grid-template-columns:minmax(0,520px) minmax(0,1fr);gap:64px}
+.ed-scrolly-phone.ed-alt{
+  grid-template-columns:minmax(0,1fr) minmax(0,520px)}
+.ed-scrolly-phone .ed-copy{max-width:520px}
+.ed-stage-phone .ed-stage-inner{height:min(88vh,900px)}
+.ed-stage-phone figure.ed-fig{width:min(420px,49%);height:auto;
+  align-items:stretch}
+.ed-stage-phone .ed-device{width:100%;height:auto;aspect-ratio:9/19.2}
+.ed-stage-phone figure.ed-fig.is-peek{width:min(348px,41%);
+  left:calc(min(420px,49%) + 56px);top:72px;opacity:.5;z-index:1;
+  pointer-events:none}
+.ed-stage-phone figure.ed-fig.is-active{z-index:2}
+.ed-scrolly.ed-alt .ed-stage-phone figure.ed-fig{left:auto;right:0;
+  align-items:stretch}
+.ed-scrolly.ed-alt .ed-stage-phone figure.ed-fig.is-peek{
+  left:auto;right:calc(min(420px,49%) + 56px)}
+@media(max-width:1200px){
+  .ed-scrolly-phone{grid-template-columns:minmax(0,440px) minmax(0,1fr);
+    gap:48px}
+  .ed-scrolly-phone.ed-alt{grid-template-columns:minmax(0,1fr) minmax(0,440px)}
+  .ed-mobile-case .ed-chapter:not(.ed-scrolly){
+    grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:48px}
+  .ed-mobile-case .ed-chapter.ed-alt:not(.ed-scrolly){
+    grid-template-columns:minmax(0,1fr) minmax(0,440px)}
+  .ed-lead-trio{gap:32px}
+  .ed-lead-trio>figure.ed-phone:first-child{width:360px}
+  .ed-lead-trio .ed-lead-peek{width:300px}
+  .ed-lead-trio .ed-lead-peek:last-child{display:none}
+}
+@media(max-width:1000px){
+  .ed-scrolly-phone,.ed-scrolly-phone.ed-alt{width:auto;margin-inline:0;
+    grid-template-columns:minmax(0,1fr)}
+  .ed-mobile-case .ed-chapter:not(.ed-scrolly),
+  .ed-mobile-case .ed-chapter.ed-alt:not(.ed-scrolly){
+    grid-template-columns:minmax(0,1fr);gap:40px}
+  .ed-stage-phone figure.ed-fig{width:100%;max-width:min(82vw,400px)}
+  .ed-stage-phone figure.ed-fig.is-peek{display:none}
+  .ed-lead-trio{justify-content:center}
+  .ed-lead-trio .ed-lead-peek{display:none}
+  .ed-lead-trio>figure.ed-phone:first-child{width:min(82vw,400px)}
+}
+
+/* ---- flagship Sajilo case 2026-12-25 (preview only) ----
+   Every rule scoped to body.flagship-case (only project-sajilo-hq.html
+   carries it) so the other 9 cases keep the editorial layout untouched.
+   Homepage tokens only: #07070A, Geist/Manrope/Doto/Instrument Serif,
+   #0D99FF, #FF6E28. No glow, no glass, no pills. Native scroll. */
+
+/* hero: product first — copy left, large browser device right, same viewport */
+.flagship-case .agent-main{max-width:1520px}
+.flagship-case .workspace-filebar{max-width:1520px}
+.flagship-case .agent-case-hero{display:grid;align-items:start;
+  grid-template-columns:minmax(340px,460px) minmax(0,1fr);
+  grid-template-areas:"kicker lead" "title lead" "deck lead" "facts lead" "actions lead";
+  column-gap:clamp(48px,4.5vw,80px);padding:40px 0 72px!important;
+  border-bottom:1px solid var(--line)}
+.flagship-case .agent-kicker{grid-area:kicker;margin:8px 0 0}
+.flagship-case .agent-case-title{grid-area:title;font-size:clamp(44px,3.6vw,64px)!important;
+  margin:20px 0 24px}
+.flagship-case .agent-case-deck{grid-area:deck;font-size:clamp(20px,1.5vw,24px)!important;
+  line-height:1.5!important;color:var(--fg)!important;margin:0 0 40px;max-width:440px}
+.flagship-case .agent-case-facts{grid-area:facts;grid-template-columns:minmax(0,1fr);
+  gap:0;margin:0 0 36px}
+.flagship-case .agent-case-facts>div{padding:16px 0 14px}
+.flagship-case .agent-case-facts>div:last-child{border-bottom:1px solid var(--line)}
+.flagship-case .agent-actions{grid-area:actions;margin:0}
+.flagship-case .editorial-lead-screen{grid-area:lead;margin:0;padding:0;border-bottom:0;min-width:0}
+.flagship-case .editorial-lead-screen figure.ed-browser{max-width:none;margin:0!important;width:100%}
+.flagship-case .editorial-lead-screen figcaption{margin-top:14px}
+/* browser bar names the product, not the case-study URL (set by flagship JS) */
+.flagship-case .ed-bar span{letter-spacing:.04em}
+
+/* annotations on the hero UI: numbered square markers + plain legend.
+   Flat blue squares, hairline ring — no glass, no pill labels on the image. */
+.flagship-case .fs-pin{position:absolute;z-index:3;width:26px;height:26px;margin:-13px 0 0 -13px;
+  display:grid;place-items:center;background:var(--blue);color:#04121F;border:0;cursor:pointer;
+  font:700 11px/1 var(--mono);letter-spacing:.02em;
+  box-shadow:0 0 0 3px rgba(7,7,10,.55)}
+.flagship-case .fs-pin::after{content:"";position:absolute;inset:-9px;
+  border:1px solid rgba(13,153,255,.65);opacity:0;pointer-events:none}
+.flagship-case .fs-pin:hover::after,.flagship-case .fs-pin:focus-visible::after,
+.flagship-case .fs-pin.is-on::after{opacity:1}
+.flagship-case .fs-pin.is-on{background:var(--warm);color:#1A0D04}
+.flagship-case .fs-legend{list-style:none;display:grid;gap:0;margin:20px 0 0;padding:0;
+  grid-template-columns:repeat(3,minmax(0,1fr));column-gap:32px}
+.flagship-case .fs-legend li{border-top:1px solid var(--line);padding:14px 0 2px;
+  font:400 13.5px/1.6 var(--sans);color:var(--muted);cursor:pointer}
+.flagship-case .fs-legend li span{display:block;font:11px var(--mono);letter-spacing:.1em;
+  color:var(--blue);margin-bottom:6px}
+.flagship-case .fs-legend li.is-on{color:var(--fg);border-top-color:var(--warm)}
+.flagship-case .fs-legend li.is-on span{color:var(--warm)}
+
+/* process artifact strip: the lead journey in four existing screens */
+.flagship-case .fs-strip{padding:64px 0 8px}
+.flagship-case .fs-strip-label{margin:0 0 28px;color:var(--fg)!important}
+.flagship-case .fs-strip-label::before{content:"";display:inline-block;width:8px;height:8px;
+  background:var(--warm);margin-right:14px;vertical-align:1px}
+.flagship-case .fs-strip-row{list-style:none;display:grid;margin:0;padding:0;
+  grid-template-columns:repeat(4,minmax(0,1fr));gap:0 clamp(24px,2.5vw,44px)}
+.flagship-case .fs-strip-row li{position:relative;border-top:1px solid var(--line);padding-top:24px}
+.flagship-case .fs-strip-row li:not(:last-child)::after{content:"→";position:absolute;
+  top:24px;right:calc(-1 * clamp(24px,2.5vw,44px) / 2 - 7px);
+  font:14px var(--mono);color:var(--muted)}
+.flagship-case .fs-strip-row a{display:block;text-decoration:none;color:inherit}
+.flagship-case .fs-strip-thumb{display:block;border:1px solid #2A2A31;border-radius:8px;
+  overflow:hidden;background:#0C0C0F;aspect-ratio:16/10}
+.flagship-case .fs-strip-thumb img{display:block;width:100%;height:100%;object-fit:cover;
+  object-position:top center;opacity:.92}
+.flagship-case .fs-strip-meta{display:block;margin:18px 0 8px;color:var(--blue)!important}
+.flagship-case .fs-strip-title{display:block;font:550 17px/1.4 var(--title);
+  letter-spacing:-.01em;color:var(--fg)}
+.flagship-case .fs-strip-note{display:block;margin-top:8px;font:400 13.5px/1.65 var(--sans);
+  color:var(--muted)}
+@media(hover:hover) and (pointer:fine){
+  .flagship-case .fs-strip-thumb{transition:transform .45s cubic-bezier(.22,1,.36,1),
+    border-color .3s!important}
+  .flagship-case .fs-strip-row a:hover .fs-strip-thumb{transform:translate3d(0,-4px,0);
+    border-color:rgba(13,153,255,.55)}
+  .flagship-case .fs-strip-row a:hover .fs-strip-title{color:var(--blue)}
+  .flagship-case .fs-strip-thumb img{transition:opacity .3s!important}
+  .flagship-case .fs-strip-row a:hover .fs-strip-thumb img{opacity:1}
+}
+
+/* contents becomes the quiet index under the strip, not a second hero */
+.flagship-case .editorial-toc{padding:48px 0 56px!important}
+.flagship-case .editorial-toc a{padding:16px 0}
+
+/* journey chapters: problem -> decision (h2) -> screens (scrolly) -> trade-off.
+   Labels are added by flagship JS; here they get one consistent voice. */
+.flagship-case .fs-phase{font:11px/1.6 var(--mono);letter-spacing:.12em;
+  text-transform:uppercase;color:var(--muted);margin:0 0 14px}
+.flagship-case .fs-phase b{color:var(--blue);font-weight:700}
+.flagship-case .ed-copy .sec-label{color:var(--warm)!important}
+.flagship-case .ed-copy h2{font-size:clamp(28px,2.4vw,38px)!important;line-height:1.18;
+  margin:14px 0 24px}
+.flagship-case .editorial-tradeoff{border-left:2px solid var(--warm);padding-left:20px}
+.flagship-case .editorial-tradeoff .fs-phase{color:var(--warm);margin-bottom:10px}
+.flagship-case .editorial-tradeoff{font-size:16px;line-height:1.7;color:var(--soft)}
+/* screens stay big and readable; step text is the annotation beside them */
+.flagship-case .ed-step p.ed-step-text{font-size:clamp(19px,1.6vw,22px);line-height:1.55}
+.flagship-case .ed-step{min-height:52vh}
+.flagship-case .ed-step:first-child{min-height:44vh}
+.flagship-case .agent-section.ed-scrolly{padding:72px 0!important}
+
+/* outcome / demo / next: hairlines and type, no panel */
+.flagship-case #validation{border-top:1px solid var(--line)}
+.flagship-case #validation h2,.flagship-case #evidence h2{font-size:clamp(28px,2.4vw,38px)!important}
+.flagship-case .fs-demo-row{display:flex;flex-wrap:wrap;gap:16px 48px;align-items:baseline;
+  border-top:1px solid var(--line);margin-top:48px;padding-top:28px}
+.flagship-case .fs-demo-row a{font:550 17px var(--sans);color:var(--fg);text-decoration:none;
+  border-bottom:1px solid var(--blue);padding-bottom:5px}
+.flagship-case .fs-demo-row a:hover{color:var(--blue)}
+.flagship-case .fs-demo-row span{font:11px var(--mono);letter-spacing:.1em;
+  text-transform:uppercase;color:var(--muted)}
+.flagship-case .nrs-case-next{border-top:1px solid var(--line);padding:56px 0 72px!important}
+
+/* subtle entrance for flagship pieces only (transform/opacity, once).
+   Overrides editorial's blanket animation kill inside this page only. */
+@media(prefers-reduced-motion:no-preference){
+  .flagship-case .fs-pin{animation:fs-pin-in .5s cubic-bezier(.22,1,.36,1) both!important;
+    animation-delay:calc(350ms + var(--fs-i,0) * 140ms)!important}
+  @keyframes fs-pin-in{from{opacity:0;transform:translate3d(0,8px,0) scale(.8)}
+    to{opacity:1;transform:none}}
+  .flagship-case .fs-strip-row li{opacity:0;transform:translate3d(0,14px,0)}
+  .flagship-case .fs-strip.fs-in .fs-strip-row li{opacity:1;transform:none;
+    transition:opacity .65s cubic-bezier(.22,1,.36,1),transform .65s cubic-bezier(.22,1,.36,1)!important;
+    transition-delay:calc(var(--fs-i,0) * 90ms)!important}
+}
+@media(prefers-reduced-motion:reduce){
+  .flagship-case .fs-strip-row li{opacity:1;transform:none}
+}
+
+@media(max-width:1200px){
+  .flagship-case .agent-case-hero{grid-template-columns:minmax(300px,400px) minmax(0,1fr);
+    column-gap:48px}
+  .flagship-case .fs-strip-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 32px}
+  .flagship-case .fs-strip-row li::after{display:none}
+}
+@media(max-width:1000px){
+  .flagship-case .agent-case-hero{display:block;padding:36px 0 56px!important}
+  .flagship-case .agent-case-deck{max-width:640px;margin-bottom:32px}
+  .flagship-case .agent-case-facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px}
+  .flagship-case .editorial-lead-screen{margin-top:44px}
+  .flagship-case .fs-legend{grid-template-columns:minmax(0,1fr);gap:0}
+  .flagship-case .fs-legend li{padding:12px 0}
+  .flagship-case .agent-section.ed-scrolly{padding:52px 0!important}
+}
+@media(max-width:680px){
+  .flagship-case .agent-case-hero{padding:28px 0 44px!important}
+  .flagship-case .agent-case-title{font-size:clamp(38px,11vw,48px)!important;margin:16px 0 18px}
+  .flagship-case .agent-case-facts{grid-template-columns:minmax(0,1fr);margin-bottom:28px}
+  .flagship-case .editorial-lead-screen{margin-top:36px}
+  .flagship-case .fs-pin{width:22px;height:22px;margin:-11px 0 0 -11px;font-size:10px}
+  .flagship-case .fs-strip{padding:48px 0 0}
+  .flagship-case .fs-strip-row{grid-template-columns:minmax(0,1fr);gap:36px}
+  .flagship-case .fs-strip-thumb{aspect-ratio:16/9}
+}
+
+/* flagship v2 fixes from screenshot critique */
+.flagship-case .agent-case-hero{grid-template-columns:minmax(340px,420px) minmax(0,1fr);
+  grid-template-rows:auto auto auto auto 1fr}
+.flagship-case .agent-actions{align-self:start}
+.flagship-case .editorial-lead-screen figcaption{max-width:none}
+.flagship-case .fs-strip-thumb img{opacity:1}
+.flagship-case .fs-strip-row li:not(:last-child)::after{top:82px}
+.flagship-case .editorial-toc a{color:var(--soft)}
+.flagship-case .editorial-toc a:hover{color:var(--blue)}
+.flagship-case .fs-delivered-screens{display:grid;grid-template-columns:minmax(0,1fr);
+  gap:56px;margin-top:48px;max-width:1120px}
+.flagship-case .fs-delivered-screens figure{margin:0}
+@media(max-width:1000px){
+  /* mobile product-first: title, outcome, device, then facts + demo */
+  .flagship-case .agent-case-hero{display:flex;flex-direction:column}
+  .flagship-case .agent-kicker{order:1}
+  .flagship-case .agent-case-title{order:2}
+  .flagship-case .agent-case-deck{order:3;margin-bottom:28px}
+  .flagship-case .editorial-lead-screen{order:4;margin:0 0 36px}
+  .flagship-case .agent-case-facts{order:5}
+  .flagship-case .agent-actions{order:6}
+}
+
+/* flagship v3: outcome two-column, flat scope note, quiet next cards */
+.flagship-case .fs-out-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:0 clamp(48px,5vw,88px);margin-top:8px}
+.flagship-case .fs-out-cols h3{margin-top:32px}
+.flagship-case .fs-out-cols p,.flagship-case .fs-out-cols li{max-width:56ch}
+.flagship-case #validation>p{max-width:72ch}
+.flagship-case .editorial-scope-note{background:none!important;border:0!important;
+  border-top:1px solid var(--line);border-radius:0!important;box-shadow:none!important;
+  max-width:none!important;margin:0!important;padding:40px 0!important}
+.flagship-case .editorial-scope-note h2{font-size:22px!important;margin:0 0 14px}
+.flagship-case .editorial-scope-note p{max-width:88ch;color:var(--muted)}
+.flagship-case .nrs-case-next .workspace-story-grid{gap:48px clamp(32px,3vw,56px)}
+.flagship-case .nrs-case-next .workspace-story-image{background:#0C0C0F!important;
+  border:1px solid #2A2A31;border-radius:10px;aspect-ratio:16/10;overflow:hidden}
+.flagship-case .nrs-case-next .workspace-story-image img{width:100%;height:100%;
+  object-fit:cover;object-position:top center}
+.flagship-case .nrs-case-next .workspace-story-copy{padding:18px 0 0!important}
+.flagship-case .nrs-case-next h3{font-size:24px;margin:8px 0 0}
+/* zoom chip must not sit on captions (mobile hero) */
+.flagship-case .workspace-zoom{display:none!important}
+@media(max-width:1000px){
+  .flagship-case .fs-out-cols{grid-template-columns:minmax(0,1fr)}
+}
+
+/* ---- flagship generalized to all 10 cases 2026-12-25 (preview only) ----
+   case-web: wide browser right. case-mobile: copy left, phone trio right.
+   case-etl: same product-first grid inside its legacy DOM. The journey
+   strip, annotation legend/pins and chapter rail are generated from each
+   case's own chapters/evidence by preview-editorial.js. Native scroll. */
+
+/* generated pieces share the Sajilo voice; a few structural fixes first */
+.flagship-case figure.ed-fig{margin:0!important}
+.flagship-case .editorial-lead-screen .workspace-evidence-source{display:none}
+.flagship-case .fs-legend li:focus-visible{outline:1px solid var(--blue);outline-offset:4px}
+.flagship-case .fs-strip-row li.is-on .fs-strip-title{color:var(--warm)}
+.flagship-case .fs-strip-row li.is-on .fs-strip-thumb{border-color:rgba(255,110,40,.65)}
+/* strip column count follows the case's own chapter count */
+.flagship-case .fs-strip-row[data-count="3"]{grid-template-columns:repeat(3,minmax(0,1fr))}
+.flagship-case .fs-strip-row[data-count="5"]{grid-template-columns:repeat(5,minmax(0,1fr))}
+.flagship-case .fs-strip-row[data-count="6"],
+.flagship-case .fs-strip-row[data-count="7"],
+.flagship-case .fs-strip-row[data-count="8"]{
+  grid-template-columns:repeat(4,minmax(0,1fr));row-gap:48px}
+.flagship-case .fs-strip-row[data-count="6"] li::after,
+.flagship-case .fs-strip-row[data-count="7"] li::after,
+.flagship-case .fs-strip-row[data-count="8"] li::after{display:none}
+.flagship-case .fs-strip-note{display:-webkit-box;-webkit-line-clamp:3;
+  -webkit-box-orient:vertical;overflow:hidden}
+
+/* mobile cases: phone trio composed in the hero's right column,
+   sized to fit beside the copy instead of spanning the container */
+.flagship-case.case-mobile .agent-case-hero{
+  grid-template-columns:minmax(340px,420px) minmax(0,1fr)}
+.flagship-case.case-mobile .ed-lead-trio{justify-content:flex-start;gap:36px}
+.flagship-case.case-mobile .ed-lead-trio>figure.ed-phone:first-child{
+  width:336px;max-width:336px}
+.flagship-case.case-mobile .ed-lead-trio .ed-lead-peek{
+  width:284px;max-width:284px;margin-top:64px!important}
+.flagship-case.case-mobile .ed-lead-trio .ed-lead-peek:last-child{
+  width:240px;max-width:240px;margin-top:128px!important}
+.flagship-case.case-mobile .editorial-lead-screen figcaption{max-width:336px}
+.flagship-case.case-mobile .fs-strip-thumb{aspect-ratio:4/5}
+.flagship-case.case-mobile .fs-strip-row li:not(:last-child)::after{top:120px}
+@media(max-width:1400px){
+  .flagship-case.case-mobile .ed-lead-trio{gap:28px}
+  .flagship-case.case-mobile .ed-lead-trio>figure.ed-phone:first-child{width:304px;max-width:304px}
+  .flagship-case.case-mobile .ed-lead-trio .ed-lead-peek{width:256px;max-width:256px}
+  .flagship-case.case-mobile .ed-lead-trio .ed-lead-peek:last-child{width:216px;max-width:216px}
+  .flagship-case.case-mobile .editorial-lead-screen figcaption{max-width:304px}
+}
+@media(max-width:1200px){
+  .flagship-case .fs-strip-row[data-count="3"]{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .flagship-case .fs-strip-row[data-count="5"]{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:40px}
+  .flagship-case .fs-strip-row[data-count="8"]{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .flagship-case.case-mobile .ed-lead-trio .ed-lead-peek:last-child{display:none}
+}
+@media(max-width:1000px){
+  .flagship-case.case-mobile .ed-lead-trio{justify-content:center}
+  .flagship-case.case-mobile .ed-lead-trio>figure.ed-phone:first-child{
+    width:min(82vw,360px);max-width:min(82vw,360px)}
+  .flagship-case.case-mobile .editorial-lead-screen figcaption{max-width:none}
+  .flagship-case .fs-strip-row[data-count="8"]{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:680px){
+  .flagship-case .fs-strip-row[data-count="3"],
+  .flagship-case .fs-strip-row[data-count="5"]{grid-template-columns:minmax(0,1fr)}
+  .flagship-case.case-mobile .fs-strip-row[data-count="4"],
+  .flagship-case.case-mobile .fs-strip-row[data-count="5"]{
+    grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 20px}
+  .flagship-case.case-mobile .fs-strip-thumb{aspect-ratio:3/4}
+  .flagship-case.case-mobile .fs-strip-title{font-size:15px}
+  .flagship-case .fs-strip-row[data-count="8"]{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 20px}
+  .flagship-case .fs-strip-row[data-count="8"] .fs-strip-title{font-size:15px}
+}
+
+/* ETL: product-first hero inside its legacy DOM (chips/title/deck/role/
+   actions left, lead evidence screen right, legend under the screen).
+   Inline styles on this page need !important to yield. */
+.flagship-case.case-etl .nrs-case-hero{display:grid;align-items:start;
+  grid-template-columns:minmax(340px,460px) minmax(0,1fr);
+  grid-template-areas:"chips lead" "title lead" "deck lead" "role lead" "actions lead";
+  grid-template-rows:auto auto auto auto 1fr;
+  column-gap:clamp(48px,4.5vw,80px);padding:40px 0 72px!important;
+  border-bottom:1px solid var(--line)}
+.flagship-case.case-etl .case-meta-chips{grid-area:chips;margin:8px 0 0!important}
+.flagship-case.case-etl .hero-title{grid-area:title;
+  font-size:clamp(30px,2.2vw,40px)!important;line-height:1.15;
+  margin:20px 0 24px!important;max-width:none}
+.flagship-case.case-etl .nrs-case-hero>.body-large{grid-area:deck;
+  font:400 clamp(19px,1.3vw,22px)/1.55 var(--sans)!important;
+  color:var(--fg)!important;max-width:460px!important;margin:0 0 40px}
+.flagship-case.case-etl .fs-etl-role{grid-area:role;border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);padding:16px 0 14px;margin:0 0 36px!important;
+  font:11px/1.8 var(--mono)!important;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--muted)!important;max-width:440px}
+.flagship-case.case-etl .hero-actions{grid-area:actions;align-self:start;
+  margin:0!important}
+.flagship-case.case-etl .case-hero-img-container{grid-area:lead;margin:0!important;
+  padding:0;border-bottom:0;min-width:0}
+.flagship-case.case-etl .case-hero-img-container figure.ed-browser{
+  max-width:none;margin:0!important;width:100%}
+.flagship-case.case-etl .case-hero-img-container figcaption{max-width:none;margin-top:14px}
+.flagship-case.case-etl .section-container .body-large{color:var(--soft)!important}
+.flagship-case.case-etl .fs-strip{padding:64px 0 8px}
+.flagship-case.case-etl .fs-strip+.section-container{border-top:0}
+@media(max-width:1200px){
+  .flagship-case.case-etl .nrs-case-hero{
+    grid-template-columns:minmax(300px,400px) minmax(0,1fr);column-gap:48px}
+}
+@media(max-width:1000px){
+  /* mobile product-first: title, outcome, screen, then role + actions */
+  .flagship-case.case-etl .nrs-case-hero{display:flex;flex-direction:column;
+    padding:36px 0 56px!important}
+  .flagship-case.case-etl .case-meta-chips{order:1}
+  .flagship-case.case-etl .hero-title{order:2}
+  .flagship-case.case-etl .nrs-case-hero>.body-large{order:3;max-width:640px!important;
+    margin-bottom:28px}
+  .flagship-case.case-etl .case-hero-img-container{order:4;margin:0 0 36px!important}
+  .flagship-case.case-etl .fs-etl-role{order:5;max-width:none}
+  .flagship-case.case-etl .hero-actions{order:6}
+}
+@media(max-width:680px){
+  .flagship-case.case-etl .nrs-case-hero{padding:28px 0 44px!important}
+  .flagship-case.case-etl .hero-title{font-size:clamp(30px,9vw,40px)!important}
+}
+
+/* chapter index rail: quiet numbers in the left margin on wide screens
+   only, plain anchors, active chapter marked. No scroll handling. */
+.flagship-case .fs-rail{display:none}
+@media(min-width:1760px){
+  .flagship-case .fs-rail{display:block;position:fixed;left:28px;top:50%;
+    transform:translateY(-50%);z-index:40}
+  .flagship-case .fs-rail ol{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+  .flagship-case .fs-rail a{display:flex;align-items:center;gap:12px;
+    padding:6px 8px 6px 0;text-decoration:none;color:var(--muted);
+    font:11px var(--mono);letter-spacing:.1em}
+  .flagship-case .fs-rail a::before{content:"";width:8px;height:8px;flex:none;
+    border:1px solid #33333B}
+  .flagship-case .fs-rail a:hover,.flagship-case .fs-rail a:focus-visible{color:var(--fg)}
+  .flagship-case .fs-rail li.is-active a{color:var(--fg)}
+  .flagship-case .fs-rail li.is-active a::before{background:var(--warm);
+    border-color:var(--warm)}
+  .flagship-case .fs-rail .fs-rail-label{opacity:0;transform:translate3d(-4px,0,0);
+    white-space:nowrap;background:rgba(7,7,10,.92);border:1px solid var(--line);
+    padding:6px 10px;font:500 13px var(--sans);letter-spacing:0;color:var(--soft);
+    pointer-events:none}
+  .flagship-case .fs-rail a:hover .fs-rail-label,
+  .flagship-case .fs-rail a:focus-visible .fs-rail-label{opacity:1;transform:none}
+  @media(prefers-reduced-motion:no-preference){
+    .flagship-case .fs-rail .fs-rail-label{
+      transition:opacity .25s ease,transform .25s ease!important}
+  }
+}
+@media(max-width:1000px){
+  /* flex-column hero: lead screen spans the column, never fit-content */
+  .flagship-case .editorial-lead-screen,
+  .flagship-case.case-etl .case-hero-img-container{width:100%}
+}
+@media(max-width:1280px){
+  .flagship-case.case-mobile .ed-lead-trio{gap:24px}
+  .flagship-case.case-mobile .ed-lead-trio>figure.ed-phone:first-child{width:272px;max-width:272px}
+  .flagship-case.case-mobile .ed-lead-trio .ed-lead-peek{width:228px;max-width:228px}
+  .flagship-case.case-mobile .editorial-lead-screen figcaption{max-width:272px}
+}
+@media(max-width:1100px) and (min-width:1001px){
+  .flagship-case.case-mobile .ed-lead-trio{gap:20px}
+  .flagship-case.case-mobile .ed-lead-trio>figure.ed-phone:first-child{width:248px;max-width:248px}
+  .flagship-case.case-mobile .ed-lead-trio .ed-lead-peek{width:208px;max-width:208px}
+  .flagship-case.case-mobile .editorial-lead-screen figcaption{max-width:248px}
+}
+.flagship-case .fs-demo-row{max-width:none}
+/* trio fit: full trio only where the hero column can hold it */
+@media(max-width:1600px){
+  .flagship-case.case-mobile .ed-lead-trio{gap:28px}
+  .flagship-case.case-mobile .ed-lead-trio>figure.ed-phone:first-child{width:304px;max-width:304px}
+  .flagship-case.case-mobile .ed-lead-trio .ed-lead-peek{width:256px;max-width:256px}
+  .flagship-case.case-mobile .ed-lead-trio .ed-lead-peek:last-child{width:216px;max-width:216px}
+  .flagship-case.case-mobile .editorial-lead-screen figcaption{max-width:304px}
+}
+@media(max-width:1440px){
+  .flagship-case.case-mobile .ed-lead-trio .ed-lead-peek:last-child{display:none}
+}
+@media(max-width:1280px){
+  .flagship-case.case-mobile .ed-lead-trio{gap:24px}
+  .flagship-case.case-mobile .ed-lead-trio>figure.ed-phone:first-child{width:272px;max-width:272px}
+  .flagship-case.case-mobile .ed-lead-trio .ed-lead-peek{width:228px;max-width:228px}
+  .flagship-case.case-mobile .editorial-lead-screen figcaption{max-width:272px}
+}
+@media(max-width:1100px) and (min-width:1001px){
+  .flagship-case.case-mobile .ed-lead-trio{gap:20px}
+  .flagship-case.case-mobile .ed-lead-trio>figure.ed-phone:first-child{width:248px;max-width:248px}
+  .flagship-case.case-mobile .ed-lead-trio .ed-lead-peek{width:208px;max-width:208px}
+  .flagship-case.case-mobile .editorial-lead-screen figcaption{max-width:248px}
+}
+
+/* ---- padding system + ETL flagship chapters 2026-12-25 (preview only) ----
+   User: padding issues on all cases; ETL boring title+paragraphs vs Sajilo.
+   One gutter everywhere on case pages: filebar, hero, strip, demo, chapters,
+   outcome share the same left/right edge. Section rhythm 64/48. */
+body.flagship-case{--gutter:clamp(20px,5vw,64px)}
+.flagship-case .agent-main{box-sizing:border-box;padding-inline:var(--gutter)}
+.flagship-case .workspace-filebar{box-sizing:border-box;padding-inline:var(--gutter)}
+.flagship-case .agent-section,.flagship-case .section-container{padding:64px 0!important}
+.flagship-case .agent-case-hero,.flagship-case.case-etl .nrs-case-hero{padding:40px 0 64px!important}
+.flagship-case .fs-strip{padding:56px 0 8px}
+.flagship-case .editorial-toc{padding:48px 0!important}
+.flagship-case .agent-section.ed-scrolly,.flagship-case .section-container.ed-scrolly{padding:64px 0!important}
+/* scrolly breakout edges land on the gutter, not a random 48px */
+.flagship-case .ed-scrolly{width:min(1680px,calc(100vw - 2*var(--gutter)));
+  margin-inline:calc(50% - min(840px,50vw - var(--gutter)))}
+.flagship-case .ed-scrolly-phone{width:min(1440px,calc(100vw - 2*var(--gutter)));
+  margin-inline:calc(50% - min(720px,50vw - var(--gutter)))}
+@media(max-width:1000px){
+  .flagship-case .ed-scrolly,.flagship-case .ed-scrolly-phone{width:auto;margin-inline:0}
+  .flagship-case .agent-case-hero,.flagship-case.case-etl .nrs-case-hero{padding:32px 0 48px!important}
+}
+@media(max-width:680px){
+  body.flagship-case{--gutter:20px}
+  .flagship-case .agent-section,.flagship-case .section-container{padding:48px 0!important}
+  .flagship-case .agent-section.ed-scrolly,.flagship-case .section-container.ed-scrolly{padding:48px 0!important}
+  .flagship-case .fs-strip{padding:44px 0 4px}
+}
+
+/* ETL hero: short dotted title like Sajilo, deck is the outcome line.
+   Long legacy title stays in <title>/schema/breadcrumb; H1 text is
+   shortened by preview-editorial.js (flagship-etl-title). */
+.flagship-case.case-etl .hero-title{font-size:clamp(44px,3.6vw,64px)!important;
+  line-height:1.05;margin:20px 0 24px!important}
+.flagship-case.case-etl .fs-etl-subtitle{display:block;margin-top:14px;
+  font:400 clamp(17px,1.4vw,20px)/1.45 var(--sans);letter-spacing:0;
+  text-transform:none;color:var(--muted)}
+/* ETL facts snapshot: hairline row aligned to gutter, no double padding */
+.flagship-case.case-etl .snapshot-grid{margin:0}
+.flagship-case.case-etl .section-container:has(>.snapshot-grid){padding:0 0 8px!important;border-top:0}
+
+/* ETL text sections (problem/users/role/failure/decisions/proof):
+   Sajilo chapter voice — phase label + decision title left, copy right,
+   never a full-width title over a wall of paragraphs. */
+.flagship-case.case-etl .fs-etl-text{display:grid;align-items:start;
+  grid-template-columns:minmax(260px,4fr) minmax(0,7fr);
+  column-gap:clamp(48px,5vw,88px)}
+.flagship-case.case-etl .fs-etl-text>*{grid-column:2;min-width:0}
+.flagship-case.case-etl .fs-etl-text>.case-label,
+.flagship-case.case-etl .fs-etl-text>.fs-phase,
+.flagship-case.case-etl .fs-etl-text>h2{grid-column:1}
+.flagship-case.case-etl .fs-etl-text>h2{font-size:clamp(28px,2.4vw,38px)!important;
+  line-height:1.18;margin:12px 0 0!important;max-width:14ch}
+.flagship-case.case-etl .fs-etl-text>.case-label{font:11px/1.6 var(--mono);
+  letter-spacing:.12em;text-transform:uppercase;color:var(--warm);margin:0}
+.flagship-case.case-etl .fs-etl-text p{max-width:68ch!important;font-size:16.5px}
+.flagship-case.case-etl .fs-etl-text p:first-of-type{margin-top:6px}
+.flagship-case.case-etl .fs-etl-text .section-header{grid-column:1/-1;
+  display:grid;grid-template-columns:minmax(260px,4fr) minmax(0,7fr);
+  column-gap:clamp(48px,5vw,88px);align-items:start;margin:0!important}
+.flagship-case.case-etl .fs-etl-text .section-header>*{grid-column:2;min-width:0}
+.flagship-case.case-etl .fs-etl-text .section-header>.eyebrow,
+.flagship-case.case-etl .fs-etl-text .section-header>h2{grid-column:1}
+.flagship-case.case-etl .fs-etl-text .section-header>h2{
+  font-size:clamp(28px,2.4vw,38px)!important;margin:12px 0 0!important;max-width:14ch}
+/* five verbs as a designed line, not another paragraph */
+.flagship-case.case-etl .fs-etl-verbs{font:550 clamp(22px,2vw,30px)/1.35 var(--title)!important;
+  letter-spacing:-.02em;color:var(--fg)!important;margin:8px 0 20px!important}
+/* evidence chapters with one screen: same copy/screens chapter grid */
+.flagship-case.case-etl .fs-etl-chapter .ed-copy{max-width:440px}
+.flagship-case.case-etl .fs-etl-chapter .ed-copy h2{
+  font-size:clamp(28px,2.4vw,38px)!important;margin:12px 0 24px!important}
+.flagship-case.case-etl .fs-etl-chapter .ed-screens figure{margin:0!important}
+.flagship-case.case-etl .fs-etl-chapter .ed-screens figure.ed-browser{max-width:none}
+@media(max-width:1000px){
+  .flagship-case.case-etl .fs-etl-text,
+  .flagship-case.case-etl .fs-etl-text .section-header{grid-template-columns:minmax(0,1fr)}
+  .flagship-case.case-etl .fs-etl-text>*,
+  .flagship-case.case-etl .fs-etl-text .section-header>*{grid-column:1}
+  .flagship-case.case-etl .fs-etl-text>h2,
+  .flagship-case.case-etl .fs-etl-text .section-header>h2{max-width:none;margin-bottom:20px!important}
+  .flagship-case.case-etl .hero-title{font-size:clamp(38px,11vw,48px)!important}
+}
+
+.flagship-case.case-etl #case-problem.fs-etl-text>h2{font-family:var(--title)!important;
+  font-style:normal;letter-spacing:-.025em}
+@media(max-width:680px){
+  .flagship-case.case-etl .nrs-case-hero{padding-top:24px!important}
+  .flagship-case.case-etl .hero-title{margin:14px 0 16px!important}
+  .flagship-case.case-etl .fs-etl-subtitle{font-size:16px;margin-top:10px}
+  .flagship-case.case-etl .nrs-case-hero>.body-large{font-size:18px!important;
+    line-height:1.5!important;margin-bottom:24px}
+  .flagship-case.case-etl .pv-try-wrap{margin-bottom:28px}
+}
+
+/* Hero title/image overlap hardening 2026-12-25 (preview only)
+   ETL short title is now static HTML (was JS-injected, so a slow/
+   cached script left the long legacy title in the flagship grid).
+   Columns can shrink (minmax(0,...)), titles wrap inside their
+   column and can never run under the lead image, all cases. */
+.flagship-case .agent-case-hero{grid-template-columns:minmax(0,420px) minmax(0,1fr)}
+.flagship-case.case-etl .nrs-case-hero{grid-template-columns:minmax(0,460px) minmax(0,1fr)}
+@media(max-width:1200px){
+  .flagship-case .agent-case-hero{grid-template-columns:minmax(0,400px) minmax(0,1fr)}
+  .flagship-case.case-etl .nrs-case-hero{grid-template-columns:minmax(0,400px) minmax(0,1fr)}
+}
+.flagship-case .agent-case-title,.flagship-case.case-etl .hero-title{
+  min-width:0;max-width:100%;overflow-wrap:break-word}
+.flagship-case.case-etl .hero-title{font-size:clamp(42px,3.4vw,60px)!important}
+.flagship-case .editorial-lead-screen,.flagship-case.case-etl .case-hero-img-container{min-width:0}
+@media(max-width:680px){
+  .flagship-case.case-etl .hero-title{font-size:clamp(38px,11vw,48px)!important}
+}
+
+/* ---- platform layouts 2026-12-25 (preview only, NOT pushed) ----
+   User: web one layout, mobile another, other platforms their own;
+   choose the best showcase per type. Same homepage system throughout
+   (dotted canvas, Doto title, blue/orange, hairlines, one gutter).
+   - case-saas  (ETL, Sajilo, piHub): annotated product hero, copy left,
+     dense UI right with pins+legend — best for workflow software.
+   - case-mobile (Yarsha, Zapp): phone trio hero, portrait strip.
+   - case-site  (Morajaa, Mokshya, Hamro): page-as-exhibit — wide
+     editorial title/deck, then the website itself full container width
+     below, like scrolling into the page. Facts as a row.
+   - case-tool  (Masteriyo, Neverwinter): console — screen left and
+     largest, narrow spec rail right (kicker/title/deck/CTA/facts). */
+
+/* mobile hero order fix, all cases: CTA after deck, never above title
+   (was order:0 in the flex column, so it jumped above the kicker) */
+@media(max-width:1000px){
+  .flagship-case .pv-try-wrap{order:4}
+  .flagship-case .editorial-lead-screen{order:5}
+  .flagship-case .agent-case-facts{order:6}
+  .flagship-case .agent-actions{order:7}
+}
+
+/* WEBSITE / MARKETING: page-as-exhibit */
+.flagship-case.case-site .agent-case-hero{
+  grid-template-columns:minmax(0,7fr) minmax(0,5fr);
+  grid-template-areas:"kicker kicker" "title title" "deck try"
+    "facts facts" "lead lead" "actions actions";
+  grid-template-rows:auto auto auto auto auto auto;
+  column-gap:clamp(48px,5vw,88px);row-gap:0}
+.flagship-case.case-site .agent-case-title{
+  font-size:clamp(56px,6vw,96px)!important;margin:18px 0 26px}
+.flagship-case.case-site .agent-case-deck{max-width:640px;margin-bottom:8px;
+  font-size:clamp(21px,1.7vw,26px)!important}
+.flagship-case.case-site .pv-try-wrap{align-self:end;justify-self:end;
+  margin:0 0 8px;text-align:right}
+.flagship-case.case-site .agent-case-facts{
+  grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(48px,5vw,88px);
+  margin:36px 0 44px;border-top:1px solid var(--line)}
+.flagship-case.case-site .editorial-lead-screen{width:100%}
+.flagship-case.case-site .editorial-lead-screen figcaption{max-width:78ch}
+.flagship-case.case-site .fs-strip-thumb{aspect-ratio:16/9}
+@media(max-width:1000px){
+  .flagship-case.case-site .agent-case-title{font-size:clamp(44px,12vw,64px)!important}
+  .flagship-case.case-site .pv-try-wrap{align-self:start;justify-self:start;
+    text-align:left;margin:0 0 32px}
+  .flagship-case.case-site .agent-case-facts{margin:0 0 32px}
+}
+
+/* LIVE PRODUCT / TOOL: console, screen first and largest, spec rail */
+.flagship-case.case-tool .agent-case-hero{
+  grid-template-columns:minmax(0,1fr) minmax(0,380px);
+  grid-template-areas:"lead kicker" "lead title" "lead deck"
+    "lead try" "lead facts" "lead actions";
+  grid-template-rows:auto auto auto auto auto 1fr;
+  column-gap:clamp(48px,4.5vw,72px)}
+.flagship-case.case-tool .agent-case-title{
+  font-size:clamp(38px,3vw,52px)!important;margin:16px 0 20px}
+.flagship-case.case-tool .agent-case-deck{max-width:380px;
+  font-size:clamp(18px,1.4vw,21px)!important}
+.flagship-case.case-tool .agent-case-facts{margin-bottom:28px}
+.flagship-case.case-tool .agent-case-facts dt{
+  font:11px var(--mono);letter-spacing:.12em;text-transform:uppercase;
+  color:var(--blue)}
+.flagship-case.case-tool .fs-strip-thumb{aspect-ratio:4/3}
+.flagship-case.case-tool .fs-legend{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:1200px){
+  .flagship-case.case-tool .agent-case-hero{
+    grid-template-columns:minmax(0,1fr) minmax(0,320px);column-gap:44px}
+}
+@media(max-width:1000px){
+  .flagship-case.case-tool .fs-legend{grid-template-columns:minmax(0,1fr)}
+}
+/* site hero tightened: exhibit enters the first viewport */
+.flagship-case.case-site .agent-case-hero{padding-top:32px!important}
+.flagship-case.case-site .agent-case-title{font-size:clamp(52px,5.2vw,84px)!important;margin:14px 0 20px}
+.flagship-case.case-site .agent-case-facts{margin:28px 0 36px}
+.flagship-case.case-site .agent-case-facts>div{padding:14px 0 12px}
+@media(max-width:1000px){
+  .flagship-case.case-site .agent-case-title{font-size:clamp(44px,12vw,64px)!important}
+}
+
+/* ENHANCE spacing unify 2026-12-25: cases share inner-page container
+   (max 1440 + same gutter) so edges match projects/about/contact exactly. */
+.flagship-case .agent-main{max-width:1440px!important;margin-inline:auto}
+@media(max-width:1000px){.flagship-case.case-etl .nrs-case-hero>*{width:100%;margin-inline:0!important;align-self:stretch}}
+.flagship-case pre{max-width:100%;overflow-x:auto}
+.flagship-case pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+
+

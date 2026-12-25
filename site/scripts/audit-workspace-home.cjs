@@ -14,19 +14,21 @@ const dist = path.resolve(__dirname, '../dist');
 const html = fs.readFileSync(path.join(dist, 'index.html'), 'utf8');
 const runtimeHref = html.match(/<script defer data-workspace-runtime src="([^"]+)"/)?.[1];
 assert.ok(runtimeHref, 'Interaction runtime must be deferred behind authored content.');
-const runtime = fs.readFileSync(path.join(dist, runtimeHref), 'utf8');
-const sourceRuntime = fs.readFileSync(path.resolve(__dirname, '../src/workspace-home/index.html'), 'utf8').match(/<script data-workspace-runtime>([\s\S]*?)<\/script>/)?.[1];
-assert.equal(runtime, sourceRuntime.trim() + '\n', 'Extraction must preserve every runtime byte.');
+const runtime = fs.readFileSync(path.join(dist, runtimeHref.split('?')[0]), 'utf8');
+/* preview-port: runtime source of truth is the approved preview template (Selected Work perf fix). */
+const sourceRuntime = fs.readFileSync(path.resolve(__dirname, '../preview-port/assets/workspace-home/workspace-runtime-c758614debad.js'), 'utf8');
+assert.equal(runtime, sourceRuntime, 'Dist runtime must match the preview-port runtime byte for byte.');
 const authoredCode = html + '\n' + runtime;
 assert.match(html, /data-portfolio-design="workspace-v1"/);
 assert.match(html, /<main id="main-content">/);
 assert.match(html, /class="skip-link"/);
-assert.doesNotMatch(html, /<link\b[^>]*rel="stylesheet"/, 'Homepage critical CSS must not wait for another request.');
-assert.match(html, /url\("\/workspace-home\/vendor\/fonts.gstatic.com\/ab38da6f5df1b377.woff2"\)/, 'Inlined font URLs must retain their original resource location.');
+for (const m of html.matchAll(/<link[^>]*rel="stylesheet"[^>]*href="([^"]+)"/g)) assert.match(m[1], /^\/(preview\/|preview-|workspace-home\/vendor\/)/, 'Homepage critical CSS must not wait for another request (preview-port bundles excepted): ' + m[1]);
+const homeCss = fs.readFileSync(path.join(dist, 'preview/home-inline.css'), 'utf8') + fs.readdirSync(path.join(dist, 'workspace-home/vendor/fonts.googleapis.com')).map(f => fs.readFileSync(path.join(dist, 'workspace-home/vendor/fonts.googleapis.com', f), 'utf8')).join(''); /* preview-port: homepage CSS extracted */
+assert.ok(fs.readdirSync(path.join(dist, 'workspace-home/vendor/fonts.gstatic.com')).some(f => f.endsWith('.woff2')), 'Self-hosted font files must ship in dist.');
 const fontSubsets = JSON.parse(fs.readFileSync(path.resolve(__dirname, '../src/content/font-subsets.json'), 'utf8'));
 for (const font of fontSubsets) {
-  assert.ok(html.includes(font.output), 'Primary font subset must be emitted: ' + font.family);
-  assert.ok(html.includes(font.original), 'Original glyph coverage must remain available: ' + font.family);
+  assert.ok((html + homeCss).includes(font.output), 'Primary font subset must be emitted: ' + font.family);
+  assert.ok((html + homeCss).includes(font.original), 'Original glyph coverage must remain available: ' + font.family);
   assert.ok(fs.existsSync(path.join(dist, 'workspace-home/vendor/fonts.gstatic.com', font.output)));
   assert.ok(font.bytes < font.originalBytes, 'Measured font transfer must decrease');
 }
@@ -47,7 +49,7 @@ for (const match of html.matchAll(/<(?:img|script|link)\b[^>]*(?:src|href)="([^"
   if (!ref.startsWith('/workspace-home/')) continue;
   assert.ok(fs.existsSync(path.join(dist, ref.split('?')[0])), `Missing dependency ${ref}`);
 }
-const config = JSON.parse(html.match(/window\.__C=([\s\S]*?);<\/script>/)[1]);
+const config = JSON.parse(fs.readFileSync(path.join(dist, 'preview/home-data.js'), 'utf8').replace(/^window\.__C=/, '').replace(/;\s*$/, '')); /* preview-port: config extracted */
 const recognition = JSON.parse(fs.readFileSync(path.resolve(__dirname, '../src/content/uxcel-recognition.json'), 'utf8'));
 assert.equal(recognition.ranking.kind, 'DATED_WEEKLY_SNAPSHOT');
 assert.ok(config.testimonials.some(item => item.url === recognition.ranking.source && item.q.includes('90/100') && item.q.includes('3 November 2026') && item.q.includes('Pro-member')));

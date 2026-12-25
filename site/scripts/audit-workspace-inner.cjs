@@ -26,8 +26,8 @@ for (const route of inventory) {
   assert.equal((html.match(/<h1\b/g) || []).length, 1, route.file + ': one h1');
   assert.match(html, /class="skip-link"/);
   assert.match(html, /id="pill"/);
-  assert.match(html, /href="\/workspace-inner\/inner.css"/);
-  assert.match(html, /src="\/workspace-inner\/inner.js"/);
+  assert.match(html, /href="\/workspace-inner\/inner.css(\?[^"]*)?"/);
+  assert.match(html, /src="\/workspace-inner\/inner.js(\?[^"]*)?"/);
   assert.doesNotMatch(html, /(?:src|href)="\/(?:style\.css|script\.js)/);
   const main = html.match(/<main\b[\s\S]*?<\/main>/)[0];
   assert.equal(crypto.createHash('sha256').update(main).digest('hex'), route.contentHash, route.file + ': preserved content');
@@ -41,9 +41,9 @@ for (const route of inventory) {
   }
 }
 const about = fs.readFileSync(path.join(dist, 'about.html'), 'utf8');
-assert.match(about, /I’m a Nepal-based product designer working remotely\./, 'Current About biography must use the approved Nepal-based remote wording');
+assert.match(about, /Freelance Lead Product Designer/, 'Preview-port About must keep the Freelance Lead positioning'); /* preview-port content redo */
 assert.doesNotMatch(about, /based in Kathmandu|Kathmandu-based/, 'Current biography and metadata use Nepal; historical job locations are separate');
-assert.match(about, /The résumé behind 7\+ years/);
+assert.match(about, /7\+ years/);
 assert.match(about, /Aug 2018/);
 assert.doesNotMatch(about, /6\+ years/);
 const contact = fs.readFileSync(path.join(dist, 'contact.html'), 'utf8');

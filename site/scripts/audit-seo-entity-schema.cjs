@@ -32,6 +32,9 @@ const requiredProfiles = [
   'https://x.com/Nischhalsubba',
   'https://himalayas.app/@nischhalrajsubba',
   'https://www.producthunt.com/@nischhalsubba',
+  'https://www.instagram.com/nischhalsubba/',
+  'https://anytutor.ai/u/nischhal-raj-subba',
+  'https://orcid.org/0009-0008-9734-2846',
 ];
 
 /**

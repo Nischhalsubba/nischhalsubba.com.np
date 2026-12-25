@@ -1,0 +1,234 @@
+/* PREVIEW ONLY — interactive demo facade + answer-first SEO block */
+.pv-answer{max-width:1440px;margin:0 auto;padding:56px 48px;border-top:1px solid rgba(255,255,255,.12);color:#F4F4F5;font-family:Manrope,system-ui,sans-serif}
+.pv-answer .pv-kicker{font-family:ui-monospace,monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#0D99FF;margin:0 0 14px}
+.pv-answer .wrap{max-width:none;padding-left:max(32px,env(safe-area-inset-left));padding-right:max(32px,env(safe-area-inset-right))}
+.pv-answer h2{font-size:clamp(28px,3.4vw,44px);line-height:1.08;letter-spacing:-.02em;margin:0 0 16px;max-width:22ch;color:#F4F4F5;font-family:Manrope,system-ui,sans-serif;opacity:1;visibility:visible}
+.pv-answer .pv-lede{font-size:18px;line-height:1.65;color:rgba(244,244,245,.78);max-width:72ch;margin:0 0 28px}
+.pv-answer a{color:#7cc4ff}
+/* Demo stage = exact device viewport, never a crop box.
+   Mobile contract (coordinate with demo apps): iframe viewport is
+   390x844 CSS px whenever space allows; on smaller/shorter screens the
+   stage shrinks proportionally at the same 390/844 ratio, so the app
+   always sees a true phone viewport and nothing is cut off. The phone
+   frame is a box-shadow ring (zero layout size) so it cannot eat into
+   the 390x844; no status-bar padding here — Yarsha/Zapp render their
+   own status bar. Web demos are fluid sidebar apps: 16/10 stage,
+   width shrinks proportionally under a viewport-height cap instead of
+   the height being clipped. */
+.pv-demo{--pv-stage-w:min(100%,calc((100svh - 150px)*16/10));margin:0 0 12px}
+.pv-demo.is-mobile{--pv-stage-w:max(min(240px,calc(100vw - 24px)),min(390px,calc(100vw - 32px),calc((100svh - 120px)*390/844)))}
+.pv-demo-bar{display:flex;justify-content:space-between;gap:16px;align-items:center;width:var(--pv-stage-w);margin:0 0 12px calc(50% - var(--pv-stage-w)/2);padding:10px 14px;border:1px solid rgba(255,255,255,.14);border-radius:12px;background:#0b0b10;box-sizing:border-box;font-family:ui-monospace,monospace;font-size:12px;color:rgba(244,244,245,.65)}
+.pv-demo-stage{position:relative;width:var(--pv-stage-w);margin-left:calc(50% - var(--pv-stage-w)/2);aspect-ratio:16/10;background:#07070A;border:0;border-radius:14px;box-shadow:0 0 0 1px rgba(255,255,255,.16);overflow:hidden;box-sizing:border-box}
+.pv-demo.is-mobile .pv-demo-stage{aspect-ratio:390/844;border:0;border-radius:44px;box-shadow:0 0 0 10px #0a0a0c,0 0 0 11px rgba(255,255,255,.18),0 30px 80px rgba(0,0,0,.55)}
+.pv-demo-poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;opacity:.82}
+.pv-demo-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;flex-direction:column;gap:6px;align-items:center;background:rgba(7,7,10,.88);color:#fff;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:16px 26px;font:600 16px Manrope,system-ui,sans-serif;cursor:pointer}
+.pv-demo-play small{font:400 12px ui-monospace,monospace;color:rgba(255,255,255,.65)}
+.pv-demo-play:hover,.pv-demo-play:focus-visible{border-color:#0D99FF;outline:2px solid #0D99FF;outline-offset:3px}
+.pv-demo iframe{position:absolute;inset:0;display:block;width:100%;height:100%;border:0;background:#fff;transform:none}
+.pv-demo-note{font-size:13px;color:rgba(244,244,245,.55);margin:0 0 32px}
+.pv-faq{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid rgba(255,255,255,.12)}
+.pv-faq details{padding:20px 24px 20px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.pv-faq summary{cursor:pointer;font-weight:650;line-height:1.4}
+.pv-faq p{color:rgba(244,244,245,.72);line-height:1.65;font-size:15px}
+.pv-related{margin-top:24px;font-size:15px;color:rgba(244,244,245,.65)}
+@media(max-width:900px){.pv-answer{padding:40px 20px}.pv-faq{grid-template-columns:1fr}
+ /* Narrow screens: web apps get a tall, scrollable viewport (their own
+    responsive layout), not a 4/3 letterbox that squashes the sidebar UI.
+    Stage breaks out of the text column padding to near-full width. */
+ .pv-demo:not(.is-mobile){--pv-stage-w:min(calc(100vw - 32px),calc(100% + 64px))}
+ .pv-demo:not(.is-mobile) .pv-demo-stage{aspect-ratio:auto;height:min(660px,80svh)}
+ .pv-demo:not(.is-mobile) .pv-demo-poster{object-fit:contain}}
+@media(prefers-reduced-motion:reduce){.pv-demo-play{transition:none}}
+
+
+/* Credential records use the same UI type and restrained surfaces as the homepage. */
+.testi .tv{height:auto;min-height:100svh;justify-content:center;gap:36px;padding-block:96px 64px}
+.testi .tv-head{margin:0}.testi .tv .tq{margin-block:0}
+.tq-al{margin:0 0 8px;color:var(--muted);font-size:11px;letter-spacing:.06em}
+.tq-c{opacity:1;transform:none;transition:box-shadow .3s;flex-basis:clamp(420px,32vw,560px);min-height:420px;gap:24px;background:linear-gradient(145deg,#10131c,#090b12);padding:28px;justify-content:flex-start}
+.tq-c::before{display:none}.tq-summary{font-family:var(--sans,inherit);font-size:17px;line-height:1.65;color:#b9b9c0;margin:0}
+.tq-who{margin-top:0;padding:0;border:0}.tq-who b{font-size:21px;line-height:1.35}.tq-who span span{display:block;margin-top:8px;color:#a7a7b0}
+.tq-badge{display:block;align-self:flex-start}.tq-badge img{display:block;width:192px;height:192px;object-fit:contain}
+.tq-proof-label{display:block;color:#7cc6ff;font-size:11px;letter-spacing:.06em;padding-bottom:12px;border-bottom:1px solid #23334c}
+.tq-c:not(.tq-award){justify-content:center}.tq-c a:focus-visible{outline:2px solid #7cc6ff;outline-offset:5px}
+.testi.credential-scroll .tq-trk{scroll-snap-type:none;scroll-behavior:auto}
+.testi .hold-sp{height:0}
+@media(max-height:760px) and (min-width:768px){.testi .tv{gap:24px;padding-block:80px 32px}.tq-c{min-height:360px;gap:16px;padding:24px}.tq-badge img{width:160px;height:160px}}
+@media(max-width:640px){.testi .tv{gap:28px;padding-block:84px 48px}.tq-c{flex-basis:min(84vw,360px);min-height:360px}.tq-badge img{width:128px;height:128px}.tq-summary{font-size:14px}}
+
+.uxcel-award-badges{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:32px 0;max-width:760px}.uxcel-award-badges a{display:block;border-radius:4px}.uxcel-award-badges img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain}.uxcel-learning-list{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px 32px}.uxcel-learning-list li{padding:16px 0;border-bottom:1px solid var(--line)}.uxcel-learning-list a{text-decoration:underline;text-underline-offset:.18em}.uxcel-learning-list span{display:block;margin-top:8px;color:var(--muted);font-size:12px}@media(max-width:480px){.uxcel-award-badges{gap:8px}}
+/* Mokshya honest preview facade: animated capture tour, external-open only.
+   Scoped to .pv-mok / body.mokshya-motion — no other case is affected. */
+@keyframes pvMokIn{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@keyframes pvMokKen{from{transform:scale(1.02) translateY(0)}to{transform:scale(1.1) translateY(-2.5%)}}
+@keyframes pvMokSeg{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes pvMokPulse{0%,100%{opacity:1}50%{opacity:.25}}
+body.mokshya-motion .agent-case-hero>*{animation:pvMokIn .8s cubic-bezier(.22,1,.36,1) both}
+body.mokshya-motion .agent-case-hero>*:nth-child(2){animation-delay:.08s}
+body.mokshya-motion .agent-case-hero>*:nth-child(3){animation-delay:.16s}
+body.mokshya-motion .agent-case-hero>*:nth-child(4){animation-delay:.24s}
+body.mokshya-motion .agent-case-hero>*:nth-child(5){animation-delay:.32s}
+body.mokshya-motion .editorial-lead-screen{animation:pvMokIn 1s .25s cubic-bezier(.22,1,.36,1) both}
+.pv-mok-stage{cursor:pointer;isolation:isolate}
+.pv-mok-track{position:absolute;inset:-3%;margin:0;transition:transform .6s cubic-bezier(.22,1,.36,1);will-change:transform}
+.pv-mok-slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;opacity:0;transition:opacity .9s ease}
+.pv-mok-slide.is-active{opacity:.92;animation:pvMokKen 4.6s ease-out both}
+.pv-mok.is-paused .pv-mok-slide.is-active{animation-play-state:paused}
+.pv-mok-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,7,10,.28),transparent 34%,transparent 55%,rgba(7,7,10,.78));pointer-events:none}
+.pv-mok-badge{position:absolute;top:16px;left:16px;display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid rgba(255,255,255,.25);border-radius:999px;background:rgba(7,7,10,.72);color:#fff;font:500 11px ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase}
+.pv-mok-badge i{width:7px;height:7px;border-radius:50%;background:#FF6E28;animation:pvMokPulse 1.8s ease-in-out infinite}
+.pv-mok-caps{position:absolute;left:20px;bottom:34px;max-width:min(520px,72%);color:#fff;pointer-events:none}
+.pv-mok-cap{display:none;font:500 clamp(17px,2vw,24px)/1.25 Manrope,system-ui,sans-serif;text-shadow:0 2px 18px rgba(0,0,0,.65)}
+.pv-mok-cap b{display:block;margin-bottom:5px;color:#7cc4ff;font:600 11px ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase}
+.pv-mok-cap.is-active{display:block;animation:pvMokIn .6s cubic-bezier(.22,1,.36,1) both}
+.pv-mok-segs{position:absolute;left:20px;right:20px;bottom:16px;display:flex;gap:6px}
+.pv-mok-segs i{flex:1;height:3px;border-radius:99px;background:rgba(255,255,255,.28);overflow:hidden;position:relative}
+.pv-mok-segs i.is-active::after{content:"";position:absolute;inset:0;background:#0D99FF;transform-origin:left;animation:pvMokSeg 3.6s linear both}
+.pv-mok.is-paused .pv-mok-segs i.is-active::after{animation-play-state:paused}
+.pv-mok-open{top:auto;bottom:52px;width:max-content;max-width:calc(100% - 32px);text-align:center;box-sizing:border-box;transform:translateX(-50%);transition:border-color .25s,background .25s,transform .25s}
+.pv-mok-open:hover,.pv-mok-open:focus-visible{transform:translateX(-50%) translateY(-2px);background:rgba(13,25,40,.94)}
+.pv-mok-note{margin:10px 0 32px;font-size:13px;line-height:1.55;color:rgba(244,244,245,.55)}
+@media(max-width:900px){.pv-demo.pv-mok .pv-mok-stage{height:auto;aspect-ratio:4/5}.pv-mok-caps{bottom:150px;max-width:calc(100% - 40px)}.pv-mok-open{bottom:40px}.pv-mok-slide{object-fit:cover}}
+@media(prefers-reduced-motion:reduce){
+ body.mokshya-motion .agent-case-hero>*,body.mokshya-motion .editorial-lead-screen,.pv-mok-cap.is-active{animation:none}
+ .pv-mok-slide{transition:none}.pv-mok-slide.is-active{animation:none}
+ .pv-mok-badge i,.pv-mok-segs i.is-active::after{animation:none}
+ .pv-mok-track{transition:none}
+}
+
+/* Editorial blanket-kills animation/transition in .agent-main; flagship
+   precedent re-enables scoped motion with !important. Same here, Mokshya only. */
+body.mokshya-motion .agent-case-hero>*{animation:pvMokIn .8s cubic-bezier(.22,1,.36,1) both!important}
+body.mokshya-motion .agent-case-hero>*:nth-child(2){animation-delay:.08s!important}
+body.mokshya-motion .agent-case-hero>*:nth-child(3){animation-delay:.16s!important}
+body.mokshya-motion .agent-case-hero>*:nth-child(4){animation-delay:.24s!important}
+body.mokshya-motion .agent-case-hero>*:nth-child(5){animation-delay:.32s!important}
+body.mokshya-motion .editorial-lead-screen{animation:pvMokIn 1s .25s cubic-bezier(.22,1,.36,1) both!important}
+.pv-mok .pv-mok-slide{transition:opacity .9s ease!important}
+.pv-mok .pv-mok-slide.is-active{animation:pvMokKen 4.6s ease-out both!important}
+.pv-mok.is-paused .pv-mok-slide.is-active{animation-play-state:paused!important}
+.pv-mok .pv-mok-track{transition:transform .6s cubic-bezier(.22,1,.36,1)!important}
+.pv-mok .pv-mok-cap.is-active{animation:pvMokIn .6s cubic-bezier(.22,1,.36,1) both!important}
+.pv-mok .pv-mok-badge i{animation:pvMokPulse 1.8s ease-in-out infinite!important}
+.pv-mok .pv-mok-segs i.is-active::after{animation:pvMokSeg 3.6s linear both!important}
+.pv-mok.is-paused .pv-mok-segs i.is-active::after{animation-play-state:paused!important}
+.pv-mok .pv-mok-open{transition:border-color .25s,background .25s,transform .25s!important}
+@media(prefers-reduced-motion:reduce){
+ body.mokshya-motion .agent-case-hero>*,body.mokshya-motion .editorial-lead-screen,
+ .pv-mok .pv-mok-slide.is-active,.pv-mok .pv-mok-cap.is-active,.pv-mok .pv-mok-badge i,
+ .pv-mok .pv-mok-segs i.is-active::after{animation:none!important}
+ .pv-mok .pv-mok-slide,.pv-mok .pv-mok-track{transition:none!important}
+}
+
+/* facade loading state: poster stays, iframe fades in over it */
+.pv-demo iframe{opacity:0;transition:opacity .45s cubic-bezier(.22,1,.36,1)}
+.pv-demo.is-loaded iframe{opacity:1}
+.pv-demo-status{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);z-index:3;margin:0;max-width:calc(100% - 32px);padding:8px 14px;border-radius:999px;background:rgba(7,7,10,.9);border:1px solid rgba(13,153,255,.55);color:rgba(255,255,255,.88);font:12px ui-monospace,monospace;text-align:center}
+.pv-demo-status::before{content:"";display:inline-block;width:8px;height:8px;margin-right:8px;border-radius:50%;background:#0D99FF;animation:pv-pulse 1s ease-in-out infinite alternate;vertical-align:1px}
+.pv-demo.is-slow .pv-demo-status{border-color:rgba(255,110,40,.7)}
+.pv-demo.is-slow .pv-demo-status::before{background:#FF6E28;animation:none}
+.pv-demo-play:disabled{opacity:.55;cursor:wait}
+@keyframes pv-pulse{from{opacity:.35;transform:scale(.8)}to{opacity:1;transform:scale(1.15)}}
+@media (prefers-reduced-motion:reduce){.pv-demo iframe{transition:none}.pv-demo-status::before{animation:none}}
+
+.pv-demo-poster{content-visibility:visible}
+/* editorial device-wrap collapses around the absolute poster (height:0,
+   clipped) — give the wrapped stage full height so the poster paints */
+.pv-demo-stage figure.ed-fig{height:100%;margin:0}
+.pv-demo-stage .ed-device{height:100%}
+.pv-demo-stage .ed-screen{flex:1;min-height:0;height:auto;max-height:none}
+.pv-demo-stage .pv-demo-poster{height:100%!important;object-fit:cover;object-position:top}
+.pv-demo-stage .ed-screen{position:static}
+.pv-demo-stage .pv-demo-poster{position:absolute;inset:0;width:100%}
+.pv-demo-play{z-index:2}
+.pv-demo-stage .ed-screen{overflow:visible}
+.pv-demo-stage .ed-screen img.pv-demo-poster{height:100%!important}
+
+/* Home short-answer: same section language as adjacent About/Experience —
+   #07070A, .wrap gutter, .mono.sec-label, Manrope title, hairlines only.
+   No panel/portrait/stats/pills (proof strip scrapped as AI slop). */
+.pv-answer{max-width:none;margin:0;padding:96px 0;background:radial-gradient(ellipse 70% 50% at 85% 0%,rgba(13,90,255,.2),transparent 70%),radial-gradient(ellipse 60% 40% at 0% 100%,rgba(255,110,40,.08),transparent 70%),#07070A;border-top:0;color:var(--fg,#F4F4F2);font-family:var(--title,'Manrope',system-ui,sans-serif)}
+.pv-answer .wrap{max-width:none;padding-left:max(32px,env(safe-area-inset-left));padding-right:max(32px,env(safe-area-inset-right))}
+.pv-answer h2{font-family:var(--title,'Manrope',sans-serif);font-weight:800;font-size:clamp(34px,4.4vw,64px);letter-spacing:-.05em;line-height:1.02;margin:0 0 22px;max-width:none}
+.pv-answer .pv-lede{font-size:18px;line-height:1.7;color:#9A9AA4;max-width:72ch;margin:0 0 48px}
+.pv-answer .pv-faq{border-top:1px solid var(--line,rgba(255,255,255,.08))}
+.pv-answer .pv-faq details{border-bottom:1px solid var(--line,rgba(255,255,255,.08));padding:20px 24px 20px 0}
+.pv-answer .pv-faq summary{color:var(--fg,#F4F4F2)}
+.pv-answer .pv-faq p{color:#9A9AA4}
+.pv-answer .pv-related{color:var(--muted,#9C9CA6)}
+.pv-answer a{color:var(--fg,#F4F4F2);text-decoration:none}
+.pv-answer a:hover{color:var(--blue,#0D99FF)}
+@media(max-width:900px){.pv-answer{padding:64px 0}.pv-answer .wrap{padding-left:20px;padding-right:20px}.pv-answer .pv-lede{font-size:16px;margin-bottom:32px}}
+
+/* merged into About */
+.pv-answer.pv-merged{padding:72px 0 96px}
+.pv-answer.pv-merged h2{font-size:clamp(28px,3.2vw,44px)}
+@media(max-width:900px){.pv-answer.pv-merged{padding:48px 0 64px}}
+
+/* Interactive preview visibility: hero CTA + demo first in its section.
+   Was buried below hero lead screen + Short answer (demo 1253-2528px). */
+.pv-try-cta{display:inline-flex;align-items:center;gap:10px;margin:0 14px 12px 0;padding:14px 24px;border-radius:999px;background:#0D99FF;color:#fff!important;font:700 16px Manrope,system-ui,sans-serif;text-decoration:none!important;box-shadow:0 10px 34px rgba(13,153,255,.35);transition:transform .25s cubic-bezier(.22,1,.36,1),box-shadow .25s}
+.pv-try-cta:hover,.pv-try-cta:focus-visible{transform:translateY(-2px);box-shadow:0 16px 42px rgba(13,153,255,.5);outline:2px solid #fff;outline-offset:3px}
+.pv-try-cta small{font:500 12px ui-monospace,monospace;opacity:.85}
+.pv-answer{scroll-margin-top:84px}
+.pv-demo-head{margin:0 0 20px}
+.pv-demo-head .pv-kicker{margin-bottom:10px}
+.pv-demo-head h2{margin-bottom:10px}
+.pv-demo-head p{font-size:17px;line-height:1.6;color:#9A9AA4;margin:0;max-width:64ch}
+.pv-answer .pv-demo{margin-bottom:14px}
+.pv-answer .pv-demo-note{margin-bottom:64px}
+.pv-demo-play{padding:20px 34px;font-size:19px;font-weight:700;background:#0D99FF;border-color:rgba(255,255,255,.5);box-shadow:0 16px 48px rgba(13,153,255,.45)}
+.pv-demo-play small{color:rgba(255,255,255,.85)}
+@media(max-width:900px){.pv-try-cta{padding:13px 20px;font-size:15px}.pv-answer .pv-demo-note{margin-bottom:44px}}
+@media(prefers-reduced-motion:reduce){.pv-try-cta{transition:none}.pv-try-cta:hover{transform:none}}
+.pv-try-wrap{margin:26px 0 6px}
+.pv-try-wrap .pv-try-cta{margin-bottom:0}
+.flagship-case .agent-case-hero{grid-template-areas:"kicker lead" "title lead" "deck lead" "try lead" "facts lead" "actions lead"}
+.flagship-case.case-etl .nrs-case-hero{grid-template-areas:"chips lead" "title lead" "deck lead" "try lead" "role lead" "actions lead";grid-template-rows:auto auto auto auto auto 1fr}
+.pv-try-wrap{grid-area:try;margin:0 0 36px}
+.flagship-case .agent-case-deck{margin-bottom:26px}
+.flagship-case.case-etl .nrs-case-hero>.body-large{margin-bottom:26px}
+@media(max-width:1000px){
+ .pv-try-wrap{margin:0 0 32px}
+ .flagship-case.case-etl .pv-try-wrap{order:4}
+ .flagship-case.case-etl .case-hero-img-container{order:5}
+ .flagship-case.case-etl .fs-etl-role{order:6}
+ .flagship-case.case-etl .hero-actions{order:7}
+}
+
+/* ---- padding alignment 2026-12-25 (preview only) ----
+   Case pages: demo/SEO section shares the case gutter exactly.
+   It lives inside .agent-main, so no second horizontal padding and
+   no full-bleed gradient panel breaking the edge alignment. */
+body.flagship-case .pv-answer{padding:64px 0;background:none;border-top:1px solid rgba(255,255,255,.08)}
+body.flagship-case .pv-answer .wrap{padding-left:0;padding-right:0}
+body.flagship-case .pv-demo-head{margin:0 0 24px}
+body.flagship-case .pv-demo-head h2{font-size:clamp(28px,2.4vw,38px);letter-spacing:-.025em;margin:10px 0 12px}
+body.flagship-case .pv-answer .pv-demo-note{margin-bottom:48px}
+body.flagship-case .pv-answer .pv-lede{margin-bottom:40px}
+/* stage + bar + note share one left edge with the heading above them:
+   web stage is full container width (height-capped by aspect, never
+   re-centred narrower than the text column) */
+body.flagship-case .pv-demo:not(.is-mobile){--pv-stage-w:min(100%,calc((100svh - 140px)*16/10))}
+body.flagship-case .pv-demo:not(.is-mobile) .pv-demo-stage{margin-left:0}
+body.flagship-case .pv-demo:not(.is-mobile) .pv-demo-bar{margin-left:0}
+body.flagship-case .pv-demo.is-mobile .pv-demo-stage{margin-left:auto;margin-right:auto}
+body.flagship-case .pv-demo.is-mobile .pv-demo-bar{margin-left:auto;margin-right:auto}
+@media(max-width:900px){
+  body.flagship-case .pv-answer{padding:48px 0}
+  /* stage stays inside the 20px gutter — no breakout past the text edge */
+  body.flagship-case .pv-demo:not(.is-mobile){--pv-stage-w:100%}
+  body.flagship-case .pv-demo:not(.is-mobile) .pv-demo-stage{height:min(620px,78svh)}
+  body.flagship-case .pv-answer .pv-demo-note{margin-bottom:36px}
+  body.flagship-case .pv-try-cta{max-width:100%;box-sizing:border-box;justify-content:center;text-align:center}
+}
+
+/* FAQ plain editorial Q/A 2026-12-25 (preview only, NOT pushed)
+   User questioned dropdown for this section: no details/summary,
+   no accordion — question and answer both visible, text unchanged
+   so FAQPage schema still matches exactly. */
+.pv-faq .pv-qa{padding:20px 24px 20px 0;border-bottom:1px solid var(--line,rgba(255,255,255,.12))}
+.pv-faq .pv-q{margin:0 0 10px;font:650 16px/1.4 var(--sans,Manrope,system-ui,sans-serif);
+  color:var(--fg,#F4F4F2);letter-spacing:0;text-transform:none}
+.pv-faq .pv-qa p{margin:0}
+@media(max-width:900px){.pv-faq .pv-qa{padding-right:0}}

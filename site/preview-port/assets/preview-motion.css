@@ -1,0 +1,156 @@
+/* PREVIEW ONLY — 120fps feel layer. Transform/opacity only.
+   Native scroll untouched. No hijack, no Lenis, no auto-scroll. */
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:pm-vt-out .22s cubic-bezier(.22,1,.36,1) both}
+::view-transition-new(root){animation:pm-vt-in .34s cubic-bezier(.22,1,.36,1) both}
+@keyframes pm-vt-out{to{opacity:0;transform:translateY(-6px)}}
+@keyframes pm-vt-in{from{opacity:0;transform:translateY(10px)}}
+:root{--pm-ease:cubic-bezier(.22,1,.36,1)}
+html{scroll-behavior:auto}
+body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{content-visibility:auto}
+
+/* journey hairline: 2px, scaleX only, updated in rAF while scrolling */
+#pm-progress{position:fixed;top:0;left:0;right:0;height:2px;z-index:9990;
+  background:linear-gradient(90deg,#0D99FF,#FF6E28);transform-origin:0 50%;
+  transform:scaleX(0);pointer-events:none;opacity:.9}
+
+/* subtle reveals — added by JS only when IO exists; no-JS stays visible.
+   Specificity beats editorial's `.agent-main *{transition:none!important}` */
+html.pm-js .pm-rv{opacity:0;transform:translate3d(0,16px,0)}
+html.pm-js .pm-rv.pm-in{opacity:1;transform:translate3d(0,0,0);
+  transition:opacity .7s var(--pm-ease),transform .7s var(--pm-ease)!important;
+  transition-delay:var(--pm-d,0ms)!important}
+html.pm-js .pm-rv.pm-done{transition:none!important;transform:none}
+
+/* parallax targets get transform from rAF lerp; keep them composited */
+.pm-px{will-change:transform}
+
+/* hover micro-interactions (transform/opacity only) */
+@media (hover:hover) and (pointer:fine){
+  a .ar,.chbtn .ar,.btn .ar{transition:transform .3s var(--pm-ease)!important}
+  a:hover .ar,.chbtn:hover .ar,.btn:hover .ar{transform:translate3d(3px,0,0)}
+  .ed-device{transition:transform .45s var(--pm-ease)!important}
+  figure.ed-fig:not(.is-active) .ed-device:hover{transform:translate3d(0,-4px,0)}
+  .editorial-toc a{transition:color .25s,transform .35s var(--pm-ease)!important}
+  .editorial-toc a:hover{transform:translate3d(6px,0,0)}
+  .nrs-work-card-media img,.workspace-story-image img{
+    transition:transform .8s var(--pm-ease)!important}
+  a:hover .nrs-work-card-media img,a:hover .workspace-story-image img{
+    transform:scale(1.03)}
+  .btn:active,.chbtn:active{transform:scale(.98)}
+}
+/* scrolly crossfade: pure opacity+scale, GPU */
+.ed-stage figure.ed-fig{transition:opacity .55s var(--pm-ease),transform .55s var(--pm-ease)!important}
+.ed-step{transition:opacity .45s var(--pm-ease)!important}
+
+/* paint reduction: offscreen heavy blocks skip rendering until near.
+   Never on scrolly/sticky ancestors. */
+footer,.agent-related,.related-work{content-visibility:auto;contain-intrinsic-size:auto 600px}
+
+/* homepage hero: gentle float on Figma panels via `translate`
+   (independent of existing transform/--dx/--dy), very subtle */
+@media (prefers-reduced-motion:no-preference){
+  .fgw{animation:pm-float 8s ease-in-out infinite alternate}
+  .fgw:nth-of-type(2n){animation-duration:10s;animation-delay:-3s}
+}
+@keyframes pm-float{from{translate:0 0}to{translate:0 -5px}}
+
+@media (prefers-reduced-motion:reduce){
+  html.pm-js .pm-rv{opacity:1;transform:none}
+  #pm-progress{display:none}
+  ::view-transition-old(root),::view-transition-new(root){animation:none}
+  .fgw{animation:none}
+}
+/* offscreen sections: pause their CSS animations entirely */
+.pm-off,.pm-off *{animation-play-state:paused!important}
+
+/* Selected Work perf: kill per-frame filter/drop-shadow/mask repaints.
+   Dim inactive cards with the existing veil (opacity) instead of filter. */
+.work .wf .wsh{transition:none!important;box-shadow:0 0 0 2px rgba(255,255,255,.1)}
+.work .wf:not(.on) .wsh{filter:none!important}
+.work .wf:not(.on) .wveil{opacity:.66}
+.work .wf.on .wveil{opacity:0}
+.work .wf .wsh .wcomposition img{filter:none!important}
+.work .wf.on .wsh{box-shadow:0 0 0 3px #9747FF,0 24px 64px rgba(0,0,0,.55)}
+.work .wk-px{-webkit-mask-image:none!important;mask-image:none!important}
+.work .wk-world{will-change:auto}
+.work .wf{contain:layout paint style}
+.work .wf.pm-culled{visibility:hidden}
+.work canvas.dio{opacity:.85}
+body.pm-work-on #particles,body.pm-work-on .atmo{visibility:hidden}
+
+/* homepage polish: focus clarity + hero CTA emphasis, identity kept */
+::selection{background:rgba(13,153,255,.35);color:#fff}
+a:focus-visible,button:focus-visible,[tabindex]:focus-visible,summary:focus-visible{
+  outline:2px solid #0D99FF;outline-offset:3px;border-radius:4px}
+.hero-bottom .scroll-cue{display:inline-flex;align-items:center;gap:10px;padding:12px 18px;border:1px solid rgba(13,153,255,.6);border-radius:999px;background:rgba(7,7,10,.55);backdrop-filter:blur(6px);
+  box-shadow:0 0 0 1px rgba(13,153,255,.25),0 12px 40px rgba(13,153,255,.14)}
+@media (hover:hover) and (pointer:fine){
+  .hero-bottom .scroll-cue{transition:transform .35s var(--pm-ease),box-shadow .35s var(--pm-ease),border-color .35s}
+  .hero-bottom .scroll-cue:hover{transform:translate3d(0,-2px,0);border-color:#0D99FF;color:#fff;
+    box-shadow:0 0 0 1px rgba(13,153,255,.45),0 18px 48px rgba(13,153,255,.22)}
+  .hero-bottom .scroll-cue:active{transform:translate3d(0,0,0) scale(.985)}
+}
+@media (prefers-reduced-motion:reduce){.hero-bottom .scroll-cue{transition:none}}
+
+/* ENHANCE 2026-12-25 — card->case morph, a11y targets/focus, journey polish.
+   Transform/opacity only; native scroll untouched. */
+a.nrs-work-card[href="/project-confidential-enterprise-etl-platform"] .nrs-work-card-media img{view-transition-name:vt-media-confidential-enterprise-etl-platform}
+a.nrs-work-card[href="/project-confidential-enterprise-etl-platform"] h3{view-transition-name:vt-title-confidential-enterprise-etl-platform}
+body[data-case="confidential-enterprise-etl-platform"] .editorial-lead-screen:not(:has(.ed-lead-trio)) img,body[data-case="confidential-enterprise-etl-platform"] .ed-lead-trio>figure:first-child img,body[data-case="confidential-enterprise-etl-platform"] .case-hero-img{view-transition-name:vt-media-confidential-enterprise-etl-platform}
+body[data-case="confidential-enterprise-etl-platform"] h1{view-transition-name:vt-title-confidential-enterprise-etl-platform}
+a.nrs-work-card[href="/project-sajilo-hq"] .nrs-work-card-media img{view-transition-name:vt-media-sajilo-hq}
+a.nrs-work-card[href="/project-sajilo-hq"] h3{view-transition-name:vt-title-sajilo-hq}
+body[data-case="sajilo-hq"] .editorial-lead-screen:not(:has(.ed-lead-trio)) img,body[data-case="sajilo-hq"] .ed-lead-trio>figure:first-child img,body[data-case="sajilo-hq"] .case-hero-img{view-transition-name:vt-media-sajilo-hq}
+body[data-case="sajilo-hq"] h1{view-transition-name:vt-title-sajilo-hq}
+a.nrs-work-card[href="/project-yarsha"] .nrs-work-card-media img{view-transition-name:vt-media-yarsha}
+a.nrs-work-card[href="/project-yarsha"] h3{view-transition-name:vt-title-yarsha}
+body[data-case="yarsha"] .editorial-lead-screen:not(:has(.ed-lead-trio)) img,body[data-case="yarsha"] .ed-lead-trio>figure:first-child img,body[data-case="yarsha"] .case-hero-img{view-transition-name:vt-media-yarsha}
+body[data-case="yarsha"] h1{view-transition-name:vt-title-yarsha}
+a.nrs-work-card[href="/project-zapp"] .nrs-work-card-media img{view-transition-name:vt-media-zapp}
+a.nrs-work-card[href="/project-zapp"] h3{view-transition-name:vt-title-zapp}
+body[data-case="zapp"] .editorial-lead-screen:not(:has(.ed-lead-trio)) img,body[data-case="zapp"] .ed-lead-trio>figure:first-child img,body[data-case="zapp"] .case-hero-img{view-transition-name:vt-media-zapp}
+body[data-case="zapp"] h1{view-transition-name:vt-title-zapp}
+a.nrs-work-card[href="/project-pihub"] .nrs-work-card-media img{view-transition-name:vt-media-pihub}
+a.nrs-work-card[href="/project-pihub"] h3{view-transition-name:vt-title-pihub}
+body[data-case="pihub"] .editorial-lead-screen:not(:has(.ed-lead-trio)) img,body[data-case="pihub"] .ed-lead-trio>figure:first-child img,body[data-case="pihub"] .case-hero-img{view-transition-name:vt-media-pihub}
+body[data-case="pihub"] h1{view-transition-name:vt-title-pihub}
+a.nrs-work-card[href="/project-hamro-idea"] .nrs-work-card-media img{view-transition-name:vt-media-hamro-idea}
+a.nrs-work-card[href="/project-hamro-idea"] h3{view-transition-name:vt-title-hamro-idea}
+body[data-case="hamro-idea"] .editorial-lead-screen:not(:has(.ed-lead-trio)) img,body[data-case="hamro-idea"] .ed-lead-trio>figure:first-child img,body[data-case="hamro-idea"] .case-hero-img{view-transition-name:vt-media-hamro-idea}
+body[data-case="hamro-idea"] h1{view-transition-name:vt-title-hamro-idea}
+a.nrs-work-card[href="/project-masteriyo"] .nrs-work-card-media img{view-transition-name:vt-media-masteriyo}
+a.nrs-work-card[href="/project-masteriyo"] h3{view-transition-name:vt-title-masteriyo}
+body[data-case="masteriyo"] .editorial-lead-screen:not(:has(.ed-lead-trio)) img,body[data-case="masteriyo"] .ed-lead-trio>figure:first-child img,body[data-case="masteriyo"] .case-hero-img{view-transition-name:vt-media-masteriyo}
+body[data-case="masteriyo"] h1{view-transition-name:vt-title-masteriyo}
+a.nrs-work-card[href="/project-mokshya"] .nrs-work-card-media img{view-transition-name:vt-media-mokshya}
+a.nrs-work-card[href="/project-mokshya"] h3{view-transition-name:vt-title-mokshya}
+body[data-case="mokshya"] .editorial-lead-screen:not(:has(.ed-lead-trio)) img,body[data-case="mokshya"] .ed-lead-trio>figure:first-child img,body[data-case="mokshya"] .case-hero-img{view-transition-name:vt-media-mokshya}
+body[data-case="mokshya"] h1{view-transition-name:vt-title-mokshya}
+a.nrs-work-card[href="/project-morajaa"] .nrs-work-card-media img{view-transition-name:vt-media-morajaa}
+a.nrs-work-card[href="/project-morajaa"] h3{view-transition-name:vt-title-morajaa}
+body[data-case="morajaa"] .editorial-lead-screen:not(:has(.ed-lead-trio)) img,body[data-case="morajaa"] .ed-lead-trio>figure:first-child img,body[data-case="morajaa"] .case-hero-img{view-transition-name:vt-media-morajaa}
+body[data-case="morajaa"] h1{view-transition-name:vt-title-morajaa}
+a.nrs-work-card[href="/project-neverwinter-parser"] .nrs-work-card-media img{view-transition-name:vt-media-neverwinter-parser}
+a.nrs-work-card[href="/project-neverwinter-parser"] h3{view-transition-name:vt-title-neverwinter-parser}
+body[data-case="neverwinter-parser"] .editorial-lead-screen:not(:has(.ed-lead-trio)) img,body[data-case="neverwinter-parser"] .ed-lead-trio>figure:first-child img,body[data-case="neverwinter-parser"] .case-hero-img{view-transition-name:vt-media-neverwinter-parser}
+body[data-case="neverwinter-parser"] h1{view-transition-name:vt-title-neverwinter-parser}
+::view-transition-group(*){animation-duration:.45s;animation-timing-function:cubic-bezier(.22,1,.36,1)}
+::view-transition-old(*),::view-transition-new(*){animation-duration:.45s}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:2px solid #0D99FF;outline-offset:3px}
+/* 44px targets without visual bloat: padding grows the hit box, type unchanged */
+footer a,.editorial-toc a,.fs-strip-row a,.fs-legend button,.pv-related a,.pv-demo-open,.agent-case-hero a,.nrs-case-hero a{min-height:44px}
+footer a,.editorial-toc a,.pv-related a,.pv-demo-open{display:inline-flex;align-items:center}
+.fs-legend button{display:inline-flex;align-items:center;padding-block:10px}
+@media(max-width:680px){.flagship-case .fs-pin::after{inset:-11px}}
+/* journey strip: quiet progress feel — hairline grows on hover/focus, thumb lifts */
+.fs-strip-row a{position:relative}
+.fs-strip-row a::after{content:"";position:absolute;left:0;right:100%;bottom:-1px;height:2px;background:linear-gradient(90deg,#0D99FF,#FF6E28);transition:right .45s var(--pm-ease)}
+.fs-strip-row a:hover::after,.fs-strip-row a:focus-visible::after{right:0}
+@media(hover:hover) and (pointer:fine){.fs-strip-thumb{transition:transform .45s var(--pm-ease)!important}.fs-strip-row a:hover .fs-strip-thumb{transform:translate3d(0,-3px,0)}}
+@media(prefers-reduced-motion:reduce){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}.fs-strip-row a::after{transition:none}}
+.pv-demo-bar a,.hero-actions a,.chbtn,.workspace-site-links a,.nrs-experience-list a{display:inline-flex;align-items:center;min-height:44px}
+.tb-t,.tb-logo{min-width:44px;min-height:44px}
+/* navbar active tile: center the 36px visual tile inside the 44px hit area (was top-left, icon off-center by 4px) */
+.tb-tools .tb-act{width:36px;height:36px;transform:translate(calc(var(--ax,0px) + 4px),4px)}
