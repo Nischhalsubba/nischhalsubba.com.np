@@ -803,6 +803,13 @@ figure.ed-browser{max-width:1120px}
   .flagship-case.case-mobile .editorial-lead-screen figcaption{max-width:304px}
 }
 @media(max-width:1440px){
+  .flagship-case.case-mobile .ed-lead-trio{gap:24px}
+  .flagship-case.case-mobile .ed-lead-trio>figure.ed-phone:first-child{width:272px;max-width:272px}
+  .flagship-case.case-mobile .ed-lead-trio .ed-lead-peek{width:228px;max-width:228px}
+  .flagship-case.case-mobile .ed-lead-trio .ed-lead-peek:last-child{width:192px;max-width:192px}
+  .flagship-case.case-mobile .editorial-lead-screen figcaption{max-width:272px}
+}
+@media(max-width:1280px){
   .flagship-case.case-mobile .ed-lead-trio .ed-lead-peek:last-child{display:none}
 }
 @media(max-width:1280px){

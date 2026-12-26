@@ -99,16 +99,27 @@
       var trio = document.createElement('div'); trio.className = 'ed-lead-trio';
       lead.parentNode.insertBefore(trio, lead); trio.appendChild(lead);
       var seen = {}, added = 0;
+      var leadImg = lead.querySelector('img');
+      if (leadImg) seen[leadImg.src] = 1;
       phones.forEach(function (fig) {
         if (added >= 2 || fig === lead) return;
         var img = fig.querySelector('img');
-        if (!img || seen[img.src]) return;
+        /* Skip the demo poster: same screen as the lead, and its
+           .pv-demo-poster absolute positioning collapses the clone
+           to a thin bar instead of a phone. */
+        if (!img || img.classList.contains('pv-demo-poster') || seen[img.src]) return;
         seen[img.src] = 1;
         var clone = fig.cloneNode(true);
         clone.classList.add('ed-lead-peek');
         clone.setAttribute('aria-hidden', 'true');
         var cap = clone.querySelector('figcaption');
         if (cap) cap.remove();
+        clone.querySelectorAll('.pm-rv,.rv').forEach(function (el) {
+          el.classList.remove('pm-rv', 'rv');
+        });
+        clone.classList.remove('pm-rv', 'rv');
+        var cloneImg = clone.querySelector('img');
+        if (cloneImg) cloneImg.loading = 'eager';
         trio.appendChild(clone); added++;
       });
     }
