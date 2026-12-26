@@ -366,3 +366,11 @@ footer a,.editorial-toc a,.pv-related a,.pv-demo-open{display:inline-flex;align-
 .pv-404-cases a:hover{color:#0D99FF}
 @media(prefers-reduced-motion:reduce){.pv-avail i{animation:none}.pv-sticky-cta,.pv-cta-btn{transition:none}}
 
+
+/* P1 contrast AA 2026-12-26: white on #0D99FF was 2.99:1; #006BD6 = 5.15:1.
+   Inactive scrolly steps at opacity .32 rendered 1.69-2.61:1; .8 keeps
+   the dimming cue with index 5.0:1 / text 11.65:1 on #07070A. */
+.pv-try-cta,.pv-demo-play{background:#006BD6}
+.pv-try-cta small,.pv-demo-play small{opacity:1;color:#fff}
+.ed-step{opacity:.8}
+.ed-step.is-active{opacity:1}

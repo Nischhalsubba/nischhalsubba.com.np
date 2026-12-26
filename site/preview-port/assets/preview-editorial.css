@@ -222,7 +222,7 @@ figure.ed-fig figcaption{font:12px/1.65 var(--mono)!important;color:var(--muted)
   object-fit:cover;object-position:top center}
 .ed-steps{margin-top:4vh}
 .ed-step{min-height:72vh;display:flex;flex-direction:column;justify-content:center;
-  border-top:1px solid var(--line);opacity:.32;transition:opacity .35s ease!important}
+  border-top:1px solid var(--line);opacity:.8;transition:opacity .35s ease!important}
 .ed-step.is-active{opacity:1}
 .ed-step .ed-step-index{font:11px var(--mono);letter-spacing:.1em;color:var(--muted);margin:0 0 18px}
 .ed-step.is-active .ed-step-index{color:var(--blue)}

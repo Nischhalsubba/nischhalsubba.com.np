@@ -167,7 +167,7 @@ body.mokshya-motion .editorial-lead-screen{animation:pvMokIn 1s .25s cubic-bezie
 
 /* Interactive preview visibility: hero CTA + demo first in its section.
    Was buried below hero lead screen + Short answer (demo 1253-2528px). */
-.pv-try-cta{display:inline-flex;align-items:center;gap:10px;margin:0 14px 12px 0;padding:14px 24px;border-radius:999px;background:#0D99FF;color:#fff!important;font:700 16px Manrope,system-ui,sans-serif;text-decoration:none!important;box-shadow:0 10px 34px rgba(13,153,255,.35);transition:transform .25s cubic-bezier(.22,1,.36,1),box-shadow .25s}
+.pv-try-cta{display:inline-flex;align-items:center;gap:10px;margin:0 14px 12px 0;padding:14px 24px;border-radius:999px;background:#006BD6;color:#fff!important;font:700 16px Manrope,system-ui,sans-serif;text-decoration:none!important;box-shadow:0 10px 34px rgba(13,153,255,.35);transition:transform .25s cubic-bezier(.22,1,.36,1),box-shadow .25s}
 .pv-try-cta:hover,.pv-try-cta:focus-visible{transform:translateY(-2px);box-shadow:0 16px 42px rgba(13,153,255,.5);outline:2px solid #fff;outline-offset:3px}
 .pv-try-cta small{font:500 12px ui-monospace,monospace;opacity:.85}
 .pv-answer{scroll-margin-top:84px}
@@ -177,7 +177,7 @@ body.mokshya-motion .editorial-lead-screen{animation:pvMokIn 1s .25s cubic-bezie
 .pv-demo-head p{font-size:17px;line-height:1.6;color:#9A9AA4;margin:0;max-width:64ch}
 .pv-answer .pv-demo{margin-bottom:14px}
 .pv-answer .pv-demo-note{margin-bottom:64px}
-.pv-demo-play{padding:20px 34px;font-size:19px;font-weight:700;background:#0D99FF;border-color:rgba(255,255,255,.5);box-shadow:0 16px 48px rgba(13,153,255,.45)}
+.pv-demo-play{padding:20px 34px;font-size:19px;font-weight:700;background:#006BD6;border-color:rgba(255,255,255,.5);box-shadow:0 16px 48px rgba(13,153,255,.45)}
 .pv-demo-play small{color:rgba(255,255,255,.85)}
 @media(max-width:900px){.pv-try-cta{padding:13px 20px;font-size:15px}.pv-answer .pv-demo-note{margin-bottom:44px}}
 @media(prefers-reduced-motion:reduce){.pv-try-cta{transition:none}.pv-try-cta:hover{transform:none}}
