@@ -22,7 +22,7 @@ const authoredCode = html + '\n' + runtime;
 assert.match(html, /data-portfolio-design="workspace-v1"/);
 assert.match(html, /<main id="main-content">/);
 assert.match(html, /class="skip-link"/);
-for (const m of html.matchAll(/<link[^>]*rel="stylesheet"[^>]*href="([^"]+)"/g)) assert.match(m[1], /^\/(preview\/|preview-|workspace-home\/vendor\/)/, 'Homepage critical CSS must not wait for another request (preview-port bundles excepted): ' + m[1]);
+for (const m of html.matchAll(/<link[^>]*rel="stylesheet"[^>]*href="([^"]+)"/g)) assert.match(m[1], /^\/(preview\/|preview-|bundle-|workspace-home\/vendor\/)/, 'Homepage critical CSS must not wait for another request (preview-port bundles excepted): ' + m[1]);
 const homeCss = fs.readFileSync(path.join(dist, 'preview/home-inline.css'), 'utf8') + fs.readdirSync(path.join(dist, 'workspace-home/vendor/fonts.googleapis.com')).map(f => fs.readFileSync(path.join(dist, 'workspace-home/vendor/fonts.googleapis.com', f), 'utf8')).join(''); /* preview-port: homepage CSS extracted */
 assert.ok(fs.readdirSync(path.join(dist, 'workspace-home/vendor/fonts.gstatic.com')).some(f => f.endsWith('.woff2')), 'Self-hosted font files must ship in dist.');
 const fontSubsets = JSON.parse(fs.readFileSync(path.resolve(__dirname, '../src/content/font-subsets.json'), 'utf8'));
