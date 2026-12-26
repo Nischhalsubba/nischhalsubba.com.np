@@ -171,8 +171,22 @@
     var w = +img.getAttribute('width'), h = +img.getAttribute('height');
     return w && h ? w / h : null;
   }
+  /* AVIF diet: <picture> AVIF/WebP sources must survive JS reparenting
+     and clone/lightbox paths, or the browser reselects the SVG fallback. */
+  var avifOK = document.createElement('canvas').toDataURL('image/avif').indexOf('data:image/avif') === 0;
+  function bestSrcset(img) {
+    var pic = img.closest('picture');
+    if (pic) {
+      var s = pic.querySelector('source[type="image/avif"]');
+      if (s && (avifOK || img.currentSrc.indexOf('.avif') !== -1)) return s.getAttribute('srcset');
+      s = pic.querySelector('source[type="image/webp"]');
+      if (s) return s.getAttribute('srcset');
+    }
+    return img.getAttribute('srcset');
+  }
+  function imgNode(img) { return img.closest('picture') || img; }
   function largest(img) {
-    var s = img.getAttribute('srcset');
+    var s = bestSrcset(img);
     if (!s) return img.src;
     var p = s.split(',').map(function (x) { return x.trim().split(/\s+/)[0]; });
     return p[p.length - 1];
@@ -220,8 +234,9 @@
       bar.querySelector('span').textContent = location.hostname + location.pathname;
       dev.appendChild(bar);
     }
-    img.parentNode.insertBefore(dev, img);
-    screen.appendChild(img);
+    var node = imgNode(img);
+    node.parentNode.insertBefore(dev, node);
+    screen.appendChild(node);
     dev.appendChild(screen);
     dev.addEventListener('click', function () {
       open(img, cap ? cap.textContent.trim() : '');
@@ -231,8 +246,9 @@
   main.querySelectorAll('img[src^="/assets/"]').forEach(function (img) {
     if (img.closest('figure,a,.nrs-work-card-media,.workspace-story-image,.pv-device')) return;
     var fig = el('figure');
-    img.parentNode.insertBefore(fig, img);
-    fig.appendChild(img);
+    var node = imgNode(img);
+    node.parentNode.insertBefore(fig, node);
+    fig.appendChild(node);
     wrap(fig);
   });
 })();

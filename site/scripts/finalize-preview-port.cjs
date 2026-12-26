@@ -100,6 +100,63 @@ function applyCriticalCss(html, page) {
   let first = true;
   return html.replace(linkRe, () => { if (first) { first = false; return block; } return ''; });
 }
+/* AVIF image diet (2026-12-26), dist-only. Referenced raster images
+   (mostly WebP base64-wrapped in SVG, +33% overhead) get an AVIF
+   encode (libaom CRF40, SSIM ~0.994 vs source) committed as
+   preview-port/avif/<url path>.avif.b64 because the push channel is
+   UTF-8 only; decoded into dist here. WebP fallback: extracted from
+   the SVG wrapper at build (pure base64 decode), the original .webp,
+   or a committed .webp.b64 for PNG-origin images. Pages are rewritten
+   to <picture> AVIF -> WebP -> original <img> (unchanged fallback,
+   same srcset width descriptors and sizes, so responsive selection
+   is identical). display:contents keeps layout/CSS targeting the
+   <img> exactly as before. Regenerate encodes with ffmpeg libaom
+   -crf 40 -cpu-used 6 -pix_fmt yuv420p; alpha images are skipped. */
+const avifRoot = path.join(src, 'avif');
+const avifUrls = new Set();
+let avifBytes = 0;
+(function materializeAvif(dir, rel) {
+  if (!fs.existsSync(dir)) return;
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const from = path.join(dir, entry.name);
+    if (entry.isDirectory()) materializeAvif(from, path.join(rel, entry.name));
+    else if (entry.name.endsWith('.b64')) {
+      const target = path.join(dist, rel, entry.name.slice(0, -4));
+      const bytes = Buffer.from(fs.readFileSync(from, 'utf8').trim(), 'base64');
+      fs.mkdirSync(path.dirname(target), { recursive: true });
+      fs.writeFileSync(target, bytes);
+      if (entry.name.endsWith('.avif.b64')) { avifUrls.add('/' + path.join(rel, entry.name.slice(0, -9))); avifBytes += bytes.length; }
+    }
+  }
+})(avifRoot, '');
+let webpExtracted = 0;
+for (const base of avifUrls) {
+  const svgFile = path.join(dist, base + '.svg');
+  const webpFile = path.join(dist, base + '.webp');
+  if (fs.existsSync(svgFile) && !fs.existsSync(webpFile)) {
+    const match = fs.readFileSync(svgFile, 'utf8').match(/data:image\/webp;base64,([A-Za-z0-9+/=]+)/);
+    if (match) { fs.writeFileSync(webpFile, Buffer.from(match[1], 'base64')); webpExtracted++; }
+  }
+}
+let pictureCount = 0;
+function applyAvif(html) {
+  html = html.replace(/<link rel="preload" as="image"([^>]*) href="(\/[^"]+)\.(?:webp|svg|png)"/g,
+    (whole, rest, base) => avifUrls.has(base) ? `<link rel="preload" as="image" type="image/avif"${rest} href="${base}.avif"` : whole);
+  return html.replace(/<img\b[^>]*>/g, (tag) => {
+    const srcset = tag.match(/\bsrcset="([^"]+)"/)?.[1];
+    const srcAttr = tag.match(/\bsrc="([^"]+)"/)?.[1];
+    const candidates = srcset ? srcset.split(',').map(part => part.trim().split(/\s+/)) : (srcAttr ? [[srcAttr]] : []);
+    if (!candidates.length) return tag;
+    const bases = candidates.map(([url]) => url.split('?')[0].replace(/\.(svg|webp|png|jpg)$/, ''));
+    if (!bases.every(base => avifUrls.has(base))) return tag;
+    const sizes = tag.match(/\bsizes="([^"]+)"/)?.[1];
+    const sizesAttr = sizes ? ` sizes="${sizes}"` : '';
+    const avifSet = candidates.map(([, descriptor], i) => `${bases[i]}.avif${descriptor ? ' ' + descriptor : ''}`).join(', ');
+    const webpSet = candidates.map(([, descriptor], i) => `${bases[i]}.webp${descriptor ? ' ' + descriptor : ''}`).join(', ');
+    pictureCount++;
+    return `<picture style="display:contents"><source type="image/avif" srcset="${avifSet}"${sizesAttr}><source type="image/webp" srcset="${webpSet}"${sizesAttr}>${tag}</picture>`;
+  });
+}
 const rssLink = '<link rel="alternate" type="application/rss+xml" title="Nischhal Raj Subba - Product Design Writing" href="https://nischhalsubba.com.np/feed.xml" />';
 for (const page of pages) {
   let html = fs.readFileSync(path.join(src, 'pages', page), 'utf8');
@@ -112,6 +169,7 @@ for (const page of pages) {
     if (!frameSrc.includes(demo[1])) throw new Error(`preview-port: ${page} demo origin ${demo[1]} missing from src/discovery/_headers CSP frame-src (iframe would be blocked)`);
   }
   html = applyCriticalCss(html, page);
+  html = applyAvif(html);
   if (!html.includes('application/rss+xml')) html = html.replace('</head>', `${rssLink}</head>`);
   fs.mkdirSync(path.dirname(path.join(dist, page)), { recursive: true });
   fs.writeFileSync(path.join(dist, page), html);
@@ -139,6 +197,17 @@ let cssAfter = 0;
     } else { fs.mkdirSync(path.dirname(to), { recursive: true }); fs.copyFileSync(from, to); assets++; }
   }
 })(path.join(src, 'assets'), '');
+/* Homepage work-card data is consumed by JS creating bare <img> tags,
+   so no <picture> fallback exists there: point those URLs at the
+   extracted/generated WebP sibling (universal support, still much
+   smaller than the base64-in-SVG originals). */
+for (const rel of ['preview/home-data.js', 'preview/project-dialog.html']) {
+  const file = path.join(dist, rel);
+  if (!fs.existsSync(file)) continue;
+  const rewritten = fs.readFileSync(file, 'utf8').replace(/(\/assets\/[^"'\s]+)\.(svg|png)/g,
+    (whole, base) => avifUrls.has(base) ? `${base}.webp` : whole);
+  fs.writeFileSync(file, rewritten);
+}
 for (const [type, parts] of Object.entries(BUNDLES)) {
   const full = parts.map(part => minifyCss(fs.readFileSync(path.join(src, 'assets', part), 'utf8'), part)).join('');
   fs.writeFileSync(path.join(dist, `bundle-${type}-full.css`), full);
@@ -156,4 +225,4 @@ if (fs.existsSync(routesFile)) {
   }
   fs.writeFileSync(routesFile, JSON.stringify(routes, null, 2) + '\n');
 }
-console.log(`[preview-port] Installed ${pages.length} preview pages + ${assets} overlay assets into dist. CSS minified ${cssBefore} -> ${cssAfter} bytes.`);
+console.log(`[preview-port] Installed ${pages.length} preview pages + ${assets} overlay assets into dist. CSS minified ${cssBefore} -> ${cssAfter} bytes. AVIF ${avifUrls.size} images (${avifBytes} bytes), WebP extracted ${webpExtracted}, picture elements ${pictureCount}.`);
