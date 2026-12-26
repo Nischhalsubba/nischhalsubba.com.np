@@ -112,11 +112,17 @@ for (const file of files) {
   const lead = leadId ? [...evidenceImages, ...publicCaptures.captures].find(image => image.id === leadId) : null;
   const leadSrc = leadId === 'owner-portrait' ? '/workspace-home/assets/portrait-source.png' : lead?.socialSrc;
   const coverSrc = leadSrc || contentImages.find(/** Callback contract: Keep context-only issuer references out of primary social covers. Inputs: image record. Side effects: none. Returns: preview eligibility. */ image => image.useAsPreview !== false)?.socialSrc || (isProject ? html.match(/class="agent-case-cover"[^>]*>[\s\S]*?<img[^>]+src="([^"]+)"/)?.[1] : null);
-  const cardBytes = card(file === 'index.html' ? 'Nischhal Raj Subba' : heading, description, category, coverSrc ? path.join(dist, coverSrc) : null);
-  const cardName = `${slug}-${crypto.createHash('sha256').update(cardBytes).digest('hex').slice(0,12)}.png`;
+  /* Real hero screenshot OG (approved 2026-12-26): captures of each page's
+     actual hero live base64-encoded in preview-port/og/<slug>.jpg.b64
+     (connector pushes are UTF-8 only) and decode to 1200x630 JPEG here.
+     Generated card remains only as a fallback for pages without a capture. */
+  const captureFile = path.join(root, 'preview-port/og', `${slug}.jpg.b64`);
+  const captureBytes = fs.existsSync(captureFile) ? Buffer.from(fs.readFileSync(captureFile, 'utf8').replace(/\s/g, ''), 'base64') : null;
+  const cardBytes = captureBytes || card(file === 'index.html' ? 'Nischhal Raj Subba' : heading, description, category, coverSrc ? path.join(dist, coverSrc) : null);
+  const cardName = `${slug}-${crypto.createHash('sha256').update(cardBytes).digest('hex').slice(0,12)}.${captureBytes ? 'jpg' : 'png'}`;
   const imageUrl = `${site}/assets/workspace-social/${cardName}`;
   fs.writeFileSync(path.join(socialDirectory, cardName), cardBytes);
-  for (const [key, value] of Object.entries({ 'og:title': title, 'og:description': description, 'og:url': url, 'og:type': isArticle ? 'article' : 'website', 'og:site_name': 'Nischhal Raj Subba', 'og:locale': 'en_US', 'og:image': imageUrl, 'og:image:secure_url': imageUrl, 'og:image:type': 'image/png', 'og:image:width': '1200', 'og:image:height': '630', 'og:image:alt': `${heading} — Nischhal Raj Subba` })) html = setMeta(html, 'property', key, value);
+  for (const [key, value] of Object.entries({ 'og:title': title, 'og:description': description, 'og:url': url, 'og:type': isArticle ? 'article' : 'website', 'og:site_name': 'Nischhal Raj Subba', 'og:locale': 'en_US', 'og:image': imageUrl, 'og:image:secure_url': imageUrl, 'og:image:type': captureBytes ? 'image/jpeg' : 'image/png', 'og:image:width': '1200', 'og:image:height': '630', 'og:image:alt': `${heading} — Nischhal Raj Subba` })) html = setMeta(html, 'property', key, value);
   for (const [key, value] of Object.entries({ 'twitter:card': 'summary_large_image', 'twitter:title': title, 'twitter:description': description, 'twitter:image': imageUrl, 'twitter:image:alt': `${heading} — Nischhal Raj Subba`, 'robots': 'index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1', 'author': 'Nischhal Raj Subba' })) html = setMeta(html, 'name', key, value);
   const graph = [];
   for (const match of html.matchAll(/<script\b[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)) { const data = JSON.parse(match[1]); graph.push(...(data['@graph'] || [data])); }
