@@ -131,8 +131,10 @@ if (fs.existsSync(dist)) {
     const ogImage = html.match(/<meta\b(?=[^>]*property=["']og:image["'])[^>]*content=["']([^"']+)["'][^>]*>/i)?.[1] || '';
     const twitterImage = html.match(/<meta\b(?=[^>]*name=["']twitter:image["'])[^>]*content=["']([^"']+)["'][^>]*>/i)?.[1] || '';
 
-    if (ogImage !== twitterImage || !ogImage.includes('/assets/social/')) {
-      errors.push(`${file}: social images are not synchronized generated PNGs`);
+    // OG images are real hero screenshots (JPEG) under /assets/workspace-social/
+    // since 2026-12-26; generated PNG cards remain the fallback format.
+    if (ogImage !== twitterImage || !ogImage.includes('/assets/workspace-social/')) {
+      errors.push(`${file}: social images are not synchronized workspace-social previews`);
     }
     if (!/twitter:card["'][^>]*content=["']summary_large_image/i.test(html) && !/content=["']summary_large_image["'][^>]*name=["']twitter:card/i.test(html)) {
       errors.push(`${file}: twitter card is not summary_large_image`);
@@ -145,11 +147,26 @@ if (fs.existsSync(dist)) {
         continue;
       }
 
-      const png = fs.readFileSync(imagePath);
-      if (png.subarray(0, 8).toString('hex') !== '89504e470d0a1a0a') {
-        errors.push(`${file}: social image is not PNG`);
-      } else if (png.readUInt32BE(16) !== 1200 || png.readUInt32BE(20) !== 630) {
-        errors.push(`${file}: social image is not 1200x630`);
+      const image = fs.readFileSync(imagePath);
+      const isPng = image.subarray(0, 8).toString('hex') === '89504e470d0a1a0a';
+      const isJpeg = image[0] === 0xff && image[1] === 0xd8;
+      let width = 0; let height = 0;
+      if (isPng) { width = image.readUInt32BE(16); height = image.readUInt32BE(20); }
+      if (isJpeg) {
+        for (let offset = 2; offset + 9 < image.length;) {
+          if (image[offset] !== 0xff) break;
+          const marker = image[offset + 1];
+          const length = image.readUInt16BE(offset + 2);
+          if (marker >= 0xc0 && marker <= 0xcf && marker !== 0xc4 && marker !== 0xc8 && marker !== 0xcc) {
+            height = image.readUInt16BE(offset + 5); width = image.readUInt16BE(offset + 7); break;
+          }
+          offset += 2 + length;
+        }
+      }
+      if (!isPng && !isJpeg) {
+        errors.push(`${file}: social image is not PNG or JPEG`);
+      } else if (width !== 1200 || height !== 630) {
+        errors.push(`${file}: social image is not 1200x630 (found ${width}x${height})`);
       }
     }
   }

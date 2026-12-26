@@ -253,7 +253,7 @@ export default {
     // Each HTML response authorizes its own scripts; injected inline JavaScript stays blocked.
     const nonce = crypto.randomUUID().replaceAll('-', '');
     const headers = new Headers(asset.headers);
-    const existing = headers.get('content-security-policy') || "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://formsubmit.co https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com https://www.figma.com https://embed.figma.com; object-src 'none'; base-uri 'self'; frame-ancestors 'self'";
+    const existing = headers.get('content-security-policy') || "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://formsubmit.co https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com https://www.figma.com https://figma.com https://embed.figma.com https://confidential-etl-platform-demo.vercel.app https://hamro-idea-website.vercel.app https://masteriyo.com https://morajaa-demo.vercel.app https://neverwinter-live-parser.vercel.app https://pihub-demo.vercel.app https://sajilo-hq.vercel.app https://yarsha-demo.vercel.app https://zapp-demo-seven.vercel.app; object-src 'none'; base-uri 'self'; frame-ancestors 'self'";
     headers.set('content-security-policy', existing.replace(/script-src\s+([^;]+)/, (_, sources) => `script-src ${sources.replace(/'unsafe-inline'/g, '').trim()} 'nonce-${nonce}'`));
     headers.set('cache-control', 'private, no-store');
     return new HTMLRewriter().on('script', {

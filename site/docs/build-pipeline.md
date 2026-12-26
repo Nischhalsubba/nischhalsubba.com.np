@@ -207,3 +207,31 @@ Account-dependent behavior such as contact email delivery and Turnstile verifica
 8. Verify the production route after deployment.
 
 A page move is an architectural change, not just a filesystem operation. Treat it accordingly and the website is much less likely to retaliate.
+
+## Preview-port overlay (the live pages)
+
+The last build stage, `scripts/finalize-preview-port.cjs`, installs the
+approved design templates from `site/preview-port/` over the generated
+output: `preview-port/pages/*.html` (55 sitemap routes + 404) and
+`preview-port/assets/*` (CSS/JS bundles). **These templates are what
+visitors actually see.** Editing a generator or a legacy root page without
+editing the matching preview-port template changes nothing live. Sitemap,
+robots.txt, llms.txt and OG images still come from
+`scripts/finalize-workspace-seo.cjs` (sitemap `<lastmod>`: article dates,
+else the `SITE_LASTMOD` constant there — bump it on material content
+changes, never auto-date it).
+
+Rules that keep the overlay fast and unbroken (enforced at build time):
+
+- Every overlay CSS/JS reference carries `?v=<token>`. `_headers` serves
+  `/bundle-*`, `/preview-*`, `/preview/*` and `/workspace-inner/inner.js`
+  with one-year immutable caching, so **bump the token in all templates
+  whenever bundle bytes change** or visitors keep stale code.
+- `bundle-shared-part2.css` is byte-identical shared CSS for case, inner
+  and pages bundles; edit it once, not per bundle.
+- Click-to-load demo iframes (`data-src` in case templates) need their
+  origin in the `_headers` CSP `frame-src` (and the fallback CSP in
+  `src/worker.js`), or the browser silently blocks the demo.
+- Overlay CSS is minified into `dist` only (comments/blank lines/indent);
+  sources stay readable. Title/description/social/schema strings in a
+  template must stay in sync — the SEO contract audit checks equality.

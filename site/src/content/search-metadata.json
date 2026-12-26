@@ -1,6 +1,6 @@
 {
   "project-sajilo-hq.html": {
-    "description": "A shared interface language for business software, with CRM screens that make ownership, qualification and the next action easier to inspect."
+    "description": "Sajilo HQ puts CRM, sales, inventory and finance in one workspace. I used a single lead — found, completed, converted — to test shared patterns per module."
   },
   "project-hamro-idea.html": {
     "description": "Connecting a Nepal-based studio's positioning, services, project proof and contact path in one maintainable website."
@@ -9,46 +9,46 @@
     "description": "Before writing an empty-state headline, identify what the interface actually knows. The next action should follow the cause, not a reusable illustration."
   },
   "project-pihub.html": {
-    "description": "Explore Nischhal Raj Subba’s piHub fintech UX case study, from creditor applications and investor views to administrator review and approval states."
+    "description": "piHub connects creditors, investors and administrators around one financial application. I designed the handoffs: shared status language and role views."
   },
   "project-yarsha.html": {
     "description": "Keeping contact, asset selection and consequential actions understandable inside a conversational product."
   },
   "project-zapp.html": {
-    "description": "Different interfaces for people booking a delivery, carrying it out and resolving exceptions around it."
+    "description": "One delivery, three jobs: the customer describing it, the driver carrying it out, operations resolving what goes wrong. Each gets a different screen."
   },
   "project-morajaa.html": {
     "description": "Explore the Morajaa consulting website case study. See how Nischhal Raj Subba organized services and sector pages to help prospective clients find relevant expertise."
   },
   "project-masteriyo.html": {
-    "description": "Designing authoring and learning interactions inside an established LMS, while keeping the contribution boundary clear."
+    "description": "Inside Masteriyo, an established WordPress LMS, I contributed to course authoring: starting a course, keeping its outline visible, and configuring quizzes."
   },
   "project-mokshya.html": {
-    "description": "Explore Nischhal Raj Subba’s website UX work for Mokshya.io, an AI and Web3 lab, including how visitors discover the lab’s work and start a project enquiry."
+    "description": "Website UX for Mokshya, where a technically dense offer has to become plain language: find the old cryptography, replace it, start with a free grade."
   },
   "project-neverwinter-parser.html": {
     "description": "Turning an event stream into an inspectable summary without making clean numbers look more certain than the underlying data."
   },
   "blog/ux-audit-evidence-before-redesign.html": {
-    "description": "A useful audit connects an observed problem to a task and a decision. Screenshots, analytics and opinions contribute different kinds of evidence; they should not be treated as interchangeable."
+    "description": "A useful audit connects an observed problem to a task and a decision. Screenshots, analytics and opinions are different evidence, not interchangeable."
   },
   "blog/ux-audit-checklist-before-redesign.html": {
     "description": "Use this checklist to inspect one important journey from entry to recovery. A page-by-page visual review can miss the behavior that makes the task succeed or fail."
   },
   "blog/prioritize-ux-audit-findings-before-redesign.html": {
-    "description": "A long issue list becomes useful when the team can explain why one problem deserves attention before another. Separate user consequence, evidence confidence and delivery effort."
+    "description": "A long issue list becomes useful when the team can explain why one problem deserves attention first: user consequence, evidence confidence, delivery effort."
   },
   "blog/when-startup-needs-ux-audit-before-redesign.html": {
     "description": "A redesign is a commitment to change. An audit is useful when the team first needs to understand which change is warranted and which existing behavior should be preserved."
   },
   "blog/beautiful-interface-poor-ux.html": {
-    "description": "A polished screen can still leave the person unsure what to do, what changed or whether their work is safe. Review the decision the interface supports before judging the composition."
+    "description": "A polished screen can still leave the person unsure what to do or whether their work is safe. Review the decision the interface supports before the composition."
   },
   "blog/saas-dashboard-ux-checklist.html": {
     "description": "A dashboard should help someone notice what matters and act on it. Use this checklist to review one role's work, not to collect every chart and table pattern in one screen."
   },
   "blog/website-ux-checklist-software-companies.html": {
-    "description": "A software website should help a serious visitor understand the offer, inspect relevant proof and choose a sensible next step. Review that journey before adding another visual effect."
+    "description": "A software website should help a serious visitor understand the offer, inspect relevant proof and choose a sensible next step. Review that journey first."
   },
   "blog/blog-design-systems-front-end.html": {
     "description": "A design system becomes useful when its concepts survive implementation. I look for clear responsibilities between tokens, components, content and product behavior."
@@ -57,16 +57,16 @@
     "description": "A small team needs a reliable way to repeat and change decisions. It does not need to reproduce the operating model of a much larger organization."
   },
   "blog/blog-service-websites.html": {
-    "description": "A service page needs to help someone recognize their situation, understand the scope and decide whether a conversation is worthwhile. A list of capabilities is only the starting material."
+    "description": "A service page should help someone recognize their situation, understand the scope and decide if a conversation is worthwhile. Capabilities are only the start."
   },
   "blog/blog-portfolio-product.html": {
-    "description": "I want a portfolio to help someone evaluate my judgment, not only recognize a visual style. That means treating evidence, navigation and performance as part of the same product."
+    "description": "A portfolio should help someone evaluate judgment, not only recognize a visual style — evidence, navigation and performance as part of the same product."
   },
   "blog/blog-gaming-interface-clarity.html": {
     "description": "Playing complex games and working on a combat-data tool keeps bringing me back to the same interface question: can I tell what matters now, and can I inspect why?"
   },
   "blog/hire-product-designer-nepal-saas-web3.html": {
-    "description": "Evaluate the work against your product's decisions, collaboration needs and evidence gaps. Location is one practical consideration; it should not substitute for examining the contribution."
+    "description": "Evaluate the work against your product's decisions, collaboration needs and evidence gaps. Location matters, but it is not a substitute for contribution."
   },
   "blog/blog-web3-products.html": {
     "description": "Start with what the person is trying to do. Explain the wallet or network when it changes the decision, instead of making protocol vocabulary the entrance requirement."
@@ -75,7 +75,7 @@
     "description": "Wallet connection should answer why the wallet is needed, what is being requested and how to continue if the person declines or cannot connect."
   },
   "blog/transaction-review-ux-crypto-apps.html": {
-    "description": "A transaction review should help someone understand the change they are about to authorize. It should also be honest about what the product can and cannot establish before submission."
+    "description": "A transaction review should help someone understand the change they are about to authorize — and be honest about what the product can and cannot establish."
   },
   "blog/web3-wallet-ux-checklist.html": {
     "description": "Review the whole journey: explanation, connection, intent, authorization, waiting, recovery and the result. A successful connection is only one checkpoint."
@@ -87,13 +87,13 @@
     "description": "Handoff is a shared understanding of the product decision. Exporting a polished screen is one part of it, not the point at which responsibility disappears."
   },
   "blog/design-handoff-checklist-startup-product-teams.html": {
-    "description": "A small team needs enough agreement to build safely, without turning every change into a specification project. Use this checklist for a release slice, not the entire product at once."
+    "description": "A small team needs enough agreement to build safely without turning every change into a specification project. Use this checklist for one release slice."
   },
   "blog/responsive-saas-dashboard-handoff-notes.html": {
     "description": "A responsive dashboard needs rules for priority, overflow and continuation. A desktop frame and a mobile frame leave the hardest decisions between them."
   },
   "blog/saas-dashboard-filter-ux.html": {
-    "description": "A filter changes the answer a table gives. People need to see the question currently being asked, understand why a record is absent and change that question without losing context."
+    "description": "A filter changes the answer a table gives. People need to see the question being asked, why a record is absent, and how to change that question safely."
   },
   "blog/role-based-saas-dashboard-ux.html": {
     "description": "Role-based UX is not a reason to duplicate every screen. Share the meaning of a record and its states, then change the information and actions according to the job."

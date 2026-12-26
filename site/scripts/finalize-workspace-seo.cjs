@@ -12,6 +12,11 @@ const crypto = require('node:crypto');
 const { Resvg } = require('@resvg/resvg-js');
 const root = path.resolve(__dirname, '..'); const dist = path.join(root, 'dist');
 const site = 'https://nischhalsubba.com.np';
+// Honest site-wide content revision date for sitemap <lastmod> on non-article
+// pages (articles use their own modified/published dates). Bump this when
+// page content materially changes; never auto-date it, or crawlers learn
+// the value is meaningless and the build stops being deterministic.
+const SITE_LASTMOD = '2026-12-26';
 const inventory = JSON.parse(fs.readFileSync(path.join(dist, 'workspace-inner/routes.json'), 'utf8'));
 const files = ['index.html', ...inventory.map(route => route.file)];
 const evidenceImages = JSON.parse(fs.readFileSync(path.join(root, 'src/content/portfolio-evidence-images.json'), 'utf8'));
@@ -142,7 +147,8 @@ for (const file of files) {
   if (file === 'index.html') webpage.mainEntity = { '@id':person['@id'] };
   html = html.replace(/<script\b[^>]*type="application\/ld\+json"[^>]*>[\s\S]*?<\/script>/g, '');
   html = html.replace('</head>', `<script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@graph':[website,person,...merged]}).replace(/</g,'\\u003c')}</script>\n</head>`);
-  records.push({ file, url, title, heading, description, image:imageUrl, category, isArticle, contentImages:contentImages.map(image => site + image.variants.at(-1).src) }); fs.writeFileSync(absolute, html);
+  const lastmod = (metadata(html, 'article:modified_time') || metadata(html, 'article:published_time') || SITE_LASTMOD).slice(0, 10);
+  records.push({ file, url, title, heading, description, image:imageUrl, category, isArticle, lastmod, contentImages:contentImages.map(image => site + image.variants.at(-1).src) }); fs.writeFileSync(absolute, html);
 }
 // Make every retained article findable through real HTML rather than hidden browser-only data.
 const articles = records.filter(record => record.isArticle);
@@ -157,11 +163,12 @@ for (const file of files) {
 }
 for (const route of inventory) { const html = fs.readFileSync(path.join(dist, route.file), 'utf8'); route.contentHash = crypto.createHash('sha256').update(html.match(/<main\b[\s\S]*?<\/main>/)[0]).digest('hex'); }
 fs.writeFileSync(path.join(dist, 'workspace-inner/routes.json'), JSON.stringify(inventory,null,2)+'\n');
-const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">${records.map(record => `<url><loc>${escape(record.url)}</loc>${[record.image,...record.contentImages].map(image => `<image:image><image:loc>${escape(image)}</image:loc></image:image>`).join('')}</url>`).join('')}</urlset>\n`;
+const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">${records.map(record => `<url><loc>${escape(record.url)}</loc><lastmod>${record.lastmod}</lastmod>${[record.image,...record.contentImages].map(image => `<image:image><image:loc>${escape(image)}</image:loc></image:image>`).join('')}</url>`).join('')}</urlset>\n`;
 fs.writeFileSync(path.join(dist, 'sitemap.xml'), sitemap);
 const markdown = ['# Nischhal Raj Subba', '> Freelance Lead Product Designer. 7+ years across enterprise SaaS, mobile, fintech and Web3.', '', 'This is a public portfolio, not a product documentation or support service. Case studies describe contribution boundaries and publicly available evidence.', '', '## Portfolio', ...records.filter(record=>!record.isArticle).map(record=>`- [${record.heading}](${record.url}): ${record.description}`), '', '## Writing', ...articles.map(record=>`- [${record.heading}](${record.url}): ${record.description}`), '', '## Contact', '- Email: hinischalsubba@gmail.com', '- Location: Nepal', '- Availability and complete current résumé: '+site+'/about', ''].join('\n');
 fs.writeFileSync(path.join(dist, 'llms.txt'), markdown);
-fs.writeFileSync(path.join(dist, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /api/\n\nUser-agent: OAI-SearchBot\nAllow: /\nDisallow: /api/\n\nSitemap: ${site}/sitemap.xml\n`);
+const aiCrawlers = ['OAI-SearchBot', 'GPTBot', 'ClaudeBot', 'PerplexityBot', 'Google-Extended'];
+fs.writeFileSync(path.join(dist, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /api/\n\n${aiCrawlers.map(bot => `User-agent: ${bot}\nAllow: /\nDisallow: /api/`).join('\n\n')}\n\nSitemap: ${site}/sitemap.xml\n`);
 fs.writeFileSync(path.join(dist, 'workspace-inner/seo-inventory.json'), JSON.stringify(records,null,2)+'\n');
 console.log(`[workspace-seo] ${records.length} real PNG previews, entity graphs, image sitemap and crawlable article links generated.`);
 require('./workspace-icons.cjs').publishIcons(root, dist, files);
