@@ -1,12 +1,12 @@
 {
   "project-sajilo-hq.html": {
-    "description": "Sajilo HQ puts CRM, sales, inventory and finance in one workspace. I used a single lead — found, completed, converted — to test shared patterns per module."
+    "description": "Sajilo HQ puts CRM, sales, inventory and finance in one workspace. I used a single lead \u2014 found, completed, converted \u2014 to test shared patterns per module."
   },
   "project-hamro-idea.html": {
     "description": "Connecting a Nepal-based studio's positioning, services, project proof and contact path in one maintainable website."
   },
   "blog/saas-dashboard-empty-state-ux-guide.html": {
-    "description": "Before writing an empty-state headline, identify what the interface actually knows. The next action should follow the cause, not a reusable illustration."
+    "description": "The hub guide: classify an empty state by its cause \u2014 first use, no results, cleared, error \u2014 before writing the headline or choosing the next action."
   },
   "project-pihub.html": {
     "description": "piHub connects creditors, investors and administrators around one financial application. I designed the handoffs: shared status language and role views."
@@ -27,13 +27,13 @@
     "description": "Website UX for Mokshya, where a technically dense offer has to become plain language: find the old cryptography, replace it, start with a free grade."
   },
   "project-neverwinter-parser.html": {
-    "description": "A combat log is an event stream pretending to be a scoreboard. This parser turns it into a summary you can interrogate — scope and missing data included."
+    "description": "A combat log is an event stream pretending to be a scoreboard. This parser turns it into a summary you can interrogate \u2014 scope and missing data included."
   },
   "blog/ux-audit-evidence-before-redesign.html": {
     "description": "A useful audit connects an observed problem to a task and a decision. Screenshots, analytics and opinions are different evidence, not interchangeable."
   },
   "blog/ux-audit-checklist-before-redesign.html": {
-    "description": "Use this checklist to inspect one important journey from entry to recovery. A page-by-page visual review can miss what makes the task succeed."
+    "description": "Use this checklist to inspect one important journey from entry to recovery before a redesign. A page-by-page visual review can miss what makes the task succeed."
   },
   "blog/prioritize-ux-audit-findings-before-redesign.html": {
     "description": "A long issue list becomes useful when the team can explain why one problem deserves attention first: user consequence, evidence confidence, delivery effort."
@@ -45,7 +45,7 @@
     "description": "A polished screen can still leave the person unsure what to do or whether their work is safe. Review the decision the interface supports before the composition."
   },
   "blog/saas-dashboard-ux-checklist.html": {
-    "description": "A dashboard should help someone notice what matters and act on it. Review one role’s work, not every chart and table pattern in one screen."
+    "description": "A dashboard should help someone notice what matters and act on it. Review one role\u2019s work, not every chart and table pattern in one screen."
   },
   "blog/website-ux-checklist-software-companies.html": {
     "description": "A software website should help a serious visitor understand the offer, inspect relevant proof and choose a sensible next step. Review that journey first."
@@ -60,7 +60,7 @@
     "description": "A service page should help someone recognize their situation, understand the scope and decide if a conversation is worthwhile. Capabilities are only the start."
   },
   "blog/blog-portfolio-product.html": {
-    "description": "A portfolio should help someone evaluate judgment, not only recognize a visual style — evidence, navigation and performance as part of the same product."
+    "description": "A portfolio should help someone evaluate judgment, not only recognize a visual style \u2014 evidence, navigation and performance as part of the same product."
   },
   "blog/blog-gaming-interface-clarity.html": {
     "description": "Playing complex games and working on a combat-data tool keeps raising the same question: can I tell what matters now, and inspect why?"
@@ -75,7 +75,7 @@
     "description": "Wallet connection should answer why the wallet is needed, what is being requested and how to continue if the person declines or cannot connect."
   },
   "blog/transaction-review-ux-crypto-apps.html": {
-    "description": "A transaction review should help someone understand the change they are about to authorize — and be honest about what the product can and cannot establish."
+    "description": "A transaction review should help someone understand the change they are about to authorize \u2014 and be honest about what the product can and cannot establish."
   },
   "blog/web3-wallet-ux-checklist.html": {
     "description": "Review the whole journey: explanation, connection, intent, authorization, waiting, recovery and the result. A successful connection is only one checkpoint."
@@ -96,12 +96,12 @@
     "description": "A filter changes the answer a table gives. People need to see the question being asked, why a record is absent, and how to change that question safely."
   },
   "blog/role-based-saas-dashboard-ux.html": {
-    "description": "Role-based UX is not a reason to duplicate every screen. Share a record’s meaning and states; change information and actions by job."
+    "description": "Role-based UX is not a reason to duplicate every screen. Share a record\u2019s meaning and states; change information and actions by job."
   },
   "blog/saas-dashboard-empty-states-product-clarity.html": {
-    "description": "A product needs an empty-state model before a component. Similar panels can represent different responsibilities and different risks."
+    "description": "Copy and clarity for empty states: name what happened, what the product knows, and the one next step \u2014 without a reusable illustration doing the talking."
   },
   "blog/saas-dashboard-empty-states-that-help-users-recover.html": {
-    "description": "An empty state is useful when someone can continue from it. Test the transition, retained input and recovery result, not only the panel."
+    "description": "Recovery-focused empty states: test the transition out, retained input and the result after retry, clear-filter or restore \u2014 not only the panel."
   }
 }
