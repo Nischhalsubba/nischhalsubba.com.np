@@ -125,10 +125,10 @@ function applyCriticalCss(html, page) {
   const full = `/bundle-${type}-full.css?v=${token}`;
   const fontPreloads = type === 'home' ? '' : `<link rel="preload" as="font" type="font/woff2" crossorigin href="/workspace-home/vendor/fonts.gstatic.com/latin-00a65a8efb4038e1-a2095d631e16.woff2">\n<link rel="preload" as="font" type="font/woff2" crossorigin href="/workspace-home/vendor/fonts.gstatic.com/latin-011cb50bc76b8e25-abc7707bf7f6.woff2">\n`;
   /* Avatar initials: white on #0D99FF/#A259FF was 2.99/3.88:1; dark navy is
-     6.39/4.92:1 and keeps the Figma cursor colours. Below-fold home sections
-     skip rendering until near the viewport (sticky-pin sections excluded). */
-  const a11yOverride = '.fg-av span,.tb-av span,.sh-chip .av{color:#06101C!important}'
-    + (type === 'home' ? 'section.services,section.process,section.pricing,section.cta,section.more-work{content-visibility:auto;contain-intrinsic-size:auto 1200px}' : '');
+     6.39/4.92:1 and keeps the Figma cursor colours. (content-visibility on
+     below-fold sections was tried and dropped: it kept reveal animations in
+     their .pre opacity state for axe/Lighthouse.) */
+  const a11yOverride = '.fg-av span,.tb-av span,.sh-chip .av{color:#06101C!important}';
   const block = fontPreloads + `<style data-critical="${type}">${fontFaceCss}${criticalCss[type]}${a11yOverride}</style>\n`
     + `<link rel="preload" as="style" fetchpriority="low" href="${full}">\n`
     + `<link rel="stylesheet" href="${full}" media="print" data-defer-css>\n`
