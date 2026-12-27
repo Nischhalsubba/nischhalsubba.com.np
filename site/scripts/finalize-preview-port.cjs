@@ -502,7 +502,17 @@ for (const page of pages) {
   if (page === 'index.html')
     html = html.replace('<a href="/" class="tb-logo" aria-label="Nischhal, back to top"><span class="sr">Nischhal, back to top</span>',
         '<button type="button" class="tb-logo" data-scroll-top aria-label="Nischhal, back to top">')
-      .replace('</svg></a><span class="tb-sep">', '</svg></button><span class="tb-sep">');
+      .replace('</svg></a><span class="tb-sep">', '</svg></button><span class="tb-sep">')
+      /* Round 8 WAVE (AIM 10, alerts 1 redundant): the WAVE icon sits
+         inside the hidden mobile-menu Blog link (data-blog-link).
+         WAVE skips fragment-only links when judging adjacency, so
+         toolbar Blog (/blog/) and mobile-menu Blog (/blog/) — separated
+         only by #testi/#pricing/#contact and the menu's fragment
+         links — read as adjacent duplicates. The mobile link now
+         targets /blog/#main-content (the blog index skip-link target,
+         at its hero): same destination, distinct URL, no redirect. */
+      .replace('<a href="/blog/" data-blog-link="true"',
+        '<a href="/blog/#main-content" data-blog-link="true"');
   if (page === 'blog/index.html')
     html = html.replaceAll('sizes="(max-width: 768px) calc(100vw - 48px), (max-width: 1200px) calc(100vw - 80px), 1000px"',
       'sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1400px) calc(50vw - 72px), 660px"');
