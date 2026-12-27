@@ -232,8 +232,8 @@
 
 /* PREVIEW ONLY — load 120fps motion layer (all pages, no HTML change) */
 (function(){function loadMotion(){var l=document.createElement('link');l.rel='stylesheet';
-l.href='/preview-motion.css?v=20261227c';if(!document.querySelector('link[href^="/preview-motion.css"],link[href^="/bundle-"]'))document.head.appendChild(l);
-var s=document.createElement('script');s.src='/preview-motion.js?v=20261227c';
+l.href='/preview-motion.css?v=20261227e';if(!document.querySelector('link[href^="/preview-motion.css"],link[href^="/bundle-"]'))document.head.appendChild(l);
+var s=document.createElement('script');s.src='/preview-motion.js?v=20261227e';
 s.defer=true;(document.body||document.documentElement).appendChild(s);}
 if('requestIdleCallback' in window)requestIdleCallback(loadMotion,{timeout:1200});else setTimeout(loadMotion,350);})();
 

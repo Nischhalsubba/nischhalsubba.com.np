@@ -370,7 +370,20 @@ for (const [type, parts] of Object.entries(BUNDLES)) {
   console.log(`[preview-port] bundle-${type}-full.css purged ${raw.length} -> ${full.length} bytes.`);
   assets++;
 }
-for (const rel of ['workspace-inner/inner.js', 'workspace-inner/homepage-primitives.js']) {
+/* desktop98-batch (2026-12-27): dist-only page fixes. */
+for (const page of pages) {
+  const file = path.join(dist, page);
+  let html = fs.readFileSync(file, 'utf8');
+  html = html.replace(/^<!-- [\s\S]*?-->(?=<!doctype)/i, '');
+  html = html.replace('<a href="#top" class="ft-c ft-up" aria-label="Back to top">', '<a href="#top" class="ft-c ft-up">')
+    .replace('<span>Top</span><em><kbd>V</kbd></em>', '<span>Top</span><em aria-hidden="true"><kbd>V</kbd></em>')
+    .replace('<span class="ft-pc">', '<span class="ft-pc" aria-hidden="true">');
+  if (page === 'blog/index.html')
+    html = html.replaceAll('sizes="(max-width: 768px) calc(100vw - 48px), (max-width: 1200px) calc(100vw - 80px), 1000px"',
+      'sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1400px) calc(50vw - 72px), 660px"');
+  fs.writeFileSync(file, html);
+}
+for (const rel of ['workspace-inner/inner.js', 'workspace-inner/homepage-primitives.js', 'src/scripts/features/forms/contact-form.js', 'workspace-home/credentials-scroll.js', 'src/scripts/shared/dom.js']) {
   const file = path.join(dist, rel);
   if (fs.existsSync(file)) fs.writeFileSync(file, minifyJs(fs.readFileSync(file, 'utf8'), path.basename(rel)));
 }

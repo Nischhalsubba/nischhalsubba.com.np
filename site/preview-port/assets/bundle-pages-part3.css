@@ -854,7 +854,7 @@ footer a,.editorial-toc a,.pv-related a,.pv-demo-open{display:inline-flex;align-
 .pv-blog-chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
 .pv-blog-chip{min-height:44px;padding:0 18px;border:1px solid var(--line);border-radius:999px;background:none;color:var(--soft);font:500 14px var(--sans);cursor:pointer;transition:color .2s,border-color .2s,background .2s}
 .pv-blog-chip:hover{color:var(--fg);border-color:var(--blue)}
-.pv-blog-chip[aria-pressed="true"]{background:var(--blue);border-color:var(--blue);color:#fff}
+.pv-blog-chip[aria-pressed="true"]{background:var(--blue);border-color:var(--blue);color:#04121f}
 .pv-blog-chip:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 .pv-blog-count{margin:18px 0 0;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .pv-blog-empty{margin:32px 0 0;color:var(--soft);font-size:16px}
