@@ -74,7 +74,20 @@ function minifyJs(code, name) {
   } catch { /* fall through to unminified */ }
   return code;
 }
+/* WAVE round-2 (2026-12-27), dist-only: footer meta #55555C was 2.72:1 on
+   #07070A (round 1 fixed #55555F, missed the C variant) -> #8A8A94 (5.89:1);
+   WAVE "very small text" is <=10px, so 8/9/9.5/10px labels -> 11px. */
+function fixA11yCss(css) {
+  return css.replace(/#55555c/gi, '#8A8A94')
+    .replace(/font-size:\s*(?:8|9|9\.5|10)px/g, 'font-size:11px')
+    .replace(/font:\s*(?:8|9|9\.5|10)px/g, 'font:11px');
+}
+function fixA11yHtml(html) {
+  return html.replace(/<style[^>]*>[\s\S]*?<\/style>/g, block => fixA11yCss(block))
+    .replace(/style="[^"]*"/g, attr => fixA11yCss(attr));
+}
 function minifyCss(css, name) {
+  css = fixA11yCss(css);
   if (/"[^"\n]*\/\*[^"\n]*"/.test(css)) throw new Error(`preview-port: comment marker inside a CSS string in ${name}; minifier would be unsafe`);
   return css.replace(/\/\*[\s\S]*?\*\//g, '').split('\n').map(l => l.trim()).filter(Boolean).join('\n') + '\n';
 }
@@ -99,7 +112,7 @@ const criticalCss = {};
 for (const type of Object.keys(BUNDLES)) {
   const file = path.join(src, 'assets', 'critical', `critical-${type}.css`);
   if (!fs.existsSync(file)) throw new Error(`preview-port: missing ${file} (run scripts/extract-critical-css.cjs)`);
-  criticalCss[type] = fs.readFileSync(file, 'utf8').trim();
+  criticalCss[type] = fixA11yCss(fs.readFileSync(file, 'utf8').trim());
 }
 function applyCriticalCss(html, page) {
   const linkRe = /<link rel="stylesheet" href="\/(?:workspace-home\/vendor\/fonts\.googleapis\.com\/ceaca49b99bd7ce7\.css|bundle-[a-z0-9-]+\.css)\?v=([0-9a-z]+)">\n?/g;
@@ -110,7 +123,13 @@ function applyCriticalCss(html, page) {
   const type = Object.keys(BUNDLES).find(t => JSON.stringify(BUNDLES[t]) === JSON.stringify(parts));
   if (!type) throw new Error(`preview-port: ${page} bundle parts ${parts} match no known route type`);
   const full = `/bundle-${type}-full.css?v=${token}`;
-  const block = `<link rel="preload" as="font" type="font/woff2" crossorigin href="/workspace-home/vendor/fonts.gstatic.com/latin-00a65a8efb4038e1-a2095d631e16.woff2">\n<link rel="preload" as="font" type="font/woff2" crossorigin href="/workspace-home/vendor/fonts.gstatic.com/latin-011cb50bc76b8e25-abc7707bf7f6.woff2">\n<style data-critical="${type}">${fontFaceCss}${criticalCss[type]}</style>\n`
+  const fontPreloads = type === 'home' ? '' : `<link rel="preload" as="font" type="font/woff2" crossorigin href="/workspace-home/vendor/fonts.gstatic.com/latin-00a65a8efb4038e1-a2095d631e16.woff2">\n<link rel="preload" as="font" type="font/woff2" crossorigin href="/workspace-home/vendor/fonts.gstatic.com/latin-011cb50bc76b8e25-abc7707bf7f6.woff2">\n`;
+  /* Avatar initials: white on #0D99FF/#A259FF was 2.99/3.88:1; dark navy is
+     6.39/4.92:1 and keeps the Figma cursor colours. Below-fold home sections
+     skip rendering until near the viewport (sticky-pin sections excluded). */
+  const a11yOverride = '.fg-av span,.tb-av span,.sh-chip .av{color:#06101C!important}'
+    + (type === 'home' ? 'section.services,section.process,section.pricing,section.cta,section.more-work{content-visibility:auto;contain-intrinsic-size:auto 1200px}' : '');
+  const block = fontPreloads + `<style data-critical="${type}">${fontFaceCss}${criticalCss[type]}${a11yOverride}</style>\n`
     + `<link rel="preload" as="style" fetchpriority="low" href="${full}">\n`
     + `<link rel="stylesheet" href="${full}" media="print" data-defer-css>\n`
     + `<script>document.querySelectorAll('link[data-defer-css]').forEach(function(l){function a(){l.media='all'}l.addEventListener('load',a);if(l.sheet)a();setTimeout(a,3000)});</script>\n`
@@ -223,7 +242,7 @@ let cssAfter = 0;
    so no <picture> fallback exists there: point those URLs at the
    extracted/generated WebP sibling (universal support, still much
    smaller than the base64-in-SVG originals). */
-for (const rel of ['preview/home-data.js', 'preview/project-dialog.html']) {
+for (const rel of ['preview/home-data.js', 'preview/project-dialog.html', 'workspace-home/workspace-runtime-c758614debad.js', 'index.html']) {
   const file = path.join(dist, rel);
   if (!fs.existsSync(file)) continue;
   const rewritten = fs.readFileSync(file, 'utf8').replace(/(\/assets\/[^"'\s]+)\.(svg|png)/g,
@@ -374,6 +393,7 @@ for (const [type, parts] of Object.entries(BUNDLES)) {
 for (const page of pages) {
   const file = path.join(dist, page);
   let html = fs.readFileSync(file, 'utf8');
+  html = fixA11yHtml(html);
   html = html.replace(/^<!-- [\s\S]*?-->(?=<!doctype)/i, '');
   html = html.replace('<a href="#top" class="ft-c ft-up" aria-label="Back to top">', '<a href="#top" class="ft-c ft-up">')
     .replace('<span>Top</span><em><kbd>V</kbd></em>', '<span>Top</span><em aria-hidden="true"><kbd>V</kbd></em>')

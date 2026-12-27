@@ -136,7 +136,7 @@ workspaceAfterFirstPaint(/** Callback contract: Initialize scenes in ordered gro
   let heroD = RS();
   const dpr = () => heroD;
   const img = $('#heroImg'), rim = $('#rim');
-  const maskVal = `url(${img.src}), linear-gradient(180deg,#000 58%,transparent 97%)`;
+  const maskVal = `url(${img.currentSrc || img.src}), linear-gradient(180deg,#000 58%,transparent 97%)`;
   rim.style.webkitMaskImage = maskVal; rim.style.maskImage = maskVal;
   rim.style.webkitMaskSize = 'contain, 100% 100%'; rim.style.maskSize = 'contain, 100% 100%';
   rim.style.webkitMaskComposite = 'source-in'; rim.style.maskComposite = 'intersect';
@@ -725,7 +725,7 @@ workspaceAfterFirstPaint(/** Callback contract: Initialize scenes in ordered gro
       zapp: { src: '/assets/images/evidence/zapp-parcel-details-800-98bb408e1d42.svg', alt: 'Zapp parcel details design; separate from account entry.' }
     };
     const projectOf = w => (w.url || '').match(/\/project-([a-z-]+)$/)?.[1] || '';
-    world.innerHTML = W.map((w, i) => `<div class="wf${w.va && w.vid ? ' va' : ''}" data-i="${i}" data-project="${esc(projectOf(w))}"><span class="wlbl">${ICON}<span>${esc(w.n)}</span></span><div class="wsh"><div class="wcomposition${companions[projectOf(w)] ? ' is-paired' : ''}"><img src="${esc(w.img)}" alt="${esc(w.n)}" loading="${i < 2 ? 'eager' : 'lazy'}" decoding="async">${companions[projectOf(w)] ? `<img src="${companions[projectOf(w)].src}" alt="${esc(companions[projectOf(w)].alt)}" loading="lazy" decoding="async">` : ''}</div>` +
+    world.innerHTML = W.map((w, i) => `<div class="wf${w.va && w.vid ? ' va' : ''}" data-i="${i}" data-project="${esc(projectOf(w))}"><span class="wlbl">${ICON}<span>${esc(w.n)}</span></span><div class="wsh"><div class="wcomposition${companions[projectOf(w)] ? ' is-paired' : ''}"><img src="${esc(w.img)}" alt="${esc(w.n)}" loading="lazy" decoding="async">${companions[projectOf(w)] ? `<img src="${companions[projectOf(w)].src}" alt="${esc(companions[projectOf(w)].alt)}" loading="lazy" decoding="async">` : ''}</div>` +
       (w.vid ? `<video muted loop playsinline preload="none" poster="${esc(w.img)}" aria-hidden="true"><source src="${esc(w.vid)}"></video>` : '') +
       `<i class="wveil"></i></div><i class="whd a"></i><i class="whd b"></i><i class="whd c"></i><i class="whd d"></i><span class="wmeta">${esc(metaLine(w))}</span>` +
       `<a class="whit" href="${esc(w.url || '#contact')}"${w.url ? ' target="_blank" rel="noopener"' : ''} data-wk="${esc(w.n)}" aria-label="${esc(ctaFor(w.url, w.cta))}: ${esc(w.n)}${w.url ? ', opens ' + esc(hostOf(w.url)) : ''}" tabindex="-1"></a></div>`).join('');
@@ -1574,7 +1574,7 @@ workspaceAfterFirstPaint(/** Callback contract: Initialize scenes in ordered gro
     const tq = $('#tq'), trk = $('#tqTrk'), pv = $('#tqPv'), nx = $('#tqNx'); if (!tq) return;
     const Q = CMS('testimonials', [{"n": "Product Designer", "r": "Uxcel · December 2024", "q": "Product design certification covering practical design skills.", "img": "/workspace-home/assets/credential.svg", "url": "https://app.uxcel.com/certificates/XSXW99G6EE2R"}, {"n": "UX Researcher", "r": "Uxcel · December 2024", "q": "Research methods that help clarify product decisions.", "img": "/workspace-home/assets/credential.svg", "url": "https://app.uxcel.com/certificates/LSF8UPX6EGN5"}, {"n": "UI Designer", "r": "Uxcel · January 2025", "q": "Interface design, visual hierarchy and reusable patterns.", "img": "/workspace-home/assets/credential.svg", "url": "https://app.uxcel.com/certificates/I4YTY0556KCY"}, {"n": "UX Designer", "r": "Uxcel · December 2024", "q": "User experience foundations and interaction design.", "img": "/workspace-home/assets/credential.svg", "url": "https://app.uxcel.com/certificates/DKNOJSV20WQ7"}, {"n": "UX Writer", "r": "Uxcel · January 2025", "q": "Clear language for decisions, feedback and recovery.", "img": "/workspace-home/assets/credential.svg", "url": "https://app.uxcel.com/certificates/S9YU2TUDMMT1"}, {"n": "Google UX Design", "r": "Google / Coursera", "q": "Google UX Design Professional Certificate, as listed in my résumé.", "img": "/workspace-home/assets/credential.svg", "url": "/workspace-home/assets/resume.pdf"}]);
     const img = id => /^(https?:)?\/\/|^\/|^uploads\//.test(id) ? id : `https://images.unsplash.com/photo-${id}?w=96&h=96&q=80&fit=crop&crop=faces`;
-    trk.innerHTML = Q.map((q, k) => `<div class="tq-c${q.badge ? ' tq-award' : ''}" role="listitem" style="transition-delay:${k * 90}ms">${q.badge ? `<a class="tq-badge" href="https://app.uxcel.com/ux/nischhal" target="_blank" rel="noopener"><img src="${img(q.img)}" alt="${q.badgeAlt}" width="440" height="440" loading="lazy" decoding="async"></a>` : '<span class="mono tq-proof-label">Learning & practice</span>'}<div class="tq-who"><span><b><a href="${q.url}" target="_blank" rel="noopener">${q.n} ↗</a></b><span>${q.r}</span></span></div><p class="tq-summary">${q.q}</p></div>`).join('');
+    trk.innerHTML = Q.map((q, k) => `<div class="tq-c${q.badge ? ' tq-award' : ''}" role="listitem" style="transition-delay:${k * 90}ms">${q.badge ? `<span class="tq-badge"><img src="${img(q.img)}" alt="${q.badgeAlt}" width="440" height="440" loading="lazy" decoding="async"></span>` : '<span class="mono tq-proof-label">Learning & practice</span>'}<div class="tq-who"><span><b><a href="${q.url}" target="_blank" rel="noopener">${q.n} ↗</a></b><span>${q.r}</span></span></div><p class="tq-summary">${q.q}</p></div>`).join('');
     [pv, nx].forEach(b => { b._fr = b.querySelector('svg.fr'); chSize(b); chRO.observe(b); });
     new IntersectionObserver((es, o) => es.forEach(e => { if (e.isIntersecting) { tq.classList.add('in'); o.disconnect(); } }), { threshold: .25 }).observe(tq);
     // once the entrance has played, hover and scroll should feel instant
@@ -1591,10 +1591,14 @@ workspaceAfterFirstPaint(/** Callback contract: Initialize scenes in ordered gro
     addEventListener('pointerup', () => { if (!dragging) return; dragging = false; if (moved) { const x = trk.scrollLeft; trk.classList.remove('drag'); trk.scrollLeft = x; } });
     trk.addEventListener('click', e => { if (moved) { e.preventDefault(); e.stopPropagation(); } }, true);
     trk.addEventListener('dragstart', e => e.preventDefault());
-    import('/workspace-home/credentials-scroll.js').then(({ initCredentialScroll }) => {
-      const section = tq.closest('section');
-      initCredentialScroll(section, section.querySelector('.tv'), trk, section.querySelector('.hold-sp'));
+    const credSection = tq.closest('section');
+    const loadCred = () => import('/workspace-home/credentials-scroll.js').then(({ initCredentialScroll }) => {
+      initCredentialScroll(credSection, credSection.querySelector('.tv'), trk, credSection.querySelector('.hold-sp'));
     }).catch(() => { /* Native swipe, keyboard and arrow controls remain available. */ });
+    if ('IntersectionObserver' in window && credSection) {
+      const credIO = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { credIO.disconnect(); loadCred(); } }, { rootMargin: '900px 0px' });
+      credIO.observe(credSection);
+    } else loadCred();
   })();
 
   /* ---------- copy email (used by the contact palette) ---------- */

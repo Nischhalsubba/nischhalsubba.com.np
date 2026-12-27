@@ -54,7 +54,7 @@ footer,.agent-related,.related-work{content-visibility:auto;contain-intrinsic-si
   .fgw{animation:pm-float 8s ease-in-out infinite alternate}
   .fgw:nth-of-type(2n){animation-duration:10s;animation-delay:-3s}
 }
-@keyframes pm-float{from{translate:0 0}to{translate:0 -5px}}
+@keyframes pm-float{from{transform:translateY(0)}to{transform:translateY(-5px)}}
 
 @media (prefers-reduced-motion:reduce){
   html.pm-js .pm-rv{opacity:1;transform:none}

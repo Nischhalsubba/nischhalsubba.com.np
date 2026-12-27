@@ -194,7 +194,7 @@ html.tm .tm-cv{display:block}
 .fg-sw span{margin-left:auto;color:#82828C;transition:color .25s}
 .fg-sw.ok span{color:#0ACF83}
 .fg-ft{display:flex;align-items:center;gap:8px;padding:9px 12px;border-top:1px solid rgba(255,255,255,.06);font-family:var(--mono);font-size:10px;letter-spacing:.06em;color:#82828C}
-.fg-av{display:flex}.fg-av span{display:grid;place-items:center;width:20px;height:20px;border-radius:50%;font-family:var(--sans);font-size:9px;font-weight:700;color:#fff;box-shadow:0 0 0 2px #0E1120}
+.fg-av{display:flex}.fg-av span{display:grid;place-items:center;width:20px;height:20px;border-radius:50%;font-family:var(--sans);font-size:11px;font-weight:700;color:#06101C;box-shadow:0 0 0 2px #0E1120}
 .fg-av span+span{margin-left:-5px}
 .fg-ft b{margin-left:auto;display:flex;align-items:center;gap:6px;font-weight:400;color:#0ACF83}
 .fg-ft b i{width:6px;height:6px;border-radius:50%;background:#0ACF83;box-shadow:0 0 8px #0ACF83;animation:cplv 1.6s infinite}
@@ -529,7 +529,7 @@ footer{position:relative;z-index:1;overflow:hidden;border-top:1px solid var(--li
 .ft-up:hover .totop{transform:translateY(-4px)}
 .ft-rule{margin-top:44px;height:14px;position:relative}
 .ft-ticks{position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.18) 0 1px,transparent 1px 10px) 0 100%/100% 5px no-repeat,repeating-linear-gradient(90deg,rgba(255,255,255,.3) 0 1px,transparent 1px 100px) 0 100%/100% 12px no-repeat;border-bottom:1px solid rgba(255,255,255,.1)}
-.ft-meta{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:14px;color:#55555C}
+.ft-meta{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:14px;color:#8A8A94}
 .ft-mid{display:flex;align-items:center;gap:8px}.ft-mid .hi{width:13px;height:13px;color:#9C9CA6}
 .ft-nm{position:relative}
 .ft-sel{position:absolute;z-index:2;pointer-events:none;border:1.5px solid var(--blue);opacity:0;transition:opacity .35s}
@@ -1264,7 +1264,7 @@ canvas.dio{position:absolute;inset:0;width:100%;height:100%;display:block;pointe
 .sh-in:focus-within{box-shadow:inset 0 0 0 1px var(--blue),0 0 0 3px rgba(13,153,255,.15)}
 .sh-in.err{box-shadow:inset 0 0 0 1px #F24E1E;animation:shshake .4s}
 .sh-chip{display:flex;align-items:center;gap:8px;height:30px;padding:0 10px 0 3px;border-radius:15px;background:rgba(13,153,255,.16);font-size:13px;color:#F4F4F2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.sh-chip .av{width:24px;height:24px;flex-basis:24px;font-size:9px;background:var(--blue)}
+.sh-chip .av{width:24px;height:24px;flex-basis:24px;font-size:11px;background:var(--blue);color:#06101C}
 .sh-role{position:relative}
 .sh-rb{all:unset;cursor:pointer;display:flex;align-items:center;gap:6px;height:44px;padding:0 12px;border-radius:6px;font-size:13px;color:#B9B9C0;background:rgba(255,255,255,.04);transition:background .2s,color .2s;white-space:nowrap}
 .sh-rb:hover,.sh-rb[aria-expanded="true"]{background:rgba(255,255,255,.08);color:#fff}
@@ -1340,7 +1340,7 @@ canvas.dio{position:absolute;inset:0;width:100%;height:100%;display:block;pointe
 .tb-now span{position:absolute;inset:0;display:flex;align-items:center;gap:8px;color:#fff;transition:transform .55s cubic-bezier(.34,1.25,.64,1),opacity .35s}
 .tb-now em{font-style:normal;font-family:var(--mono);font-size:11px;color:var(--blue)}
 .tb-av{display:flex;margin-right:4px}
-.tb-av span{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;font-size:9px;letter-spacing:-.02em;font-weight:700;color:#fff;box-shadow:0 0 0 2px #0B1020}
+.tb-av span{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;font-size:11px;letter-spacing:-.02em;font-weight:700;color:#06101C;box-shadow:0 0 0 2px #0B1020}
 .tb-av span+span{margin-left:-7px}
 .tb .chbtn.isl-ct{height:40px;align-self:center;gap:20px;padding:0 16px 0 18px;font-size:12.5px}
 .tb-prog{position:absolute;left:10px;right:10px;bottom:-1px;height:1.5px;background:linear-gradient(90deg,#0D99FF,#7B4DFF,#FF6E28);transform-origin:left;transform:scaleX(var(--p,0));opacity:.85;pointer-events:none}

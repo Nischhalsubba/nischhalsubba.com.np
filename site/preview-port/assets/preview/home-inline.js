@@ -57,7 +57,7 @@
   // then the black fades away behind the dots (0.45s) and the dots hand over to the hero's identical name (0.25s).
   // On a slow device the flight shortens or is skipped so the deadline always holds. Repeat visits are shorter.
   window.__hrIntroShown = true;
-  const MIN = seen ? 120 : 200, MAX = seen ? 250 : 500, FLY = seen ? 220 : 400, BGF = 100, FADE = 100, GAP = 20, END = 1400, t0 = performance.now();
+  const MIN = seen ? 100 : 160, MAX = seen ? 220 : 380, FLY = seen ? 180 : 260, BGF = 80, FADE = 90, GAP = 10, END = 850, t0 = performance.now();
   const flyBy = END - BGF - FADE - GAP; let flyDur = FLY, finished = false;
   let real = .08, shown = 0, skip = false, run = 0, last = 0, mode = 'count', lit = new Map(), P = null, tFly = 0, raf = 0;
   document.addEventListener('DOMContentLoaded', () => { real = Math.max(real, .55); });
@@ -125,6 +125,7 @@
 
 /* PREVIEW ONLY — load 120fps motion layer (all pages, no HTML change) */
 (function(){var l=document.createElement('link');l.rel='stylesheet';
-l.href='/preview-motion.css?v=20261227e';if(!document.querySelector('link[href^="/preview-motion.css"],link[href^="/bundle-"]'))document.head.appendChild(l);
-var s=document.createElement('script');s.src='/preview-motion.js?v=20261227e';
-s.defer=true;(document.body||document.documentElement).appendChild(s);})();
+l.href='/preview-motion.css?v=20261227f';if(!document.querySelector('link[href^="/preview-motion.css"],link[href^="/bundle-"]'))document.head.appendChild(l);
+var load=function(){var s=document.createElement('script');s.src='/preview-motion.js?v=20261227f';
+s.defer=true;(document.body||document.documentElement).appendChild(s);};
+if(window.requestIdleCallback)requestIdleCallback(load,{timeout:1500});else setTimeout(load,900);})();
