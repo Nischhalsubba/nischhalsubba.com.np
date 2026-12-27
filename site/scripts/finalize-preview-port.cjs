@@ -208,9 +208,144 @@ for (const rel of ['preview/home-data.js', 'preview/project-dialog.html']) {
     (whole, base) => avifUrls.has(base) ? `${base}.webp` : whole);
   fs.writeFileSync(file, rewritten);
 }
+/* Unused-CSS purge for the async full bundles (2026-12-27), dist-only.
+   The bundles are consolidations of shared sources, so each route type
+   carried the other types' styles (132-243KB unused per Lighthouse).
+   A selector is dropped only when a class/id token in it appears
+   nowhere in that type's pages, the preview-port JS/HTML assets, or
+   site/src JS (runtime-injected classes, e.g. Turnstile) — the
+   PurgeCSS-style token safelist. Conservative keeps: selectors with
+   :not()/:has() (absence changes meaning), data-* attribute selectors,
+   all at-rules except @keyframes unreferenced by kept rules or content.
+   Critical inline CSS is untouched; it remains the first-paint subset. */
+function parseCssRules(css) {
+  css = css.replace(/\/\*[\s\S]*?\*\//g, '');
+  let i = 0;
+  function parseBlock(endChar) {
+    const out = [];
+    while (i < css.length) {
+      while (i < css.length && /\s/.test(css[i])) i++;
+      if (i >= css.length) break;
+      if (endChar && css[i] === endChar) { i++; break; }
+      let start = i, depth = 0, inStr = null;
+      while (i < css.length) {
+        const c = css[i];
+        if (inStr) { if (c === inStr && css[i - 1] !== '\\') inStr = null; }
+        else if (c === '"' || c === "'") inStr = c;
+        else if (c === '(' || c === '[') depth++;
+        else if (c === ')' || c === ']') depth--;
+        else if (depth === 0 && (c === '{' || c === ';' || (endChar && c === endChar))) break;
+        i++;
+      }
+      const prelude = css.slice(start, i).trim();
+      if (css[i] === ';') { i++; if (prelude) out.push({ type: 'statement', prelude }); continue; }
+      if (endChar && css[i] === endChar) { i++; break; }
+      if (css[i] !== '{') break;
+      i++;
+      if (/^@(media|supports|layer|container|scope)\b/.test(prelude)) {
+        out.push({ type: 'group', prelude, children: parseBlock('}') });
+      } else {
+        let d = 1; start = i; inStr = null;
+        while (i < css.length && d > 0) {
+          const c = css[i];
+          if (inStr) { if (c === inStr && css[i - 1] !== '\\') inStr = null; }
+          else if (c === '"' || c === "'") inStr = c;
+          else if (c === '{') d++;
+          else if (c === '}') d--;
+          i++;
+        }
+        out.push({ type: prelude.startsWith('@') ? 'atrule' : 'rule', prelude, body: css.slice(start, i - 1).trim() });
+      }
+    }
+    return out;
+  }
+  return parseBlock(null);
+}
+function splitSelectorList(prelude) {
+  const parts = []; let depth = 0, inStr = null, start = 0;
+  for (let i = 0; i < prelude.length; i++) {
+    const c = prelude[i];
+    if (inStr) { if (c === inStr && prelude[i - 1] !== '\\') inStr = null; }
+    else if (c === '"' || c === "'") inStr = c;
+    else if (c === '(' || c === '[') depth++;
+    else if (c === ')' || c === ']') depth--;
+    else if (c === ',' && depth === 0) { parts.push(prelude.slice(start, i).trim()); start = i + 1; }
+  }
+  parts.push(prelude.slice(start).trim());
+  return parts.filter(Boolean);
+}
+function selectorUsed(sel, tokens) {
+  if (/:(not|has)\(/.test(sel)) return true;
+  let badAttr = false;
+  const noAttr = sel.replace(/\[([^\]]*)\]/g, (m, inner) => {
+    const name = inner.trim().match(/^[A-Za-z-]+/)?.[0];
+    if (name && !tokens.has(name) && !name.startsWith('data-')) badAttr = true;
+    return '';
+  });
+  if (badAttr) return false;
+  const classes = [...noAttr.matchAll(/\.(-?[A-Za-z_][A-Za-z0-9_-]*)/g)].map(m => m[1]);
+  const ids = [...noAttr.matchAll(/#([A-Za-z_][A-Za-z0-9_-]*)/g)].map(m => m[1]);
+  return classes.every(c => tokens.has(c)) && ids.every(c => tokens.has(c));
+}
+const purgeTokens = {};
+{
+  let shared = '';
+  const collect = (dir, ext) => {
+    if (!fs.existsSync(dir)) return;
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+      const from = path.join(dir, entry.name);
+      if (entry.isDirectory()) collect(from, ext);
+      else if (ext.test(entry.name)) shared += fs.readFileSync(from, 'utf8');
+    }
+  };
+  collect(path.join(src, 'assets'), /\.(js|html)$/);
+  collect(path.join(root, 'src'), /\.js$/); // JS only: src HTML templates cover every route type
+  for (const type of Object.keys(BUNDLES)) purgeTokens[type] = new Set(shared.match(/[A-Za-z0-9_-]+/g) || []);
+  for (const page of pages) {
+    const html = fs.readFileSync(path.join(src, 'pages', page), 'utf8');
+    const parts = [...new Set([...html.matchAll(/bundle-[a-z0-9-]+\.css/g)].map(m => m[0]))];
+    const type = Object.keys(BUNDLES).find(t => JSON.stringify(BUNDLES[t]) === JSON.stringify(parts));
+    if (!type) throw new Error(`preview-port: ${page} bundle parts ${parts} match no known route type (purge)`);
+    for (const tok of html.match(/[A-Za-z0-9_-]+/g) || []) purgeTokens[type].add(tok);
+  }
+}
+function purgeUnusedCss(css, tokens) {
+  const rules = parseCssRules(css);
+  const keptBodies = [];
+  (function collect(rs) {
+    for (const r of rs) {
+      if (r.type === 'rule' && splitSelectorList(r.prelude).some(s => selectorUsed(s, tokens))) keptBodies.push(r.body);
+      if (r.children) collect(r.children);
+    }
+  })(rules);
+  const animNames = new Set();
+  for (const b of keptBodies) for (const m of b.matchAll(/animation(?:-name)?\s*:\s*([^;]+)/g)) m[1].split(/[\s,]+/).forEach(w => animNames.add(w));
+  function render(rs) {
+    let out = '';
+    for (const r of rs) {
+      if (r.type === 'statement') { out += r.prelude + ';'; continue; }
+      if (r.type === 'group') { const inner = render(r.children); if (inner) out += `${r.prelude}{${inner}}`; continue; }
+      if (r.type === 'atrule') {
+        if (/^@keyframes/.test(r.prelude)) {
+          const name = r.prelude.split(/\s+/)[1];
+          if (animNames.has(name) || tokens.has(name)) out += `${r.prelude}{${r.body}}`;
+          continue;
+        }
+        out += `${r.prelude}{${r.body}}`;
+        continue;
+      }
+      const sels = splitSelectorList(r.prelude).filter(s => selectorUsed(s, tokens));
+      if (sels.length) out += `${sels.join(',')}{${r.body}}`;
+    }
+    return out;
+  }
+  return render(rules);
+}
 for (const [type, parts] of Object.entries(BUNDLES)) {
-  const full = parts.map(part => minifyCss(fs.readFileSync(path.join(src, 'assets', part), 'utf8'), part)).join('');
+  const raw = parts.map(part => fs.readFileSync(path.join(src, 'assets', part), 'utf8')).join('\n');
+  const full = minifyCss(purgeUnusedCss(raw, purgeTokens[type]), `bundle-${type}-full.css`);
   fs.writeFileSync(path.join(dist, `bundle-${type}-full.css`), full);
+  console.log(`[preview-port] bundle-${type}-full.css purged ${raw.length} -> ${full.length} bytes.`);
   assets++;
 }
 /* Refresh workspace-inner content hashes for the ported pages. */
