@@ -1,6 +1,9 @@
 
 (() => {
   const ov = document.getElementById('hrIntro'), de = document.documentElement;
+  // Round 7: home logo is a scroll-top button (WAVE redundant-link fix).
+  const logoBtn = document.querySelector('[data-scroll-top]');
+  if (logoBtn) logoBtn.addEventListener('click', () => scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }));
   const quiet = (() => { try { return matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { return false; } })();
   // The mobile reading path starts immediately; retain the particle intro on larger screens.
   // Reduced motion, preview and deep links also bypass the decorative overlay.
@@ -57,7 +60,7 @@
   // then the black fades away behind the dots (0.45s) and the dots hand over to the hero's identical name (0.25s).
   // On a slow device the flight shortens or is skipped so the deadline always holds. Repeat visits are shorter.
   window.__hrIntroShown = true;
-  const MIN = seen ? 50 : 85, MAX = seen ? 110 : 185, FLY = seen ? 110 : 145, BGF = 50, FADE = 60, GAP = 10, END = seen ? 260 : 360, t0 = performance.now();
+  const MIN = seen ? 40 : 70, MAX = seen ? 85 : 140, FLY = seen ? 85 : 110, BGF = 40, FADE = 50, GAP = 10, END = seen ? 200 : 260, t0 = performance.now();
   const flyBy = END - BGF - FADE - GAP; let flyDur = FLY, finished = false;
   let real = .08, shown = 0, skip = false, run = 0, last = 0, mode = 'count', lit = new Map(), P = null, tFly = 0, raf = 0;
   document.addEventListener('DOMContentLoaded', () => { real = Math.max(real, .55); });
@@ -125,7 +128,7 @@
 
 /* PREVIEW ONLY — load 120fps motion layer (all pages, no HTML change) */
 (function(){var l=document.createElement('link');l.rel='stylesheet';
-l.href='/preview-motion.css?v=20261227j';if(!document.querySelector('link[href^="/preview-motion.css"],link[href^="/bundle-"]'))document.head.appendChild(l);
-var load=function(){var s=document.createElement('script');s.src='/preview-motion.js?v=20261227j';
+l.href='/preview-motion.css?v=20261227k';if(!document.querySelector('link[href^="/preview-motion.css"],link[href^="/bundle-"]'))document.head.appendChild(l);
+var load=function(){var s=document.createElement('script');s.src='/preview-motion.js?v=20261227k';
 s.defer=true;(document.body||document.documentElement).appendChild(s);};
 if(window.requestIdleCallback)requestIdleCallback(load,{timeout:1500});else setTimeout(load,900);})();

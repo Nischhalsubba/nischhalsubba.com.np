@@ -173,7 +173,8 @@ function applyCriticalCss(html, page) {
     + '.wf:not(.on) .wlbl{opacity:.62}'
     + '.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}'
     + '.sh .av,.sh-av>span{color:#07101C!important}'
-    + '#openIndex{color:#7cc6ff;background:transparent;font-size:12px}';
+    + '#openIndex{color:#7cc6ff;background:transparent;font-size:12px}'
+    + 'button.tb-logo{background:none;border:0;font:inherit;cursor:pointer}';
   const block = fontPreloads + `<style data-critical="${type}">${fontFaceCss}${criticalCss[type]}${a11yOverride}</style>\n`
     + `<link rel="preload" as="style" fetchpriority="low" href="${full}">\n`
     + `<link rel="stylesheet" href="${full}" media="print" data-defer-css>\n`
@@ -491,6 +492,17 @@ for (const page of pages) {
   html = html.replace('<a href="#main-content" class="ft-c ft-up" aria-label="Back to top">', '<a href="#main-content" class="ft-c ft-up">')
     .replace('<span>Top</span><em><kbd>V</kbd></em>', '<span>Top</span><em aria-hidden="true"><kbd>V</kbd></em>')
     .replace('<span class="ft-pc">', '<span class="ft-pc" aria-hidden="true">');
+  /* Round 7 WAVE (AIM 10, alerts 1 redundant): footer Top (#main-content)
+     -> logo (/) -> toolbar Home (#top) still normalizes to adjacent
+     root duplicates. On home the logo is a back-to-top control, so it
+     becomes a <button data-scroll-top> (handler in home-inline.js,
+     registered before the intro early-return); aria-label names it,
+     the sr-only span from round 5 goes with the link. Inner pages keep
+     the homepage link. */
+  if (page === 'index.html')
+    html = html.replace('<a href="/" class="tb-logo" aria-label="Nischhal, back to top"><span class="sr">Nischhal, back to top</span>',
+        '<button type="button" class="tb-logo" data-scroll-top aria-label="Nischhal, back to top">')
+      .replace('</svg></a><span class="tb-sep">', '</svg></button><span class="tb-sep">');
   if (page === 'blog/index.html')
     html = html.replaceAll('sizes="(max-width: 768px) calc(100vw - 48px), (max-width: 1200px) calc(100vw - 80px), 1000px"',
       'sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1400px) calc(50vw - 72px), 660px"');
