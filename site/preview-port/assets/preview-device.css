@@ -432,3 +432,4 @@ figure.pv-fig figcaption{padding:14px 0 0!important;color:var(--muted)!important
   .pv-badge{margin-left:0}
   .pv-work .nrs-work-card-copy .agent-meta{display:block;line-height:2}
 }
+.nrs-form-note a{text-decoration:underline;text-underline-offset:3px}
