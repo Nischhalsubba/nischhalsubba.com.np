@@ -171,7 +171,7 @@ html.tm .tm-cv{display:block}
 .fg-row .ac i{display:grid;place-items:center;width:18px;height:18px;border-radius:4px;color:#9C9CA6;transition:background .2s,color .2s}
 .fg-row .ac i:hover{background:rgba(255,255,255,.08);color:#fff}
 .fg-row .ac svg{width:12px;height:12px}
-.fg-row.hid{color:#55555F}.fg-row.hid .eye{color:var(--warm)}
+.fg-row.hid{color:#8A8A94}.fg-row.hid .eye{color:var(--warm)}
 .fg-sec{padding:8px 12px;border-top:1px solid rgba(255,255,255,.06)}
 .fg-sec:first-of-type{border-top:0}
 .fg-sec .fg-section-label{margin:0 0 8px;font-size:11px;font-weight:600;color:#F4F4F2;display:flex;justify-content:space-between}
@@ -195,7 +195,7 @@ html.tm .tm-cv{display:block}
 .fg-ft b i{width:6px;height:6px;border-radius:50%;background:#0ACF83;box-shadow:0 0 8px #0ACF83;animation:cplv 1.6s infinite}
 
 .fg-top{position:absolute;left:12px;right:30%;top:0;height:1px;background:linear-gradient(90deg,rgba(124,198,255,.9),rgba(124,198,255,0));pointer-events:none}
-.fg-grip{display:grid;place-items:center;width:16px;height:22px;margin:0 -4px 7px -4px;color:#55555F;cursor:grab;border-radius:4px;transition:color .2s,background .2s}
+.fg-grip{display:grid;place-items:center;width:16px;height:22px;margin:0 -4px 7px -4px;color:#8A8A94;cursor:grab;border-radius:4px;transition:color .2s,background .2s}
 .fg-grip:hover{color:#7CC6FF;background:rgba(255,255,255,.05)}
 .fg-grip .hi{width:13px;height:13px}
 .fgw.drag .fgp{cursor:grabbing}
@@ -208,7 +208,7 @@ html.tm .tm-cv{display:block}
 .fg-tg i{position:relative;width:24px;height:14px;border-radius:7px;background:rgba(255,255,255,.12);transition:background .25s}
 .fg-tg i::after{content:"";position:absolute;left:2px;top:2px;width:10px;height:10px;border-radius:50%;background:#fff;transition:transform .3s cubic-bezier(.34,1.5,.64,1)}
 .fg-tg.on{color:#F4F4F2}.fg-tg.on i{background:var(--blue)}.fg-tg.on i::after{transform:translateX(10px)}
-.fg-hint{margin:-4px 0 8px;font-family:var(--mono);font-size:9.5px;letter-spacing:.06em;color:#55555F}
+.fg-hint{margin:-4px 0 8px;font-family:var(--mono);font-size:9.5px;letter-spacing:.06em;color:#8A8A94}
 .fg-in{cursor:ew-resize;user-select:none}
 .fg-in.scr{box-shadow:inset 0 0 0 1px var(--blue);background:rgba(13,153,255,.12)}
 .fg-in.scr b{color:#7CC6FF}
