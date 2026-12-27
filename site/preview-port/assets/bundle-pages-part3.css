@@ -841,3 +841,5 @@ footer a,.editorial-toc a,.pv-related a,.pv-demo-open{display:inline-flex;align-
 .pv-404-cases a:hover{color:#0D99FF}
 @media(prefers-reduced-motion:reduce){.pv-avail i{animation:none}.pv-sticky-cta,.pv-cta-btn{transition:none}}
 
+
+.agent-frame p a,.agent-main p a{text-decoration:underline;text-underline-offset:3px}

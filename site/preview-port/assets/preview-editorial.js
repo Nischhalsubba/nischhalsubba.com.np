@@ -231,10 +231,11 @@
 })();
 
 /* PREVIEW ONLY — load 120fps motion layer (all pages, no HTML change) */
-(function(){var l=document.createElement('link');l.rel='stylesheet';
-l.href='/preview-motion.css?v=20261225f';if(!document.querySelector('link[href^="/preview-motion.css"],link[href^="/bundle-"]'))document.head.appendChild(l);
-var s=document.createElement('script');s.src='/preview-motion.js?v=20261225f';
-s.defer=true;(document.body||document.documentElement).appendChild(s);})();
+(function(){function loadMotion(){var l=document.createElement('link');l.rel='stylesheet';
+l.href='/preview-motion.css?v=20261227c';if(!document.querySelector('link[href^="/preview-motion.css"],link[href^="/bundle-"]'))document.head.appendChild(l);
+var s=document.createElement('script');s.src='/preview-motion.js?v=20261227c';
+s.defer=true;(document.body||document.documentElement).appendChild(s);}
+if('requestIdleCallback' in window)requestIdleCallback(loadMotion,{timeout:1200});else setTimeout(loadMotion,350);})();
 
 /* PREVIEW ONLY — flagship case treatment, all 10 cases. Runs only where
    body.flagship-case is present (case-web / case-mobile / case-etl;
@@ -363,7 +364,7 @@ s.defer=true;(document.body||document.documentElement).appendChild(s);})();
         if (!srcset) srcset = item.img.getAttribute('srcset');
         if (srcset) t.srcset = srcset;
         t.sizes = '(max-width: 680px) 50vw, 360px';
-        t.loading = 'lazy'; t.decoding = 'async'; t.alt = '';
+        t.loading = 'lazy'; t.decoding = 'async'; t.alt = ''; t.width = item.img.naturalWidth || 800; t.height = item.img.naturalHeight || 500;
         thumb.appendChild(t);
       }
       var meta = document.createElement('span');
@@ -445,7 +446,7 @@ s.defer=true;(document.body||document.documentElement).appendChild(s);})();
       b.style.left = pos.x + '%'; b.style.top = pos.y + '%';
       b.style.setProperty('--fs-i', i);
       b.textContent = pad(n);
-      b.setAttribute('aria-label', 'Annotation ' + n + ': ' + text(li).slice(2));
+      b.setAttribute('aria-label', pad(n) + ' — Annotation ' + n + ': ' + text(li).slice(2));
       b.addEventListener('click', function (e) {
         e.stopPropagation(); setOn(n, true);
       });

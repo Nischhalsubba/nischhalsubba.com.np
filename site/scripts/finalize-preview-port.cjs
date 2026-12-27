@@ -56,6 +56,24 @@ const BUNDLES = {
   pages: ['bundle-pages-part1.css', 'bundle-shared-part2.css', 'bundle-pages-part3.css'],
 };
 const FONT_CSS = 'workspace-home/vendor/fonts.googleapis.com/ceaca49b99bd7ce7.css';
+/* JS minify (2026-12-27 PageSpeed pass), dist-only via vite's minifySync
+   (vite is a direct devDependency; fallback to unminified if unavailable
+   so the build can never break on it). Sources stay readable. */
+let viteMinify = null;
+try { viteMinify = require('vite').minifySync; } catch { viteMinify = null; }
+let jsBefore = 0, jsAfter = 0;
+function minifyJs(code, name) {
+  if (!viteMinify) return code;
+  try {
+    const out = viteMinify(name, code);
+    const min = out.code || out;
+    if (typeof min === 'string' && min.length && min.length < code.length) {
+      jsBefore += code.length; jsAfter += min.length;
+      return min;
+    }
+  } catch { /* fall through to unminified */ }
+  return code;
+}
 function minifyCss(css, name) {
   if (/"[^"\n]*\/\*[^"\n]*"/.test(css)) throw new Error(`preview-port: comment marker inside a CSS string in ${name}; minifier would be unsafe`);
   return css.replace(/\/\*[\s\S]*?\*\//g, '').split('\n').map(l => l.trim()).filter(Boolean).join('\n') + '\n';
@@ -193,6 +211,10 @@ let cssAfter = 0;
       cssAfter += minified.length;
       fs.mkdirSync(path.dirname(to), { recursive: true });
       fs.writeFileSync(to, minified);
+      assets++;
+    } else if (entry.name.endsWith('.js')) {
+      fs.mkdirSync(path.dirname(to), { recursive: true });
+      fs.writeFileSync(to, minifyJs(fs.readFileSync(from, 'utf8'), entry.name));
       assets++;
     } else { fs.mkdirSync(path.dirname(to), { recursive: true }); fs.copyFileSync(from, to); assets++; }
   }
@@ -348,6 +370,10 @@ for (const [type, parts] of Object.entries(BUNDLES)) {
   console.log(`[preview-port] bundle-${type}-full.css purged ${raw.length} -> ${full.length} bytes.`);
   assets++;
 }
+for (const rel of ['workspace-inner/inner.js', 'workspace-inner/homepage-primitives.js']) {
+  const file = path.join(dist, rel);
+  if (fs.existsSync(file)) fs.writeFileSync(file, minifyJs(fs.readFileSync(file, 'utf8'), path.basename(rel)));
+}
 /* Refresh workspace-inner content hashes for the ported pages. */
 const routesFile = path.join(dist, 'workspace-inner', 'routes.json');
 if (fs.existsSync(routesFile)) {
@@ -360,4 +386,4 @@ if (fs.existsSync(routesFile)) {
   }
   fs.writeFileSync(routesFile, JSON.stringify(routes, null, 2) + '\n');
 }
-console.log(`[preview-port] Installed ${pages.length} preview pages + ${assets} overlay assets into dist. CSS minified ${cssBefore} -> ${cssAfter} bytes. AVIF ${avifUrls.size} images (${avifBytes} bytes), WebP extracted ${webpExtracted}, picture elements ${pictureCount}.`);
+console.log(`[preview-port] Installed ${pages.length} preview pages + ${assets} overlay assets into dist. CSS minified ${cssBefore} -> ${cssAfter} bytes. JS minified ${jsBefore} -> ${jsAfter} bytes. AVIF ${avifUrls.size} images (${avifBytes} bytes), WebP extracted ${webpExtracted}, picture elements ${pictureCount}.`);
