@@ -242,8 +242,8 @@ html.tm .tm-cv{display:block}
 .fg-sel em{position:absolute;left:50%;bottom:-24px;transform:translateX(-50%);padding:2px 6px;border-radius:3px;background:var(--blue);color:#fff;font-style:normal;font-family:var(--mono);font-size:10px;white-space:nowrap}
 .fg-tgt{transition:opacity .45s ease}
 .fg-off{opacity:.08!important}
-.fg-toast{position:absolute;left:50%;bottom:44px;transform:translate(-50%,8px);padding:5px 9px;border-radius:5px;background:#0ACF83;color:#04130C;font-family:var(--mono);font-size:10px;letter-spacing:.06em;opacity:0;pointer-events:none;transition:opacity .25s,transform .35s cubic-bezier(.34,1.5,.64,1)}
-.fg-toast.on{opacity:1;transform:translate(-50%,0)}
+.fg-toast{position:absolute;left:50%;bottom:44px;transform:translate(-50%,8px);padding:5px 9px;border-radius:5px;background:#0ACF83;color:#04130C;font-family:var(--mono);font-size:10px;letter-spacing:.06em;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s,transform .35s cubic-bezier(.34,1.5,.64,1)}
+.fg-toast.on{opacity:1;visibility:visible;transition-delay:0s,0s,0s;transform:translate(-50%,0)}
 @media (max-width:1199px){ .fgw,.fg-sel,.fg-hov,.fg-ms{display:none} }
 
 .scroll-cue{display:flex;align-items:center;gap:12px;color:#A9A9B2}
@@ -872,8 +872,8 @@ footer{border-top:0;background:linear-gradient(180deg,rgba(7,7,10,0),#07070A 340
 .fg-board.drag .fg-size{opacity:1}
 .fg-bar .ppl img{transition:transform .5s cubic-bezier(.34,1.56,.64,1)}
 .fg:not(.joined) .fg-bar .ppl img{transform:scale(0)}
-.fg-toast{position:absolute;left:50%;bottom:22px;transform:translate(-50%,20px);display:flex;align-items:center;gap:10px;padding:8px 14px 8px 8px;border-radius:999px;background:#1E1E25;border:1px solid rgba(255,255,255,.1);font-size:12.5px;color:var(--soft);opacity:0;transition:opacity .4s,transform .6s var(--ease);z-index:7;white-space:nowrap}
-.fg-toast.on{opacity:1;transform:translate(-50%,0)}
+.fg-toast{position:absolute;left:50%;bottom:22px;transform:translate(-50%,20px);display:flex;align-items:center;gap:10px;padding:8px 14px 8px 8px;border-radius:999px;background:#1E1E25;border:1px solid rgba(255,255,255,.1);font-size:12.5px;color:var(--soft);opacity:0;visibility:hidden;transition:opacity .4s,visibility 0s linear .4s,transform .6s var(--ease);z-index:7;white-space:nowrap}
+.fg-toast.on{opacity:1;visibility:visible;transition-delay:0s,0s,0s;transform:translate(-50%,0)}
 .fg-toast .st{display:flex}
 .fg-toast .st img{width:22px;height:22px;border-radius:50%;margin-left:-6px;border:2px solid #1E1E25;object-fit:cover}
 .fg-toast .st img:first-child{margin-left:0}
@@ -1285,9 +1285,9 @@ canvas.dio{position:absolute;inset:0;width:100%;height:100%;display:block;pointe
 @keyframes shshake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
 .sh-cnt{position:absolute;right:10px;bottom:8px;font-size:10px;color:#7A7A84}
 .sh-fl{display:inline-grid;vertical-align:bottom;height:1.18em;overflow:hidden;perspective:300px;font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;font-size:1.12em;letter-spacing:-.01em;color:#7CC6FF}
-.sh-fl span{grid-area:1/1;white-space:nowrap;transform-origin:50% 100%;transform:translateY(100%) rotateX(-80deg);opacity:0;transition:transform .55s cubic-bezier(.34,1.3,.64,1),opacity .3s}
-.sh-fl span.on{transform:none;opacity:1}
-.sh-fl span.out{transform-origin:50% 0;transform:translateY(-100%) rotateX(80deg);opacity:0}
+.sh-fl span{grid-area:1/1;white-space:nowrap;transform-origin:50% 100%;transform:translateY(100%) rotateX(-80deg);opacity:0;visibility:hidden;transition:transform .55s cubic-bezier(.34,1.3,.64,1),opacity .3s,visibility 0s linear .55s}
+.sh-fl span.on{transform:none;opacity:1;visibility:visible;transition-delay:0s,0s,0s}
+.sh-fl span.out{transform-origin:50% 0;transform:translateY(-100%) rotateX(80deg);opacity:0;visibility:visible}
 .sh-ga{display:flex;align-items:center;gap:10px;margin:6px -6px 0;padding:8px 6px 0;border-top:1px solid rgba(255,255,255,.06)}
 .sh-ga > span:nth-child(2){display:flex;flex-direction:column;line-height:1.25;min-width:0;flex:1}.sh-ga b{font-size:13px;font-weight:500;color:#F4F4F2}.sh-ga em{font-style:normal;font-size:11px;color:#82828C}
 .sh-gi{display:grid;place-items:center;width:26px;height:26px;flex:0 0 26px;border-radius:6px;background:rgba(255,255,255,.06);color:#7CC6FF}

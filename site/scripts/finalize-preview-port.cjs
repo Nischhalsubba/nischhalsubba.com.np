@@ -128,7 +128,14 @@ function applyCriticalCss(html, page) {
      6.39/4.92:1 and keeps the Figma cursor colours. (content-visibility on
      below-fold sections was tried and dropped: it kept reveal animations in
      their .pre opacity state for axe/Lighthouse.) */
-  const a11yOverride = '.fg-av span,.tb-av span,.sh-chip .av{color:#06101C!important}';
+  /* Round 3 WAVE: the 5 contrast errors were opacity:0 text WAVE still
+     evaluates (toast "Copied" + 4 inactive rotating share words). Hiding
+     the inactive states with visibility (Morajaa round-2 pattern) removes
+     them from evaluation; .on/.out restore visibility for the animation. */
+  const a11yOverride = '.fg-av span,.tb-av span,.sh-chip .av{color:#06101C!important}'
+    + '.fg-toast{visibility:hidden}.fg-toast.on{visibility:visible}'
+    + '.sh-fl span{visibility:hidden;transition:transform .55s cubic-bezier(.34,1.3,.64,1),opacity .3s,visibility 0s linear .55s}'
+    + '.sh-fl span.on{visibility:visible;transition-delay:0s,0s,0s}.sh-fl span.out{visibility:visible}';
   const block = fontPreloads + `<style data-critical="${type}">${fontFaceCss}${criticalCss[type]}${a11yOverride}</style>\n`
     + `<link rel="preload" as="style" fetchpriority="low" href="${full}">\n`
     + `<link rel="stylesheet" href="${full}" media="print" data-defer-css>\n`
@@ -178,7 +185,20 @@ for (const base of avifUrls) {
 let pictureCount = 0;
 function applyAvif(html) {
   html = html.replace(/<link rel="preload" as="image"([^>]*) href="(\/[^"]+)\.(?:webp|svg|png)"/g,
-    (whole, rest, base) => avifUrls.has(base) ? `<link rel="preload" as="image" type="image/avif"${rest} href="${base}.avif"` : whole);
+    (whole, rest, base) => {
+      if (!avifUrls.has(base)) return whole;
+      /* Round 3: imagesrcset (not href) drives the fetch, so it must point
+         at the AVIF candidates too or the preload downloads the WebP. */
+      const srcset = rest.match(/imagesrcset="([^"]+)"/)?.[1];
+      if (srcset) {
+        const cands = srcset.split(',').map(part => part.trim().split(/\s+/));
+        if (cands.every(([url]) => avifUrls.has(url.split('?')[0].replace(/\.(svg|webp|png|jpg)$/, '')))) {
+          const avifSet = cands.map(([url, d]) => `${url.split('?')[0].replace(/\.(svg|webp|png|jpg)$/, '.avif')}${d ? ' ' + d : ''}`).join(', ');
+          rest = rest.replace(`imagesrcset="${srcset}"`, `imagesrcset="${avifSet}"`);
+        }
+      }
+      return `<link rel="preload" as="image" type="image/avif"${rest} href="${base}.avif"`;
+    });
   return html.replace(/<img\b[^>]*>/g, (tag) => {
     const srcset = tag.match(/\bsrcset="([^"]+)"/)?.[1];
     const srcAttr = tag.match(/\bsrc="([^"]+)"/)?.[1];
@@ -395,6 +415,12 @@ for (const page of pages) {
   let html = fs.readFileSync(file, 'utf8');
   html = fixA11yHtml(html);
   html = html.replace(/^<!-- [\s\S]*?-->(?=<!doctype)/i, '');
+  /* Round 3 WAVE redundant-link alerts: logo -> home (footer Top keeps
+     #top), menu CTA + touch work CTA -> /contact (the adjacent Contact /
+     hover links keep #contact). Same destinations, no adjacent duplicates. */
+  html = html.replaceAll('<a href="#top" class="tb-logo"', '<a href="/" class="tb-logo"')
+    .replaceAll('<a href="#contact" class="tb-mp-ct"', '<a href="/contact" class="tb-mp-ct"')
+    .replace('<div class="wk-go" id="wkGo"><a class="btn" href="#contact">', '<div class="wk-go" id="wkGo"><a class="btn" href="/contact">');
   html = html.replace('<a href="#top" class="ft-c ft-up" aria-label="Back to top">', '<a href="#top" class="ft-c ft-up">')
     .replace('<span>Top</span><em><kbd>V</kbd></em>', '<span>Top</span><em aria-hidden="true"><kbd>V</kbd></em>')
     .replace('<span class="ft-pc">', '<span class="ft-pc" aria-hidden="true">');

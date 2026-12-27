@@ -57,7 +57,7 @@
   // then the black fades away behind the dots (0.45s) and the dots hand over to the hero's identical name (0.25s).
   // On a slow device the flight shortens or is skipped so the deadline always holds. Repeat visits are shorter.
   window.__hrIntroShown = true;
-  const MIN = seen ? 100 : 160, MAX = seen ? 220 : 380, FLY = seen ? 180 : 260, BGF = 80, FADE = 90, GAP = 10, END = 850, t0 = performance.now();
+  const MIN = seen ? 70 : 120, MAX = seen ? 150 : 260, FLY = seen ? 150 : 200, BGF = 70, FADE = 80, GAP = 10, END = seen ? 430 : 620, t0 = performance.now();
   const flyBy = END - BGF - FADE - GAP; let flyDur = FLY, finished = false;
   let real = .08, shown = 0, skip = false, run = 0, last = 0, mode = 'count', lit = new Map(), P = null, tFly = 0, raf = 0;
   document.addEventListener('DOMContentLoaded', () => { real = Math.max(real, .55); });
@@ -87,7 +87,7 @@
   const fly = () => {
     if (mode !== 'count' && mode !== 'wait') return;
     flyDur = Math.min(skip ? 450 : FLY, t0 + flyBy - performance.now());
-    if (flyDur < 220) flyDur = 0;   // too late for a good flight: show the name at once, then fade
+    if (flyDur < 120) flyDur = 0;   // too late for a good flight: show the name at once, then fade
     mode = 'fly'; cap.style.opacity = 0;
     const from = [...lit.keys()].map(k => k.split(',').map(Number)), { pts: to, size: s1 } = nameDots(), s0 = digits('100%').step * .62;
     P = to.map(([tx, ty], i) => { const own = i < from.length, f = own ? from[i % from.length] : [Math.random() < .5 ? -20 : W + 20, Math.random() * H];
@@ -120,12 +120,12 @@
   };
   // start once the fonts are in (or after 0.9s at most, so a slow font never holds the page)
   let started = false; const start = () => { if (started) return; started = true; requestAnimationFrame(draw); requestAnimationFrame(tick); };
-  fontsReady.then(start); setTimeout(start, 250);
+  fontsReady.then(start); setTimeout(start, 140);
 })();
 
 /* PREVIEW ONLY — load 120fps motion layer (all pages, no HTML change) */
 (function(){var l=document.createElement('link');l.rel='stylesheet';
-l.href='/preview-motion.css?v=20261227f';if(!document.querySelector('link[href^="/preview-motion.css"],link[href^="/bundle-"]'))document.head.appendChild(l);
-var load=function(){var s=document.createElement('script');s.src='/preview-motion.js?v=20261227f';
+l.href='/preview-motion.css?v=20261227g';if(!document.querySelector('link[href^="/preview-motion.css"],link[href^="/bundle-"]'))document.head.appendChild(l);
+var load=function(){var s=document.createElement('script');s.src='/preview-motion.js?v=20261227g';
 s.defer=true;(document.body||document.documentElement).appendChild(s);};
 if(window.requestIdleCallback)requestIdleCallback(load,{timeout:1500});else setTimeout(load,900);})();
