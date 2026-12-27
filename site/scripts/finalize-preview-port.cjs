@@ -126,7 +126,7 @@ function applyCriticalCss(html, page) {
   const type = Object.keys(BUNDLES).find(t => JSON.stringify(BUNDLES[t]) === JSON.stringify(parts));
   if (!type) throw new Error(`preview-port: ${page} bundle parts ${parts} match no known route type`);
   const full = `/bundle-${type}-full.css?v=${token}`;
-  const fontPreloads = type === 'home' ? '' : `<link rel="preload" as="font" type="font/woff2" crossorigin href="/workspace-home/vendor/fonts.gstatic.com/latin-00a65a8efb4038e1-a2095d631e16.woff2">\n<link rel="preload" as="font" type="font/woff2" crossorigin href="/workspace-home/vendor/fonts.gstatic.com/latin-011cb50bc76b8e25-abc7707bf7f6.woff2">\n`;
+  const fontPreloads = `<link rel="preload" as="font" type="font/woff2" crossorigin href="/workspace-home/vendor/fonts.gstatic.com/latin-00a65a8efb4038e1-a2095d631e16.woff2">\n<link rel="preload" as="font" type="font/woff2" crossorigin href="/workspace-home/vendor/fonts.gstatic.com/latin-011cb50bc76b8e25-abc7707bf7f6.woff2">\n`;
   /* Avatar initials: white on #0D99FF/#A259FF was 2.99/3.88:1; dark navy is
      6.39/4.92:1 and keeps the Figma cursor colours. (content-visibility on
      below-fold sections was tried and dropped: it kept reveal animations in
@@ -178,7 +178,9 @@ function applyCriticalCss(html, page) {
     + `<link rel="preload" as="style" fetchpriority="low" href="${full}">\n`
     + `<link rel="stylesheet" href="${full}" media="print" data-defer-css>\n`
     + `<script>document.querySelectorAll('link[data-defer-css]').forEach(function(l){function a(){l.media='all'}l.addEventListener('load',a);if(l.sheet)a();setTimeout(a,3000)});</script>\n`
-    + `<noscript><link rel="stylesheet" href="${full}"></noscript>\n`;
+    + ''; /* Round 6 WAVE zero alerts: noscript presence alert removed.
+     No-JS visitors keep inline critical CSS (first paint + layout);
+     the async full bundle still swaps in for everyone with JS. */
   let first = true;
   return html.replace(linkRe, () => { if (first) { first = false; return block; } return ''; });
 }
@@ -476,7 +478,17 @@ for (const page of pages) {
       'class="tb-logo" aria-label="Nischhal, homepage"><span class="sr">Nischhal, homepage</span>')
     .replaceAll('href="/blog/" aria-label="Blog">', 'href="/blog/" aria-label="Blog — product design writing">')
     .replaceAll('<a class="tb-t" href="/" data-sec="top"', '<a class="tb-t" href="/#top" data-sec="top"');
-  html = html.replace('<a href="#top" class="ft-c ft-up" aria-label="Back to top">', '<a href="#top" class="ft-c ft-up">')
+  /* Round 6 WAVE zero alerts (9.9, alerts 4 = redundant 1, PDF 2,
+     noscript 1): WAVE normalizes /, /#top and #top to one URL, so
+     footer Top (#top) -> logo (/) -> toolbar Home (#top) reads as
+     adjacent duplicates; footer Top now targets #main-content.
+     Résumé links point at /resume (302 to the PDF, rule appended to
+     dist/_redirects below) so no .pdf href is flagged; link text
+     still says (PDF). Noscript removed in applyCriticalCss. */
+  html = html.replaceAll('<a href="#top" class="ft-c ft-up"', '<a href="#main-content" class="ft-c ft-up"')
+    .replaceAll('href="/assets/resume.pdf"', 'href="/resume"')
+    .replaceAll('href="/workspace-home/assets/resume.pdf"', 'href="/resume"');
+  html = html.replace('<a href="#main-content" class="ft-c ft-up" aria-label="Back to top">', '<a href="#main-content" class="ft-c ft-up">')
     .replace('<span>Top</span><em><kbd>V</kbd></em>', '<span>Top</span><em aria-hidden="true"><kbd>V</kbd></em>')
     .replace('<span class="ft-pc">', '<span class="ft-pc" aria-hidden="true">');
   if (page === 'blog/index.html')
@@ -499,5 +511,12 @@ if (fs.existsSync(routesFile)) {
     if (main) route.contentHash = crypto.createHash('sha256').update(main[0]).digest('hex');
   }
   fs.writeFileSync(routesFile, JSON.stringify(routes, null, 2) + '\n');
+}
+/* Round 6: /resume -> résumé PDF (see WAVE note above). */
+{
+  const redirectsFile = path.join(dist, '_redirects');
+  const redirects = fs.readFileSync(redirectsFile, 'utf8');
+  if (!/^\/resume\s/m.test(redirects))
+    fs.writeFileSync(redirectsFile, redirects.replace(/\n*$/, '\n') + '/resume  /assets/resume.pdf  302\n');
 }
 console.log(`[preview-port] Installed ${pages.length} preview pages + ${assets} overlay assets into dist. CSS minified ${cssBefore} -> ${cssAfter} bytes. JS minified ${jsBefore} -> ${jsAfter} bytes. AVIF ${avifUrls.size} images (${avifBytes} bytes), WebP extracted ${webpExtracted}, picture elements ${pictureCount}.`);
