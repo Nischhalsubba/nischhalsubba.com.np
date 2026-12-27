@@ -16,7 +16,7 @@ const site = 'https://nischhalsubba.com.np';
 // pages (articles use their own modified/published dates). Bump this when
 // page content materially changes; never auto-date it, or crawlers learn
 // the value is meaningless and the build stops being deterministic.
-const SITE_LASTMOD = '2026-12-26';
+const SITE_LASTMOD = '2026-12-27';
 const inventory = JSON.parse(fs.readFileSync(path.join(dist, 'workspace-inner/routes.json'), 'utf8'));
 const files = ['index.html', ...inventory.map(route => route.file)];
 const evidenceImages = JSON.parse(fs.readFileSync(path.join(root, 'src/content/portfolio-evidence-images.json'), 'utf8'));

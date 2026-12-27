@@ -1,2 +1,6 @@
 /artifacts/
 __pycache__/
+.DS_Store
+*.log
+node_modules/
+dist/
