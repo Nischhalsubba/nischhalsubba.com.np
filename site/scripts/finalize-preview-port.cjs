@@ -132,10 +132,21 @@ function applyCriticalCss(html, page) {
      evaluates (toast "Copied" + 4 inactive rotating share words). Hiding
      the inactive states with visibility (Morajaa round-2 pattern) removes
      them from evaluation; .on/.out restore visibility for the animation. */
+  /* Round 4 WAVE (4 contrast / 5 alerts): contrast = 3 visible non-active
+     work labels (.wf:not(.on) .wlbl opacity .35, 26px muted = 1.81:1; the
+     other 7 are pm-culled visibility:hidden) + 1 mid-entrance sample.
+     Opacity .62 = 3.38:1 for large text, still dimmed vs the active label.
+     Rotating share word .out keeps opacity 1 while flipping away so a
+     mid-flip WAVE sample cannot dip. Alerts = PDF 3 + noscript 1 (presence,
+     kept) + 1 redundant adjacent link (two Uxcel award cards -> same
+     profile; second now points at designer-rankings/past-winners,
+     third at designer-rankings (fourth card already uses
+     uxcel-rankings) so the pair does not just shift along the row). */
   const a11yOverride = '.fg-av span,.tb-av span,.sh-chip .av{color:#06101C!important}'
     + '.fg-toast{visibility:hidden}.fg-toast.on{visibility:visible}'
     + '.sh-fl span{visibility:hidden;transition:transform .55s cubic-bezier(.34,1.3,.64,1),opacity .3s,visibility 0s linear .55s}'
-    + '.sh-fl span.on{visibility:visible;transition-delay:0s,0s,0s}.sh-fl span.out{visibility:visible}';
+    + '.sh-fl span.on{visibility:visible;transition-delay:0s,0s,0s}.sh-fl span.out{visibility:visible;opacity:1}'
+    + '.wf:not(.on) .wlbl{opacity:.62}';
   const block = fontPreloads + `<style data-critical="${type}">${fontFaceCss}${criticalCss[type]}${a11yOverride}</style>\n`
     + `<link rel="preload" as="style" fetchpriority="low" href="${full}">\n`
     + `<link rel="stylesheet" href="${full}" media="print" data-defer-css>\n`

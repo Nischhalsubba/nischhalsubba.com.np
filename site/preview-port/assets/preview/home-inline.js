@@ -57,7 +57,7 @@
   // then the black fades away behind the dots (0.45s) and the dots hand over to the hero's identical name (0.25s).
   // On a slow device the flight shortens or is skipped so the deadline always holds. Repeat visits are shorter.
   window.__hrIntroShown = true;
-  const MIN = seen ? 70 : 120, MAX = seen ? 150 : 260, FLY = seen ? 150 : 200, BGF = 70, FADE = 80, GAP = 10, END = seen ? 430 : 620, t0 = performance.now();
+  const MIN = seen ? 60 : 100, MAX = seen ? 130 : 220, FLY = seen ? 130 : 170, BGF = 60, FADE = 70, GAP = 10, END = seen ? 380 : 520, t0 = performance.now();
   const flyBy = END - BGF - FADE - GAP; let flyDur = FLY, finished = false;
   let real = .08, shown = 0, skip = false, run = 0, last = 0, mode = 'count', lit = new Map(), P = null, tFly = 0, raf = 0;
   document.addEventListener('DOMContentLoaded', () => { real = Math.max(real, .55); });
@@ -120,12 +120,12 @@
   };
   // start once the fonts are in (or after 0.9s at most, so a slow font never holds the page)
   let started = false; const start = () => { if (started) return; started = true; requestAnimationFrame(draw); requestAnimationFrame(tick); };
-  fontsReady.then(start); setTimeout(start, 140);
+  fontsReady.then(start); setTimeout(start, 100);
 })();
 
 /* PREVIEW ONLY — load 120fps motion layer (all pages, no HTML change) */
 (function(){var l=document.createElement('link');l.rel='stylesheet';
-l.href='/preview-motion.css?v=20261227g';if(!document.querySelector('link[href^="/preview-motion.css"],link[href^="/bundle-"]'))document.head.appendChild(l);
-var load=function(){var s=document.createElement('script');s.src='/preview-motion.js?v=20261227g';
+l.href='/preview-motion.css?v=20261227h';if(!document.querySelector('link[href^="/preview-motion.css"],link[href^="/bundle-"]'))document.head.appendChild(l);
+var load=function(){var s=document.createElement('script');s.src='/preview-motion.js?v=20261227h';
 s.defer=true;(document.body||document.documentElement).appendChild(s);};
 if(window.requestIdleCallback)requestIdleCallback(load,{timeout:1500});else setTimeout(load,900);})();
