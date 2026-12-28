@@ -620,3 +620,199 @@ html>body.hdoc-show[data-hdoc] .hbuy-more-row img{width:64px!important}
 /* coordinator: live editor decoration absolute, heading gap ref-like */
 @media(min-width:1101px){.hshow-hero{position:relative}.hshow-editor{position:absolute!important;right:0;top:8px;width:400px!important;max-width:400px!important;z-index:2}.hshow-hero .hshow-sub{max-width:640px}}
 @media(max-width:1100px){.hshow-editor{display:none!important}}
+
+/* ===== measured-reference exact pass 2026-12-28 (own code from measurements)
+   live 1258/H1 84/sidebar240/preview978x611 · faq 382+786/H1 76/acc68
+   shop 1268/H1 84/search277x48/pills42/card619 img348 · detail 696+516/H1 64 ===== */
+@media(min-width:1101px){
+html>body.hdoc-show[data-hdoc="live"] main,html>body.hdoc-show[data-hdoc="faq"] main,
+html>body.hdoc-show[data-hdoc="live"]>footer.hdoc-foot,html>body.hdoc-show[data-hdoc="faq"]>footer.hdoc-foot{width:min(1258px,calc(100% - 48px))!important;max-width:1258px!important}
+html>body.hdoc-show[data-hdoc="shop"] main,html>body.hdoc-show[data-hdoc="shop"]>footer.hdoc-foot{width:min(1268px,calc(100% - 48px))!important;max-width:1268px!important}
+html>body.hdoc-show[data-hdoc="shop-detail"] main,html>body.hdoc-show[data-hdoc="shop-detail"]>footer.hdoc-foot{width:min(1258px,calc(100% - 48px))!important;max-width:1258px!important}
+/* hero type: live+shop H1 84 two lines, faq 76, sub 17/28 w500 */
+html>body.hdoc-show[data-hdoc="live"] main h1,html>body.hdoc-show[data-hdoc="shop"] main h1{font-size:84px!important;line-height:90px!important;letter-spacing:-2.6px!important;max-width:560px!important}
+html>body.hdoc-show[data-hdoc="faq"] main h1{font-size:76px!important;line-height:84px!important;max-width:640px!important}
+html>body.hdoc-show[data-hdoc] .hshow-sub{font-size:17px!important;line-height:28px!important;max-width:500px!important}
+/* live wireframe decoration 360x150 (was 400x577 overlapping preview) */
+html>body.hdoc-show[data-hdoc="live"] .hshow-hero{grid-template-columns:minmax(0,1fr) 360px!important;gap:40px!important}
+html>body.hdoc-show[data-hdoc="live"] .hshow-editor{width:360px!important;max-width:360px!important;height:150px!important;overflow:hidden!important;top:64px!important}
+html>body.hdoc-show[data-hdoc="live"] .hshow-editor .hed-body{grid-template-columns:84px minmax(0,1fr) 92px!important;min-height:0!important;height:112px!important}
+html>body.hdoc-show[data-hdoc="live"] .hed-canvas{padding:14px 12px!important}
+html>body.hdoc-show[data-hdoc="live"] .hed-title{font-size:17px!important;line-height:21px!important}
+html>body.hdoc-show[data-hdoc="live"] .hed-kicker{font-size:9px!important}
+html>body.hdoc-show[data-hdoc="live"] .hed-side{font-size:10px!important;padding:8px!important}
+html>body.hdoc-show[data-hdoc="live"] .hed-props{display:none!important}
+/* live grid: sidebar 240 + gap 40 + preview 978, media 978x611 (16:10) */
+html>body.hdoc-show[data-hdoc="live"] main .hlive-grid{grid-template-columns:240px minmax(0,978px)!important;gap:40px!important;justify-content:space-between!important}
+html>body.hdoc-show[data-hdoc="live"] .hlive-index{padding:16px!important}
+html>body.hdoc-show[data-hdoc="live"] .hlive-media img{aspect-ratio:978/611!important}
+html>body.hdoc-show[data-hdoc="live"] .hlive-item.is-active .hlive-media{outline:2px solid #a259ff!important;outline-offset:2px!important}
+html>body.hdoc-show[data-hdoc="live"] .hlive-label,html>body.hdoc-show[data-hdoc="live"] .hlive-caption{font-size:13px!important}
+/* faq: 382 + 90 + 786, accordion 68, Q16, answer 17/28, group H2 32 */
+html>body.hdoc-show[data-hdoc="faq"] main .hfaq-grid{grid-template-columns:382px 786px!important;gap:90px!important;justify-content:start!important}
+html>body.hdoc-show[data-hdoc="faq"] .hfaq-col{width:786px!important;max-width:786px!important}
+html>body.hdoc-show[data-hdoc="faq"] .hfaq-group>h2{font-size:32px!important;line-height:38px!important}
+html>body.hdoc-show[data-hdoc="faq"] .hacc{min-height:68px!important;padding:0 24px!important;margin-bottom:12px!important}
+html>body.hdoc-show[data-hdoc="faq"] .hacc button{min-height:66px!important;font-size:16px!important}
+html>body.hdoc-show[data-hdoc="faq"] .hacc .panel p{font-size:17px!important;line-height:28px!important}
+/* shop: search 277x48, pills 42, grid gap30, card 619, media 619x348, total ~560 */
+html>body.hdoc-show[data-hdoc="shop"] .hshop-search{flex:0 0 277px!important}
+html>body.hdoc-show[data-hdoc="shop"] .hshop-search input{width:277px!important;height:48px!important;border-radius:12px!important}
+html>body.hdoc-show[data-hdoc="shop"] .hshow-filter button,html>body.hdoc-show[data-hdoc="shop"] .hshop-sort button,html>body.hdoc-show[data-hdoc="shop"] .hshop-currency button{height:42px!important}
+html>body.hdoc-show[data-hdoc="shop"] main .hshop-grid{gap:30px!important;grid-template-columns:repeat(2,619px)!important;justify-content:space-between!important}
+html>body.hdoc-show[data-hdoc="shop"] .hshop-card{padding:0 0 20px!important;border-radius:16px!important}
+html>body.hdoc-show[data-hdoc="shop"] .hshop-card .hshop-media{height:348px!important}
+html>body.hdoc-show[data-hdoc="shop"] .hshop-meta{margin:20px 20px 8px!important;font-size:13px!important}
+html>body.hdoc-show[data-hdoc="shop"] .hshop-card h2{font-size:28px!important;line-height:34px!important;margin:0 20px 8px!important}
+html>body.hdoc-show[data-hdoc="shop"] .hshop-card>p{font-size:15px!important;line-height:23px!important;margin:0 20px!important;-webkit-line-clamp:2!important}
+html>body.hdoc-show[data-hdoc="shop"] .hshop-card .hshop-chips{display:flex!important;margin:14px 20px 0!important}
+html>body.hdoc-show[data-hdoc="shop"] .hshop-card .hshop-actions{padding:16px 20px 0!important}
+/* detail: gallery 696 + gap42 + buy 516, H1 64/68, thumbs 166x104, price 32, CTA 48 */
+html>body.hdoc-show[data-hdoc="shop-detail"] main .hdetail{grid-template-columns:minmax(0,696px) 516px!important;gap:42px!important;justify-content:space-between!important}
+html>body.hdoc-show[data-hdoc="shop-detail"] .hshow-hero-detail h1{font-size:64px!important;line-height:68px!important;max-width:696px!important}
+html>body.hdoc-show[data-hdoc="shop-detail"] .hgallery{max-width:696px!important}
+html>body.hdoc-show[data-hdoc="shop-detail"] .hgallery-main{aspect-ratio:696/391!important}
+html>body.hdoc-show[data-hdoc="shop-detail"] .hgallery-main img{aspect-ratio:696/391!important}
+html>body.hdoc-show[data-hdoc="shop-detail"] .hgallery-thumbs{grid-template-columns:repeat(4,166px)!important;gap:10px!important;max-width:696px!important}
+html>body.hdoc-show[data-hdoc="shop-detail"] .hgallery-thumbs button{aspect-ratio:166/104!important}
+html>body.hdoc-show[data-hdoc="shop-detail"] .hbuy{padding:24px!important}
+html>body.hdoc-show[data-hdoc="shop-detail"] .hbuy .price{font-size:32px!important;line-height:38px!important}
+html>body.hdoc-show[data-hdoc="shop-detail"] .hbuy-cta{height:48px!important}
+}
+/* mobile live hero: no 1111px dead space from hidden editor */
+@media(max-width:760px){
+html>body.hdoc-show[data-hdoc="live"] .hshow-hero{display:block!important;min-height:0!important}
+html>body.hdoc-show[data-hdoc="live"] .hshow-editor{display:none!important}
+}
+@media(min-width:1101px){
+html>body.hdoc-show[data-hdoc="shop"] .hshop-meta{margin:16px 20px 6px!important}
+html>body.hdoc-show[data-hdoc="shop"] .hshop-card>p{-webkit-line-clamp:1!important}
+html>body.hdoc-show[data-hdoc="shop"] .hshop-card .hshop-chips{margin:10px 20px 0!important}
+html>body.hdoc-show[data-hdoc="shop"] .hshop-card .hshop-actions{padding:12px 20px 0!important}
+html>body.hdoc-show[data-hdoc="shop"] .hshop-card{padding-bottom:16px!important}
+}
+
+/* live wireframe decoration — own HTML/CSS from reference screenshot proportions
+   560x280 area: mono head row, dark panel, skeleton bars, blue/green selection
+   boxes with handles + cursor pills, purple Client pill below */
+@media(min-width:1101px){
+html>body.hdoc-show[data-hdoc="live"] .hshow-hero{grid-template-columns:minmax(0,1fr) 560px!important;gap:48px!important;align-items:center!important}
+}
+.hwf{position:relative;width:560px;max-width:100%;height:284px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.hwf-head{display:flex;justify-content:space-between;align-items:center;height:34px;padding:0 2px}
+.hwf-title{font-size:13px;letter-spacing:2.2px;color:#9a9aa4}
+.hwf-editing{display:inline-flex;align-items:center;gap:12px;font-size:13px;letter-spacing:1.6px;color:#9a9aa4}
+.hwf-avatars{display:inline-flex}
+.hwf-avatars b{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:700 10px/1 Inter,system-ui,sans-serif;color:#fff;border:2px solid #050505}
+.hwf-avatars b.nr{background:#0d99ff}.hwf-avatars b.c{background:#a259ff;margin-left:-8px}.hwf-avatars b.d{background:#1fbf75;margin-left:-8px}
+.hwf-panel{position:relative;height:204px;border:1px solid #26262e;border-radius:6px;background:linear-gradient(180deg,#101016,#0c0c11);box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.hwf-bar{position:absolute;display:block;border-radius:4px;background:#45454f}
+.hwf-bar-nav{left:28px;top:16px;width:64px;height:11px;border-radius:6px;background:#2c2c34}
+.hwf-sel{position:absolute}
+.hwf-sel-blue{left:28px;top:56px;width:346px;height:92px;border:2px solid #0d99ff}
+.hwf-sel-green{right:28px;top:34px;width:188px;height:40px;border:2px solid #1fbf75}
+.hwf-tag{position:absolute;font:600 13px/1 Inter,system-ui,sans-serif;color:#fff;padding:5px 10px;border-radius:4px;white-space:nowrap}
+.hwf-tag-blue{left:-2px;top:-26px;background:#0d99ff}
+.hwf-tag-green{left:-2px;top:-27px;background:#1fbf75}
+.hwf-bar-1{left:14px;top:24px;width:86%;height:21px}
+.hwf-bar-2{left:14px;top:56px;width:61%;height:21px}
+.hwf-chipbar{position:absolute;top:13px;height:13px;border-radius:7px;background:#34343e}
+.hwf-chipbar-1{left:16px;width:58px}.hwf-chipbar-2{left:86px;width:58px}
+.hwf-h{position:absolute;width:9px;height:9px;background:#fff;box-sizing:border-box}
+.hwf-sel-blue .hwf-h{border:1.5px solid #0d99ff}
+.hwf-sel-green .hwf-h{border:1.5px solid #1fbf75}
+.hwf-h.hwf-tl{left:-6px;top:-6px}.hwf-h.hwf-tr{right:-6px;top:-6px}.hwf-h.hwf-bl{left:-6px;bottom:-6px}.hwf-h.hwf-br{right:-6px;bottom:-6px}
+.hwf-pill{position:absolute;font:600 13px/1 Inter,system-ui,sans-serif;color:#fff;padding:7px 15px;border-radius:999px;white-space:nowrap;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.hwf-pill-blue{right:-16px;bottom:-17px;background:#0d99ff;animation:hwf-float 5s ease-in-out infinite}
+.hwf-pill-green{right:-8px;bottom:-42px;background:#1fbf75;animation:hwf-float 6s ease-in-out -2s infinite}
+.hwf-pill-client{left:178px;top:252px;background:#a259ff;padding:8px 19px;font-size:14px;animation:hwf-float 5.5s ease-in-out -1s infinite}
+.hwf-cursor{position:absolute;line-height:0;filter:drop-shadow(0 3px 6px rgba(0,0,0,.5))}
+.hwf-cursor-blue{left:272px;top:52px;animation:hwf-drift 7s ease-in-out infinite}
+.hwf-cursor-green{left:96px;top:44px;animation:hwf-drift 8s ease-in-out -3s infinite}
+.hwf-cursor-client{left:150px;top:238px;animation:hwf-drift 6.5s ease-in-out -1.5s infinite}
+.hwf-btn{position:absolute;left:28px;bottom:16px;width:124px;height:28px;border-radius:8px;background:#1593ff;display:block}
+@keyframes hwf-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@keyframes hwf-drift{0%,100%{transform:translate(0,0)}50%{transform:translate(5px,-4px)}}
+@media(max-width:1100px){.hwf{display:none}}
+@media(prefers-reduced-motion:reduce){.hwf-pill,.hwf-cursor{animation:none}}
+
+/* ===== interaction audit pass 2026-12-28 (own code) ===== */
+/* live decoration: cursors+pills glide together, staggered, with dwell */
+body.hdoc-show .hwf-pill-blue,body.hdoc-show .hwf-cursor-blue{animation:hwf-glide-blue 9.5s ease-in-out infinite!important}
+body.hdoc-show .hwf-pill-green,body.hdoc-show .hwf-cursor-green{animation:hwf-glide-green 10s ease-in-out -3.2s infinite!important}
+body.hdoc-show .hwf-pill-client,body.hdoc-show .hwf-cursor-client{animation:hwf-glide-client 9s ease-in-out -1.4s infinite!important}
+@keyframes hwf-glide-blue{0%,18%{transform:translate(0,0)}38%,58%{transform:translate(-118px,26px)}78%,100%{transform:translate(0,0)}}
+@keyframes hwf-glide-green{0%,22%{transform:translate(0,0)}44%,64%{transform:translate(74px,-12px)}84%,100%{transform:translate(0,0)}}
+@keyframes hwf-glide-client{0%,16%{transform:translate(0,0)}36%,62%{transform:translate(-42px,-30px)}82%,100%{transform:translate(0,0)}}
+/* selection boxes phase in/out (~300ms edges), hold, slight scale */
+.hwf-sel{border-color:transparent}
+.hwf-sel::before{content:"";position:absolute;inset:-2px;border:2px solid currentColor;pointer-events:none}
+.hwf-sel-blue{color:#0d99ff}.hwf-sel-green{color:#1fbf75}
+body.hdoc-show .hwf-sel-blue::before{animation:hwf-phase 9.5s ease-in-out infinite!important}
+body.hdoc-show .hwf-sel-green::before{animation:hwf-phase 10s ease-in-out -3.2s infinite!important}
+.hwf-sel .hwf-h,.hwf-sel .hwf-tag{animation:hwf-phase-fade 9.5s ease-in-out infinite!important}
+.hwf-sel-green .hwf-h,.hwf-sel-green .hwf-tag{animation-duration:10s;animation-delay:-3.2s}
+@keyframes hwf-phase{0%{opacity:.18;transform:scale(.992)}3.2%,58%{opacity:1;transform:scale(1)}61.5%,100%{opacity:.18;transform:scale(.992)}}
+@keyframes hwf-phase-fade{0%{opacity:.25}3.2%,58%{opacity:1}61.5%,100%{opacity:.25}}
+/* comment card appears during Client dwell near the button */
+body.hdoc-show .hwf-comment{position:absolute;left:164px;bottom:44px;z-index:4;background:#fff;color:#141419;font:500 12.5px/1.35 Inter,system-ui,sans-serif;padding:9px 12px;border-radius:12px 12px 12px 3px;box-shadow:0 16px 40px rgba(0,0,0,.5);opacity:0;transform:translateY(7px);animation:hwf-comment 9s ease-in-out -1.4s infinite!important;pointer-events:none;white-space:nowrap}
+.hwf-comment b{color:#7c3aed;font-weight:700;margin-right:6px}
+.hwf-comment em{font-style:normal;color:#8a8a94;font-size:11px;margin-right:8px}
+@keyframes hwf-comment{0%,34%{opacity:0;transform:translateY(7px)}40%,60%{opacity:1;transform:translateY(0)}66%,100%{opacity:0;transform:translateY(5px)}}
+/* stats row + scroll cue under live intro */
+body.hdoc-show main .hlive-stats{display:flex;margin-top:34px;border-top:1px solid #26262e;border-bottom:1px solid #26262e;max-width:500px!important}
+.hlive-stats div{flex:1;padding:16px 18px 14px 0}
+.hlive-stats div+div{border-left:1px solid #26262e;padding-left:18px}
+.hlive-stats strong{display:block;font-size:30px;line-height:1;font-weight:700;color:#fff;letter-spacing:-.02em}
+.hlive-stats span{display:block;margin-top:7px;font:11px ui-monospace,monospace;letter-spacing:1.4px;text-transform:uppercase;color:#8a8a94}
+.hlive-scrollcue{display:flex;align-items:center;gap:10px;margin:22px 0 0;font:11px ui-monospace,monospace;letter-spacing:1.8px;text-transform:uppercase;color:#8a8a94}
+.hlive-mouse{display:inline-block;width:20px;height:32px;border:1.5px solid #4a4a54;border-radius:11px;position:relative}
+.hlive-mouse i{position:absolute;left:50%;top:6px;width:4px;height:4px;margin-left:-2px;border-radius:50%;background:#c9c9d2;animation:hlive-mousedot 1.9s ease-in-out infinite!important}
+@keyframes hlive-mousedot{0%{transform:translateY(0);opacity:1}55%{transform:translateY(11px);opacity:0}56%{transform:translateY(0);opacity:0}100%{transform:translateY(0);opacity:1}}
+/* bottom hint pill after scroll */
+body.hdoc-show .hlive-hint{position:fixed;left:50%;bottom:26px;z-index:60;display:flex;align-items:center;gap:12px;padding:11px 18px;border:1px solid #2e2e36;border-radius:999px;background:rgba(14,14,18,.88);backdrop-filter:blur(10px);color:#c9c9d2;font:11px ui-monospace,monospace;letter-spacing:1.4px;text-transform:uppercase;opacity:0;transform:translate(-50%,14px);pointer-events:none;transition:opacity .35s ease,transform .35s ease!important}
+.hlive-hint i{width:4px;height:4px;border-radius:50%;background:#ff6e28}
+body.hdoc-show .hlive-hint.is-on{opacity:1;transform:translate(-50%,0)}
+/* preview hover: 38% overlay, image scale, chamfered gradient buttons stagger */
+html>body.hdoc-show[data-hdoc] .hlive-media{overflow:hidden!important}
+html>body.hdoc-show[data-hdoc] .hlive-media picture,html>body.hdoc-show[data-hdoc] .hlive-media>img{transition:transform .45s cubic-bezier(.22,1,.36,1)!important}
+html>body.hdoc-show[data-hdoc] .hlive-media:hover picture,html>body.hdoc-show[data-hdoc] .hlive-media:hover>img{transform:scale(1.02)}
+html>body.hdoc-show[data-hdoc] .hlive-overlay{align-items:center!important;justify-content:center!important;padding:0 28px!important;background:rgba(0,0,0,.38)!important}
+html>body.hdoc-show[data-hdoc] .hlive-overlay .hshow-btn{clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px);border:0!important;opacity:0;transform:translateY(14px);transition:opacity .3s ease,transform .35s cubic-bezier(.22,1,.36,1),filter .25s ease!important}
+html>body.hdoc-show[data-hdoc] .hlive-overlay .hshow-btn.white{background:linear-gradient(120deg,#0d99ff,#2f6bff 55%,#a259ff)!important;color:#fff!important}
+html>body.hdoc-show[data-hdoc] .hlive-overlay .hshow-btn.ghost{background:linear-gradient(120deg,rgba(20,20,26,.92),rgba(38,38,48,.92))!important;color:#fff!important}
+html>body.hdoc-show[data-hdoc] .hlive-media:hover .hlive-overlay .hshow-btn,html>body.hdoc-show[data-hdoc] .hlive-media:focus-within .hlive-overlay .hshow-btn{opacity:1;transform:translateY(0)}
+html>body.hdoc-show[data-hdoc] .hlive-media:hover .hlive-overlay .hshow-btn.ghost,html>body.hdoc-show[data-hdoc] .hlive-media:focus-within .hlive-overlay .hshow-btn.ghost{transition-delay:.07s,.07s,0s}
+html>body.hdoc-show[data-hdoc] .hlive-overlay .hshow-btn:hover{filter:brightness(1.14)}
+/* sidebar: progress transition, pager disabled, clear chip */
+.hlive-progress span{transition:background .3s ease!important}
+.hlive-pager button{transition:background .25s ease,opacity .25s ease,border-color .25s ease!important}
+.hlive-pager button[disabled]{opacity:.38;cursor:not-allowed}
+.hlive-pager button[disabled]:hover{background:transparent}
+.hlive-clear{display:inline-flex;align-items:center;gap:6px;margin:0 0 14px;padding:7px 12px;border:1px solid rgba(255,110,40,.55);border-radius:999px;background:rgba(255,110,40,.1);color:#ffb38a;font-size:12.5px;cursor:pointer}
+.hlive-clear:hover{background:rgba(255,110,40,.2);color:#fff}
+.hlive-clear[hidden]{display:none}
+/* FAQ exclusive accordion sign rotate (plus -> x) */
+.hacc .sign{transition:transform .35s cubic-bezier(.22,1,.36,1),color .25s ease,border-color .25s ease!important}
+.hacc.open .sign{transform:rotate(45deg)}
+/* shop hover: selection frame + corner handles, image scale, button fill */
+html>body.hdoc-show[data-hdoc] .hshop-card{position:relative;transition:border-color .3s ease!important}
+html>body.hdoc-show[data-hdoc] .hshop-card::before{content:"";position:absolute;inset:-2px;border:2px solid #0d99ff;border-radius:18px;opacity:0;pointer-events:none;transition:opacity .28s ease!important;z-index:3;
+ background-image:linear-gradient(#fff,#fff),linear-gradient(#fff,#fff),linear-gradient(#fff,#fff),linear-gradient(#fff,#fff);
+ background-size:9px 9px;background-repeat:no-repeat;background-position:-1px -1px,calc(100% + 1px) -1px,-1px calc(100% + 1px),calc(100% + 1px) calc(100% + 1px)}
+html>body.hdoc-show[data-hdoc] .hshop-card:hover::before,html>body.hdoc-show[data-hdoc] .hshop-card:focus-within::before{opacity:1}
+html>body.hdoc-show[data-hdoc] .hshop-media{overflow:hidden}
+html>body.hdoc-show[data-hdoc] .hshop-media img{transition:transform .5s cubic-bezier(.22,1,.36,1)!important}
+html>body.hdoc-show[data-hdoc] .hshop-card:hover .hshop-media img{transform:scale(1.03)}
+html>body.hdoc-show[data-hdoc] .hshop-actions .hshow-btn{background-size:220% 100%!important;background-position:100% 0!important;transition:background-position .45s ease,color .3s ease,border-color .3s ease!important}
+html>body.hdoc-show[data-hdoc] .hshop-actions .hshow-btn.ghost{background-image:linear-gradient(90deg,#0d99ff 50%,transparent 50%)!important}
+html>body.hdoc-show[data-hdoc] .hshop-actions .hshow-btn.white{background-image:linear-gradient(90deg,#a259ff 50%,#fff 50%)!important}
+html>body.hdoc-show[data-hdoc] .hshop-actions .hshow-btn:hover{background-position:0 0!important;color:#fff!important;border-color:#0d99ff!important}
+/* gallery keyboard focus */
+.hgallery:focus{outline:none}
+.hgallery:focus-visible{outline:2px solid #0d99ff;outline-offset:6px;border-radius:18px}
+@media(prefers-reduced-motion:reduce){
+ body.hdoc-show .hwf-pill,body.hdoc-show .hwf-cursor,body.hdoc-show .hwf-sel::before,body.hdoc-show .hwf-sel .hwf-h,body.hdoc-show .hwf-sel .hwf-tag,body.hdoc-show .hwf-comment,body.hdoc-show .hlive-mouse i{animation:none!important}
+ body.hdoc-show .hwf-comment{opacity:1;transform:none}
+ html>body.hdoc-show[data-hdoc] .hlive-overlay .hshow-btn,html>body.hdoc-show[data-hdoc] .hshop-media img{transition:none!important}
+}

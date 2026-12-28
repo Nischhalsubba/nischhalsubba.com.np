@@ -463,3 +463,20 @@ html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) .pv-sticky-cta{max-width:calc(100
 html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show):has(.pv-sticky-cta)>footer.hdoc-foot{padding-bottom:104px!important}
 }
 html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main .nrs-work-card-media.hdoc2-portrait-media img{object-fit:contain!important;object-position:center!important}
+
+/* ===== measured-reference exact pass 2026-12-28: doc 680/H1 52/60,
+   work img 681x384, case hero breakout 1124, guides img 680x383, privacy 681/H1 48 ===== */
+@media(min-width:760px){
+html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main h1,html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main h1[class]{font-size:52px!important;line-height:60px!important}
+html>body.hdoc.hdoc[data-hdoc="privacy"]:not(.hdoc-show) main h1{font-size:48px!important;line-height:56px!important}
+html>body.hdoc.hdoc[data-hdoc="work"]:not(.hdoc-show) main .nrs-work-card-media,html>body.hdoc.hdoc[data-hdoc="projects"]:not(.hdoc-show) main .workspace-story-image{aspect-ratio:681/384!important}
+html>body.hdoc.hdoc[data-hdoc="blog-index"]:not(.hdoc-show) main .workspace-story-image{aspect-ratio:680/383!important}
+html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main .editorial-lead-screen figure:not(.workspace-evidence-mobile),html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main .case-hero-img-container{width:1124px!important;max-width:1124px!important;margin-left:calc((680px - 1124px)/2)!important}
+html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main p{font-size:17px!important;line-height:29px!important}
+html>body.hdoc.hdoc[data-hdoc="privacy"]:not(.hdoc-show) main p{font-size:16px!important;line-height:27px!important}
+html>body.hdoc.hdoc[data-hdoc="privacy"]:not(.hdoc-show) main h2{font-size:20px!important;line-height:28px!important}
+}
+@media(min-width:1180px){
+html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main .pv-demo-stage{width:1124px!important;max-width:1124px!important;margin-left:-4px!important}
+html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main .pv-demo-stage .ed-fig{width:1124px!important;max-width:1124px!important;margin-left:0!important}
+}

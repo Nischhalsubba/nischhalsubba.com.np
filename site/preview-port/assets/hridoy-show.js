@@ -8,6 +8,7 @@
 
   /* FAQ accordion: single-open across all topics */
   var accs = $$('.hacc');
+  accs.forEach(function (x) { var sg = $('.sign', x); if (sg) sg.textContent = '+'; });
   accs.forEach(function (item) {
     var btn = $('button', item), sign = $('.sign', item);
     if (!btn) return;
@@ -22,7 +23,7 @@
       if (willOpen) {
         item.classList.add('open');
         btn.setAttribute('aria-expanded', 'true');
-        if (sign) sign.textContent = '×';
+        if (sign) sign.textContent = '+';
       }
     });
   });
@@ -98,6 +99,9 @@
         if (thumbEl.complete && thumbEl.naturalWidth) fitThumb();
         thumbEl.onload = fitThumb;
       }
+      var pv = $('[data-live-prev]'), nx = $('[data-live-next]');
+      if (pv) pv.disabled = idx <= 0;
+      if (nx) nx.disabled = idx >= vis.length - 1;
       if (progEl) {
         progEl.innerHTML = vis.map(function (_, i) {
           return '<span class="' + (i < idx ? 'done' : i === idx ? 'on' : '') + '"></span>';
@@ -125,13 +129,27 @@
         }
       });
       var vis = visible();
+      var cb = $('[data-live-clear]');
+      if (cb) cb.hidden = f === 'All industries';
       if (countEl) countEl.textContent = 'Showing ' + vis.length + ' of ' + liveItems.length + ' live entries';
       if (vis.length) setCurrent(vis[0]);
     }
-    if (filterEl) filterEl.addEventListener('change', applyFilter);
+    if (filterEl) {
+      $$('option', filterEl).forEach(function (o) {
+        var n = o.value === 'All industries' ? liveItems.length
+          : liveItems.filter(function (i) { return i.getAttribute('data-hfilter-item') === o.value; }).length;
+        o.textContent = o.value + ' (' + n + ')';
+      });
+      filterEl.addEventListener('change', applyFilter);
+    }
+    var clearBtn = $('[data-live-clear]');
+    if (clearBtn) clearBtn.addEventListener('click', function () {
+      if (filterEl) filterEl.value = 'All industries';
+      applyFilter();
+    });
     function step(dir) {
       var vis = visible(), idx = vis.indexOf(current);
-      var next = vis[(idx + dir + vis.length) % vis.length];
+      var next = vis[idx + dir]; /* clamp: ends are disabled, no wrap */
       if (next) next.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
     var prev = $('[data-live-prev]'), nextB = $('[data-live-next]');
@@ -175,6 +193,12 @@
         if (item) setCurrent(item);
       });
     });
+    var hint = $('[data-live-hint]');
+    if (hint) {
+      var hintTick = function () { hint.classList.toggle('is-on', window.scrollY > 600); };
+      window.addEventListener('scroll', hintTick, { passive: true });
+      hintTick();
+    }
     applyFilter();
     syncFromScroll();
   }
@@ -250,7 +274,23 @@
   var main = $('[data-gallery-main]');
   if (main) {
     var caption = $('[data-gallery-caption]');
-    $$('[data-gallery-thumb]').forEach(function (t) {
+    var thumbs = $$('[data-gallery-thumb]');
+    var gallery = main.closest('.hgallery');
+    if (gallery) {
+      gallery.tabIndex = 0;
+      gallery.setAttribute('aria-label', 'Project gallery. Use left and right arrow keys to change image.');
+      gallery.addEventListener('keydown', function (e) {
+        var keys = ['ArrowLeft', 'ArrowRight', 'Home', 'End'];
+        if (keys.indexOf(e.key) < 0 || !thumbs.length) return;
+        e.preventDefault();
+        var cur = thumbs.findIndex(function (t) { return t.getAttribute('aria-pressed') === 'true'; });
+        var next = e.key === 'Home' ? 0 : e.key === 'End' ? thumbs.length - 1
+          : (cur + (e.key === 'ArrowRight' ? 1 : -1) + thumbs.length) % thumbs.length;
+        thumbs[next].click();
+        thumbs[next].focus();
+      });
+    }
+    thumbs.forEach(function (t) {
       t.addEventListener('click', function () {
         var img = $('img', t);
         if (!img) return;
