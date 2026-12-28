@@ -45,7 +45,7 @@
   var liveItems = $$('[data-live-item]');
   if (liveItems.length) {
     var nowEl = $('[data-live-now]'), totalEl = $('[data-live-total]'),
-        thumbEl = $('[data-live-thumb]'), progEl = $('[data-live-progress]'),
+        thumbEl = $('[data-live-thumb]'), nameEl = $('[data-live-name]'), progEl = $('[data-live-progress]'),
         countEl = $('[data-live-count]'), filterEl = $('[data-live-filter]'),
         indexRows = $$('[data-live-index]'), current = liveItems[0];
     var visible = function () { return liveItems.filter(function (i) { return i.style.display !== 'none'; }); };
@@ -61,7 +61,22 @@
       });
       if (nowEl) nowEl.textContent = pad(idx + 1);
       if (totalEl) totalEl.textContent = '/ ' + pad(vis.length);
-      if (thumbEl) { thumbEl.src = item.getAttribute('data-img'); thumbEl.alt = (item.getAttribute('data-name') || 'Live project') + ' preview'; }
+      if (nameEl) nameEl.textContent = item.getAttribute('data-name') || '';
+      if (thumbEl) {
+        /* Finalizer wraps thumb in <picture>; stale <source> srcsets would
+           keep showing the first project, so point them at the same image. */
+        var pic = thumbEl.closest('picture');
+        if (pic) $$('source', pic).forEach(function (s) { s.srcset = item.getAttribute('data-img'); });
+        thumbEl.removeAttribute('srcset');
+        thumbEl.src = item.getAttribute('data-img');
+        thumbEl.alt = (item.getAttribute('data-name') || 'Live project') + ' preview';
+        var fitThumb = function () {
+          thumbEl.classList.toggle('hdoc2-thumb-contain',
+            !!(thumbEl.naturalWidth && thumbEl.naturalHeight && thumbEl.naturalWidth / thumbEl.naturalHeight < 0.9));
+        };
+        if (thumbEl.complete && thumbEl.naturalWidth) fitThumb();
+        thumbEl.onload = fitThumb;
+      }
       if (progEl) {
         progEl.innerHTML = vis.map(function (_, i) {
           return '<span class="' + (i < idx ? 'done' : i === idx ? 'on' : '') + '"></span>';
@@ -89,13 +104,46 @@
     var prev = $('[data-live-prev]'), nextB = $('[data-live-next]');
     if (prev) prev.addEventListener('click', function () { step(-1); });
     if (nextB) nextB.addEventListener('click', function () { step(1); });
-    if ('IntersectionObserver' in window) {
-      var io = new IntersectionObserver(function (es) {
-        es.forEach(function (e) { if (e.isIntersecting) setCurrent(e.target); });
-      }, { rootMargin: '-35% 0px -55% 0px' });
-      liveItems.forEach(function (i) { io.observe(i); });
+    /* Portrait posters: blurred backdrop + contain (no over-zoom crop). */
+    liveItems.forEach(function (item) {
+      var img = $('.hlive-media img', item), media = $('.hlive-media', item);
+      if (!img || !media) return;
+      var tag = function () {
+        if (!img.naturalWidth || !img.naturalHeight) return;
+        if (img.naturalWidth / img.naturalHeight >= 0.9) return;
+        media.classList.add('hdoc2-portrait-media');
+        media.style.setProperty('--hdoc2-bg', 'url("' + (img.currentSrc || img.src) + '")');
+      };
+      if (img.complete && img.naturalWidth) tag();
+      img.addEventListener('load', tag);
+    });
+    /* Scroll sync: current = last visible item whose top passed 42% of the
+       viewport. Deterministic (the old IO band could settle on a stale item,
+       leaving thumb/name/progress mismatched). */
+    var ticking = false;
+    function syncFromScroll() {
+      ticking = false;
+      var vis = visible();
+      if (!vis.length) return;
+      var line = window.innerHeight * 0.42, chosen = vis[0];
+      vis.forEach(function (item) {
+        if (item.getBoundingClientRect().top <= line) chosen = item;
+      });
+      if (chosen !== current) setCurrent(chosen);
     }
+    window.addEventListener('scroll', function () {
+      if (!ticking) { ticking = true; window.requestAnimationFrame(syncFromScroll); }
+    }, { passive: true });
+    indexRows.forEach(function (r) {
+      var a = $('a', r);
+      if (!a) return;
+      a.addEventListener('click', function () {
+        var item = document.getElementById(a.getAttribute('href').slice(1));
+        if (item) setCurrent(item);
+      });
+    });
     applyFilter();
+    syncFromScroll();
   }
 
   /* SHOP search / price-band filter / sort */

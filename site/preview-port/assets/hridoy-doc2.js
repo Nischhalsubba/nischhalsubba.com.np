@@ -50,7 +50,7 @@
 
   function fixCards() {
     qa('details.nrs-work-archive').forEach(function (d) { d.open = true; });
-    qa('.nrs-work-card-link').forEach(function (a) { a.textContent = 'View case study'; });
+    qa('.nrs-work-card-link').forEach(function (a) { var card=a.closest('.nrs-work-card'); a.textContent = card && card.getAttribute('data-thumbnail')==='notes' ? 'View the archive on GitHub' : 'View case study'; });
     qa('.workspace-story-copy .mono, .workspace-story-copy time, .workspace-story-copy .agent-meta').forEach(function (el) { el.remove(); });
     qa('.workspace-story-copy > span, .workspace-story-copy > p').forEach(function (el) {
       if (/(\b\d{1,2}\s+(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)|\b(19|20)\d\d\b|min read|read time|new\s*\/)/i.test(txt(el))) el.remove();
@@ -278,14 +278,25 @@
   }
 
   function tagImages() {
-    qa('main .nrs-work-card-media img').forEach(function (img) {
+    /* Portrait covers: blurred backdrop (same image) + contain, so phone
+       screenshots are neither centre-cropped nor floating in black gaps. */
+    qa('main .nrs-work-card-media img, main .workspace-story-image img').forEach(function (img) {
       function tag() {
-        if (img.naturalWidth && img.naturalHeight) {
-          var ar = img.naturalWidth / img.naturalHeight;
-          if (ar > 0.35 && ar < 0.75) img.classList.add('hdoc2-contain');
-        }
+        if (!img.naturalWidth || !img.naturalHeight) return;
+        var ar = img.naturalWidth / img.naturalHeight;
+        if (ar >= 0.9) return;
+        var media = img.closest('.nrs-work-card-media,.workspace-story-image');
+        if (!media) return;
+        media.classList.add('hdoc2-portrait-media');
+        media.style.setProperty('--hdoc2-bg', 'url("' + (img.currentSrc || img.src) + '")');
+        img.classList.add('hdoc2-contain');
       }
-      if (img.complete) tag(); else img.addEventListener('load', tag);
+      if (img.complete && img.naturalWidth) tag();
+      img.addEventListener('load', tag);
+    });
+    /* Related/story card with no image at all: drop the empty media box. */
+    qa('main .workspace-story-image').forEach(function (media) {
+      if (!media.querySelector('img')) media.classList.add('hdoc2-empty-media');
     });
     qa('main figure').forEach(function (fig) {
       var img = fig.querySelector('img');
@@ -304,12 +315,18 @@
       ph.setAttribute('aria-hidden', 'true');
       var lab = document.createElement('span');
       lab.className = 'hdoc2-ph-label';
-      lab.textContent = txt(card.querySelector('.agent-meta,.mono')) || 'Project';
+      lab.textContent = 'Front-end learning archive';
       var ttl = document.createElement('span');
       ttl.className = 'hdoc2-ph-title';
-      ttl.textContent = title;
+      ttl.textContent = '$ sass --watch';
+      var sub = document.createElement('span');
+      sub.className = 'hdoc2-ph-sub';
+      sub.textContent = 'Sass responsibilities and Gulp build-task boundaries, kept as a learning archive.';
+      var wrap = document.createElement('span');
+      wrap.appendChild(ttl);
+      wrap.appendChild(sub);
       ph.appendChild(lab);
-      ph.appendChild(ttl);
+      ph.appendChild(wrap);
       card.insertBefore(ph, card.firstChild);
     });
   }
@@ -323,7 +340,7 @@
     var lede = tagSubtitleAndLede(kind);
     hideSectionHeads(kind);
     fixCards();
-    if (kind === 'case') { footerLivePill(buildCaseMeta(lede)); shortenMeta(); hideDuplicateHero(); }
+    if (kind === 'case') { footerLivePill(buildCaseMeta(lede)); hideDuplicateHero(); }
     captionsAndEmbed();
     tagImages();
     if (kind === 'privacy') privacyFix();

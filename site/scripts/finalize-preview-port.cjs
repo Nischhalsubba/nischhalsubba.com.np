@@ -274,8 +274,8 @@ function applyHdoc(html,page){
   if(page==='index.html')return html;
   const ready=html.includes('data-hdoc-ready');
   const [kind,label]=hdocTemplate(page);
-  html=html.replace('</head>','<link rel="stylesheet" href="/hridoy-doc.css?v=20261228g"><link rel="stylesheet" href="/hridoy-doc2.css?v=20261228g"><link rel="stylesheet" href="/hridoy-show.css?v=20261228g"></head>');
-  html=html.replace('</body>','<script src="/hridoy-doc.js?v=20261228g" defer></script><script src="/hridoy-doc2.js?v=20261228g" defer></script><script src="/hridoy-show.js?v=20261228g" defer></script></body>');
+  html=html.replace('</head>','<link rel="stylesheet" href="/hridoy-doc.css?v=20261228h"><link rel="stylesheet" href="/hridoy-doc2.css?v=20261228h"><link rel="stylesheet" href="/hridoy-show.css?v=20261228h"></head>');
+  html=html.replace('</body>','<script src="/hridoy-doc.js?v=20261228h" defer></script><script src="/hridoy-doc2.js?v=20261228h" defer></script><script src="/hridoy-show.js?v=20261228h" defer></script></body>');
   if(ready)return html;
   html=html.replace(/<body([^>]*)>/,(m,a)=>`<body${a} data-hdoc="${kind}">`.replace('class="','class="hdoc '));
   html=html.replace(/\sdata-workspace-decode(="[^"]*")?/g,'');

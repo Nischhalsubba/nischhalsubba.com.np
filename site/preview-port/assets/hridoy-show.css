@@ -390,3 +390,29 @@ html>body.hdoc-show[data-hdoc] .hfaq-group>h2 span{font-family:ui-monospace,mono
  html>body.hdoc-show[data-hdoc] .hfaq-group>h2{font-size:24px!important;line-height:30px!important;margin-bottom:16px!important}
  html>body.hdoc-show[data-hdoc] .hfaq-topics{margin-bottom:16px!important}
 }
+
+/* ===== remaining live defects 2026-12-28 ===== */
+/* portrait posters (Yarsha/Zapp): blurred backdrop + contain, no over-zoom crop */
+html>body.hdoc-show[data-hdoc] .hlive-media.hdoc2-portrait-media{overflow:hidden!important;background:#0a0a0b!important}
+html>body.hdoc-show[data-hdoc] .hlive-media.hdoc2-portrait-media::before{content:""!important;position:absolute!important;inset:-28px!important;background-image:var(--hdoc2-bg)!important;background-size:cover!important;background-position:center 20%!important;filter:blur(26px) brightness(.5) saturate(1.15)!important;transform:scale(1.12)!important;z-index:0!important}
+html>body.hdoc-show[data-hdoc] .hlive-media.hdoc2-portrait-media img{position:relative!important;z-index:1!important;object-fit:contain!important;object-position:center!important;background:transparent!important;border-color:transparent!important;filter:drop-shadow(0 18px 44px rgba(0,0,0,.55))!important}
+html>body.hdoc-show[data-hdoc] .hlive-media img{object-position:center top!important}
+/* piHub poster: top-heavy white UI zoomed to content, no 60% blank */
+html>body.hdoc-show[data-hdoc] #live-pihub .hlive-media{overflow:hidden!important}
+html>body.hdoc-show[data-hdoc] #live-pihub .hlive-media img{transform:scale(1.36)!important;transform-origin:16% 0!important}
+/* hover overlay: buttons at bottom, headline stays readable */
+html>body.hdoc-show[data-hdoc] .hlive-overlay{align-items:flex-end!important;padding:0 28px 30px!important;background:linear-gradient(180deg,rgba(0,0,0,0) 42%,rgba(0,0,0,.62))!important;z-index:2!important}
+html>body.hdoc-show[data-hdoc] .hlive-overlay .hshow-btn{height:46px!important;box-shadow:0 14px 36px rgba(0,0,0,.45)!important}
+/* rail: current name under thumb, thumb portrait contain */
+html>body.hdoc-show[data-hdoc] .hlive-name{margin:12px 0 0!important;font-size:16px!important;line-height:22px!important;font-weight:600!important;color:#fff!important}
+html>body.hdoc-show[data-hdoc] .hlive-thumb.hdoc2-thumb-contain{object-fit:contain!important;background:#0d0d10!important}
+/* index labels: room for scrollbar, category never clipped */
+html>body.hdoc-show[data-hdoc] .hlive-list{scrollbar-gutter:stable!important;padding-right:10px!important;box-sizing:border-box!important}
+html>body.hdoc-show[data-hdoc] .hlive-list a{grid-template-columns:34px minmax(0,1fr) auto!important;padding-right:8px!important;box-sizing:border-box!important}
+html>body.hdoc-show[data-hdoc] .hlive-list a em{padding-right:2px!important;white-space:nowrap!important}
+@media(max-width:760px){html>body.hdoc-show[data-hdoc] .hlive-overlay{padding:0 16px 18px!important;gap:10px!important}html>body.hdoc-show[data-hdoc] .hlive-overlay .hshow-btn{height:42px!important;padding:0 16px!important;font-size:12px!important}}
+
+html>body.hdoc-show[data-hdoc] .hlive-media picture{display:block!important;width:100%!important;height:100%!important;position:relative!important;z-index:1!important}
+html>body.hdoc-show[data-hdoc] .hlive-media.hdoc2-portrait-media picture{background:transparent!important}
+html>body.hdoc-show[data-hdoc] .hlive-list a{font-size:14px!important}
+html>body.hdoc-show[data-hdoc] .hlive-list a em{font-size:9.5px!important;letter-spacing:.8px!important}

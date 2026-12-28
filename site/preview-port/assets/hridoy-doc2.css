@@ -334,3 +334,35 @@ html>body.hdoc[data-hdoc="blog-post"]:not(.hdoc-show) main figcaption{border:0!i
 html>body.hdoc[data-hdoc="blog-post"]:not(.hdoc-show) main .workspace-zoom{display:none!important}
 html>body.hdoc[data-hdoc="blog-post"]:not(.hdoc-show) main a.chbtn,html>body.hdoc[data-hdoc="blog-post"]:not(.hdoc-show) main a.chbtn .lb{color:#5b8cff!important;text-decoration:underline!important;text-underline-offset:3px!important;font-family:inherit!important;font-size:15px!important;letter-spacing:0!important;text-transform:none!important}
 html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ed-lead-trio figure:nth-child(n),html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main .editorial-screen-sequence .editorial-screen-step:nth-child(n){margin-top:0!important;align-self:flex-start!important}
+
+/* ===== remaining live defects 2026-12-28 ===== */
+/* portrait covers (blog/work/related): blurred backdrop + contain, no crop/gaps */
+html>body.hdoc[data-hdoc]:not(.hdoc-show) main .hdoc2-portrait-media{position:relative!important;background:#0a0a0b!important;overflow:hidden!important}
+html>body.hdoc[data-hdoc]:not(.hdoc-show) main .hdoc2-portrait-media::before{content:""!important;position:absolute!important;inset:-28px!important;background-image:var(--hdoc2-bg)!important;background-size:cover!important;background-position:center 22%!important;filter:blur(26px) brightness(.5) saturate(1.15)!important;transform:scale(1.12)!important;z-index:0!important}
+html>body.hdoc[data-hdoc]:not(.hdoc-show) main .hdoc2-portrait-media picture{position:relative!important;z-index:1!important;display:block!important;width:100%!important;height:100%!important}
+html>body.hdoc[data-hdoc]:not(.hdoc-show) main .hdoc2-portrait-media img{position:relative!important;z-index:1!important;width:100%!important;height:100%!important;object-fit:contain!important;object-position:center!important;background:transparent!important;filter:drop-shadow(0 18px 44px rgba(0,0,0,.55))!important}
+/* landscape covers: anchor top so headings/UI are not centre-cropped */
+html>body.hdoc[data-hdoc]:not(.hdoc-show) main .workspace-story-image img,html>body.hdoc[data-hdoc]:not(.hdoc-show) main .nrs-work-card-media img{object-position:center top!important}
+/* piHub cover: source is top-heavy white UI; zoom to content, no blank bottom */
+html>body.hdoc[data-hdoc="work"]:not(.hdoc-show) main .nrs-work-card[data-thumbnail="pihub"] .nrs-work-card-media img{transform:scale(1.32)!important;transform-origin:18% 0!important}
+/* SassBoilerplate typographic cover: designed, title appears once (in copy below) */
+html>body.hdoc[data-hdoc]:not(.hdoc-show) main .hdoc2-card-placeholder{position:relative!important;overflow:hidden!important;justify-content:space-between!important;background:radial-gradient(560px 300px at 88% -10%,rgba(205,103,153,.34),transparent 62%),linear-gradient(145deg,#17121c,#0a0a0b 68%)!important}
+html>body.hdoc[data-hdoc]:not(.hdoc-show) main .hdoc2-card-placeholder::after{content:"{ ; }"!important;position:absolute!important;right:18px!important;bottom:-34px!important;font:700 150px/1 ui-monospace,SFMono-Regular,Menlo,monospace!important;color:rgba(255,255,255,.07)!important;letter-spacing:-8px!important}
+html>body.hdoc[data-hdoc]:not(.hdoc-show) main .hdoc2-card-placeholder .hdoc2-ph-label{color:#e8a2c4!important;position:relative!important;z-index:1!important}
+html>body.hdoc[data-hdoc]:not(.hdoc-show) main .hdoc2-card-placeholder .hdoc2-ph-title{position:relative!important;z-index:1!important;font-family:ui-monospace,SFMono-Regular,Menlo,monospace!important;font-size:30px!important;line-height:38px!important;font-weight:600!important;letter-spacing:-.5px!important}
+html>body.hdoc[data-hdoc]:not(.hdoc-show) main .hdoc2-card-placeholder .hdoc2-ph-sub{display:block!important;position:relative!important;z-index:1!important;margin-top:10px!important;font-size:15px!important;line-height:23px!important;color:#b5b5b5!important}
+/* case meta: full value wraps, card grows; no ellipsis truncation */
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .hdoc2-meta-card{height:auto!important;min-height:86px!important;overflow:visible!important}
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .hdoc2-meta-value{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;overflow-wrap:break-word!important}
+/* demo poster: browser-chrome bar (url overlay) removed, caption stays below */
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .pv-demo-stage .ed-bar{display:none!important}
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .pv-demo-stage .ed-device{border:0!important;background:none!important;box-shadow:none!important}
+/* related card with no image: no empty box */
+html>body.hdoc[data-hdoc]:not(.hdoc-show) main .hdoc2-empty-media{display:none!important}
+
+/* portrait backdrop: picture/img box must not paint over the blur */
+html>body.hdoc[data-hdoc]:not(.hdoc-show) main .hdoc2-portrait-media picture,html>body.hdoc[data-hdoc]:not(.hdoc-show) main .hdoc2-portrait-media img{background:transparent!important;background-image:none!important;left:0!important;top:0!important;margin:0!important;transform:none!important}
+html>body.hdoc[data-hdoc="work"]:not(.hdoc-show) main .nrs-work-card[data-thumbnail="pihub"] .nrs-work-card-media img{transform:scale(1.24)!important;transform-origin:0 0!important}
+html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main .nrs-work-card-media.hdoc2-portrait-media picture,html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main .nrs-work-card-media.hdoc2-portrait-media img{background-color:transparent!important;background-image:none!important}
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .pv-demo .hdoc2-caption{display:flex!important;flex-wrap:wrap!important;align-items:center!important;gap:10px 18px!important}
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .pv-demo .pv-demo-play{flex:none!important;margin:0 0 0 auto!important}
