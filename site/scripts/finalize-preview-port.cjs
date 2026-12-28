@@ -45,7 +45,7 @@ const pages = [];
   }
 })(path.join(src, 'pages'), '');
 const sitemapPages = pages.filter(p => p !== '404.html');
-if (sitemapPages.length !== 61) throw new Error(`preview-port: expected 61 sitemap pages, found ${sitemapPages.length}`);
+if (sitemapPages.length !== 63) throw new Error(`preview-port: expected 63 sitemap pages, found ${sitemapPages.length}`);
 const headers = fs.readFileSync(path.join(root, 'src/discovery/_headers'), 'utf8');
 const frameSrc = headers.match(/frame-src ([^;]+);/)?.[1] || '';
 
@@ -274,8 +274,8 @@ function applyHdoc(html,page){
   if(page==='index.html')return html;
   const ready=html.includes('data-hdoc-ready');
   const [kind,label]=hdocTemplate(page);
-  html=html.replace('</head>','<link rel="stylesheet" href="/hridoy-doc.css?v=20261228j"><link rel="stylesheet" href="/hridoy-doc2.css?v=20261228j"><link rel="stylesheet" href="/hridoy-show.css?v=20261228j"></head>');
-  html=html.replace('</body>','<script src="/hridoy-doc.js?v=20261228j" defer></script><script src="/hridoy-doc2.js?v=20261228j" defer></script><script src="/hridoy-show.js?v=20261228j" defer></script></body>');
+  html=html.replace('</head>','<link rel="stylesheet" href="/hridoy-doc.css?v=20261228k"><link rel="stylesheet" href="/hridoy-doc2.css?v=20261228k"><link rel="stylesheet" href="/hridoy-show.css?v=20261228k"></head>');
+  html=html.replace('</body>','<script src="/hridoy-doc.js?v=20261228k" defer></script><script src="/hridoy-doc2.js?v=20261228k" defer></script><script src="/hridoy-show.js?v=20261228k" defer></script></body>');
   if(ready)return html;
   html=html.replace(/<body([^>]*)>/,(m,a)=>`<body${a} data-hdoc="${kind}">`.replace('class="','class="hdoc '));
   html=html.replace(/\sdata-workspace-decode(="[^"]*")?/g,'');
@@ -590,7 +590,7 @@ if (fs.existsSync(routesFile)) {
 {
   const smFile=path.join(dist,'sitemap.xml');
   if(fs.existsSync(smFile)){let sm=fs.readFileSync(smFile,'utf8');
-    for(const u of ['/live','/faq','/shop','/shop/mentoring','/shop/brand-design','/shop/product-design'])
+    for(const u of ['/live','/faq','/shop','/shop/mentoring','/shop/brand-design','/shop/product-design','/shop/dashboard-ui-kit','/shop/design-system-starter'])
       if(!sm.includes(`<loc>https://nischhalsubba.com.np${u}</loc>`))
         sm=sm.replace('</urlset>',`<url><loc>https://nischhalsubba.com.np${u}</loc><lastmod>2026-12-28</lastmod></url></urlset>`);
     fs.writeFileSync(smFile,sm);}

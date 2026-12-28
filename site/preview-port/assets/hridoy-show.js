@@ -173,7 +173,7 @@
     function render() {
       var q = search ? search.value.trim().toLowerCase() : '';
       var shown = offers.filter(function (c) {
-        return (band === 'all' || c.getAttribute('data-band') === band) &&
+        return (band === 'all' || c.getAttribute('data-band') === band || c.getAttribute('data-cat') === band) &&
                (!q || c.getAttribute('data-search').toLowerCase().indexOf(q) > -1);
       });
       var priceKey = function (c) { return c.getAttribute('data-band') === 'scope' ? Infinity : (+c.getAttribute('data-price') || Infinity); };
@@ -211,6 +211,22 @@
       render();
     });
     render();
+  }
+
+  /* Currency toggle USD/NPR (kit prices) */
+  var curBtns = $$('[data-currency]');
+  if (curBtns.length) {
+    var setCurrency = function (cur) {
+      $$('[data-price-usd]').forEach(function (el) {
+        el.textContent = cur === 'npr' ? el.getAttribute('data-price-npr') : el.getAttribute('data-price-usd');
+      });
+      curBtns.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-currency') === cur ? 'true' : 'false'); });
+      try { localStorage.setItem('shop-currency', cur); } catch (e) {}
+    };
+    curBtns.forEach(function (b) { b.addEventListener('click', function () { setCurrency(b.getAttribute('data-currency')); }); });
+    var saved = null;
+    try { saved = localStorage.getItem('shop-currency'); } catch (e) {}
+    if (saved === 'npr' || saved === 'usd') setCurrency(saved);
   }
 
   /* Detail gallery */

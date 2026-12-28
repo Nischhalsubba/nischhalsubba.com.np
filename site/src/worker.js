@@ -14,6 +14,7 @@
  * Maintenance: Keep pinned runtime routes version-aligned with the refined motion module and preserve immutable caching only for versioned assets.
  */
 import { onRequestOptions, onRequestPost } from '../functions/api/contact.js';
+import { checkoutConfig, checkoutCreate, checkoutWebhook } from '../functions/api/checkout.js';
 import { LEGACY_REDIRECTS } from './generated/legacy-redirects.js';
 
 const ANALYTICS_EVENTS = new Set([
@@ -241,6 +242,16 @@ export default {
     if (url.pathname === '/api/contact') {
       if (request.method === 'POST') return onRequestPost({ request, env });
       if (request.method === 'OPTIONS') return onRequestOptions({ request, env });
+      return methodNotAllowed();
+    }
+
+    if (url.pathname === '/api/checkout/config' && request.method === 'GET') return checkoutConfig(env);
+    if (url.pathname === '/api/checkout') {
+      if (request.method === 'POST') return checkoutCreate({ request, env });
+      return methodNotAllowed();
+    }
+    if (url.pathname === '/api/checkout/webhook') {
+      if (request.method === 'POST') return checkoutWebhook({ request, env });
       return methodNotAllowed();
     }
 
