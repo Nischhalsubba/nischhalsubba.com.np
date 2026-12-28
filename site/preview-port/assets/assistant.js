@@ -77,11 +77,18 @@
     '<input class="nchat-input" type="text" autocomplete="off" maxlength="500" ' +
     'placeholder="Type your message..." aria-label="Type your message">' +
     '<button type="submit" class="nchat-send" aria-label="Send message">↑</button></div></form>' +
-    '<div class="nchat-foot">AI assistant · messages processed by Cloudflare · ' +
-    'contact messages go to Nischhal · <a href="/privacy">Privacy</a></div>';
+    '<div class="nchat-foot">AI assistant · messages go to Nischhal · ' +
+    '<a href="/privacy">Privacy</a></div>';
   panel.querySelector('.nchat-title b').textContent = name;
   panel.querySelector('.nchat-title span').textContent = sub;
+  var pill = document.createElement('button');
+  pill.type = 'button';
+  pill.className = 'nchat-pill';
+  pill.setAttribute('aria-label', 'Open chat: ' + "Hi, I'm Nischhal's assistant");
+  pill.innerHTML = '<span>Hi, I\'m Nischhal\'s assistant</span>' +
+    '<span class="nchat-pill-sub">— ask about work, pricing or availability</span>';
   document.body.appendChild(btn);
+  document.body.appendChild(pill);
   document.body.appendChild(panel);
 
   var body = panel.querySelector('.nchat-body');
@@ -424,6 +431,9 @@
 
   function open() {
     panel.hidden = false;
+    btn.classList.add('open');
+    pill.classList.add('open');
+    pill.hidden = true;
     requestAnimationFrame(function () { panel.classList.add('open'); });
     btn.setAttribute('aria-expanded', 'true');
     if (!greeted) { greeted = true; greet(); }
@@ -431,10 +441,12 @@
   }
   function close() {
     panel.classList.remove('open');
+    btn.classList.remove('open');
     btn.setAttribute('aria-expanded', 'false');
     setTimeout(function () { panel.hidden = true; }, reduceMotion ? 0 : 260);
     btn.focus();
   }
+  pill.addEventListener('click', function () { if (panel.hidden) open(); });
   btn.addEventListener('click', function () {
     if (panel.hidden) open(); else close();
   });

@@ -436,3 +436,187 @@ html>body.hdoc-show[data-hdoc] .hshow-nav a.hshow-talk{background:transparent!im
 @media(max-width:640px){.hshow-nav{gap:4px!important;padding:0 6px!important}.hshow-avatar{width:32px;height:32px}.hshow-chev{display:none}html>body.hdoc-show[data-hdoc] .hshow-nav nav{gap:2px}html>body.hdoc-show[data-hdoc] .hshow-nav nav a{padding:7px 6px!important;font-size:13px!important}html>body.hdoc-show[data-hdoc] .hshow-nav a.hshow-talk{padding:0 9px!important;font-size:10px!important;letter-spacing:.6px!important;height:40px!important}}
 
 .hshop-currency{display:inline-flex;gap:6px;margin:10px 0}.hshop-currency button{padding:8px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:transparent;color:inherit;cursor:pointer;font:inherit}.hshop-currency button[aria-pressed="true"]{background:#fff;color:#000}.hbuy-cta[disabled]{opacity:.45;cursor:not-allowed}.hbuy-note{font-size:13px;opacity:.75;line-height:1.5}
+
+/* ===== paired-1920 showcase scale fix 2026-12-28: ref container 1260 / H1 76
+   (ours was 1410/86, ~1.12x) — showcase scaled ~0.89, responsive caps kept ===== */
+html>body.hdoc-show[data-hdoc] main{width:min(1260px,calc(100% - 48px))!important;max-width:1260px!important}
+html>body.hdoc-show[data-hdoc]>footer.hdoc-foot{width:min(1260px,calc(100% - 48px))!important;max-width:1260px!important;margin:88px auto 0!important}
+.hshow-cta{padding:52px!important;border-radius:24px!important}
+html>body.hdoc-show[data-hdoc]>footer.hdoc-foot .hshow-cta h2{font-size:46px!important;line-height:52px!important;letter-spacing:-1.4px!important}
+/* nav: cut-corner rectangle ~660, no corner brackets, avatar plain (no hover frame) */
+html>body.hdoc-show[data-hdoc] .hshow-navwrap{width:min(660px,calc(100% - 32px))!important;top:16px!important;margin-top:20px!important}
+html>body.hdoc-show[data-hdoc] .hbrk{display:none!important}
+html>body.hdoc-show[data-hdoc] .hshow-nav{height:59px!important;border-radius:4px!important;gap:14px!important;padding:0 8px 0 12px!important;
+ clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px)}
+html>body.hdoc-show[data-hdoc] .hshow-nav a{font-size:14px!important}
+html>body.hdoc-show[data-hdoc] .hshow-nav nav a{padding:7px 11px!important;border-radius:6px!important}
+html>body.hdoc-show[data-hdoc] .hshow-brand,html>body.hdoc-show[data-hdoc] .hshow-brand:hover,
+html>body.hdoc-show[data-hdoc] .hshow-avatar,html>body.hdoc-show[data-hdoc] .hshow-brand:hover .hshow-avatar,
+html>body.hdoc-show[data-hdoc] .navatar,html>body.hdoc-show[data-hdoc] .hshow-brand:hover .navatar{
+ background:transparent!important;border:0!important;outline:none!important;box-shadow:none!important}
+html>body.hdoc-show[data-hdoc] .hshow-avatar{width:34px!important;height:34px!important}
+html>body.hdoc-show[data-hdoc] .hshow-avatar img,html>body.hdoc-show[data-hdoc] .navatar img{
+ width:34px!important;height:34px!important;border:0!important;outline:none!important;box-shadow:none!important;border-radius:50%!important;display:block!important}
+html>body.hdoc-show[data-hdoc] .hshow-brand:hover img{outline:none!important;box-shadow:none!important;transform:none!important}
+html>body.hdoc-show[data-hdoc] .hshow-nav a.hshow-talk{height:42px!important;padding:0 18px!important;font-size:12px!important}
+/* hero type at ref scale; heading top gap reduced */
+.hshow-hero{padding:56px 0 40px!important}
+.hshow-eyebrow{margin:0 0 16px!important}
+html>body.hdoc-show[data-hdoc] main h1{font-size:76px!important;line-height:82px!important;letter-spacing:-2.2px!important;margin:0 0 20px!important;max-width:880px!important}
+html>body.hdoc-show[data-hdoc] .hshow-sub{font-size:17px!important;line-height:27px!important;max-width:600px!important}
+html>body.hdoc-show[data-hdoc] main h2{font-size:30px!important;line-height:38px!important}
+html>body.hdoc-show[data-hdoc] main p{font-size:15.5px!important;line-height:25px!important}
+.hshow-btn{height:43px!important;padding:0 20px!important;border-radius:12px!important;font-size:14px!important}
+/* LIVE: smaller editor panel top-right, no overlapping comment chip */
+html>body.hdoc-show[data-hdoc="live"] .hshow-hero{grid-template-columns:minmax(0,1fr) 400px!important;gap:44px!important}
+.hshow-editor{border-radius:16px!important}
+.hshow-editor .hed-body{grid-template-columns:96px minmax(0,1fr) 104px!important;min-height:260px!important}
+.hed-canvas{padding:30px 20px 26px!important}.hed-title{font-size:28px!important}
+.hed-comment{display:none!important}
+.hed-cursor.nr{right:12px!important;top:12px!important}.hed-cursor.client{right:12px!important;bottom:38px!important}.hed-cursor.dev{left:12px!important;bottom:8px!important}
+/* LIVE: boxed bordered sidebar card, rail fits viewport, index syncs */
+html>body.hdoc-show[data-hdoc] main .hlive-grid{grid-template-columns:255px minmax(0,1fr)!important;gap:50px!important}
+html>body.hdoc-show[data-hdoc] .hlive-index{top:96px!important;max-height:calc(100dvh - 112px)!important;
+ border:1px solid #26262d!important;border-radius:16px!important;background:#0a0a0c!important;padding:18px!important;box-sizing:border-box!important}
+html>body.hdoc-show[data-hdoc] .hlive-index .hshow-eyebrow{margin-bottom:10px!important}
+.hlive-now strong{font-size:36px!important}.hlive-now{margin-bottom:12px!important}
+.hlive-filter{margin-bottom:12px!important}
+html>body.hdoc-show[data-hdoc] .hlive-filter select{height:44px!important;border-radius:10px!important;font-size:14px!important}
+html>body.hdoc-show[data-hdoc] .hlive-thumb{aspect-ratio:219/104!important;border-radius:10px!important}
+.hlive-name{font-size:15px!important;margin-top:8px!important}
+.hlive-progress{margin:10px 0!important}.hlive-pager{margin-bottom:16px!important;gap:8px!important}
+.hlive-pager button{height:40px!important;border-radius:10px!important;font-size:13.5px!important}
+html>body.hdoc-show[data-hdoc] .hlive-list li[hidden]{display:none!important}
+html>body.hdoc-show[data-hdoc] .hlive-list li.is-active{background:#17171c!important;box-shadow:inset 2px 0 0 #ff6e28!important}
+html>body.hdoc-show[data-hdoc] .hlive-list a{padding:10px 6px!important;font-size:13.5px!important}
+html>body.hdoc-show[data-hdoc] .hlive-count{margin-top:12px!important}
+.hlive-item{margin-bottom:64px!important;scroll-margin-top:100px!important}
+.hlive-label{margin-bottom:10px!important}
+html>body.hdoc-show[data-hdoc] .hlive-media img{border-radius:16px!important}
+.hlive-copy{padding-top:18px!important;max-width:680px!important}
+/* FAQ: scaled columns, rows ~72, Q 17 medium, numbered */
+html>body.hdoc-show[data-hdoc] main .hfaq-grid{grid-template-columns:367px 795px!important;gap:0!important;justify-content:space-between!important}
+html>body.hdoc-show[data-hdoc] .hfaq-col{width:795px!important;max-width:795px!important}
+.hfaq-rail{top:96px!important}
+html>body.hdoc-show[data-hdoc] .hfaq-topics a{padding:13px 4px!important;font-size:15px!important}
+.hfaq-note{padding:24px!important;border-radius:16px!important}
+.hfaq-group{margin-bottom:44px!important;scroll-margin-top:100px!important}
+html>body.hdoc-show[data-hdoc] .hfaq-group>h2{font-size:25px!important;line-height:32px!important;margin-bottom:16px!important}
+html>body.hdoc-show[data-hdoc] .hacc{border-radius:14px!important;padding:0 22px!important;margin-bottom:10px!important;min-height:72px!important}
+html>body.hdoc-show[data-hdoc] .hacc button{min-height:70px!important;padding:14px 0!important;font-size:17px!important;line-height:24px!important;font-weight:500!important;gap:14px!important;justify-content:flex-start!important}
+.hacc-num{flex:none;width:26px;font:600 11px ui-monospace,monospace;letter-spacing:1px;color:#ff6e28}
+.hacc-q{flex:1}
+.hacc .sign{width:30px!important;height:30px!important;font-size:16px!important;margin-left:auto}
+.hacc .panel{padding:0 44px 22px 40px!important}
+/* SHOP: controls h40 / search 275 / radius 14 */
+.hshop-tools{gap:10px!important;margin:4px 0 14px!important}
+html>body.hdoc-show[data-hdoc] .hshop-search{flex:0 0 275px!important}
+html>body.hdoc-show[data-hdoc] .hshop-search input{width:275px!important;height:40px!important;border-radius:14px!important;padding:0 16px!important;font-size:14px!important}
+.hshow-filter,.hshop-sort,.hshop-currency{gap:6px!important}
+.hshop-currency{margin:0!important}
+.hshow-filter button,.hshop-sort button,.hshop-currency button{height:40px!important;padding:0 15px!important;border-radius:14px!important;font-size:13.5px!important}
+html>body.hdoc-show[data-hdoc] .hshop-count{margin:0 0 18px!important}
+/* SHOP cards compact ~389 total: media 236 + meta/title/1-line desc/actions */
+html>body.hdoc-show[data-hdoc] main .hshop-grid{gap:23px!important}
+.hshop-card{border-radius:16px!important;padding:0!important;overflow:hidden!important}
+html>body.hdoc-show[data-hdoc] .hshop-card .hshop-media{margin:0!important;width:100%!important;height:236px!important;aspect-ratio:auto!important;border-radius:0!important}
+html>body.hdoc-show[data-hdoc] .hshop-card .hshop-media img{height:100%!important;border-radius:0!important}
+.hshop-meta{margin:14px 16px 6px!important;font-size:10.5px!important}
+html>body.hdoc-show[data-hdoc] .hshop-card h2{font-size:21px!important;line-height:26px!important;margin:0 16px 6px!important}
+html>body.hdoc-show[data-hdoc] .hshop-card>p{font-size:14px!important;line-height:20px!important;margin:0 16px!important;
+ display:-webkit-box!important;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden!important}
+html>body.hdoc-show[data-hdoc] .hshop-card .hshop-chips{display:none!important}
+.hshop-card .hshop-actions{padding:12px 16px 16px!important;gap:10px!important}
+.hshop-card .hshop-actions .hshow-btn{height:38px!important;padding:0 16px!important;font-size:13.5px!important}
+.hshop-card .hshop-actions .hshow-btn.white{flex:1!important}
+.hshop-unsure{padding:24px!important;justify-content:center!important}
+html>body.hdoc-show[data-hdoc] .hshop-unsure h2{font-size:30px!important;line-height:36px!important;margin:0 0 10px!important}
+html>body.hdoc-show[data-hdoc] .hshop-unsure>p{display:block!important;-webkit-line-clamp:unset;margin:0!important}
+.hshop-unsure .hshop-actions{padding:16px 0 0!important}
+.hshop-which,.hshop-before{margin-top:88px!important}
+html>body.hdoc-show[data-hdoc] .hshop-which h2,html>body.hdoc-show[data-hdoc] .hshop-before h2{font-size:42px!important;line-height:48px!important;margin-bottom:32px!important}
+html>body.hdoc-show[data-hdoc] main .hshop-which-grid{gap:23px!important}
+.hshop-which-grid>div{border-radius:16px!important;padding:26px!important}
+.hshop-before li{padding:18px 0!important;font-size:15.5px!important;line-height:25px!important}
+/* DETAIL: title+gallery left (698), buy right (505) aligned top, price/CTA first viewport */
+html>body.hdoc-show[data-hdoc] .hshow-crumb{padding-top:40px!important}
+html>body.hdoc-show[data-hdoc] main .hdetail{grid-template-columns:minmax(0,698px) 505px!important;gap:57px!important;justify-content:space-between!important;margin-top:26px!important}
+.hshow-hero-detail{padding:0 0 26px!important}
+html>body.hdoc-show[data-hdoc] .hshow-hero-detail h1{font-size:76px!important;line-height:82px!important;margin-bottom:16px!important}
+html>body.hdoc-show[data-hdoc] .hgallery{max-width:698px!important;margin:0 0 40px!important}
+html>body.hdoc-show[data-hdoc] .hgallery-main{aspect-ratio:698/392!important}
+html>body.hdoc-show[data-hdoc] .hgallery-main img{aspect-ratio:698/392!important;border-radius:16px!important}
+html>body.hdoc-show[data-hdoc] .hgallery figcaption{margin:10px 0 12px!important}
+html>body.hdoc-show[data-hdoc] .hgallery-thumbs{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:10px!important;max-width:560px!important}
+html>body.hdoc-show[data-hdoc] .hgallery-thumbs button{border-radius:10px!important}
+.hdetail-main h2{margin-top:36px!important}
+html>body.hdoc-show[data-hdoc] .hdetail-main .hshop-chips{display:flex!important;margin:14px 0 20px!important}
+/* buy rail: sticky + reachable (max-height + own scroll), compact specs/more */
+.hbuy{top:96px!important;padding:24px!important;border-radius:16px!important;
+ max-height:calc(100dvh - 112px)!important;overflow-y:auto!important;scrollbar-width:thin;box-sizing:border-box!important}
+.hbuy .hshow-eyebrow{margin-bottom:12px!important}
+html>body.hdoc-show[data-hdoc] .hbuy .price{font-size:36px!important;line-height:42px!important;margin:0 0 10px!important}
+html>body.hdoc-show[data-hdoc] .hbuy>p:not(.price):not(.hshow-eyebrow){font-size:15px!important;line-height:23px!important}
+.hbuy .hshop-currency{margin:4px 0 6px!important}
+.hbuy .hshop-currency button{height:36px!important;padding:0 12px!important;border-radius:10px!important}
+.hbuy-cta{height:44px!important;margin-top:10px!important;border-radius:12px!important}
+html>body.hdoc-show[data-hdoc] .hbuy-cta[disabled]{opacity:.75!important;border:1px dashed #3a3a42!important;background:transparent!important;color:#a9a9b3!important;cursor:not-allowed!important}
+.hbuy-note{font-size:12.5px!important;line-height:19px!important}
+.hbuy-specs{margin-top:22px!important}
+.hbuy-specs div{grid-template-columns:104px 1fr!important;padding:11px 0!important}
+.hbuy-specs dd{font-size:14px!important;line-height:20px!important}
+html>body.hdoc-show[data-hdoc] .hbuy-more-h{font-size:18px!important;margin:24px 0 10px!important}
+html>body.hdoc-show[data-hdoc] .hbuy-more-row{padding:10px!important;border-radius:12px!important;margin-bottom:8px!important;gap:12px!important}
+html>body.hdoc-show[data-hdoc] .hbuy-more-row img{width:64px!important}
+.hbuy-more-row strong{font-size:14px!important}.hbuy-more-row em{font-size:12.5px!important}
+/* tablet: sane caps, no overflow */
+@media(max-width:1100px){
+ html>body.hdoc-show[data-hdoc] main .hdetail{grid-template-columns:minmax(0,1fr) 380px!important;gap:36px!important}
+ html>body.hdoc-show[data-hdoc] main .hfaq-grid{grid-template-columns:300px minmax(0,1fr)!important;gap:40px!important;justify-content:start!important}
+ html>body.hdoc-show[data-hdoc] .hfaq-col{width:auto!important;max-width:none!important}
+ html>body.hdoc-show[data-hdoc] .hshop-card .hshop-media{height:210px!important}
+ html>body.hdoc-show[data-hdoc] main h1,html>body.hdoc-show[data-hdoc] .hshow-hero-detail h1{font-size:60px!important;line-height:66px!important}
+}
+/* mobile 390 */
+@media(max-width:760px){
+ html>body.hdoc-show[data-hdoc] main,html>body.hdoc-show[data-hdoc]>footer.hdoc-foot{width:calc(100% - 32px)!important}
+ html>body.hdoc-show[data-hdoc] .hshow-navwrap{width:min(358px,calc(100% - 32px))!important}
+ html>body.hdoc-show[data-hdoc] .hshow-nav{height:56px!important;max-width:358px!important}
+ .hshow-hero{padding:44px 0 32px!important}
+ html>body.hdoc-show[data-hdoc] main h1,html>body.hdoc-show[data-hdoc] .hshow-hero-detail h1{font-size:42px!important;line-height:47px!important;letter-spacing:-1.2px!important}
+ html>body.hdoc-show[data-hdoc] .hshow-sub{font-size:16px!important;line-height:25px!important}
+ html>body.hdoc-show[data-hdoc] .hlive-index{position:static!important;max-height:none!important;padding:16px!important;margin-bottom:28px!important}
+ .hshow-editor .hed-body{grid-template-columns:92px minmax(0,1fr)!important;min-height:0!important}
+ html>body.hdoc-show[data-hdoc] .hacc{padding:0 16px!important;min-height:68px!important}
+ html>body.hdoc-show[data-hdoc] .hacc button{min-height:66px!important;font-size:16.5px!important}
+ .hacc-num{width:22px}.hacc .panel{padding:0 0 20px 36px!important}
+ html>body.hdoc-show[data-hdoc] .hshop-search{flex:1 1 100%!important}
+ html>body.hdoc-show[data-hdoc] .hshop-search input{width:100%!important}
+ .hshow-filter button,.hshop-sort button,.hshop-currency button{height:38px!important;padding:0 12px!important;font-size:13px!important}
+ .hshop-card{margin-bottom:18px!important}
+ html>body.hdoc-show[data-hdoc] .hshop-card .hshop-media{height:176px!important;margin:0!important;width:100%!important}
+ .hshop-unsure{padding:22px!important}
+ .hshop-which,.hshop-before{margin-top:64px!important}
+ html>body.hdoc-show[data-hdoc] .hshop-which h2,html>body.hdoc-show[data-hdoc] .hshop-before h2{font-size:32px!important;line-height:38px!important}
+ /* detail mobile: title, price/CTA, gallery, rest */
+ html>body.hdoc-show[data-hdoc] main .hdetail{display:flex!important;flex-direction:column!important;gap:16px!important;margin-top:20px!important}
+ html>body.hdoc-show[data-hdoc] .hdetail-main,html>body.hdoc-show[data-hdoc] .hbuy{display:contents!important}
+ html>body.hdoc-show[data-hdoc] .hdetail-main>.hshow-hero-detail{order:1!important;padding:0!important}
+ html>body.hdoc-show[data-hdoc] .hbuy>.hshow-eyebrow{order:2!important;margin-bottom:0!important}
+ html>body.hdoc-show[data-hdoc] .hbuy>.price{order:3!important;margin-bottom:0!important}
+ html>body.hdoc-show[data-hdoc] .hbuy>.hshop-currency{order:4!important;margin:0!important}
+ html>body.hdoc-show[data-hdoc] .hbuy>p:not(.price):not(.hshow-eyebrow){order:5!important;margin:0!important}
+ html>body.hdoc-show[data-hdoc] .hbuy>.hbuy-cta{order:6!important;width:100%!important;margin-top:0!important;box-sizing:border-box!important}
+ html>body.hdoc-show[data-hdoc] .hdetail-main>.hgallery{order:7!important;margin-bottom:8px!important}
+ html>body.hdoc-show[data-hdoc] .hdetail-main>*{order:8}
+ html>body.hdoc-show[data-hdoc] .hbuy>.hbuy-specs{order:9!important;margin-top:8px!important}
+ html>body.hdoc-show[data-hdoc] .hbuy>.hbuy-more-h{order:10!important}
+ html>body.hdoc-show[data-hdoc] .hbuy>.hbuy-more-row{order:11!important}
+ html>body.hdoc-show[data-hdoc] .hgallery-thumbs{max-width:none!important;gap:8px!important}
+ .hshow-cta{padding:30px 22px!important}
+ html>body.hdoc-show[data-hdoc]>footer.hdoc-foot .hshow-cta h2{font-size:32px!important;line-height:38px!important}
+}
+
+/* coordinator: live editor decoration absolute, heading gap ref-like */
+@media(min-width:1101px){.hshow-hero{position:relative}.hshow-editor{position:absolute!important;right:0;top:8px;width:400px!important;max-width:400px!important;z-index:2}.hshow-hero .hshow-sub{max-width:640px}}
+@media(max-width:1100px){.hshow-editor{display:none!important}}

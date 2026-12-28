@@ -366,3 +366,100 @@ html>body.hdoc[data-hdoc="work"]:not(.hdoc-show) main .nrs-work-card[data-thumbn
 html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main .nrs-work-card-media.hdoc2-portrait-media picture,html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main .nrs-work-card-media.hdoc2-portrait-media img{background-color:transparent!important;background-image:none!important}
 html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .pv-demo .hdoc2-caption{display:flex!important;flex-wrap:wrap!important;align-items:center!important;gap:10px 18px!important}
 html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .pv-demo .pv-demo-play{flex:none!important;margin:0 0 0 auto!important}
+
+/* ===== Deep-compare C document fixes 2026-12-28 =====
+   One figure system (680 single / 548 paired in 1116 breakout / 1116 hero),
+   one H2 scale, blue only for true body links + blog titles, contact links
+   inline at body size, meta cards 270x86, footer shorter, privacy minimal. */
+/* --- inline links never block/huge (contact bug, guarded everywhere) --- */
+html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main p a,html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main li a{display:inline!important;width:auto!important;height:auto!important;min-height:0!important;padding:0!important;margin:0!important;font-size:inherit!important;line-height:inherit!important;letter-spacing:inherit!important;text-transform:none!important;vertical-align:baseline!important}
+html>body.hdoc.hdoc[data-hdoc="contact"]:not(.hdoc-show) main p,html>body.hdoc.hdoc[data-hdoc="contact"]:not(.hdoc-show) main li,html>body.hdoc.hdoc[data-hdoc="contact"]:not(.hdoc-show) main .agent-lead{font-size:17px!important;line-height:28px!important;color:#b5b5b5!important}
+html>body.hdoc.hdoc[data-hdoc="contact"]:not(.hdoc-show) main .agent-page-intro{font-size:19px!important;line-height:30px!important;color:#c9c9c9!important}
+html>body.hdoc.hdoc[data-hdoc="contact"]:not(.hdoc-show) main a:not(.chbtn){display:inline!important;font-size:inherit!important;line-height:inherit!important;color:#5b8cff!important;text-decoration:underline!important;text-underline-offset:3px!important}
+html>body.hdoc.hdoc[data-hdoc="contact"]:not(.hdoc-show) main a.chbtn{display:inline-flex!important;align-items:center!important;height:44px!important;padding:0 20px!important;border:1px solid #3a3a3a!important;border-radius:22px!important;color:#fff!important;text-decoration:none!important;font-size:15px!important;line-height:1!important;letter-spacing:0!important;text-transform:none!important}
+html>body.hdoc.hdoc[data-hdoc="contact"]:not(.hdoc-show) main .nrs-form-note{font-size:14px!important;line-height:22px!important;color:#8a8a94!important}
+/* --- projects: card frame exactly column width, no scaled/clipped img --- */
+html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main .nrs-work-card{width:100%!important;max-width:680px!important}
+html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main .nrs-work-card-media{width:100%!important;max-width:680px!important;aspect-ratio:680/425!important;overflow:hidden!important;margin:0!important}
+html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main .nrs-work-card-media img{width:100%!important;height:100%!important;object-fit:cover!important;object-position:center top!important;transform:none!important}
+html>body.hdoc.hdoc[data-hdoc="work"]:not(.hdoc-show) main .nrs-work-card[data-thumbnail="pihub"] .nrs-work-card-media img{transform:none!important}
+/* --- case hero earlier: tighter pre-image stack, meta 270x86 --- */
+html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main .agent-case-hero,html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main .nrs-case-hero,html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main .hero-section{padding-top:4px!important}
+html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main h1{margin:14px 0 14px!important}
+html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main .hdoc2-subtitle-p{font-size:19px!important;line-height:30px!important;color:#c9c9c9!important;margin:0 0 16px!important;max-width:680px!important}
+html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main .hdoc2-meta{margin-top:24px!important;margin-bottom:28px!important}
+html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main .hdoc2-meta-card{height:86px!important;min-height:86px!important;padding:14px 16px!important;overflow:hidden!important}
+html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main .hdoc2-meta-value{display:-webkit-box!important;-webkit-line-clamp:2!important;-webkit-box-orient:vertical!important;overflow:hidden!important;font-size:15px!important;line-height:21px!important}
+html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main .editorial-lead-screen{margin-top:0!important}
+html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main .editorial-lead-screen figure,html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main .case-hero-img-container{margin-top:0!important;margin-bottom:36px!important}
+/* --- figure system: 680 single, 548 paired, 1116 hero/demo --- */
+html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main p,html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main li,html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main blockquote{max-width:680px!important}
+html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main figure,html>body.hdoc.hdoc[data-hdoc="blog-post"]:not(.hdoc-show) main figure{width:100%!important;max-width:680px!important;margin:36px auto!important;margin-left:auto!important;margin-right:auto!important;box-sizing:border-box!important}
+html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main .editorial-lead-screen figure:not(.workspace-evidence-mobile),html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main .case-hero-img-container,html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main .pv-demo{width:min(1116px,calc(100vw - 40px))!important;max-width:1116px!important;margin-left:calc(50% - min(558px,calc(50vw - 20px)))!important;margin-right:0!important}
+html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main figure.workspace-evidence-mobile,html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main figure.ed-phone,html>body.hdoc.hdoc[data-hdoc="blog-post"]:not(.hdoc-show) main figure.hdoc2-phone{width:min(420px,100%)!important;max-width:420px!important;margin-left:auto!important;margin-right:auto!important}
+html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main .editorial-screen-sequence,html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ed-lead-trio{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:20px!important;width:min(1116px,calc(100vw - 40px))!important;max-width:1116px!important;margin:36px 0!important;margin-left:calc(50% - min(558px,calc(50vw - 20px)))!important;box-sizing:border-box!important}
+html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main .editorial-screen-sequence .editorial-screen-step,html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ed-lead-trio figure{min-width:0!important;width:100%!important;max-width:548px!important;margin:0!important}
+html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main .editorial-screen-sequence figure{width:100%!important;max-width:548px!important;margin:0!important}
+html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main .editorial-screen-sequence figure img,html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ed-lead-trio figure img{width:100%!important;height:auto!important;object-fit:contain!important}
+html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main section.ed-chapter .ed-screens>figure,html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ed-screens>figure.ed-fig{width:100%!important;max-width:680px!important;margin-left:auto!important;margin-right:auto!important}
+html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main section.ed-chapter .ed-screens>figure.workspace-evidence-mobile{max-width:420px!important}
+/* --- captions: one font/size, figure-width --- */
+html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main figcaption,html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main .hdoc2-caption,html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main .workspace-evidence-source{font-family:Geist,Inter,system-ui,sans-serif!important;font-size:13px!important;line-height:20px!important;font-weight:400!important;letter-spacing:0!important;text-transform:none!important;color:#8a8a94!important;text-align:left!important;width:100%!important;max-width:100%!important;margin-top:12px!important}
+html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main .workspace-evidence-source{margin-top:10px!important}
+/* --- blog index: covers fill 680x382, excerpt under title --- */
+html>body.hdoc.hdoc[data-hdoc="blog-index"]:not(.hdoc-show) main .workspace-blog-feature,html>body.hdoc.hdoc[data-hdoc="blog-index"]:not(.hdoc-show) main .workspace-story-grid{width:100%!important;max-width:680px!important;padding:0!important;margin:0!important}
+html>body.hdoc.hdoc[data-hdoc="blog-index"]:not(.hdoc-show) main .workspace-story-card{width:100%!important;max-width:680px!important;margin:0 0 60px!important}
+html>body.hdoc.hdoc[data-hdoc="blog-index"]:not(.hdoc-show) main .workspace-story-image{width:100%!important;max-width:680px!important;aspect-ratio:680/382!important;height:auto!important;margin:0!important;overflow:hidden!important;border-radius:12px!important}
+html>body.hdoc.hdoc[data-hdoc="blog-index"]:not(.hdoc-show) main .workspace-story-image img{width:100%!important;height:100%!important;object-fit:cover!important;object-position:center top!important;display:block!important}
+html>body.hdoc.hdoc[data-hdoc="blog-index"]:not(.hdoc-show) main .hdoc2-portrait-media img{object-fit:contain!important;object-position:center!important}
+html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main .hdoc2-excerpt{font-size:16px!important;line-height:26px!important;color:#b5b5b5!important;margin:10px 0 0!important;max-width:680px!important;text-decoration:none!important}
+/* --- blog article: hero cover 680x382, TOC plain links --- */
+html>body.hdoc.hdoc[data-hdoc="blog-post"]:not(.hdoc-show) main figure.hdoc2-article-hero{width:100%!important;max-width:680px!important;aspect-ratio:680/382!important;overflow:hidden!important;border-radius:12px!important;margin:32px auto 8px!important;background:#0a0a0b!important}
+html>body.hdoc.hdoc[data-hdoc="blog-post"]:not(.hdoc-show) main figure.hdoc2-article-hero img{width:100%!important;height:100%!important;object-fit:cover!important;object-position:center top!important;display:block!important;border-radius:12px!important}
+html>body.hdoc.hdoc[data-hdoc="blog-post"]:not(.hdoc-show) main .editorial-toc{padding:24px 28px!important;margin:32px 0 8px!important}
+html>body.hdoc.hdoc[data-hdoc="blog-post"]:not(.hdoc-show) main .editorial-toc li{margin:0 0 6px!important;font-size:15px!important;line-height:24px!important}
+html>body.hdoc.hdoc[data-hdoc="blog-post"]:not(.hdoc-show) main .editorial-toc a{display:inline!important;font-family:Geist,Inter,system-ui,sans-serif!important;font-size:15px!important;line-height:24px!important;letter-spacing:0!important;color:#b5b5b5!important;text-decoration:none!important}
+html>body.hdoc.hdoc[data-hdoc="blog-post"]:not(.hdoc-show) main .editorial-toc a:hover{color:#fff!important;text-decoration:underline!important;text-underline-offset:3px!important}
+/* --- H2 one scale (footer CTA + card titles excepted) --- */
+html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main h2{font-size:28px!important;line-height:35px!important;font-weight:600!important;letter-spacing:-.5px!important;color:#fff!important;margin:0 0 16px!important}
+html>body.hdoc.hdoc[data-hdoc="blog-post"]:not(.hdoc-show) main h2{border-top:1px solid #262626!important;padding-top:32px!important}
+html>body.hdoc.hdoc[data-hdoc="privacy"]:not(.hdoc-show) main h2{font-size:22px!important;line-height:30px!important}
+html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main .workspace-story-copy h2,html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main .workspace-story-copy h3{font-size:20px!important;line-height:28px!important;border-top:0!important;padding-top:0!important;margin:0!important}
+html>body.hdoc.hdoc[data-hdoc="blog-index"]:not(.hdoc-show) main .workspace-story-copy h2,html>body.hdoc.hdoc[data-hdoc="blog-index"]:not(.hdoc-show) main .workspace-story-copy h3{color:#5b8cff!important;text-decoration:underline!important;text-underline-offset:3px!important}
+html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main h3{font-size:20px!important;line-height:28px!important}
+html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main .nrs-work-card-copy h3{font-size:27px!important;line-height:34px!important}
+/* --- blue density: nav/footer/lists white, body links blue --- */
+html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main p a{color:#5b8cff!important;text-decoration:underline!important;text-underline-offset:3px!important}
+html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main li a{color:#fff!important;text-decoration:underline!important;text-underline-offset:3px!important}
+html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main li a:hover{color:#5b8cff!important}
+html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main .pv-related a,html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main .agent-service-actions a,html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main .agent-service-actions a .lb,html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main .agent-service-proof,html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main a.chbtn,html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main a.chbtn .lb{color:#fff!important}
+html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main .agent-service-actions a,html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main .agent-service-proof{text-decoration:underline!important;text-underline-offset:3px!important}
+html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main .agent-service-actions a:hover,html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main .agent-service-proof:hover,html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main .pv-related a:hover{color:#5b8cff!important}
+html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main .workspace-evidence-source a{color:#8a8a94!important;text-decoration:underline!important;text-underline-offset:3px!important;font-size:13px!important;line-height:20px!important}
+html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main .workspace-evidence-source a:hover{color:#fff!important}
+html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main figcaption a,html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main .hdoc2-caption a{color:#5b8cff!important;font-size:13px!important;line-height:20px!important}
+html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main .nrs-work-card-link{color:#5b8cff!important}
+html>body.hdoc.hdoc[data-hdoc]>footer.hdoc-foot .hdoc-more a{color:#fff!important;text-decoration:underline!important;text-underline-offset:3px!important}
+html>body.hdoc.hdoc[data-hdoc]>footer.hdoc-foot .hdoc-copy a{color:#8a8a94!important;text-decoration:none!important}
+html>body.hdoc.hdoc[data-hdoc]>footer.hdoc-foot .hdoc-copy a:hover{color:#fff!important}
+/* --- footer shorter; privacy minimal + updated date visible --- */
+html>body.hdoc.hdoc[data-hdoc]>footer.hdoc-foot{margin-top:64px!important;padding:44px 0 36px!important}
+html>body.hdoc.hdoc[data-hdoc]>footer.hdoc-foot h2{font-size:34px!important;line-height:40px!important;margin:0 0 12px!important}
+html>body.hdoc.hdoc[data-hdoc]>footer.hdoc-foot .hdoc-foot-sub{margin:0 0 24px!important}
+html>body.hdoc.hdoc[data-hdoc]>footer.hdoc-foot .hdoc-copy{margin-top:36px!important;padding-top:20px!important}
+html>body.hdoc.hdoc[data-hdoc="privacy"]>footer.hdoc-foot{margin-top:56px!important;padding:24px 0 32px!important}
+html>body.hdoc.hdoc[data-hdoc="privacy"]>footer.hdoc-foot h2,html>body.hdoc.hdoc[data-hdoc="privacy"]>footer.hdoc-foot .hdoc-foot-sub,html>body.hdoc.hdoc[data-hdoc="privacy"]>footer.hdoc-foot .hdoc-pills,html>body.hdoc.hdoc[data-hdoc="privacy"]>footer.hdoc-foot .hdoc-more{display:none!important}
+html>body.hdoc.hdoc[data-hdoc="privacy"]>footer.hdoc-foot .hdoc-copy{margin:0!important;padding-top:0!important;border-top:0!important}
+html>body.hdoc.hdoc[data-hdoc="privacy"]:not(.hdoc-show) main .hdoc2-updated{display:block!important;margin:14px 0 0!important}
+/* --- mobile: paired stacks, breakout = column, sticky CTA clearance --- */
+@media(max-width:759px){
+html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main .editorial-screen-sequence,html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ed-lead-trio{grid-template-columns:minmax(0,1fr)!important;width:100%!important;max-width:100%!important;margin-left:0!important;gap:32px!important}
+html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main .editorial-screen-sequence .editorial-screen-step,html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main .editorial-screen-sequence figure,html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ed-lead-trio figure{max-width:100%!important}
+html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main .editorial-lead-screen figure:not(.workspace-evidence-mobile),html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main .case-hero-img-container,html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main .pv-demo,html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main .hdoc2-meta{width:100%!important;max-width:100%!important;margin-left:0!important}
+html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main h2{font-size:24px!important;line-height:31px!important}
+html>body.hdoc.hdoc[data-hdoc="privacy"]:not(.hdoc-show) main h2{font-size:20px!important;line-height:28px!important}
+html>body.hdoc.hdoc[data-hdoc]>footer.hdoc-foot{margin-top:56px!important;padding:36px 0 32px!important}
+html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) .pv-sticky-cta{max-width:calc(100vw - 32px)!important;box-sizing:border-box!important;z-index:40!important}
+html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show):has(.pv-sticky-cta)>footer.hdoc-foot{padding-bottom:104px!important}
+}
+html>body.hdoc.hdoc[data-hdoc]:not(.hdoc-show) main .nrs-work-card-media.hdoc2-portrait-media img{object-fit:contain!important;object-position:center!important}

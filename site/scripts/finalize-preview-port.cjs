@@ -329,8 +329,8 @@ for (const page of pages) {
   /* Navbar dotted avatar + scripted chat assistant on every page
      (Hridoy Mita reference, 2026-12-28). */
   if (!html.includes('/assistant.css')) {
-    html = html.replace('</head>', '<link rel="stylesheet" href="/assistant.css?v=20261228n"></head>');
-    html = html.replace('</body>', '<script src="/assistant.js?v=20261228n" defer></script></body>');
+    html = html.replace('</head>', '<link rel="stylesheet" href="/assistant.css?v=20261228o"></head>');
+    html = html.replace('</body>', '<script src="/assistant.js?v=20261228o" defer></script></body>');
   }
   if (!html.includes('application/rss+xml')) html = html.replace('</head>', `${rssLink}</head>`);
   fs.mkdirSync(path.dirname(path.join(dist, page)), { recursive: true });

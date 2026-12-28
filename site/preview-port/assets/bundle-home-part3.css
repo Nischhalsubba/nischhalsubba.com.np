@@ -221,3 +221,78 @@ footer a,.editorial-toc a,.pv-related a,.pv-demo-open{display:inline-flex;align-
 .pv-404-cases a:hover{color:#0D99FF}
 @media(prefers-reduced-motion:reduce){.pv-avail i{animation:none}.pv-sticky-cta,.pv-cta-btn{transition:none}}
 
+/* deep homepage fix 2026-12-28b: geometry/chat inconsistencies vs reference.
+   Preview only; deviations kept (hero CTAs, credentials, no-price scope). */
+/* anchors land below fixed nav */
+html{scroll-padding-top:92px}
+section[id]{scroll-margin-top:92px}
+/* nav: hit areas + LET'S TALK 156x40 */
+@media(min-width:901px){
+ .tb{gap:4px}
+ .tb-t{width:44px;height:44px}
+ .tb-cluster{gap:10px}
+ .tb-cluster a{min-height:44px;padding:0 6px}
+ .tb a.btn.sm.isl-ct{width:156px;height:40px;min-height:40px;padding:0 14px;justify-content:center;flex:none}
+}
+/* eyebrow alignment: work matches centred section heads */
+.wk-hud .sec-label{justify-content:center}
+/* work scroll tighten: 1460vh -> 980vh, all 10 cases kept (progress is
+   normalised by wrap height in runtime) */
+#wk{height:980vh!important}
+/* tall-viewport whitespace caps */
+@media(min-width:761px){
+ .hero{--hh:min(max(700px,100svh),1080px);height:var(--hh)}
+ .testi .tv{min-height:min(100svh,1080px)}
+ footer{padding-top:48px}
+ .cp{min-height:min(100vh,1180px);padding-top:120px;padding-bottom:96px}
+}
+@media(min-width:1200px){
+ /* hero headline: canvas letters 250 -> ~380 tall, width stays ~1609@1920
+    (runtime fs is width-bound; scaleY about the 64% baseline) */
+ .hero #particles{transform:scaleY(1.52);transform-origin:50% 64%}
+ /* orbit ring 588 -> 623@1920 (79% of 789 portrait), recentred */
+ .hero .portrait .ring{width:79%;top:37%}
+ .hero .portrait .halo{width:79%;top:37%}
+ /* panels: Layers 237 / Design 242, edges x24, no Auto-select clip */
+ html body .hero .fgw{top:96px}
+ html body .hero .fgw.l{left:24px;width:237px}
+ html body .hero .fgw.r{right:24px;width:242px}
+ html body .hero .fgp{font-size:13px}
+ html body .hero .fg-row{height:26px}
+ html body .hero .fg-ft{flex-wrap:wrap;white-space:normal;font-size:11px;padding:9px 10px;gap:6px}
+ html body .hero .fg-ft .fg-tg{white-space:nowrap;flex:none}
+ /* tagline 392x78 at x~248@1920, mono 3 lines */
+ .hero .hero-bottom{max-width:none;padding-left:max(24px,12.9vw);padding-right:max(24px,3vw)}
+ .hero .hb-p{width:392px;max-width:392px;min-height:78px;font-family:var(--mono);font-size:12.5px;line-height:26px;letter-spacing:.05em}
+ /* hero CTAs relocated: right side above scroll cue, clear of tagline */
+ .hero .pv-hero-cta{position:absolute;right:max(24px,3vw);bottom:116px;justify-content:flex-end}
+}
+@media(min-width:1024px){
+ /* About column ~600, heading ~84@1920 */
+ .abx-l{width:calc(var(--u) * 450)}
+ .abx-c h3{font-size:max(calc(var(--u) * 63),34px)}
+ /* services H3 54-58, visual 504x504@1920 */
+ .sn-st h3{font-size:max(calc(var(--u) * 42),28px)}
+ .sn-ico{width:calc(var(--u) * 378);height:calc(var(--u) * 378)}
+ /* experience density: rows ~97 -> ~67, board height down, rows kept */
+ .dep-wrap{padding-top:calc(var(--u) * 44);padding-bottom:calc(var(--u) * 80)}
+ .dep-row{padding-block:calc(var(--u) * 9)}
+ .dep-row .fl i{width:max(calc(var(--u) * 21),15px);height:max(calc(var(--u) * 32),24px);font-size:max(calc(var(--u) * 18),13px)}
+ .dep-tick{margin-top:calc(var(--u) * 12);padding-block:8px}
+ /* credentials cards 430x225, visible H2 */
+ .tq-c{flex:0 0 430px!important;height:225px!important}
+ .testi .tv-head .h-decode{font-size:clamp(40px,3.6vw,58px)}
+ /* pricing cols 232/730/270 in 1336 panel, asset 232x78 */
+ .pr-ed{width:min(1336px,100%);grid-template-columns:232px 730px 270px;column-gap:52px;justify-content:center}
+ .pr-lib{padding-inline:0}
+ .pr-c{width:232px;max-width:100%;height:78px;min-height:78px}
+ /* contact dialog ~680x640, options 64 tall */
+ .sh-stage{width:min(680px,100%)}
+ .sh{min-height:640px}
+ .sh-opts{gap:12px}
+ .sh-optcard{min-height:64px;justify-content:center}
+ /* footer inset x250@1920, wordmark crop ~1800 wide */
+ footer .wrap{max-width:1420px}
+ .ft-nm{height:min(18vw,352px)}
+ .ft-nm::after{font-size:min(20.5vw,394px)}
+}

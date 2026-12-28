@@ -60,6 +60,10 @@
         var a = $('a', r);
         var on = !!a && a.getAttribute('href') === '#' + item.id;
         r.classList.toggle('is-active', on);
+        if (a) {
+          if (on) a.setAttribute('aria-current', 'true');
+          else a.removeAttribute('aria-current');
+        }
         if (on) activeRow = r;
       });
       /* Keep the active row inside the index list's own scroll box (it used
@@ -105,8 +109,20 @@
       liveItems.forEach(function (i) {
         i.style.display = (f === 'All industries' || i.getAttribute('data-hfilter-item') === f) ? '' : 'none';
       });
+      /* Index rows sync with the filter (Fintech -> the single piHub row),
+         renumbered to the visible position so NOW VIEWING 01/01 and the
+         highlighted row agree. hidden + inline display both set: bundle
+         rules must not resurrect filtered rows. */
+      var rowNo = 0;
       indexRows.forEach(function (r) {
-        r.style.display = (f === 'All industries' || r.getAttribute('data-live-index') === f) ? '' : 'none';
+        var show = (f === 'All industries' || r.getAttribute('data-live-index') === f);
+        r.hidden = !show;
+        r.style.display = show ? '' : 'none';
+        if (show) {
+          rowNo += 1;
+          var num = $('a span', r);
+          if (num) num.textContent = pad(rowNo);
+        }
       });
       var vis = visible();
       if (countEl) countEl.textContent = 'Showing ' + vis.length + ' of ' + liveItems.length + ' live entries';
@@ -213,7 +229,8 @@
     render();
   }
 
-  /* Currency toggle USD/NPR (kit prices) */
+  /* Currency toggle USD/NPR (ALL offers: kits Rs 6,499/5,199, mentoring
+     Rs 4,599, brand Rs 7,299/hr, product quoted in both) */
   var curBtns = $$('[data-currency]');
   if (curBtns.length) {
     var setCurrency = function (cur) {

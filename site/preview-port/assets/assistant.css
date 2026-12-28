@@ -141,3 +141,43 @@
 .nchat-contact-alt{margin:0;font-size:12.5px;color:#9a9aa4}
 .nchat-turnstile:empty{display:none}
 @media (max-width:640px){.nchat-contact{margin-left:0}}
+
+/* deep chat fix 2026-12-28b: lower panel, smaller orb, proactive pill */
+/* panel y+64: bottom-anchored like reference (was bottom:92 above orb) */
+.nchat{bottom:28px;height:min(640px,calc(100dvh - 56px))}
+/* orb 58 -> 46, presence dot subtle (no green) */
+.nchat-btn{width:46px;height:46px;right:22px;bottom:22px;
+  transition:transform .25s cubic-bezier(.34,1.4,.64,1),opacity .2s}
+.nchat-btn .nchat-presence{width:7px;height:7px;background:#ffb37a;
+  box-shadow:0 0 0 1.5px #0b0b0f}
+/* hide orb + pill while panel open */
+.nchat-btn.open,.nchat-pill.open{opacity:0;pointer-events:none;transform:scale(.8)}
+/* proactive pill: expands on hover/focus */
+.nchat-pill{position:fixed;right:80px;bottom:26px;z-index:90;display:flex;align-items:center;gap:8px;
+  max-width:230px;height:38px;padding:0 14px;border-radius:999px;cursor:pointer;
+  border:1px solid rgba(255,255,255,.16);background:rgba(16,16,20,.92);color:#f2f2f5;
+  font:500 13.5px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;
+  box-shadow:0 12px 32px rgba(0,0,0,.5);white-space:nowrap;overflow:hidden;
+  transition:max-width .35s cubic-bezier(.22,1,.36,1),opacity .2s,transform .25s}
+.nchat-pill .nchat-pill-sub{color:#9a9aa4;font-weight:400;opacity:0;transition:opacity .25s}
+.nchat-pill:hover,.nchat-pill:focus-visible{max-width:min(430px,calc(100vw - 96px))}
+.nchat-pill:hover .nchat-pill-sub,.nchat-pill:focus-visible .nchat-pill-sub{opacity:1}
+.nchat-pill:focus-visible{outline:1px solid rgba(160,190,255,.55);outline-offset:2px}
+/* chips ~34 tall */
+.nchat-chip{display:inline-flex;align-items:center;height:34px;padding:0 14px;font-size:13.5px}
+/* focus ring subtle, not hard blue */
+.nchat-btn:focus-visible,.nchat-iconbtn:focus-visible,.nchat-chip:focus-visible,
+.nchat-send:focus-visible{outline:1px solid rgba(160,190,255,.55);outline-offset:2px}
+.nchat-inputrow:focus-within{border-color:rgba(255,255,255,.3);
+  box-shadow:0 0 0 3px rgba(110,168,255,.12)}
+.nchat-contact input:focus,.nchat-contact select:focus,.nchat-contact textarea:focus{
+  border-color:rgba(255,255,255,.3);box-shadow:0 0 0 3px rgba(110,168,255,.12)}
+/* disclaimer one line */
+.nchat-foot{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.3}
+@media (max-width:640px){
+  .nchat{bottom:0;height:min(92dvh,720px)}
+  .nchat-btn{right:16px;bottom:16px;width:46px;height:46px}
+  .nchat-pill{right:72px;bottom:104px;max-width:calc(100vw - 88px);font-size:12px;padding:9px 12px}
+  .nchat-pill .nchat-pill-sub{display:none}
+}
+@media (prefers-reduced-motion:reduce){.nchat-pill{transition:none}}

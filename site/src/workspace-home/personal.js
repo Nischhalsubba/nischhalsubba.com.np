@@ -16,3 +16,41 @@ Maintenance: Keep assets under /workspace-home and verify behavior after edits.
   c.innerHTML='<blockquote>The résumé, minus the padding.</blockquote><p>Education, recognition and languages — full detail in the PDF and on the About page.</p><a class="resume-link" href="/assets/resume.pdf" target="_blank" rel="noopener">Read my full résumé ↗</a><a href="/about">About page ↗</a>';
   trk.append(c);}};
  move();new MutationObserver(move).observe(document.body,{childList:true,subtree:true});setTimeout(move,1500);})();
+
+
+/* deep homepage fix 2026-12-28b: plain-letter shortcuts as tooltips promise
+   (runtime requires Alt+key; after chat Esc focus sits on the orb button and
+   plain W did nothing). Skip while typing, with modifiers, or chat open. */
+(()=>{const KEYS={v:'top',a:'about',e:'exp',w:'work',s:'services',p:'process',t:'testi',r:'pricing',c:'contact'};
+ addEventListener('keydown',e=>{if(e.metaKey||e.ctrlKey||e.altKey||e.repeat)return;
+  const t=document.activeElement;
+  if(t&&(/input|textarea|select/i.test(t.tagName)||t.isContentEditable))return;
+  const panel=document.querySelector('.nchat');
+  if(panel&&!panel.hidden)return;
+  const id=KEYS[(e.key||'').toLowerCase()];if(!id)return;
+  const el=document.getElementById(id);if(!el)return;
+  e.preventDefault();
+  const top=el.getBoundingClientRect().top+scrollY-92;
+  scrollTo({top:Math.max(0,top),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});});
+ /* mobile menu numbering/order mirror (index.html already fixed; idempotent) */
+ const mp=document.getElementById('tbMp');
+ if(mp){const order=['#top','#about','#work','#exp','#services','#process','#testi','#pricing','#contact','/live','/shop'];
+  const links=[...mp.querySelectorAll('a')];
+  const tail=links.find(a=>a.classList.contains('tb-mp-ct'));
+  order.forEach((href,i)=>{const a=links.find(x=>x.getAttribute('href')===href&&x!==tail);
+   if(!a)return;const em=a.querySelector('em');if(em)em.textContent=String(i+1).padStart(2,'0');mp.append(a);});
+  if(tail)mp.append(tail);}})();
+
+/* coordinator: selection frame matches scaleY headline (runtime inline transform) */
+(()=>{const fix=()=>{const e=document.querySelector('.hero .fg-sel');if(!e||innerWidth<1200)return;
+ const w=parseFloat(e.style.width),h=parseFloat(e.style.height);
+ if(!(w>1400&&h>200&&h<300))return;
+ const m=/translate\(([\d.]+)px,\s*([\d.]+)px\)/.exec(e.style.transform||'');if(!m)return;
+ const nh=Math.round(h*1.52);e.style.height=nh+'px';
+ e.style.transform=`translate(${m[1]}px, ${Math.round(parseFloat(m[2])-(nh-h)*0.96)}px)`;
+ const em=e.querySelector('em');if(em)em.textContent=Math.round(w)+' × '+nh;
+ const fgH=document.getElementById('fgH'),fgY=document.getElementById('fgY');
+ if(fgH&&document.getElementById('fgN')?.textContent==='Nischhal'){fgH.textContent=nh;if(fgY)fgY.textContent=Math.round(parseFloat(m[2])-(nh-h)*0.96);}};
+ const start=()=>{const e=document.querySelector('.hero .fg-sel');if(!e)return;
+  new MutationObserver(()=>requestAnimationFrame(fix)).observe(e,{attributes:true,attributeFilter:['style']});fix();};
+ if(document.readyState==='loading')addEventListener('DOMContentLoaded',start);else start();})();
