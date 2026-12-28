@@ -397,9 +397,8 @@ html>body.hdoc-show[data-hdoc] .hlive-media.hdoc2-portrait-media{overflow:hidden
 html>body.hdoc-show[data-hdoc] .hlive-media.hdoc2-portrait-media::before{content:""!important;position:absolute!important;inset:-28px!important;background-image:var(--hdoc2-bg)!important;background-size:cover!important;background-position:center 20%!important;filter:blur(26px) brightness(.5) saturate(1.15)!important;transform:scale(1.12)!important;z-index:0!important}
 html>body.hdoc-show[data-hdoc] .hlive-media.hdoc2-portrait-media img{position:relative!important;z-index:1!important;object-fit:contain!important;object-position:center!important;background:transparent!important;border-color:transparent!important;filter:drop-shadow(0 18px 44px rgba(0,0,0,.55))!important}
 html>body.hdoc-show[data-hdoc] .hlive-media img{object-position:center top!important}
-/* piHub poster: top-heavy white UI zoomed to content, no 60% blank */
-html>body.hdoc-show[data-hdoc] #live-pihub .hlive-media{overflow:hidden!important}
-html>body.hdoc-show[data-hdoc] #live-pihub .hlive-media img{transform:scale(1.36)!important;transform-origin:16% 0!important}
+/* covers are pre-cropped 1600x1000 hero zooms (generate-live-covers.py):
+   no per-project transform/contain hacks, thumb == preview == card */
 /* hover overlay: buttons at bottom, headline stays readable */
 html>body.hdoc-show[data-hdoc] .hlive-overlay{align-items:flex-end!important;padding:0 28px 30px!important;background:linear-gradient(180deg,rgba(0,0,0,0) 42%,rgba(0,0,0,.62))!important;z-index:2!important}
 html>body.hdoc-show[data-hdoc] .hlive-overlay .hshow-btn{height:46px!important;box-shadow:0 14px 36px rgba(0,0,0,.45)!important}
