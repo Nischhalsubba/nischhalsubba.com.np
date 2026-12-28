@@ -1825,3 +1825,6 @@ html body footer .ft-resume{padding-top:5px}
 html body footer .ft-resume .uxcel-award-badges img{width:23px;height:23px}
 html body footer .ft-clk{font-size:38px}
 }
+
+/* exact Hridoy navbar cluster */
+.tb-cluster a{display:inline-flex;align-items:center;gap:6px;color:#E8E8EC;text-decoration:none;font-size:13px}.tb-cluster b{font-family:var(--mono);font-size:11px;color:#8A8A94;font-weight:500}.tb-dot{width:7px;height:7px;border-radius:50%;background:#22C55E;box-shadow:0 0 0 3px rgba(34,197,94,.18)}.tb-bag{width:16px;height:16px}.tb .isl-ct{font-family:var(--mono);letter-spacing:.08em;text-transform:uppercase}
