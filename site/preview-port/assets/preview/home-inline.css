@@ -97,8 +97,8 @@ section{position:relative;z-index:1}
 /* ================= HERO ================= */
 .hero{height:max(700px,100svh);overflow:hidden}
 #particles{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
-.portrait{position:absolute;left:50%;bottom:0;width:min(calc(820px * min(var(--zk),1.25)),96%,calc(100svh - 170px));aspect-ratio:1;z-index:1;transform:translateX(-50%)}
-.portrait .halo{position:absolute;left:50%;top:40%;width:70%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(61,107,255,.35),rgba(255,110,40,.12) 45%,transparent 70%);filter:blur(30px);opacity:0;transition:opacity 2s ease .6s}
+.portrait{position:absolute;left:50%;bottom:0;width:min(calc(700px * min(var(--zk),1.25)),96%,calc(100svh - 215px));aspect-ratio:1;z-index:1;transform:translateX(-50%)}
+.portrait .halo{position:absolute;left:50%;top:40%;width:70%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(61,107,255,.55),rgba(255,110,40,.28) 45%,transparent 70%);filter:blur(30px);opacity:0;transition:opacity 2s ease .6s}
 .hero.in .portrait .halo{opacity:1}
 .ring{position:absolute;left:50%;top:38%;width:78%;aspect-ratio:1;transform:translate(-50%,-50%);pointer-events:none;overflow:visible}
 .ring circle.l{fill:none;stroke:rgba(255,255,255,.22);stroke-width:1;stroke-dasharray:1900;stroke-dashoffset:1900;transition:stroke-dashoffset 2.6s cubic-bezier(.6,0,.2,1) .9s}
@@ -1390,7 +1390,7 @@ html{scrollbar-width:thin;scrollbar-color:rgba(13,153,255,.45) transparent}
   .pr .pr-card .pr-big{font-size:34px}
   .pr .pr-ul{gap:7px}
 }
-.pr-ed{--c:14px;position:relative;width:min(1240px,100%);margin:0 auto;zoom:var(--zk);display:grid;grid-template-columns:250px minmax(0,1fr) 300px;grid-template-rows:48px minmax(0,1fr);min-height:690px;overflow:hidden;
+.pr-ed{--c:14px;position:relative;width:min(1240px,100%);margin:0 auto;zoom:var(--zk);display:grid;grid-template-columns:216px minmax(0,1fr) 254px;grid-template-rows:48px minmax(0,1fr);min-height:690px;overflow:hidden;
   background:#0E0E12;clip-path:polygon(0 0,100% 0,100% calc(100% - var(--c)),calc(100% - var(--c)) 100%,0 100%);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
 .pr-ed::after{content:"";position:absolute;right:0;bottom:0;width:calc(var(--c) * 1.42);height:1px;background:rgba(255,255,255,.14);transform-origin:right;transform:rotate(-45deg) translateY(-.5px);pointer-events:none}
 .pr-bar{grid-column:1/-1;display:flex;align-items:center;gap:14px;padding:0 16px;border-bottom:1px solid rgba(255,255,255,.07);background:#141419;font-size:13px;min-width:0}
@@ -1694,3 +1694,116 @@ Maintenance: Keep assets under /workspace-home and verify behavior after edits.
 /* Keep tiny editor labels legible through palette changes and reduced-motion rendering. */
 #fgSelN,#fgSelS{background:#7cc6ff!important;color:#06101c!important}
 @media(prefers-reduced-motion:reduce){.fg-sel{transition:none!important}}
+/* ================= HOMEPAGE GEOMETRY vs hridoy.pro @1920 (2026-12-28) =================
+   Override layer appended last in this file. NOTE: preview-port/pages/index.html
+   carries a later inline "exact-geometry" <style> after the bundle <link>s, so
+   every rule below is prefixed html body (higher specificity) and uses
+   !important only where that inline block does. Fluid hero/work/wordmark sizes
+   are vw-proportional to the 1920 reference; fixed UI (nav, cards, scope
+   columns, contact options, footer cards) uses reference design px, scaled on
+   big displays by the existing --zk zoom (zk = clamp(min(vw/1440, vh/900),1,1.8)).
+   Kept deviations: hero CTAs, Blog nav item, credentials content, no-price
+   scope, mentoring card, 11 Elsewhere links. */
+
+/* ---- nav: 886x60 design px (was 903x56 @1440) ---- */
+html body .tb{width:min(886px,calc(100vw - 24px));height:60px;justify-content:space-between;gap:4px;padding:0 10px}
+html body .tb .tb-file{min-width:0;overflow:hidden}
+html body .tb .tb-cluster{gap:10px;font-size:12px}
+@media (max-width:640px){html body .tb{width:auto;height:56px}}
+
+/* ---- hero: headline canvas 1609/1920 = 83.8vw (was 941 @1440 = 65.6vw) ----
+   The dotted name is drawn by JS on #particles at 0.656*W; CSS scales the
+   canvas 0.838/0.656 = 1.278 about the baseline (64% height) as an interim.
+   Proper fix is JS (see handoff): 0.656 -> 0.838 in the hero build(), then
+   delete this transform. Single-line name height lands ~259 @1920, not the
+   reference 393 (two-line headline); not distorted to fake it. */
+@media (min-width:700px){
+  /* headline width fixed in JS: 0.656 -> 0.838 */
+  /* portrait 789/1920 = 41.09vw (592 @1440); orbit 623/789 = 79% of portrait */
+  html body .hero .portrait{width:min(41.09vw,96%,calc(100svh - 215px))}
+  html body .hero .portrait .ring{width:79%}
+  /* side panels: 40px inset @1920, clear of the wider headline */
+  html body .hero .fgw{top:104px}
+  html body .hero .fgw.l{left:max(24px,2.08vw)}
+  html body .hero .fgw.r{right:max(24px,2.08vw)}
+}
+/* tagline bottom-left, mono; CTAs kept centre/right */
+html body .hero .hero-bottom{padding-left:max(20px,2.08vw);padding-right:max(20px,2.08vw);padding-bottom:28px}
+html body .hero .hb-p{font-family:var(--mono);font-size:11px;letter-spacing:.08em;line-height:1.8;max-width:340px;text-transform:uppercase}
+
+/* ---- work: active card 816x510 @1920 (612 @1440), was 566 @1440 ----
+   Card size/camera are JS (FW=1200, FK=0.59); CSS scales the active frame
+   612/566 = 1.081 interim. Proper JS fix: FK 0.59 -> 0.638, delete this. */
+/* work card size fixed in JS: FK 0.59 -> 0.638 */
+/* counter/zoom pinned top-right inside the sticky pin; mono zoom pill */
+html body .wk .wk-hud{padding-left:max(20px,2.08vw);padding-right:max(20px,2.08vw)}
+html body .wk .wk-hud .cnt{position:absolute;top:0;right:max(20px,2.08vw);align-items:flex-end}
+html body .wk .wk-hud .zoom{font-family:var(--mono);letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:7px 12px}
+/* SEE ALL PROJECTS end pill: only existing element is #openIndex
+   ("All 10 projects ↗", hidden by the inline geometry block) — unhide + pill.
+   Relabel/reposition to the scroll end needs DOM/JS (see handoff). */
+html body .wk #openIndex{display:inline-flex!important;align-items:center;gap:8px;margin-top:16px;padding:11px 20px;border:1px solid rgba(255,255,255,.28);border-radius:999px;background:rgba(10,12,20,.55);color:#fff;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;pointer-events:auto;cursor:pointer}
+html body .wk #openIndex:hover{border-color:#0D99FF;color:#7CC6FF}
+
+/* ---- credentials: restore visible H2, cards 430x225 gap 24 ---- */
+html body .testi .tv-head .h-decode.ttl{display:block!important}
+html body .testi .tv-head{margin-bottom:16px}
+html body .testi .tv{padding-left:clamp(20px,2.08vw,40px);padding-right:clamp(20px,2.08vw,40px)}
+html body .testi .tq{--pad:clamp(20px,2.08vw,40px)}
+html body .testi .tq-trk{gap:24px;padding-top:12px;padding-bottom:24px}
+html body .testi .tq-c{flex:0 0 430px!important;width:430px;height:225px;min-height:225px!important;padding:20px!important;gap:12px!important;overflow:hidden}
+html body .testi .tq-c blockquote{font-size:16px!important;line-height:1.35!important}
+@media (max-width:760px){
+  html body .testi .tq-c{flex-basis:min(82vw,360px)!important;width:auto;height:auto;min-height:225px!important}
+}
+
+/* ---- scope: cols 232/730/270 (editor 1232), asset cards 232x78 ---- */
+@media (min-width:1024px){
+  html body .pricing .pr-ed{width:min(1232px,100%);grid-template-columns:232px minmax(0,1fr) 270px}
+  html body .pricing .pr-lib{padding-left:0;padding-right:0}
+  html body .pricing .pr-lib .pr-h,html body .pricing .pr-lib .pr-hint{padding-left:14px;padding-right:14px}
+}
+html body .pricing .pr-c{height:78px;padding:10px 12px}
+/* empty state as a dashed chip box (inline block had stripped its border) */
+html body .pricing .pr-empty{border:1.5px dashed rgba(124,198,255,.45)!important;background:rgba(13,153,255,.04)!important;border-radius:8px;padding:20px 24px}
+html body .pricing .pr-gets span{border:1px dashed rgba(255,255,255,.22);background:none}
+
+/* ---- contact: ghost/solid H2, option cards 205x64 ---- */
+html body .cta .cp-ttl{font-size:clamp(40px,5vw,96px)}
+html body .cta .cp-ttl .dim{color:transparent;-webkit-text-stroke:1px #8E8E97}
+html body .cta .sh-stage{width:min(675px,100%)}
+html body .cta .sh-opts{gap:10px}
+html body .cta .sh-optcard{height:64px;padding:10px 14px;justify-content:center;border-radius:10px}
+@media (max-width:760px){html body .cta .sh-optcard{height:auto;min-height:64px}}
+
+/* ---- footer: cards h232, wordmark ~1800 @1920 cropped at the bottom ---- */
+html body footer .ft-c{height:232px;min-height:232px}
+@media (max-width:760px){html body footer .ft-c{height:auto;min-height:0}}
+html body footer{padding-bottom:0;overflow:hidden}
+html body footer .ft-rule{margin-top:32px}
+html body footer .ft-meta{justify-content:space-between;align-items:center;gap:12px;margin-top:12px;font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+html body footer .ft-nm{overflow:hidden;height:13.1vw;margin-top:8px}
+html body footer .ft-name{display:block;width:min(1800px,93.75vw);height:16.6vw!important;margin:0 auto}
+/* extra bottom nav below the wordmark: removed (links live in footer/meta) */
+html body .workspace-site-links{display:none!important}
+
+/* hero layering/panels fix 2026-12-28: portrait occludes dotted headline, panels readable */
+html body .hero #particles{z-index:0}
+html body .hero .portrait{z-index:2;width:min(41.09vw,96%,calc(100svh - 215px))}
+html body .hero .portrait .halo,html body .hero .portrait .ring{z-index:0}
+html body .hero .portrait .photo{position:absolute;inset:0;z-index:2}
+html body .hero .portrait .photo img{opacity:1}
+html body .hero .fgw{z-index:6;top:clamp(170px,26vh,262px);width:188px;animation:fgFallback .8s ease 3.2s forwards}
+html body .hero .fgw.l{left:max(24px,2.08vw)}
+html body .hero .fgw.r{right:max(24px,2.08vw);width:196px}
+@keyframes fgFallback{to{opacity:1;transform:none}}
+html body .hero .fgp{background:linear-gradient(180deg,rgba(17,21,36,.97),rgba(9,12,22,.97));color:#C9C9D2;font-size:12.5px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.12),0 24px 60px rgba(0,0,0,.55)}
+html body .hero .fg-row{height:27px;color:#B9B9C4;animation:fgFallback .6s ease calc(3.4s + var(--i,0)*70ms) forwards}
+html body .hero .fg-row.on{color:#fff;background:linear-gradient(90deg,rgba(13,153,255,.34),rgba(13,153,255,.10))}
+html body .hero .fg-tab{color:#9A9AA6}html body .hero .fg-tab.on{color:#fff}
+html body .hero .fg-sec .fg-section-label{color:#fff}
+html body .hero .fg-ft{flex-wrap:nowrap;white-space:nowrap;font-size:9.5px;padding:9px 8px;gap:5px}
+html body .hero .fg-tg{white-space:nowrap}
+@media(max-width:1199px){html body .hero .fgw{display:none}}
+@media(max-width:699px){html body .hero .portrait{width:min(118vw,60svh)}}
+

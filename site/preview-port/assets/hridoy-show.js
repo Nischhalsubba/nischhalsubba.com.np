@@ -1,0 +1,163 @@
+/* Showcase interactions: live rail, FAQ accordion, shop search/filter/sort, gallery.
+   Loaded after hridoy-doc.js. Accordion buttons are nested in h3 so the doc
+   sheet's .hacc>button handler never binds; this file owns single-open. */
+(function () {
+  'use strict';
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+
+  /* FAQ accordion: single-open across all topics */
+  var accs = $$('.hacc');
+  accs.forEach(function (item) {
+    var btn = $('button', item), sign = $('.sign', item);
+    if (!btn) return;
+    btn.addEventListener('click', function () {
+      var willOpen = !item.classList.contains('open');
+      accs.forEach(function (x) {
+        x.classList.remove('open');
+        var b = $('button', x), s = $('.sign', x);
+        if (b) b.setAttribute('aria-expanded', 'false');
+        if (s) s.textContent = '+';
+      });
+      if (willOpen) {
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+        if (sign) sign.textContent = '×';
+      }
+    });
+  });
+  /* FAQ topic rail scrollspy */
+  var topicLinks = $$('[data-faq-topic]');
+  if (topicLinks.length && 'IntersectionObserver' in window) {
+    var byId = {};
+    topicLinks.forEach(function (a) { byId[a.getAttribute('href').slice(1)] = a; });
+    var io2 = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        topicLinks.forEach(function (a) { a.classList.remove('is-active'); });
+        if (byId[e.target.id]) byId[e.target.id].classList.add('is-active');
+      });
+    }, { rootMargin: '-30% 0px -60% 0px' });
+    $$('.hfaq-group').forEach(function (g) { io2.observe(g); });
+  }
+
+  /* LIVE rail: filter, scrollspy, prev/next, progress */
+  var liveItems = $$('[data-live-item]');
+  if (liveItems.length) {
+    var nowEl = $('[data-live-now]'), totalEl = $('[data-live-total]'),
+        thumbEl = $('[data-live-thumb]'), progEl = $('[data-live-progress]'),
+        countEl = $('[data-live-count]'), filterEl = $('[data-live-filter]'),
+        indexRows = $$('[data-live-index]'), current = liveItems[0];
+    var visible = function () { return liveItems.filter(function (i) { return i.style.display !== 'none'; }); };
+    var pad = function (n) { return (n < 10 ? '0' : '') + n; };
+    function setCurrent(item) {
+      var vis = visible(), idx = vis.indexOf(item);
+      if (idx < 0) return;
+      current = item;
+      liveItems.forEach(function (i) { i.classList.toggle('is-active', i === item); });
+      indexRows.forEach(function (r) {
+        var a = $('a', r);
+        r.classList.toggle('is-active', !!a && a.getAttribute('href') === '#' + item.id);
+      });
+      if (nowEl) nowEl.textContent = pad(idx + 1);
+      if (totalEl) totalEl.textContent = '/ ' + pad(vis.length);
+      if (thumbEl) thumbEl.src = item.getAttribute('data-img');
+      if (progEl) {
+        progEl.innerHTML = vis.map(function (_, i) {
+          return '<span class="' + (i < idx ? 'done' : i === idx ? 'on' : '') + '"></span>';
+        }).join('');
+      }
+    }
+    function applyFilter() {
+      var f = filterEl ? filterEl.value : 'All industries';
+      liveItems.forEach(function (i) {
+        i.style.display = (f === 'All industries' || i.getAttribute('data-hfilter-item') === f) ? '' : 'none';
+      });
+      indexRows.forEach(function (r) {
+        r.style.display = (f === 'All industries' || r.getAttribute('data-live-index') === f) ? '' : 'none';
+      });
+      var vis = visible();
+      if (countEl) countEl.textContent = 'Showing ' + vis.length + ' of ' + liveItems.length + ' live entries';
+      if (vis.length) setCurrent(vis[0]);
+    }
+    if (filterEl) filterEl.addEventListener('change', applyFilter);
+    function step(dir) {
+      var vis = visible(), idx = vis.indexOf(current);
+      var next = vis[(idx + dir + vis.length) % vis.length];
+      if (next) next.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+    var prev = $('[data-live-prev]'), nextB = $('[data-live-next]');
+    if (prev) prev.addEventListener('click', function () { step(-1); });
+    if (nextB) nextB.addEventListener('click', function () { step(1); });
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (es) {
+        es.forEach(function (e) { if (e.isIntersecting) setCurrent(e.target); });
+      }, { rootMargin: '-35% 0px -55% 0px' });
+      liveItems.forEach(function (i) { io.observe(i); });
+    }
+    applyFilter();
+  }
+
+  /* SHOP search / price-band filter / sort */
+  var cards = $$('[data-shop-card]');
+  if (cards.length) {
+    var search = $('[data-shop-search]'), count = $('[data-shop-count]'),
+        empty = $('[data-shop-empty]'), grid = $('[data-shop-grid]'),
+        band = 'all', sort = 'featured', offers = cards.filter(function (c) { return c.hasAttribute('data-band'); });
+    var order = offers.slice();
+    function render() {
+      var q = search ? search.value.trim().toLowerCase() : '';
+      var shown = offers.filter(function (c) {
+        return (band === 'all' || c.getAttribute('data-band') === band) &&
+               (!q || c.getAttribute('data-search').toLowerCase().indexOf(q) > -1);
+      });
+      if (sort === 'price') shown.sort(function (a, b) { return +a.getAttribute('data-price') - +b.getAttribute('data-price'); });
+      if (sort === 'name') shown.sort(function (a, b) { return a.getAttribute('data-title').localeCompare(b.getAttribute('data-title')); });
+      if (sort === 'featured') shown.sort(function (a, b) { return order.indexOf(a) - order.indexOf(b); });
+      offers.forEach(function (c) { c.style.display = shown.indexOf(c) > -1 ? '' : 'none'; });
+      shown.forEach(function (c) { grid.appendChild(c); });
+      var unsure = $('.hshop-unsure');
+      if (unsure) { unsure.style.display = shown.length ? '' : 'none'; grid.appendChild(unsure); }
+      if (count) count.textContent = 'Showing ' + shown.length + ' of ' + offers.length + ' offers';
+      if (empty) empty.hidden = shown.length > 0;
+    }
+    if (search) search.addEventListener('input', render);
+    $$('[data-shop-filter]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        band = b.getAttribute('data-shop-filter');
+        $$('[data-shop-filter]').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+        render();
+      });
+    });
+    $$('[data-shop-sort]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        sort = b.getAttribute('data-shop-sort');
+        $$('[data-shop-sort]').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+        render();
+      });
+    });
+    var reset = $('[data-shop-reset]');
+    if (reset) reset.addEventListener('click', function () {
+      if (search) search.value = '';
+      band = 'all';
+      $$('[data-shop-filter]').forEach(function (x) { x.setAttribute('aria-pressed', x.getAttribute('data-shop-filter') === 'all' ? 'true' : 'false'); });
+      render();
+    });
+    render();
+  }
+
+  /* Detail gallery */
+  var main = $('[data-gallery-main]');
+  if (main) {
+    var caption = $('[data-gallery-caption]');
+    $$('[data-gallery-thumb]').forEach(function (t) {
+      t.addEventListener('click', function () {
+        var img = $('img', t);
+        if (!img) return;
+        main.src = img.src; main.alt = img.alt;
+        if (caption) caption.textContent = img.alt;
+        $$('[data-gallery-thumb]').forEach(function (x) { x.setAttribute('aria-pressed', x === t ? 'true' : 'false'); });
+      });
+    });
+  }
+})();

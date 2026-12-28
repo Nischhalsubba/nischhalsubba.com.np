@@ -150,7 +150,7 @@ workspaceAfterFirstPaint(/** Callback contract: Initialize scenes in ordered gro
     c.font = '800 100px Geist, system-ui, sans-serif';
     const ws100 = word.map(ch => c.measureText(ch).width), sum100 = ws100.reduce((a, b) => a + b, 0);
     const unit = sum100 / 100 + SP * (word.length - 1);
-    const fs = Math.min((W * 0.985) / unit, H * 0.46);
+    const fs = Math.min((W * (W < 700 ? 0.92 : 0.838)) / unit, H * 0.46);
     c.font = '800 ' + (fs * d) + 'px Geist, system-ui, sans-serif';
     c.textAlign = 'left'; c.fillStyle = '#fff';
     const mobile = W < 700;
@@ -799,14 +799,14 @@ workspaceAfterFirstPaint(/** Callback contract: Initialize scenes in ordered gro
       // Apple-style hand-over: the black canvas and its diodes fade up as the section arrives and fade away as it leaves
       const inV = Math.min(clamp((vh - rTop) / (vh * .9)), clamp(rBottom / (vh * .9))).toFixed(3);
       if (inV !== lastIn) { lastIn = inV; pin.style.setProperty('--in', inV); }
-      const top = Math.max(geo.navB + 46, mob ? 112 : 120), bot = mob ? 92 : 84, pad = mob ? 16 : 60, FK = canHover && !mob ? .78 : 1;
+      const top = Math.max(geo.navB + 46, mob ? 112 : 120), bot = mob ? 92 : 84, pad = mob ? 16 : 60, FK = canHover && !mob ? .638 : .78;
       const n = W.length, seg = 1 / n, k = Math.min(n - 1, Math.floor(p / seg)), local = clamp((p - k * seg) / seg);
       const from = k === 0 ? fit(view(0), top + 40, bot, pad, .62) : fit(view(k - 1), top, bot, pad, FK), to = fit(view(k), top, bot, pad, FK), m = clamp(local / .45), e = ease(m), hop = k === 0 ? 0 : Math.sin(Math.PI * m) * .16;
       const s0 = lerp(from.s, to.s, e), cam = { s: s0 * (1 - hop), x: lerp(from.x, to.x, e), y: lerp(from.y, to.y, e) };
       if (hop > 0) { const cx = vw / 2, cy = geo.pinH / 2; cam.x = cx - (cx - cam.x) * (cam.s / s0); cam.y = cy - (cy - cam.y) * (cam.s / s0); }
       const tf = `translate(${cam.x.toFixed(2)}px,${cam.y.toFixed(2)}px) scale(${cam.s.toFixed(5)})`;
       if (tf !== lastTf) { lastTf = tf; world.style.transform = tf; }
-      const zoom = Math.round(cam.s / to.s * 100) + '%';
+      const zoom = Math.round(cam.s / to.s * 75) + '%';
       if (zoom !== lastZoom) { lastZoom = zoom; zoomEl.textContent = zoom; }
       const go = p > .04;
       if (go !== lastGo) { lastGo = go; hud.classList.toggle('go', go); }
@@ -1274,7 +1274,7 @@ workspaceAfterFirstPaint(/** Callback contract: Initialize scenes in ordered gro
   /* ---- About: your scroll is the pen. Three short chapters roll in as each third of the N is drawn ---- */
   (() => {
     const wrap = $('#abx'), ch = $('#abCh'), glow = $('#abGlow');
-    const CH = CMS('about', [{"t": "01 — Who", "h": ["Product designer.", "Systems thinker."], "p": "I’m <b>Nischhal Raj Subba</b>, a <b>Freelance Lead Product Designer</b>. For <b>7+ years</b>, I’ve designed enterprise SaaS, native mobile apps, fintech and Web3 products.", "f": ["7+ years", "Product ↔ code"]}, {"t": "02 — How", "h": ["Make complexity", "feel clear."], "p": "I turn product logic into <b>clear flows</b>, <b>explicit states</b> and <b>reusable systems</b>, from discovery to implementation QA.", "f": ["Figma · Enterprise design systems", "Research → handoff"]}, {"t": "03 — Where", "h": ["Nepal.", "Working remotely."], "p": "Based in <b>Nepal</b>, available for <b>freelance lead product design</b> and selected collaborations across complex web and mobile products.", "f": ["UTC+05:45", "Remote-friendly"]}]);
+    const CH = CMS('about', [{"t": "01 · Who", "h": ["Product designer.", "Systems thinker."], "p": "I’m <b>Nischhal Raj Subba</b>, <b>Freelance Lead Product Designer</b> — 7+ years across SaaS, fintech &amp; Web3.", "f": ["7+ years", "Product ↔ code"]}, {"t": "02 · How", "h": ["Make complexity", "feel clear."], "p": "<b>Clear flows</b>, <b>explicit states</b>, <b>reusable systems</b> — discovery to implementation QA.", "f": ["Figma · Enterprise design systems", "Research → handoff"]}, {"t": "03 · Where", "h": ["Nepal.", "Working remotely."], "p": "Based in <b>Nepal</b>, available for <b>freelance lead product design</b>, remote worldwide.", "f": ["UTC+05:45", "Remote-friendly"]}]);
     const words = html => html.match(/<b>.*?<\/b>\S*|\S+/g).map((w, i) => `<span class="w" style="transition-delay:${200 + i * 22}ms">${w}</span>`).join(' ');
     ch.innerHTML = CH.map(c => `<div class="abx-c"><span class="mono tag">${c.t}</span><h3>${c.h.map(l => `<span class="ln"><span>${l}</span></span>`).join('')}</h3><p class="body">${words(c.p)}</p><div class="facts">${c.f.map((x, j) => `<span class="pillchip" style="transition-delay:${450 + j * 90}ms">${x}</span>`).join('')}</div></div>`).join('');
     const cs = $$('.abx-c', ch);
@@ -1761,7 +1761,7 @@ workspaceAfterFirstPaint(/** Callback contract: Initialize scenes in ordered gro
     const lib = $('#prLib'), drop = $('#prDrop'), ins = $('#prIns'), slot = $('.pr-slot', drop), tot = $('#prTot'), goB = $('#prGo');
     const added = []; let sel = null, touched = false;
     const roll = to => { tot.textContent = added.length ? 'Custom quote' : 'Select a service'; tot.dataset.v = to; return;  if (reduce) { tot.textContent = money(to); tot.dataset.v = to; return; } const from = +(tot.dataset.v || 0), t0 = performance.now(); tot.dataset.v = to; (function f(n) { const k = Math.min(1, (n - t0) / 650), e = 1 - Math.pow(1 - k, 3); tot.textContent = money(from + (to - from) * e); if (k < 1) requestAnimationFrame(f); })(t0); };
-    lib.innerHTML = S.map((s, i) => `<div class="pr-c" data-i="${i}" style="--k:${s.k}" role="button" tabindex="0" aria-describedby="prHint"><span class="pr-th">${IC[s.ic]}</span><span class="pr-tx"><b>${s.sh}</b><small>${money(s.p)} · Scope-dependent</small><small>${s.inc.length} deliverables</small></span>${GRIP}</div>`).join('');
+    lib.innerHTML = S.map((s, i) => `<div class="pr-c" data-i="${i}" style="--k:${s.k}" role="button" tabindex="0" aria-describedby="prHint"><span class="pr-th">${IC[s.ic]}</span><span class="pr-tx"><b>${s.sh}</b><small>${money(s.p)} · Scope-dependent</small><small>${s.inc.length} deliverables</small></span><span class="pr-plus" aria-hidden="true">+</span></div>`).join('');
     const cards = $$('.pr-c', lib);
     const inspect = (i, anim) => { sel = i;
       if (i == null) { ins.innerHTML = `<h3 class="pr-h"><b>Inspector</b><span>Nothing selected</span></h3><div class="pr-none"><span class="pr-ni">${CUR}</span><b>Select a service</b><p>Click any service in Assets to see what’s included, the timeline and what you receive.</p><ol class="pr-steps"><li><em>01</em>Drag services into your project</li><li><em>02</em>Check what each one includes</li><li><em>03</em>Share it with Nischhal for a scoping discussion</li></ol></div>`; cards.forEach(c => c.classList.remove('pr-on')); return; }
@@ -1816,7 +1816,7 @@ workspaceAfterFirstPaint(/** Callback contract: Initialize scenes in ordered gro
           removeEventListener('pointermove', move); removeEventListener('pointerup', end); removeEventListener('pointercancel', end); removeEventListener('touchmove', block);
           if (raf) cancelAnimationFrame(raf);
           c.classList.remove('lift'); document.documentElement.classList.remove('pr-dragging'); drop.classList.remove('armed', 'over');
-          if (!moving) { if (matchMedia('(hover: none)').matches) add(i); else inspect(i, true); return; }   // tap adds on touch screens, a click opens the Inspector
+          if (!moving) { add(i); return; }   // tap adds on touch screens, a click opens the Inspector
           const el = ev.type === 'pointerup' && inside(ev.clientX, ev.clientY) ? add(i) : null;
           if (reduce) g.remove(); else land(g, el || c);
         };
@@ -1824,7 +1824,7 @@ workspaceAfterFirstPaint(/** Callback contract: Initialize scenes in ordered gro
         addEventListener('touchmove', block, { passive: false });
       });
     });
-    if (matchMedia('(hover: none)').matches) $('#prHint').textContent = 'Tap a service to add it, or drag it into your project.';
+    if (matchMedia('(hover: none)').matches) $('#prHint').textContent = 'Press + or drag a service here.';
     update();
 
     // entrance: the file opens, then Nischhal's cursor shows the drag once (out to the project and back); nothing is added for the visitor
@@ -1882,12 +1882,12 @@ workspaceAfterFirstPaint(/** Callback contract: Initialize scenes in ordered gro
 
   /* ---------- nav + ring ---------- */
   const pill = $('#pill'), ring = $('#ring');
-  const NAV_ORDER = ['top', 'about', 'exp', 'work', 'services', 'process', 'testi', 'pricing', 'contact']; let navAct;
+  const NAV_ORDER = ['top', 'about', 'work', 'exp', 'services', 'process', 'testi', 'pricing', 'contact']; let navAct;
   let navDirty = true, navLastY = NaN, navLastWidth = 0, navLastHeight = 0;
   const navLayoutObserver = new ResizeObserver(() => { navDirty = true; });
   NAV_ORDER.forEach(id => { const section = document.getElementById(id); if (section) navLayoutObserver.observe(section); });
   if (document.fonts) document.fonts.ready.then(() => { navDirty = true; });
-  const ISL = [["top", "Home", "01"], ["about", "About", "02"], ["exp", "Experience", "03"], ["work", "Work", "04"], ["services", "Services", "05"], ["process", "Process", "06"], ["testi", "Credentials", "07"], ["pricing", "Project scope", "08"], ["contact", "Contact", "09"]];
+  const ISL = [["top", "Home", "01"], ["about", "About", "02"], ["work", "Work", "03"], ["exp", "Experience", "04"], ["services", "Services", "05"], ["process", "Process", "06"], ["testi", "Credentials", "07"], ["pricing", "Project scope", "08"], ["contact", "Contact", "09"]];
   $('#islNow').innerHTML = ISL.map(([, n, k]) => `<span><em>${k}</em>${n}</span>`).join('');
   pill._fr = $('svg.fr', pill); chSize(pill); chRO.observe(pill);
   addEventListener('resize', () => { navAct = null; });
@@ -1920,7 +1920,7 @@ workspaceAfterFirstPaint(/** Callback contract: Initialize scenes in ordered gro
     if (pV !== navLastP) { navLastP = pV; ring.style.strokeDashoffset = 282.7 * (1 - p); pill.style.setProperty('--p', pV); }
     // sheets stack, so the current section is the last one whose top has reached the middle of the screen
     let cur = 'top';
-    NAV_ORDER.forEach((id, i) => { if (navTops[i] - y <= innerHeight * .45) cur = id; });
+    NAV_ORDER.forEach((id, i) => { if (navTops[i] - y <= innerHeight * .6) cur = id; });
     if (cur !== navAct) {
       navAct = cur; const ci = ISL.findIndex(x => x[0] === cur);
       $$('#islNow span').forEach((sp, k) => { sp.style.transform = `translateY(${(k - ci) * 100}%)`; sp.style.opacity = k === ci ? 1 : 0; });

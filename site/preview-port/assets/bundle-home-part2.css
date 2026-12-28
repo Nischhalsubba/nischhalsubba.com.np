@@ -407,7 +407,7 @@ html{scrollbar-width:thin;scrollbar-color:rgba(13,153,255,.45) transparent}
   .pr .pr-card .pr-big{font-size:34px}
   .pr .pr-ul{gap:7px}
 }
-.pr-ed{--c:14px;position:relative;width:min(1240px,100%);margin:0 auto;zoom:var(--zk);display:grid;grid-template-columns:250px minmax(0,1fr) 300px;grid-template-rows:48px minmax(0,1fr);min-height:690px;overflow:hidden;
+.pr-ed{--c:14px;position:relative;width:min(1240px,100%);margin:0 auto;zoom:var(--zk);display:grid;grid-template-columns:216px minmax(0,1fr) 254px;grid-template-rows:48px minmax(0,1fr);min-height:690px;overflow:hidden;
   background:#0E0E12;clip-path:polygon(0 0,100% 0,100% calc(100% - var(--c)),calc(100% - var(--c)) 100%,0 100%);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
 .pr-ed::after{content:"";position:absolute;right:0;bottom:0;width:calc(var(--c) * 1.42);height:1px;background:rgba(255,255,255,.14);transform-origin:right;transform:rotate(-45deg) translateY(-.5px);pointer-events:none}
 .pr-bar{grid-column:1/-1;display:flex;align-items:center;gap:14px;padding:0 16px;border-bottom:1px solid rgba(255,255,255,.07);background:#141419;font-size:13px;min-width:0}

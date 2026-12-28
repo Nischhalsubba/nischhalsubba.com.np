@@ -45,7 +45,7 @@ const pages = [];
   }
 })(path.join(src, 'pages'), '');
 const sitemapPages = pages.filter(p => p !== '404.html');
-if (sitemapPages.length !== 55) throw new Error(`preview-port: expected 55 sitemap pages, found ${sitemapPages.length}`);
+if (sitemapPages.length !== 61) throw new Error(`preview-port: expected 61 sitemap pages, found ${sitemapPages.length}`);
 const headers = fs.readFileSync(path.join(root, 'src/discovery/_headers'), 'utf8');
 const frameSrc = headers.match(/frame-src ([^;]+);/)?.[1] || '';
 
@@ -255,6 +255,51 @@ function applyAvif(html) {
     return `<picture style="display:contents"><source type="image/avif" srcset="${avifSet}"${sizesAttr}><source type="image/webp" srcset="${webpSet}"${sizesAttr}>${tag}</picture>`;
   });
 }
+
+/* Hridoy exact inner clone (2026-12-28): document transform for every
+   inner page. Homepage untouched. Injects back-pill header + document
+   footer + hridoy-doc.css/js; CSS hides showcase chrome/extras. */
+function hdocTemplate(page){
+  if(page==='projects.html')return['work','CASE STUDIES'];
+  if(page.startsWith('project-'))return['case','CASE STUDY'];
+  if(page==='blog/index.html')return['blog-index','WRITING'];
+  if(page.startsWith('blog/'))return['blog-post','WRITING'];
+  if(page==='privacy.html')return['privacy','PRIVACY'];
+  if(page==='about.html')return['about','ABOUT'];
+  if(page==='contact.html')return['contact','CONTACT'];
+  if(page==='services.html')return['services','SERVICES'];
+  return['landing','PRODUCT DESIGN'];
+}
+function applyHdoc(html,page){
+  if(page==='index.html')return html;
+  const ready=html.includes('data-hdoc-ready');
+  const [kind,label]=hdocTemplate(page);
+  html=html.replace('</head>','<link rel="stylesheet" href="/hridoy-doc.css?v=20261228d"><link rel="stylesheet" href="/hridoy-doc2.css?v=20261228d"><link rel="stylesheet" href="/hridoy-show.css?v=20261228d"></head>');
+  html=html.replace('</body>','<script src="/hridoy-doc.js?v=20261228d" defer></script><script src="/hridoy-doc2.js?v=20261228d" defer></script><script src="/hridoy-show.js?v=20261228d" defer></script></body>');
+  if(ready)return html;
+  html=html.replace(/<body([^>]*)>/,(m,a)=>`<body${a} data-hdoc="${kind}">`.replace('class="','class="hdoc '));
+  html=html.replace(/\sdata-workspace-decode(="[^"]*")?/g,'');
+  const head=`<div class="hdoc-head"><a class="hdoc-back" href="/">‹ nischhalsubba.com.np</a></div>`;
+  html=html.replace(/(<main\b)/,head+'$1');
+  const pill=(label,href,white)=>`<a class="hdoc-pill ${white?'white':'outline'}" href="${href}">${label}</a>`;
+  const copyRow=links=>`<p class="hdoc-copy"><span>© 2026 Nischhal Raj Subba</span><span class="hdoc-copy-links">${links.map(([l,h])=>`<a href="${h}">${l}</a>`).join('')}</span></p>`;
+  let foot;
+  if(kind==='privacy'){
+    foot=`<footer class="hdoc-foot hdoc-foot-min">${copyRow([['Back to nischhalsubba.com.np','/']])}</footer>`;
+  }else{
+    const sets={
+      work:{h:'Have a project in mind?',p:[['Book a call','/contact',1],['Email me','mailto:hinischalsubba@gmail.com',0]],c:[['Home','/'],['Work','/projects'],['Guides','/blog/'],['Privacy','/privacy']]},
+      case:{h:'Want a product like this?',p:[['Book a call','/contact',1],['See more on Behance ↗','https://www.behance.net/nischhal',0]],c:[['Work','/projects'],['Guides','/blog/'],['Privacy','/privacy']]},
+      'blog-index':{h:'More from me',p:[['Home','/',0],['Work','/projects',0],['Book a call','/contact',1]],c:[['Work','/projects'],['Guides','/blog/'],['Privacy','/privacy']]},
+      'blog-post':{h:'More from me',p:[['All guides','/blog/',0],['Work','/projects',0],['Book a call','/contact',1]],c:[['Work','/projects'],['Guides','/blog/'],['Privacy','/privacy']]}
+    };
+    const s=sets[kind]||{h:'Have a product in mind?',p:[['Book a call','/contact',1],['See the work','/projects',0]],c:[['Work','/projects'],['Guides','/blog/'],['Privacy','/privacy']]};
+    foot=`<footer class="hdoc-foot"><h2>${s.h}</h2><p class="hdoc-foot-sub">Freelance Lead Product Designer in Nepal, working remotely worldwide. Send the product, the problem and the timeline.</p><div class="hdoc-pills">${s.p.map(x=>pill(...x)).join('')}</div>${copyRow(s.c)}</footer>`;
+  }
+  html=html.replace('</body>',foot+'</body>');
+  return html;
+}
+
 const rssLink = '<link rel="alternate" type="application/rss+xml" title="Nischhal Raj Subba - Product Design Writing" href="https://nischhalsubba.com.np/feed.xml" />';
 for (const page of pages) {
   let html = fs.readFileSync(path.join(src, 'pages', page), 'utf8');
@@ -268,6 +313,7 @@ for (const page of pages) {
   }
   html = applyCriticalCss(html, page);
   html = applyAvif(html);
+  html = applyHdoc(html, page);
   if (!html.includes('application/rss+xml')) html = html.replace('</head>', `${rssLink}</head>`);
   fs.mkdirSync(path.dirname(path.join(dist, page)), { recursive: true });
   fs.writeFileSync(path.join(dist, page), html);
@@ -540,5 +586,13 @@ if (fs.existsSync(routesFile)) {
   const redirects = fs.readFileSync(redirectsFile, 'utf8');
   if (!/^\/resume\s/m.test(redirects))
     fs.writeFileSync(redirectsFile, redirects.replace(/\n*$/, '\n') + '/resume  /assets/resume.pdf  302\n');
+}
+{
+  const smFile=path.join(dist,'sitemap.xml');
+  if(fs.existsSync(smFile)){let sm=fs.readFileSync(smFile,'utf8');
+    for(const u of ['/live','/faq','/shop','/shop/mentoring','/shop/brand-design','/shop/product-design'])
+      if(!sm.includes(`<loc>https://nischhalsubba.com.np${u}</loc>`))
+        sm=sm.replace('</urlset>',`<url><loc>https://nischhalsubba.com.np${u}</loc><lastmod>2026-12-28</lastmod></url></urlset>`);
+    fs.writeFileSync(smFile,sm);}
 }
 console.log(`[preview-port] Installed ${pages.length} preview pages + ${assets} overlay assets into dist. CSS minified ${cssBefore} -> ${cssAfter} bytes. JS minified ${jsBefore} -> ${jsAfter} bytes. AVIF ${avifUrls.size} images (${avifBytes} bytes), WebP extracted ${webpExtracted}, picture elements ${pictureCount}.`);
