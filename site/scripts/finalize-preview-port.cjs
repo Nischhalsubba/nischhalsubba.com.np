@@ -288,12 +288,12 @@ function applyHdoc(html,page){
     foot=`<footer class="hdoc-foot hdoc-foot-min">${copyRow([['Back to nischhalsubba.com.np','/']])}</footer>`;
   }else{
     const sets={
-      work:{h:'Have a project in mind?',p:[['Book a call','/contact',1],['Email me','mailto:hinischalsubba@gmail.com',0]],c:[['Home','/'],['Work','/projects'],['Guides','/blog/'],['Privacy','/privacy']]},
-      case:{h:'Want a product like this?',p:[['Book a call','/contact',1],['See more on Behance ↗','https://www.behance.net/nischhal',0]],c:[['Work','/projects'],['Guides','/blog/'],['Privacy','/privacy']]},
-      'blog-index':{h:'More from me',p:[['Home','/',0],['Work','/projects',0],['Book a call','/contact',1]],c:[['Work','/projects'],['Guides','/blog/'],['Privacy','/privacy']]},
-      'blog-post':{h:'More from me',p:[['All guides','/blog/',0],['Work','/projects',0],['Book a call','/contact',1]],c:[['Work','/projects'],['Guides','/blog/'],['Privacy','/privacy']]}
+      work:{h:'Have a project in mind?',p:[['Book a call','/contact',1],['Email me','mailto:hinischalsubba@gmail.com',0]],c:[['Home','/'],['Work','/projects'],['Guides','/blog/'],['Privacy','/privacy'],['Live','/live']]},
+      case:{h:'Want a product like this?',p:[['Book a call','/contact',1],['See more on Behance ↗','https://www.behance.net/nischhal',0]],c:[['Work','/projects'],['Guides','/blog/'],['Privacy','/privacy'],['Live','/live']]},
+      'blog-index':{h:'More from me',p:[['Home','/',0],['Work','/projects',0],['Book a call','/contact',1]],c:[['Work','/projects'],['Guides','/blog/'],['Privacy','/privacy'],['Live','/live']]},
+      'blog-post':{h:'More from me',p:[['All guides','/blog/',0],['Work','/projects',0],['Book a call','/contact',1]],c:[['Work','/projects'],['Guides','/blog/'],['Privacy','/privacy'],['Live','/live']]}
     };
-    const s=sets[kind]||{h:'Have a product in mind?',p:[['Book a call','/contact',1],['See the work','/projects',0]],c:[['Work','/projects'],['Guides','/blog/'],['Privacy','/privacy']]};
+    const s=sets[kind]||{h:'Have a product in mind?',p:[['Book a call','/contact',1],['See the work','/projects',0]],c:[['Work','/projects'],['Guides','/blog/'],['Privacy','/privacy'],['Live','/live']]};
     foot=`<footer class="hdoc-foot"><h2>${s.h}</h2><p class="hdoc-foot-sub">Freelance Lead Product Designer in Nepal, working remotely worldwide. Send the product, the problem and the timeline.</p><div class="hdoc-pills">${s.p.map(x=>pill(...x)).join('')}</div>${copyRow(s.c)}</footer>`;
   }
   html=html.replace('</body>',foot+'</body>');
