@@ -7,7 +7,7 @@
    digits only e.g. "97798XXXXXXXX" (empty = green CTA goes to /contact). */
 (function () {
   'use strict';
-  var ASSISTANT_NAME = '';
+  var ASSISTANT_NAME = 'Mitra';
   var WHATSAPP_NUMBER = '9779842552348';
 
   /* Contact deep-link prefill (chat intake -> /contact?need=&timeline=&message=) */
@@ -77,15 +77,15 @@
     '<input class="nchat-input" type="text" autocomplete="off" maxlength="500" ' +
     'placeholder="Type your message..." aria-label="Type your message">' +
     '<button type="submit" class="nchat-send" aria-label="Send message">↑</button></div></form>' +
-    '<div class="nchat-foot">Nischhal reads every chat · usually replies in a few hours · ' +
+    '<div class="nchat-foot">Mitra hands chats to Nischhal · replies in a few hours · ' +
     '<a href="/privacy">Privacy</a></div>';
   panel.querySelector('.nchat-title b').textContent = name;
   panel.querySelector('.nchat-title span').textContent = sub;
   var pill = document.createElement('button');
   pill.type = 'button';
   pill.className = 'nchat-pill';
-  pill.setAttribute('aria-label', 'Open chat: ' + "Hi, I'm Nischhal's assistant");
-  pill.innerHTML = '<span class="nchat-orb" aria-hidden="true"></span><span>Hi, I\'m Nischhal\'s assistant</span>' +
+  pill.setAttribute('aria-label', 'Open chat: ' + "Hi, I'm " + name);
+  pill.innerHTML = '<span class="nchat-orb" aria-hidden="true"></span><span>Hi, I\'m ' + name + '</span>' +
     '<span class="nchat-pill-sub">— ask about work, pricing or availability</span>' +
     '<span class="nchat-pill-x" data-act="pill-close" aria-hidden="true">×</span>';
   pill.querySelector('[data-act="pill-close"]').addEventListener('click', function (e) {
@@ -291,7 +291,7 @@
     } else if (has('thank', 'thanks', 'great', 'cool', 'nice')) {
       reply('Anytime. Anything else — work, pricing, or a project of your own?', mainChips);
     } else if (has('who are you', 'are you ai', 'bot', 'real person')) {
-      reply('Honest answer: I am an AI assistant (Cloudflare Workers AI) answering from Nischhal\'s ' +
+      reply('Honest answer: I\'m Mitra, an AI assistant (Cloudflare Workers AI) answering from Nischhal\'s ' +
         'site facts, with a scripted fallback. Contact messages sent here go straight to Nischhal.', mainChips);
     } else {
       reply('I might have missed that one. I can help with ' +
