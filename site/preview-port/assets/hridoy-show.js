@@ -55,10 +55,27 @@
       if (idx < 0) return;
       current = item;
       liveItems.forEach(function (i) { i.classList.toggle('is-active', i === item); });
+      var activeRow = null;
       indexRows.forEach(function (r) {
         var a = $('a', r);
-        r.classList.toggle('is-active', !!a && a.getAttribute('href') === '#' + item.id);
+        var on = !!a && a.getAttribute('href') === '#' + item.id;
+        r.classList.toggle('is-active', on);
+        if (on) activeRow = r;
       });
+      /* Keep the active row inside the index list's own scroll box (it used
+         to stay at 01/02 while NOW VIEWING reached 10/10). Manual scrollTop
+         on the list only, so the page itself never jumps. */
+      if (activeRow) {
+        var list = activeRow.closest('.hlive-list');
+        if (list && list.scrollHeight > list.clientHeight) {
+          var top = activeRow.offsetTop - list.offsetTop;
+          var bottom = top + activeRow.offsetHeight;
+          if (top < list.scrollTop) list.scrollTop = top;
+          else if (bottom > list.scrollTop + list.clientHeight) {
+            list.scrollTop = bottom - list.clientHeight;
+          }
+        }
+      }
       if (nowEl) nowEl.textContent = pad(idx + 1);
       if (totalEl) totalEl.textContent = '/ ' + pad(vis.length);
       if (nameEl) nameEl.textContent = item.getAttribute('data-name') || '';

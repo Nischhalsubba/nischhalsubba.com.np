@@ -416,3 +416,13 @@ html>body.hdoc-show[data-hdoc] .hlive-media picture{display:block!important;widt
 html>body.hdoc-show[data-hdoc] .hlive-media.hdoc2-portrait-media picture{background:transparent!important}
 html>body.hdoc-show[data-hdoc] .hlive-list a{font-size:14px!important}
 html>body.hdoc-show[data-hdoc] .hlive-list a em{font-size:9.5px!important;letter-spacing:.8px!important}
+
+/* severe fix: index list gets real height, active row auto-scrolls (JS) */
+@media(min-width:761px){
+html>body.hdoc-show[data-hdoc] .hlive-now{margin-bottom:12px!important}
+html>body.hdoc-show[data-hdoc] .hlive-now strong{font-size:40px!important}
+html>body.hdoc-show[data-hdoc] .hlive-thumb{aspect-ratio:287/118!important}
+html>body.hdoc-show[data-hdoc] .hlive-name{margin-top:8px!important}
+html>body.hdoc-show[data-hdoc] .hlive-progress{margin:10px 0!important}
+html>body.hdoc-show[data-hdoc] .hlive-list{min-height:180px!important}
+}

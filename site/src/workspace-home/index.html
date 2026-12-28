@@ -4069,6 +4069,24 @@ workspaceAfterFirstPaint(/** Callback contract: Initialize scenes in ordered gro
 .ft-bottom-links a{color:inherit;text-decoration:none}
 @media(max-width:760px){.hero-ctas{justify-content:flex-start}.hero-scroll{display:none}.sh-opts{grid-template-columns:1fr}.ft-c{height:auto;min-height:0}.tq-c{flex-basis:82vw!important;height:auto;min-height:235px!important}}
 @media(prefers-reduced-motion:reduce){.hero-avail i{box-shadow:none}}
+
+/* severe fix 2026-12-28: work captions paint-clipped by contain:paint; footer card clip */
+html body .work .wf{contain:layout style}
+html body .work .wf .wlbl,html body .work .wf .wmeta{z-index:5;visibility:visible}
+html body .work .wf.on .wlbl,html body .work .wf.on .wmeta{opacity:1}
+html body footer .ftx{align-items:stretch}
+html body footer .ft-c{height:auto;min-height:232px}
+html body footer .ft-resume{margin-top:auto;padding-top:10px;flex-wrap:wrap}
+@media(max-width:760px){html body footer .ft-c{min-height:0}}
+
+@media(min-width:761px){
+html body footer .ft-c{gap:7px;padding:13px 16px}
+html body footer .ft-ln{height:27px}
+html body footer .ft-role{font-size:20px;line-height:1.12}
+html body footer .ft-resume{padding-top:5px}
+html body footer .ft-resume .uxcel-award-badges img{width:23px;height:23px}
+html body footer .ft-clk{font-size:38px}
+}
 </style>
 </body>
 </html>
