@@ -70,7 +70,7 @@ section[id]{scroll-margin-top:92px}
 @media(min-width:1200px){
  /* hero headline: canvas letters 250 -> ~380 tall, width stays ~1609@1920
     (runtime fs is width-bound; scaleY about the 64% baseline) */
- .hero #particles{transform:scaleY(1.52);transform-origin:50% 64%}
+ /* headline height now drawn in canvas sampling (square dots, no CSS scaleY oval distortion) */
  /* orbit ring 588 -> 623@1920 (79% of 789 portrait), recentred */
  .hero .portrait .ring{width:79%;top:37%}
  .hero .portrait .halo{width:79%;top:37%}
@@ -116,4 +116,32 @@ section[id]{scroll-margin-top:92px}
  footer .wrap{max-width:1420px}
  .ft-nm{height:min(18vw,352px)}
  .ft-nm::after{font-size:min(20.5vw,394px)}
+}
+
+/* hero exact 2026-12-28c: softer glow, tagline 3-line wrap, CTA clear of pill/scroll cue */
+@media(min-width:1200px){
+ .atmo .o{opacity:.5}
+ .hero .portrait .halo{opacity:.75}
+ .hero .hb-p{width:340px;max-width:340px}
+ .hero .pv-hero-cta{bottom:132px}
+}
+
+/* measured reference hero values 2026-12-28e (@1920) */
+.hero{background:#09090C}
+@media(min-width:1200px){
+ .atmo .o{opacity:1}
+ .tb{box-sizing:border-box;height:60px;width:884px;max-width:884px;gap:2px;background:#090C17}
+ .tb>svg.fr .body{fill:#090C17}
+ .tb-act{background:#0D99FF}
+ html body .hero .fgw.l{width:239px}
+ html body .hero .fgw.r{width:240px}
+ html body .hero .fgp{border-radius:8px;
+   background:linear-gradient(180deg,#1F2334,#16192A)}
+ .hero .portrait .ring{width:623px;max-width:79%}
+ .hero .ring circle.l{stroke:rgba(255,255,255,.18)}
+ .hero .hb-p{width:392px;max-width:392px;min-height:78px;font-size:14.5px;
+   line-height:26px;letter-spacing:.08em;color:#D6D7D3}
+ #client .lbl{width:176px;height:32px;box-sizing:border-box;display:flex;
+   align-items:center;padding:0 12px;background:#A259FF!important;
+   border-radius:0 10px 10px 10px;font-size:12.5px}
 }

@@ -77,7 +77,7 @@
     '<input class="nchat-input" type="text" autocomplete="off" maxlength="500" ' +
     'placeholder="Type your message..." aria-label="Type your message">' +
     '<button type="submit" class="nchat-send" aria-label="Send message">↑</button></div></form>' +
-    '<div class="nchat-foot">AI assistant · messages go to Nischhal · ' +
+    '<div class="nchat-foot">Nischhal reads every chat · usually replies in a few hours · ' +
     '<a href="/privacy">Privacy</a></div>';
   panel.querySelector('.nchat-title b').textContent = name;
   panel.querySelector('.nchat-title span').textContent = sub;
@@ -85,8 +85,12 @@
   pill.type = 'button';
   pill.className = 'nchat-pill';
   pill.setAttribute('aria-label', 'Open chat: ' + "Hi, I'm Nischhal's assistant");
-  pill.innerHTML = '<span>Hi, I\'m Nischhal\'s assistant</span>' +
-    '<span class="nchat-pill-sub">— ask about work, pricing or availability</span>';
+  pill.innerHTML = '<span class="nchat-orb" aria-hidden="true"></span><span>Hi, I\'m Nischhal\'s assistant</span>' +
+    '<span class="nchat-pill-sub">— ask about work, pricing or availability</span>' +
+    '<span class="nchat-pill-x" data-act="pill-close" aria-hidden="true">×</span>';
+  pill.querySelector('[data-act="pill-close"]').addEventListener('click', function (e) {
+    e.stopPropagation(); pill.style.display = 'none';
+  });
   document.body.appendChild(btn);
   document.body.appendChild(pill);
   document.body.appendChild(panel);
@@ -137,6 +141,12 @@
     } else {
       a.textContent = ctaLabel;
     }
+    if (wa) a.addEventListener('click', function () {
+      if (body.querySelector('.nchat-opened')) return;
+      var s = document.createElement('div');
+      s.className = 'nchat-opened'; s.textContent = 'Opened WhatsApp';
+      body.appendChild(s); scrollDown();
+    });
     body.appendChild(a);
     scrollDown();
   }
@@ -174,7 +184,7 @@
     body.appendChild(day);
     bubble('Hi there 👋 ' + (ASSISTANT_NAME
       ? "I'm " + ASSISTANT_NAME + ", Nischhal's assistant. "
-      : '') + "Ask me anything about his work, pricing or availability, or just say hi!");
+      : "I'm Nischhal's assistant. ") + 'Ask me anything about his work, or just say hi!');
     mainChips();
   }
 

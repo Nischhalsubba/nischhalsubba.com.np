@@ -14,7 +14,7 @@
   // pixel ratio capped by area (like the site's other canvases) so big screens stay fast
   let R, W, H; const size = () => { R = Math.max(1, Math.min(2, devicePixelRatio || 1, Math.sqrt(4.2e6 / (innerWidth * innerHeight)))); W = cv.width = Math.round(innerWidth * R); H = cv.height = Math.round(innerHeight * R); };
   size();
-  const BLUE = [46, 155, 255], ORANGE = [255, 122, 58], WHITE = [244, 244, 242];
+  const BLUE = [46, 155, 255], ORANGE = [255, 122, 58], WHITE = [241, 241, 239];
   const mix = (a, b, k) => a.map((v, i) => Math.round(v + (b[i] - v) * k));
   let cache = {};
   // dot positions of a short text, set in Doto on an LED grid sized for this screen
@@ -38,13 +38,13 @@
     const o = document.createElement('canvas'); o.width = W; o.height = H; const c = o.getContext('2d');
     const word = 'Nischhal'.split(''), SP = .075; c.font = '800 100px Geist, system-ui, sans-serif';
     const w100 = word.map(ch => c.measureText(ch).width), unit = w100.reduce((a, b) => a + b, 0) / 100 + SP * (word.length - 1);
-    const fs = Math.min((hw * .985) / unit, hh * .46); c.font = '800 ' + fs * R + 'px Geist, system-ui, sans-serif'; c.fillStyle = '#fff';
+    const fs = Math.min((hw * (hw < 700 ? 0.92 : 0.838)) / unit, hh * .46); c.font = '800 ' + fs * R + 'px Geist, system-ui, sans-serif'; c.fillStyle = '#fff';
     let x = (W - unit * fs * R) / 2; const base = hh * R * (hw < 700 ? .30 : .64);
-    word.forEach((ch, k) => { c.fillText(ch, x, base); x += (w100[k] / 100 + SP) * fs * R; });
-    let step = Math.round(Math.max(3, Math.round(fs / 56)) * R); const px = c.getImageData(0, 0, W, H).data;
+    const SY = hw < 700 ? 1 : 1.33; c.setTransform(1,0,0,SY,0,base*(1-SY)); word.forEach((ch, k) => { c.fillText(ch, x, base); x += (w100[k] / 100 + SP) * fs * R; }); c.setTransform(1,0,0,1,0,0);
+    let step = Math.round((hw >= 1200 ? 8 : Math.max(3, Math.round(fs / 56))) * R); const px = c.getImageData(0, 0, W, H).data;
     let pts = []; const grab = s => { pts = []; for (let y = 0; y < H; y += s) for (let xx = 0; xx < W; xx += s) if (px[(y * W + xx) * 4 + 3] > 128) pts.push([xx, y]); };
     grab(step); while (pts.length > 9000) { step += R; grab(step); }
-    return { pts, size: Math.max(1.6 * R, step * .64) };
+    return { pts, size: hw >= 1200 ? 5 * R : Math.max(1.6 * R, step * .64) };
   };
   const fontsReady = document.fonts && document.fonts.load ? Promise.all([document.fonts.load('900 100px Doto'), document.fonts.load('800 100px Geist')]).catch(() => {}) : Promise.resolve();
   fontsReady.then(() => { cache = {}; });

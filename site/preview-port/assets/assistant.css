@@ -181,3 +181,153 @@
   .nchat-pill .nchat-pill-sub{display:none}
 }
 @media (prefers-reduced-motion:reduce){.nchat-pill{transition:none}}
+
+/* exact Mita panel 2026-12-28c: 393x643 r20, ref type/spacing */
+.nchat{width:min(393px,calc(100vw - 24px));height:min(643px,calc(100dvh - 52px));
+  right:24px;bottom:24px;border-radius:20px;border-color:#26262e;
+  background:linear-gradient(180deg,#121218,#0c0c10);font-size:15px}
+.nchat-head{padding:17px 18px 15px;gap:12px;border-bottom-color:#1f1f26}
+.nchat-orb{width:46px;height:46px;box-shadow:inset 0 0 0 4px rgba(10,8,20,.35),inset 0 2px 7px rgba(255,255,255,.45),0 0 0 1px rgba(255,255,255,.14)}
+.nchat-orb.sm{width:28px;height:28px}
+.nchat-title b{font-size:16.5px;font-weight:650}
+.nchat-title span{font-size:12.5px;color:#8e8e98;margin-top:1px}
+.nchat-body{padding:18px 18px 8px}
+.nchat-day{margin:0 auto 18px;padding:5px 16px;font-size:11px;background:#1c1c22;color:#8e8e98}
+.nchat-row{gap:9px;margin-bottom:14px}
+.nchat-bubble{max-width:302px;padding:13px 16px;border-radius:16px;border-bottom-left-radius:6px;
+  background:#1e1e24;line-height:1.45}
+.nchat-chips{gap:8px;margin:0 0 12px 37px}
+.nchat-chip{height:36px;padding:0 16px;font-size:14px;border-color:rgba(110,168,255,.5);color:#7db0ff}
+.nchat-cta{height:44px;padding:0 19px;margin:0 0 14px 37px;font-size:14.5px;background:#22b85c}
+.nchat-opened{text-align:center;color:#8e8e98;font-size:13px;margin:2px 0 16px}
+.nchat-form{padding:12px 16px 7px}
+.nchat-inputrow{height:56px;padding:7px 7px 7px 18px;border-radius:16px;background:#0d0d11}
+.nchat-send{width:42px;height:42px;border-radius:11px}
+.nchat-foot{padding:5px 12px 15px;font-size:11px;color:#6e6e78}
+@media (max-width:640px){.nchat{right:0;bottom:0;width:100%;border-radius:20px 20px 0 0}
+  .nchat-chips,.nchat-cta{margin-left:0}}
+
+/* exact Mita orb gradient 2026-12-28d: glossy aurora sphere sampled from
+   reference screenshot (blue-violet top, lavender specular, magenta
+   upper-left, violet centre, hot-pink lower, peach left edge, dark rim).
+   Layered radials only, no copied asset. Shared by floating button,
+   header orb, greeting mini-orb and proactive pill orb. */
+.nchat-btn,.nchat-orb{
+  background:
+    radial-gradient(ellipse 34% 20% at 32% 14%,rgba(255,248,255,.98),rgba(220,199,255,.5) 45%,transparent 72%),
+    radial-gradient(circle at 60% 4%,rgba(88,108,225,.98),transparent 50%),
+    radial-gradient(circle at 20% 34%,rgba(238,105,230,.98),transparent 56%),
+    radial-gradient(circle at 50% 50%,rgba(139,120,250,.92),transparent 60%),
+    radial-gradient(circle at 64% 70%,rgba(240,95,185,.9),transparent 52%),
+    radial-gradient(circle at 6% 64%,rgba(229,154,125,.9),transparent 46%),
+    radial-gradient(circle at 50% 40%,#4a1e63 0%,#2a1038 55%,#0f0618 100%);
+  box-shadow:
+    inset 0 0 0 1px rgba(255,255,255,.22),
+    inset 0 -9px 14px rgba(6,1,14,.85),
+    inset 0 3px 6px rgba(255,255,255,.35),
+    inset -5px 0 10px rgba(20,4,36,.45);
+}
+.nchat-btn{box-shadow:
+    inset 0 0 0 1px rgba(255,255,255,.22),
+    inset 0 -9px 14px rgba(6,1,14,.85),
+    inset 0 3px 6px rgba(255,255,255,.35),
+    inset -5px 0 10px rgba(20,4,36,.45),
+    0 10px 28px rgba(0,0,0,.55),0 0 18px rgba(190,80,220,.28)}
+.nchat-pill .nchat-orb{width:24px;height:24px;margin-left:-6px}
+
+/* orb v2: glass ring + inner aurora blob, dark top-right interior */
+.nchat-orb{position:relative}
+.nchat-btn,.nchat-orb{overflow:hidden;
+  background:
+    radial-gradient(ellipse 30% 18% at 30% 26%,rgba(255,248,255,.98),rgba(232,157,255,.55) 48%,transparent 74%),
+    radial-gradient(circle at 36% 58%,rgba(244,137,237,.96),transparent 52%),
+    radial-gradient(circle at 52% 66%,rgba(152,138,254,.92),transparent 48%),
+    radial-gradient(circle at 64% 44%,rgba(225,97,196,.75),transparent 42%),
+    radial-gradient(circle at 10% 62%,rgba(223,146,130,.85),transparent 40%),
+    radial-gradient(circle at 78% 18%,rgba(24,10,42,.96),transparent 58%),
+    radial-gradient(circle at 50% 46%,#3d174f 0%,#200d31 58%,#0d0516 100%);
+  box-shadow:
+    inset 0 0 0 1px rgba(255,255,255,.16),
+    inset 0 -8px 13px rgba(5,1,12,.88),
+    inset 0 3px 6px rgba(255,255,255,.22)}
+.nchat-btn::after,.nchat-orb::after{content:"";position:absolute;inset:6%;border-radius:50%;
+  padding:3.4%;pointer-events:none;
+  background:conic-gradient(from 215deg,#ff9a6b,#f379c7 22%,#b45cff 45%,#6d84e8 68%,#2a396a 84%,#ff9a6b);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+  -webkit-mask-composite:xor;mask-composite:exclude;
+  filter:blur(.4px) drop-shadow(0 0 5px rgba(240,120,220,.8));opacity:.95}
+.nchat-orb.sm::after{padding:3.4%}
+.nchat-pill .nchat-orb::after{padding:3.4%}
+
+/* measured reference values 2026-12-28e (@1920 pixel measurements) */
+.nchat{width:min(392px,calc(100vw - 24px));height:min(647px,calc(100dvh - 48px));
+  right:34px;bottom:24px;border-radius:20px;background:#0E0E12;border-color:#232327}
+.nchat-btn{width:43px;height:43px;right:34px;bottom:24px}
+.nchat-btn .nchat-presence{display:none}
+/* orb 43 mesh: indigo TL, magenta TR, coral centre-left, plum lower-right,
+   purple bottom, pale rim, pink/violet glow */
+.nchat-btn,.nchat-orb{
+  background:
+    radial-gradient(circle at 24% 18%,#9E7DDD 0%,rgba(140,138,255,.85) 26%,transparent 58%),
+    radial-gradient(circle at 78% 20%,#FF78B5 0%,rgba(255,105,155,.9) 30%,transparent 62%),
+    radial-gradient(circle at 30% 52%,rgba(251,135,132,.95),transparent 52%),
+    radial-gradient(circle at 82% 78%,#421E37 0%,rgba(49,17,29,.95) 42%,transparent 72%),
+    radial-gradient(circle at 50% 102%,rgba(131,67,166,.95),transparent 62%),
+    radial-gradient(circle at 62% 42%,rgba(216,77,174,.8),transparent 55%),
+    radial-gradient(circle at 50% 46%,#31111D 0%,#1D0A18 70%,#12060F 100%);
+  box-shadow:inset 0 0 0 1px rgba(255,235,248,.55),inset 0 -7px 12px rgba(18,4,20,.8),
+    inset 0 2px 5px rgba(255,255,255,.28)}
+.nchat-btn{box-shadow:inset 0 0 0 1px rgba(255,235,248,.55),inset 0 -7px 12px rgba(18,4,20,.8),
+  inset 0 2px 5px rgba(255,255,255,.28),0 8px 26px rgba(216,77,174,.42),0 0 18px rgba(140,138,255,.35)}
+.nchat-btn::after,.nchat-orb::after{inset:3%;padding:2.6%;
+  background:conic-gradient(from 200deg,rgba(255,214,235,.95),rgba(255,120,181,.9) 30%,
+    rgba(140,138,255,.9) 58%,rgba(255,240,250,.85) 82%,rgba(255,214,235,.95));
+  filter:blur(.3px) drop-shadow(0 0 4px rgba(255,120,181,.75))}
+/* greeting pill: white 270x44 r22, dark 14px text, x close */
+.nchat-pill{right:89px;bottom:24px;width:270px;max-width:270px;height:44px;padding:0 14px 0 8px;
+  border-radius:22px;background:#fff;border-color:rgba(0,0,0,.08);color:#17171B;
+  font:500 14px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;
+  box-shadow:0 14px 36px rgba(0,0,0,.45)}
+.nchat-pill:hover,.nchat-pill:focus-visible{max-width:270px}
+.nchat-pill .nchat-pill-sub{display:none}
+.nchat-pill .nchat-orb{width:28px;height:28px;margin-left:0}
+.nchat-pill-x{margin-left:auto;width:22px;height:22px;display:grid;place-items:center;
+  border-radius:50%;color:#55565F;font-size:15px;line-height:1;flex:none}
+.nchat-pill-x:hover{background:rgba(0,0,0,.07);color:#17171B}
+/* header 74, gradient, separator, green presence dot */
+.nchat-head{height:74px;padding:0 16px;gap:11px;box-sizing:border-box;
+  background:linear-gradient(90deg,#0E141D,#1B1724);border-bottom:1px solid #222F3D}
+.nchat-orb{width:43px;height:43px}
+.nchat-head .nchat-orb::before{content:"";position:absolute;right:0;bottom:1px;z-index:2;
+  width:10px;height:10px;border-radius:50%;background:#22C55E;box-shadow:0 0 0 2px #14141C}
+.nchat-orb.sm{width:28px;height:28px}
+.nchat-title b{font-size:15.5px;font-weight:600}
+.nchat-title span{font-size:11.5px;color:#8E8E97}
+.nchat-body{padding:16px 16px 8px}
+.nchat-day{width:56px;height:22px;padding:0;display:grid;place-items:center;
+  background:#1C1C21;color:#9A9AA4;font-size:10.5px;margin-bottom:16px}
+.nchat-bubble{max-width:310px;padding:14px;border-radius:14px;border-bottom-left-radius:14px;
+  background:#16161B;border:1px solid #2B2B2F;color:#E8E8E6;font-size:14px;line-height:20px}
+.nchat-row.me .nchat-bubble{background:#2F6BFF;border-color:#2F6BFF;color:#fff}
+.nchat-chips{gap:7px;margin:0 0 10px 37px}
+.nchat-chip{height:35px;padding:0 13px;border-radius:10px;background:#0E1823;
+  border:1px solid #0C4A78;color:#7CC6FF;font-size:13px}
+.nchat-chip:hover{background:#122334;color:#A5D8FF}
+.nchat-cta{width:164px;height:34px;padding:0;justify-content:center;gap:7px;
+  margin:0 0 14px 37px;border-radius:10px;background:#1FAF5A;font-size:13px;font-weight:600}
+.nchat-cta svg{width:16px;height:16px}
+.nchat-form{padding:12px 11px;border-top:1px solid #242427}
+.nchat-inputrow{width:368px;max-width:100%;height:48px;box-sizing:border-box;
+  padding:6px 6px 6px 16px;border-radius:12px;background:#17171B;border-color:#26262C}
+.nchat-input{font-size:14px}
+.nchat-input::placeholder{color:#62636E}
+.nchat-send{width:36px;height:36px;border-radius:10px;background:#29292D}
+.nchat-foot{padding:2px 12px 13px;font-size:11px;color:#62636E}
+.nchat-foot a{color:#8E8E97}
+@media (max-width:640px){
+  .nchat{right:0;bottom:0;width:100%;height:min(92dvh,720px);border-radius:20px 20px 0 0}
+  .nchat-btn{right:16px;bottom:16px;width:43px;height:43px}
+  .nchat-pill{right:70px;bottom:104px;width:auto;max-width:calc(100vw - 88px);height:44px}
+  .nchat-chips,.nchat-cta{margin-left:0}
+  .nchat-inputrow{width:100%}
+}

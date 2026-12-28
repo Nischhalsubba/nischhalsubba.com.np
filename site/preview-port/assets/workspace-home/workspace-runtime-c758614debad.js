@@ -157,13 +157,15 @@ workspaceAfterFirstPaint(/** Callback contract: Initialize scenes in ordered gro
     let x = (cv.width - unit * fs * d) / 2;
     // phones: keep in step with the .portrait top in the max-width:699px rule
     const base = cv.height * (mobile ? 0.30 : 0.64);
+    const SY = mobile ? 1 : 1.33; c.setTransform(1, 0, 0, SY, 0, base * (1 - SY));
     word.forEach((ch, k) => { c.fillText(ch, x, base); x += (ws100[k] / 100 + SP) * fs * d; });
+    c.setTransform(1, 0, 0, 1, 0, 0);
     const data = c.getImageData(0, 0, cv.width, cv.height).data;
     // whole-pixel step: with a fractional ratio (1.5x, lite) the sampling must still land on real pixels
-    const step = Math.round(Math.max(3, Math.round(fs / 56)) * d);
+    const step = Math.round((W >= 1200 ? 8 : Math.max(3, Math.round(fs / 56))) * d);
     const pts = [];
     for (let y = 0; y < cv.height; y += step) for (let x = 0; x < cv.width; x += step) if (data[(y * cv.width + x) * 4 + 3] > 128) pts.push([x, y]);
-    size = Math.max(1.6 * d, step * 0.64);
+    size = W >= 1200 ? 5 * d : Math.max(1.6 * d, step * 0.64);
     parts = pts.map((p, i) => {
       const old = keep && parts[i];
       const sx = Math.random() * cv.width, sy = Math.random() * cv.height * .8;
@@ -177,7 +179,7 @@ workspaceAfterFirstPaint(/** Callback contract: Initialize scenes in ordered gro
     ctx.clearRect(0, 0, cv.width, cv.height);
     const mx = mouse.x * d, my = mouse.y * d, R = 120 * d, R2 = R * R;
     const hot = [];
-    ctx.fillStyle = '#F4F4F2';
+    ctx.fillStyle = '#F1F1EF';
     for (let i = 0; i < parts.length; i++) {
       const p = parts[i];
       if (!p.settled) {
@@ -278,7 +280,7 @@ workspaceAfterFirstPaint(/** Callback contract: Initialize scenes in ordered gro
   const orbs = [$('#o1'), $('#o2'), $('#o3')];
   // per section: [x(vw), y(vh), scale, r,g,b, alpha] for each of 3 orbs
   const KF = {
-    top:      [[-22, -30, 1.15, 13, 90, 255, .55], [62, 52, 1.0, 255, 110, 40, .55], [30, 90, .6, 123, 77, 255, .0]],
+    top:      [[-22, -30, 1.15, 15, 43, 94, .92], [62, 52, 1.0, 56, 29, 18, .95], [30, 90, .6, 123, 77, 255, .0]],
     about:    [[58, -24, .85, 13, 90, 255, .32], [-30, 60, .7, 255, 110, 40, .16], [20, 30, .6, 123, 77, 255, .12]],
     exp:      [[50, 10, 1.0, 40, 80, 255, .38], [-28, -20, .6, 255, 110, 40, .1], [-10, 60, .7, 123, 77, 255, .2]],
     work:     [[-30, 20, .9, 13, 90, 255, .25], [55, -10, .9, 255, 110, 40, .3], [20, 70, .6, 123, 77, 255, .15]],
