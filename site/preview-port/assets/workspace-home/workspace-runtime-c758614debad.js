@@ -1214,7 +1214,7 @@ workspaceAfterFirstPaint(/** Callback contract: Initialize scenes in ordered gro
       ctx.setTransform(ratio * sc, 0, 0, ratio * sc, ratio * ox, ratio * oy);
       const dist = distAt(st.lap), pts = trailTo(dist), k1 = 1 / sc;
       if (st.fill > 0) { ctx.fillStyle = rgba(ACC, .08 * st.fill); ctx.fill(shape); }
-      if (pts.length > 1) {
+      if (dist > 0 && pts.length > 1) {
         ctx.lineCap = 'round'; ctx.lineJoin = 'round';
         ctx.save(); ctx.globalCompositeOperation = 'lighter';
         ctx.strokeStyle = rgba(ACC, .06); ctx.lineWidth = 16 * k1; strokeP(pts);
@@ -1283,7 +1283,7 @@ workspaceAfterFirstPaint(/** Callback contract: Initialize scenes in ordered gro
     let lap = 0, cur = -1, aboutVisible = false;
     // The sampled startup profile traced repeated offscreen layout reads to this scene.
     new IntersectionObserver(([entry]) => { aboutVisible = entry.isIntersecting && entry.intersectionRect.height > 0 && entry.intersectionRect.width > 0; }, { threshold: [0, 0.000001] }).observe(wrap);
-    let abLastY = NaN, abSettled = false, abH = 0;
+    let abLastY = NaN, abSettled = false, abH = 0, abInit = false;
     new ResizeObserver(() => { abH = 0; abLastY = NaN; }).observe(wrap);
     (function loop() {
       requestAnimationFrame(loop);
@@ -1292,8 +1292,8 @@ workspaceAfterFirstPaint(/** Callback contract: Initialize scenes in ordered gro
       abLastY = scrollY;
       const r = wrap.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) { abSettled = true; return; }
       if (!abH) abH = wrap.offsetHeight;
-      const p = clamp(-r.top / (abH - innerHeight)), drawP = clamp(.3 + (p / .85) * .7);
-      lap = lerp(lap, drawP, reduce ? 1 : .12);
+      const p = clamp(-r.top / (abH - innerHeight)), drawP = clamp(p / .85);
+      lap = abInit ? lerp(lap, drawP, reduce ? 1 : .12) : drawP; abInit = true;
       if (Math.abs(drawP - lap) < .0005) lap = drawP;
       abSettled = lap === drawP;
       pen.st.lap = lap; pen.st.heat = 1 - clamp((p - .85) / .1); pen.st.fill = clamp((p - .85) / .1);
@@ -1304,7 +1304,7 @@ workspaceAfterFirstPaint(/** Callback contract: Initialize scenes in ordered gro
       glow.style.opacity = (.25 + lap * .55 + pen.st.fill * .2).toFixed(3);
       const k = Math.min(2, Math.floor(drawP * 3));
       if (k !== cur) { cur = k; cs.forEach((c, j) => { c.classList.toggle('on', j === k); c.classList.toggle('off', j < k); }); $('#abN').textContent = `0${k + 1}`; }
-      $('#abBar').style.width = (p * 100) + '%';
+      $('#abBar').style.width = (drawP * 100) + '%';
       wrap.classList.toggle('done', p > .9);
     })();
   })();
