@@ -15,6 +15,7 @@
  */
 import { onRequestOptions, onRequestPost } from '../functions/api/contact.js';
 import { checkoutConfig, checkoutCreate, checkoutWebhook } from '../functions/api/checkout.js';
+import { assistantPost } from '../functions/api/assistant.js';
 import { LEGACY_REDIRECTS } from './generated/legacy-redirects.js';
 
 const ANALYTICS_EVENTS = new Set([
@@ -252,6 +253,11 @@ export default {
     }
     if (url.pathname === '/api/checkout/webhook') {
       if (request.method === 'POST') return checkoutWebhook({ request, env });
+      return methodNotAllowed();
+    }
+
+    if (url.pathname === '/api/assistant') {
+      if (request.method === 'POST') return assistantPost({ request, env });
       return methodNotAllowed();
     }
 
