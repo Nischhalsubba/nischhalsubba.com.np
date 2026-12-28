@@ -2154,7 +2154,7 @@ window.CMS = (k, d) => { const v = window.__C && window.__C[k]; return Array.isA
 window.CMSV = (p, d) => { const v = p.split('.').reduce((o, k) => o && o[k], window.__C); return v == null || v === '' ? d : v; };
 // on very large retina screens (5K: 2560x1440 @2x) canvases render at 1.5x instead of 5120x2880 each; laptops and 1080p keep 2x
 window.RS = () => Math.min(devicePixelRatio || 1, 2, Math.max(1, Math.sqrt(8.3e6 / ((innerWidth * innerHeight) || 1))), window.LITE ? Math.max(1, 2400 / innerWidth) : 2);
-(function(){document.documentElement.style.setProperty('--zk','1');})();/* reference density: chrome fixed-px, no viewport zoom */
+(function(){var set=function(){var vw=innerWidth,vh=innerHeight;var zk=vw<700?1:Math.max(1,Math.min(vw/1440,vh/900,1.45));var zkn=vw<700?1:Math.max(1,Math.min(1+(vw/1920-1)*0.5,1.17));var zkp=vw<700?1:Math.max(1,Math.min(vw/1920,1.33));var r=document.documentElement.style;r.setProperty('--zk',zk.toFixed(4));r.setProperty('--zkn',zkn.toFixed(4));r.setProperty('--zkp',zkp.toFixed(4));};set();addEventListener('resize',set,{passive:true});})();/* fluid scale: composition authored 1440x900, scales with viewport (cap 1.45), nav/panels fixed px at <=1920, scale only above; mobile unscaled */
 </script>
 <script data-workspace-runtime>
 // Paint the authored page before initializing the interactive scenes.
@@ -4089,6 +4089,47 @@ html body footer .ft-resume{padding-top:5px}
 html body footer .ft-resume .uxcel-award-badges img{width:23px;height:23px}
 html body footer .ft-clk{font-size:38px}
 }
+
+/* fluid viewport scaling (2026-12-28): hero only fit at 125% browser zoom
+   because chrome was fixed-px (--zk pinned 1) and hero height capped 1080.
+   --zk = clamp(1, min(vw/1440, vh/900), 1.45) drives panels/tagline/CTA/
+   cursor + section chrome already wired to it; nav uses milder --zkn.
+   Headline (83.8vw) and portrait (41vw) already scale proportionally. */
+@media(min-width:761px){
+ html body .hero{--hh:min(max(700px,100svh),calc(1080px * var(--zk,1)));height:var(--hh)}
+ html body .tb{zoom:var(--zkn,1)}
+ html body .hero .fgw{zoom:var(--zkp,1)}
+ html body .hero .hero-bottom{zoom:1}
+ html body .hero .hb-p{width:calc(392px * var(--zk,1));max-width:calc(392px * var(--zk,1));font-size:calc(14.5px * var(--zk,1));line-height:calc(26px * var(--zk,1))}
+ html body .hero .hero-pill,html body .hero .hero-avail{height:calc(44px * var(--zkn,1));font-size:calc(13.5px * var(--zkn,1))}
+ html body .hero #client{zoom:var(--zk,1)}
+ html body .ab-top .h-decode{font-size:clamp(36px,4.8vw,92px)}
+ html body .cp-ttl{font-size:clamp(40px,6.77vw,calc(130px * var(--zkp,1)))}
+ html body .wrap{max-width:min(calc(1360px * var(--zk,1)),94vw)}
+ html body .h-decode{font-size:clamp(34px,5.4vw,calc(84px * var(--zk,1)))}
+}
+/* footer match + interactions (2026-12-28): reference row 1416 @1920 cards
+   368/384/368/238x228 gap16 pad20 r16, wordmark 1803x430 pitch6.
+   Fluid --zk zoom was inflating footer (1872 wide @1920); footer is
+   fixed-max-width like reference subpages. Elsewhere 12 kept. */
+html body footer .ftx,html body footer .ft-rule,html body footer .ft-meta{zoom:1;max-width:1456px;margin-left:auto;margin-right:auto}
+html body footer .ftx{grid-template-columns:368fr 384fr 368fr 238fr;gap:16px}
+html body footer .ft-c{border-radius:16px;clip-path:none;padding:20px;min-height:228px}
+html body footer .ft-ln:hover span:first-child,html body footer .ft-bottom-links a:hover{text-decoration:underline;text-underline-offset:3px}
+html body footer .totop svg:first-child{transform:rotate(-90deg)}
+html body footer .ft-nm{width:min(1803px,96vw);height:min(22.4vw,430px);margin:6px auto 0}
+html body footer .ft-name{opacity:1;pointer-events:auto;width:100%;height:100%!important;margin:0}
+html body footer .ft-ln{height:24px}
+html body footer .ft-resume{display:flex;align-items:center;gap:8px;flex-wrap:nowrap;padding-top:0;height:28px;margin-top:auto}
+html body footer .ft-resume a{white-space:nowrap;font-size:13px}
+html body footer .ft-nm::after{content:none}
+html body footer .ft-sel{display:block!important}
+@media(max-width:1023px){html body footer .ftx{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){html body footer .ftx{grid-template-columns:1fr}html body footer .ft-c{min-height:0}html body footer .ft-nm{height:19vw}}
 </style>
 </body>
 </html>
+<script>/* footer interactions: TOP ring fills with scroll; email click copies */
+(function(){var ring=document.getElementById('ring');if(ring){var C=282.7,upd=function(){var m=document.documentElement.scrollHeight-innerHeight;var p=m>0?Math.min(1,Math.max(0,scrollY/m)):0;ring.style.strokeDashoffset=(C*(1-p)).toFixed(1)};addEventListener('scroll',upd,{passive:true});upd()}
+var em=document.querySelector('footer .ft-ln[href^="mailto:"]');if(em&&navigator.clipboard){em.title='Click to copy email';em.addEventListener('click',function(e){e.preventDefault();navigator.clipboard.writeText(em.href.replace('mailto:','')).then(function(){var t=document.getElementById('toast');if(t){t.textContent='Email copied';t.classList.add('on');setTimeout(function(){t.classList.remove('on')},2200)}}).catch(function(){location.href=em.href})})}})();
+</script>

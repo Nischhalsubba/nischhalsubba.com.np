@@ -62,7 +62,7 @@ section[id]{scroll-margin-top:92px}
 #wk{height:980vh!important}
 /* tall-viewport whitespace caps */
 @media(min-width:761px){
- .hero{--hh:min(max(700px,100svh),1080px);height:var(--hh)}
+ .hero{--hh:min(max(700px,100svh),calc(1080px * var(--zk,1)));height:var(--hh)}
  .testi .tv{min-height:min(100svh,1080px)}
  footer{padding-top:48px}
  .cp{min-height:min(100vh,1180px);padding-top:120px;padding-bottom:96px}
