@@ -19,11 +19,14 @@ md.ellipse([w*.522-w*.171, h*.352-h*.210, w*.522+w*.171, h*.352+h*.210], fill=25
 md.polygon([(w*.244, h), (w*.278, h*.635), (w*.410, h*.522),
             (w*.645, h*.522), (w*.816, h*.610), (w*.889, h)], fill=255)
 mask = mask.filter(ImageFilter.GaussianBlur(18))
-box = (int(w*.234), int(h*.098), int(w*.830), int(h*.879))
+# SQUARE crop (side .625w, centred on face x .522) — previous 610x800 crop
+# was resized to square, stretching the face 31% wider than natural.
+_side=int(w*.625); _cx=int(w*.522); _top=int(h*.030)
+box = (_cx-_side//2, _top, _cx-_side//2+_side, _top+_side)
 crop = ImageOps.autocontrast(im.crop(box), cutoff=1)
-crop = ImageEnhance.Color(crop).enhance(.38)
+crop = ImageEnhance.Color(crop).enhance(.52)
 crop = ImageEnhance.Contrast(crop).enhance(1.08)
-N, S = 54, 216
+N, S = 60, 240
 small, smask = crop.resize((N, N)), mask.crop(box).resize((N, N))
 px, mp = small.load(), smask.load()
 out = Image.new('RGB', (S, S), (10, 15, 30))
@@ -37,12 +40,12 @@ for y in range(N):
         r, g, b = px[x, y]
         lum = (.299*r + .587*g + .114*b) / 255
         subj = mp[x, y] / 255
-        lum = (lum * (.18 + .82 * subj)) ** 1.02
-        if lum < .26:
+        lum = (lum * (.18 + .82 * subj)) ** .97
+        if lum < .22:
             rad, col = .55, (66, 90, 134)
         else:
-            rad = max(.5, cell * .54 * ((lum - .26) / .74) ** .7)
-            rr, gg, bb = min(255, int(r*.92+30)), min(255, int(g*.94+34)), min(255, int(b*1.02+48))
+            rad = max(.5, cell * .58 * ((lum - .22) / .78) ** .7)
+            rr, gg, bb = min(255, int(r*.98+26)), min(255, int(g*.98+28)), min(255, int(b*1.0+40))
             if subj < .5:
                 rr, gg, bb = int(rr*.55), int(gg*.6), int(bb*.75)
             col = (rr, gg, bb)

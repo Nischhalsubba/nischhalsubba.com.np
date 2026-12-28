@@ -133,7 +133,7 @@ section{position:relative;z-index:1}
 /* ================= HERO ================= */
 .hero{height:max(700px,100svh);overflow:hidden}
 #particles{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
-.portrait{position:absolute;left:50%;bottom:0;width:min(calc(700px * min(var(--zk),1.25)),96%,calc(100svh - 215px));aspect-ratio:1;z-index:1;transform:translateX(-50%)}
+.portrait{position:absolute;left:50%;bottom:0;width:min(41vw,96%,calc(100svh - 170px));aspect-ratio:1;z-index:1;transform:translateX(-50%)}
 .portrait .halo{position:absolute;left:50%;top:40%;width:70%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(61,107,255,.55),rgba(255,110,40,.28) 45%,transparent 70%);filter:blur(30px);opacity:0;transition:opacity 2s ease .6s}
 .hero.in .portrait .halo{opacity:1}
 .ring{position:absolute;left:50%;top:38%;width:78%;aspect-ratio:1;transform:translate(-50%,-50%);pointer-events:none;overflow:visible}
@@ -2154,7 +2154,7 @@ window.CMS = (k, d) => { const v = window.__C && window.__C[k]; return Array.isA
 window.CMSV = (p, d) => { const v = p.split('.').reduce((o, k) => o && o[k], window.__C); return v == null || v === '' ? d : v; };
 // on very large retina screens (5K: 2560x1440 @2x) canvases render at 1.5x instead of 5120x2880 each; laptops and 1080p keep 2x
 window.RS = () => Math.min(devicePixelRatio || 1, 2, Math.max(1, Math.sqrt(8.3e6 / ((innerWidth * innerHeight) || 1))), window.LITE ? Math.max(1, 2400 / innerWidth) : 2);
-(function(){const f=()=>document.documentElement.style.setProperty('--zk',Math.min(1.8,Math.max(1,Math.min(innerWidth/1440,innerHeight/900))).toFixed(4));f();addEventListener('resize',f);})();
+(function(){document.documentElement.style.setProperty('--zk','1');})();/* reference density: chrome fixed-px, no viewport zoom */
 </script>
 <script data-workspace-runtime>
 // Paint the authored page before initializing the interactive scenes.
