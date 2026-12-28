@@ -61,7 +61,7 @@
       });
       if (nowEl) nowEl.textContent = pad(idx + 1);
       if (totalEl) totalEl.textContent = '/ ' + pad(vis.length);
-      if (thumbEl) thumbEl.src = item.getAttribute('data-img');
+      if (thumbEl) { thumbEl.src = item.getAttribute('data-img'); thumbEl.alt = (item.getAttribute('data-name') || 'Live project') + ' preview'; }
       if (progEl) {
         progEl.innerHTML = vis.map(function (_, i) {
           return '<span class="' + (i < idx ? 'done' : i === idx ? 'on' : '') + '"></span>';
@@ -111,8 +111,10 @@
         return (band === 'all' || c.getAttribute('data-band') === band) &&
                (!q || c.getAttribute('data-search').toLowerCase().indexOf(q) > -1);
       });
-      if (sort === 'price') shown.sort(function (a, b) { return +a.getAttribute('data-price') - +b.getAttribute('data-price'); });
-      if (sort === 'name') shown.sort(function (a, b) { return a.getAttribute('data-title').localeCompare(b.getAttribute('data-title')); });
+      var priceKey = function (c) { return c.getAttribute('data-band') === 'scope' ? Infinity : (+c.getAttribute('data-price') || Infinity); };
+      var nameKey = function (c) { return c.getAttribute('data-title').replace(/^[^A-Za-z]+/, '').toLowerCase(); };
+      if (sort === 'price') shown.sort(function (a, b) { return priceKey(a) - priceKey(b) || nameKey(a).localeCompare(nameKey(b)); });
+      if (sort === 'name') shown.sort(function (a, b) { return nameKey(a).localeCompare(nameKey(b)); });
       if (sort === 'featured') shown.sort(function (a, b) { return order.indexOf(a) - order.indexOf(b); });
       offers.forEach(function (c) { c.style.display = shown.indexOf(c) > -1 ? '' : 'none'; });
       shown.forEach(function (c) { grid.appendChild(c); });

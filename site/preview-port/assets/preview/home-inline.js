@@ -132,3 +132,74 @@ l.href='/preview-motion.css?v=20261227k';if(!document.querySelector('link[href^=
 var load=function(){var s=document.createElement('script');s.src='/preview-motion.js?v=20261227k';
 s.defer=true;(document.body||document.documentElement).appendChild(s);};
 if(window.requestIdleCallback)requestIdleCallback(load,{timeout:1500});else setTimeout(load,900);})();
+
+/* Area C 2026-12-28: anchor jumps land on the section with headings visible.
+   Sections live in sticky layers, so scrollIntoView/native hash use the
+   stuck visual rect and can land a whole section early (pricing landed on
+   credentials); the flow offsetTop chain is the scroll position where the
+   target layer actually reaches the top. Reveal state is forced for the
+   target so pm-rv/decode headings are not dim on arrival. Homepage only. */
+(function () {
+  var reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function flowTop(el) { var y = 0, n = el; while (n) { y += n.offsetTop || 0; n = n.offsetParent; } return y; }
+  function reveal(el) {
+    var nodes = [el].concat([].slice.call(el.querySelectorAll('.pm-rv,[data-decode]')));
+    nodes.forEach(function (n) {
+      if (n.classList && n.classList.contains('pm-rv')) n.classList.add('pm-in', 'pm-done');
+      if (n._dec && n._dec.start === null && n._dec.play) n._dec.play();
+    });
+  }
+  function go(el, smooth, depth, token) {
+    depth = depth || 0;
+    token = token || { cancelled: false };
+    if (!depth) {
+      var cancel = function () { token.cancelled = true; };
+      ['wheel', 'touchmove', 'keydown'].forEach(function (ev) {
+        addEventListener(ev, cancel, { passive: true, once: true });
+      });
+    }
+    var dest = flowTop(el);
+    scrollTo({ top: dest, behavior: smooth && !reduced ? 'smooth' : 'auto' });
+    reveal(el);
+    /* Layout can grow during the jump (credentials spacer expands when its
+       section nears, pushing pricing/contact down; scroll anchoring then
+       shifts scrollY by thousands), so the first destination can be stale
+       on arrival. Correct after settling — including long smooth scrolls —
+       unless the reader has taken over with wheel/touch/keys. */
+    [900, 1900, 3300, 5200].forEach(function (ms) {
+      setTimeout(function () {
+        reveal(el);
+        if (token.cancelled || depth >= 3) return;
+        var top = el.getBoundingClientRect().top;
+        if (Math.abs(top) <= 4) return;
+        var near = Math.abs(scrollY - dest) < 120;
+        var inView = top > -1000 && top < innerHeight;
+        if (!near && !inView) return;
+        var next = inView ? scrollY + top : flowTop(el);
+        if (Math.abs(next - scrollY) <= 4) return;
+        scrollTo({ top: next, behavior: 'auto' });
+        reveal(el);
+        go(el, false, depth + 1, token);
+      }, ms);
+    });
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!a || a.hash.length < 2) return;
+    var t = document.getElementById(decodeURIComponent(a.hash.slice(1)));
+    if (!t) return;
+    e.preventDefault(); e.stopPropagation();
+    history.replaceState(null, '', a.hash);
+    go(t, true);
+  }, true);
+  function fromHash() {
+    if (!location.hash || location.hash.length < 2) return;
+    var t = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (t) go(t, false);
+  }
+  addEventListener('hashchange', fromHash);
+  if (location.hash) {
+    if (document.readyState === 'complete') setTimeout(fromHash, 350);
+    else addEventListener('load', function () { setTimeout(fromHash, 350); });
+  }
+})();

@@ -269,3 +269,124 @@ html>body.hdoc-show[data-hdoc] .hbuy-more-row img{width:86px;aspect-ratio:86/52;
 .hshow-editor .hed-side li{font-size:11px;padding:0 6px;gap:5px}
 .hshow-editor .hed-kicker{font-size:10px;letter-spacing:1px}
 .hshow-editor .hed-prop{font-size:11px;gap:6px}
+/* fix2 2026-12-28: showcase footer stays 1414 (doc2 680 !important was winning) */
+html>body.hdoc-show[data-hdoc]>footer.hdoc-foot{width:min(1414px,calc(100% - 48px))!important;max-width:1414px!important;margin:110px auto 0!important;padding:0 0 44px!important;border-top:0!important;height:auto!important;min-height:0!important;overflow:visible!important;position:relative!important;z-index:1!important}
+html>body.hdoc-show[data-hdoc]>footer.hdoc-foot .hshow-cta{width:100%!important;box-sizing:border-box!important}
+html>body.hdoc-show[data-hdoc]>footer.hdoc-foot *{opacity:1!important;transform:none!important;visibility:visible!important}
+html>body.hdoc-show[data-hdoc] .hshop-grid{align-items:start!important}
+html>body.hdoc-show[data-hdoc] .hshop-unsure{justify-content:flex-start!important;align-self:start!important}
+html>body.hdoc-show[data-hdoc] .hshop-card img{width:100%!important;height:auto!important}
+@media(max-width:759px){html>body.hdoc-show[data-hdoc]>footer.hdoc-foot{width:calc(100% - 32px)!important;margin-top:72px!important}html>body.hdoc-show[data-hdoc]>footer.hdoc-foot .hshow-cta{padding:32px 24px!important}}
+
+/* ===== Area B showcase fix 2026-12-28 (fragment C) — appended last, beats doc/bundle overrides ===== */
+/* shell: nav pill 740x66, brackets at corners */
+html>body.hdoc-show[data-hdoc] .hshow-navwrap{width:min(740px,calc(100% - 32px))!important;padding:0!important;box-sizing:border-box!important}
+html>body.hdoc-show[data-hdoc] .hshow-nav{width:100%!important;height:66px!important;box-sizing:border-box!important;margin:0!important}
+html>body.hdoc-show[data-hdoc] .hbrk{width:14px!important;height:14px!important;padding:0!important;margin:0!important;box-sizing:border-box!important}
+html>body.hdoc-show[data-hdoc] .hbrk.tl{top:-9px!important;left:-9px!important;bottom:auto!important;right:auto!important}
+html>body.hdoc-show[data-hdoc] .hbrk.tr{top:-9px!important;right:-9px!important;bottom:auto!important;left:auto!important}
+html>body.hdoc-show[data-hdoc] .hbrk.bl{bottom:-9px!important;left:-9px!important;top:auto!important;right:auto!important}
+html>body.hdoc-show[data-hdoc] .hbrk.br{bottom:-9px!important;right:-9px!important;top:auto!important;left:auto!important}
+/* LET'S TALK + white pills: dark text on white */
+html>body.hdoc-show[data-hdoc] .hshow-talk{background:#fff!important;color:#0a0a0c!important}
+html>body.hdoc-show[data-hdoc] .hdoc-pill.white{background:#fff!important;color:#0a0a0c!important}
+/* eyebrow: orange mono everywhere in showcase */
+html>body.hdoc-show[data-hdoc] .hshow-eyebrow{font-family:ui-monospace,SFMono-Regular,Menlo,monospace!important;font-size:12px!important;line-height:18px!important;font-weight:600!important;letter-spacing:2.6px!important;text-transform:uppercase!important;color:#ff6e28!important}
+/* footer: no content-visibility jump, CTA widened/balanced, grey span restored */
+html>body.hdoc-show[data-hdoc]>footer.hdoc-foot{content-visibility:visible!important;contain-intrinsic-size:auto!important;contain:none!important}
+html>body.hdoc-show[data-hdoc] .hshow-cta h2{font-size:52px!important;line-height:58px!important;letter-spacing:-1.6px!important;max-width:920px!important;text-wrap:balance}
+html>body.hdoc-show[data-hdoc] .hshow-cta h2 .grey{color:#6e6e78!important}
+html>body.hdoc-show[data-hdoc] .hshow-cta h2 .white{color:#fff!important}
+html>body.hdoc-show[data-hdoc] .hshow-cta>p:not(.hshow-eyebrow){max-width:760px!important;font-size:18px!important;line-height:29px!important;text-wrap:balance}
+/* shop: search 320x50, fuller-bleed card media, unsure fills its cell */
+html>body.hdoc-show[data-hdoc] .hshop-search{flex:0 0 320px!important}
+html>body.hdoc-show[data-hdoc] .hshop-search input{width:320px!important;height:50px!important;box-sizing:border-box!important;flex:none!important}
+html>body.hdoc-show[data-hdoc] .hshop-grid{align-items:stretch!important}
+html>body.hdoc-show[data-hdoc] .hshop-card .hshop-media{margin:-22px -22px 0!important;border-radius:20px 20px 0 0!important;aspect-ratio:694/389!important}
+html>body.hdoc-show[data-hdoc] .hshop-card .hshop-media img{width:100%!important;height:100%!important;aspect-ratio:auto!important;object-fit:cover!important;border-radius:20px 20px 0 0!important}
+html>body.hdoc-show[data-hdoc] .hshop-unsure{align-self:stretch!important;justify-content:center!important;height:auto!important}
+/* detail: 784 gallery + 567 buy rail fits 1414 (gap 63) and 1392 (gap 41) */
+html>body.hdoc-show[data-hdoc] main .hdetail{grid-template-columns:minmax(0,784px) 567px!important;gap:41px!important;justify-content:space-between!important}
+html>body.hdoc-show[data-hdoc] .hgallery{width:100%!important;max-width:784px!important;margin:0 0 52px!important;padding:0!important}
+html>body.hdoc-show[data-hdoc] .hgallery-main{width:100%!important;aspect-ratio:784/440!important}
+html>body.hdoc-show[data-hdoc] .hgallery-main img{width:100%!important;height:100%!important;aspect-ratio:784/440!important;object-fit:cover!important;display:block!important;margin:0!important}
+html>body.hdoc-show[data-hdoc] .hgallery-thumbs{display:grid!important;grid-template-columns:repeat(4,minmax(0,187px))!important;gap:12px!important;width:100%!important;max-width:784px!important}
+html>body.hdoc-show[data-hdoc] .hgallery-thumbs button{position:relative!important;width:100%!important;height:auto!important;aspect-ratio:187/117!important;padding:0!important;margin:0!important;overflow:hidden!important;box-sizing:border-box!important}
+html>body.hdoc-show[data-hdoc] .hgallery-thumbs button img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;max-width:none!important;aspect-ratio:auto!important;object-fit:cover!important;display:block!important;margin:0!important}
+html>body.hdoc-show[data-hdoc] .hgallery-thumbs button[aria-pressed="true"]{border-color:#ff6e28!important;outline:1.5px solid #ff6e28!important}
+/* live: rail fits viewport, index list scrolls; editor labels wrap unclipped */
+html>body.hdoc-show[data-hdoc] .hlive-index{display:flex!important;flex-direction:column!important;max-height:calc(100dvh - 126px)!important}
+html>body.hdoc-show[data-hdoc] .hlive-list{overflow-y:auto!important;flex:1 1 auto!important;min-height:96px!important;scrollbar-width:thin}
+html>body.hdoc-show[data-hdoc] .hlive-count{flex:none!important}
+html>body.hdoc-show[data-hdoc] .hshow-editor .hed-side li{white-space:normal!important;height:auto!important;min-height:27px!important;line-height:1.3!important;overflow:visible!important;padding-top:4px!important;padding-bottom:4px!important;box-sizing:border-box!important}
+/* faq: column 893, card 76 */
+html>body.hdoc-show[data-hdoc] main .hfaq-grid{grid-template-columns:412px 893px!important;gap:0!important;justify-content:space-between!important}
+html>body.hdoc-show[data-hdoc] .hfaq-col{width:893px!important;max-width:893px!important}
+html>body.hdoc-show[data-hdoc] .hacc{box-sizing:border-box!important;min-height:76px!important}
+html>body.hdoc-show[data-hdoc] .hacc button{min-height:74px!important;box-sizing:border-box!important}
+@media(max-width:1100px){
+ html>body.hdoc-show[data-hdoc] main .hdetail{grid-template-columns:minmax(0,1fr) 420px!important;gap:40px!important}
+ html>body.hdoc-show[data-hdoc] main .hfaq-grid{grid-template-columns:320px minmax(0,1fr)!important;gap:44px!important;justify-content:start!important}
+ html>body.hdoc-show[data-hdoc] .hfaq-col{width:auto!important;max-width:none!important}
+}
+@media(max-width:760px){
+ /* mobile nav <=358 */
+ html>body.hdoc-show[data-hdoc] .hshow-navwrap{width:min(358px,calc(100% - 32px))!important}
+ html>body.hdoc-show[data-hdoc] .hshow-nav{width:100%!important;max-width:358px!important;height:60px!important}
+ html>body.hdoc-show[data-hdoc] .hshow-cta h2{font-size:36px!important;line-height:42px!important}
+ /* shop mobile: search full width, media bleed matches 16px card pad */
+ html>body.hdoc-show[data-hdoc] .hshop-search{flex:1 1 100%!important}
+ html>body.hdoc-show[data-hdoc] .hshop-search input{width:100%!important}
+ html>body.hdoc-show[data-hdoc] .hshop-card .hshop-media{margin:-16px -16px 0!important}
+ /* detail mobile: price/CTA first via order, gallery next, specs/more last */
+ html>body.hdoc-show[data-hdoc] main .hdetail{display:flex!important;flex-direction:column!important;gap:18px!important}
+ html>body.hdoc-show[data-hdoc] .hdetail-main,html>body.hdoc-show[data-hdoc] .hbuy{display:contents!important}
+ html>body.hdoc-show[data-hdoc] .hbuy>.hshow-eyebrow{order:1!important;margin-bottom:0!important}
+ html>body.hdoc-show[data-hdoc] .hbuy>.price{order:2!important;margin-bottom:0!important}
+ html>body.hdoc-show[data-hdoc] .hbuy>p:not(.price):not(.hshow-eyebrow){order:3!important;margin:0!important}
+ html>body.hdoc-show[data-hdoc] .hbuy>.hbuy-cta{order:4!important;width:100%!important;margin-top:0!important;box-sizing:border-box!important}
+ html>body.hdoc-show[data-hdoc] .hdetail-main>.hgallery{order:5!important;margin-bottom:8px!important}
+ html>body.hdoc-show[data-hdoc] .hdetail-main>*{order:6}
+ html>body.hdoc-show[data-hdoc] .hbuy>.hbuy-specs{order:7!important;margin-top:8px!important}
+ html>body.hdoc-show[data-hdoc] .hbuy>.hbuy-more-h{order:8!important}
+ html>body.hdoc-show[data-hdoc] .hbuy>.hbuy-more-row{order:9!important}
+ html>body.hdoc-show[data-hdoc] .hgallery-thumbs{gap:8px!important}
+ /* live mobile: compact rail, first demo sooner */
+ html>body.hdoc-show[data-hdoc="live"] .hshow-hero{padding:44px 0 36px!important}
+ html>body.hdoc-show[data-hdoc] .hlive-index{max-height:none!important;margin-bottom:28px!important}
+ html>body.hdoc-show[data-hdoc] .hlive-thumb,html>body.hdoc-show[data-hdoc] .hlive-progress{display:none!important}
+ html>body.hdoc-show[data-hdoc] .hlive-now{margin-bottom:12px!important}
+ html>body.hdoc-show[data-hdoc] .hlive-now strong{font-size:38px!important}
+ html>body.hdoc-show[data-hdoc] .hlive-filter{margin-bottom:12px!important}
+ html>body.hdoc-show[data-hdoc] .hlive-pager{margin-bottom:0!important}
+ html>body.hdoc-show[data-hdoc] .hlive-count{margin-top:10px!important}
+ html>body.hdoc-show[data-hdoc] .hshow-editor .hed-body{min-height:0!important}
+ html>body.hdoc-show[data-hdoc] .hshow-editor .hed-canvas{padding:32px 16px 24px!important}
+ html>body.hdoc-show[data-hdoc] .hshow-editor .hed-title{font-size:24px!important}
+ /* faq mobile: topics one horizontal scroll row, note after questions */
+ html>body.hdoc-show[data-hdoc] main .hfaq-grid{display:flex!important;flex-direction:column!important;gap:0!important}
+ html>body.hdoc-show[data-hdoc] .hfaq-rail{display:contents!important}
+ html>body.hdoc-show[data-hdoc] .hfaq-topics{order:1!important;display:flex!important;flex-wrap:nowrap!important;overflow-x:auto!important;gap:8px!important;width:100%!important;margin:0 0 24px!important;padding:2px 2px 10px!important;scrollbar-width:none}
+ html>body.hdoc-show[data-hdoc] .hfaq-topics li{flex:none!important}
+ html>body.hdoc-show[data-hdoc] .hfaq-topics a{white-space:nowrap!important}
+ html>body.hdoc-show[data-hdoc] .hfaq-col{order:2!important;width:100%!important;max-width:none!important}
+ html>body.hdoc-show[data-hdoc] .hfaq-note{order:3!important;margin-top:8px!important}
+ html>body.hdoc-show[data-hdoc] .hfaq-group>h2{flex-wrap:wrap!important}
+}
+/* Area B specificity follow-up: beat bundle max-width / nav-link / footer-h2 rules */
+html>body.hdoc-show[data-hdoc] .hshow-nav a.hshow-talk{background:#fff!important;color:#0a0a0c!important}
+html>body.hdoc-show[data-hdoc]>footer.hdoc-foot .hshow-cta h2{font-size:52px!important;line-height:58px!important}
+html>body.hdoc-show[data-hdoc] .hgallery-main{width:100%!important;max-width:none!important}
+html>body.hdoc-show[data-hdoc] .hshop-card .hshop-media{width:calc(100% + 44px)!important;max-width:none!important}
+@media(max-width:760px){
+ html>body.hdoc-show[data-hdoc]>footer.hdoc-foot .hshow-cta h2{font-size:36px!important;line-height:42px!important}
+ html>body.hdoc-show[data-hdoc] .hshop-card .hshop-media{width:calc(100% + 32px)!important}
+}
+/* Area B: overflow clip (hidden breaks sticky rail), faq group count label size */
+html:has(>body.hdoc-show[data-hdoc]){overflow-x:clip!important}
+html>body.hdoc-show[data-hdoc]{overflow-x:clip!important}
+html>body.hdoc-show[data-hdoc] .hfaq-group>h2 span{font-family:ui-monospace,monospace!important;font-size:11px!important;letter-spacing:1.8px!important;text-transform:uppercase!important;color:#6e6e78!important}
+@media(max-width:760px){
+ html>body.hdoc-show[data-hdoc] .hfaq-group>h2{font-size:24px!important;line-height:30px!important;margin-bottom:16px!important}
+ html>body.hdoc-show[data-hdoc] .hfaq-topics{margin-bottom:16px!important}
+}

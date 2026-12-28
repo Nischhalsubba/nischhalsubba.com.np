@@ -725,7 +725,7 @@ workspaceAfterFirstPaint(/** Callback contract: Initialize scenes in ordered gro
       zapp: { src: '/assets/images/evidence/zapp-parcel-details-800-98bb408e1d42.svg', alt: 'Zapp parcel details design; separate from account entry.' }
     };
     const projectOf = w => (w.url || '').match(/\/project-([a-z-]+)$/)?.[1] || '';
-    world.innerHTML = W.map((w, i) => `<div class="wf${w.va && w.vid ? ' va' : ''}" data-i="${i}" data-project="${esc(projectOf(w))}"><span class="wlbl">${ICON}<span>${esc(w.n)}</span></span><div class="wsh"><div class="wcomposition${companions[projectOf(w)] ? ' is-paired' : ''}"><img src="${esc(w.img)}" alt="${esc(w.n)}" loading="lazy" decoding="async">${companions[projectOf(w)] ? `<img src="${companions[projectOf(w)].src}" alt="${esc(companions[projectOf(w)].alt)}" loading="lazy" decoding="async">` : ''}</div>` +
+    world.innerHTML = W.map((w, i) => `<div class="wf${w.va && w.vid ? ' va' : ''}" data-i="${i}" data-project="${esc(projectOf(w))}"><span class="wlbl">${ICON}<span>${esc(w.n)}</span></span><div class="wsh"><div class="wcomposition${companions[projectOf(w)] ? ' is-paired' : ''}"><img src="${esc(w.img)}" alt="${esc(w.n)}" loading="${i < 3 ? 'eager' : 'lazy'}" decoding="async">${companions[projectOf(w)] ? `<img src="${companions[projectOf(w)].src}" alt="${esc(companions[projectOf(w)].alt)}" loading="lazy" decoding="async">` : ''}</div>` +
       (w.vid ? `<video muted loop playsinline preload="none" poster="${esc(w.img)}" aria-hidden="true"><source src="${esc(w.vid)}"></video>` : '') +
       `<i class="wveil"></i></div><i class="whd a"></i><i class="whd b"></i><i class="whd c"></i><i class="whd d"></i><span class="wmeta">${esc(metaLine(w))}</span>` +
       `<a class="whit" href="${esc(w.url || '#contact')}"${w.url ? ' target="_blank" rel="noopener"' : ''} data-wk="${esc(w.n)}" aria-label="${esc(ctaFor(w.url, w.cta))}: ${esc(w.n)}${w.url ? ', opens ' + esc(hostOf(w.url)) : ''}" tabindex="-1"></a></div>`).join('');
@@ -801,7 +801,7 @@ workspaceAfterFirstPaint(/** Callback contract: Initialize scenes in ordered gro
       if (inV !== lastIn) { lastIn = inV; pin.style.setProperty('--in', inV); }
       const top = Math.max(geo.navB + 46, mob ? 112 : 120), bot = mob ? 92 : 84, pad = mob ? 16 : 60, FK = canHover && !mob ? .638 : .78;
       const n = W.length, seg = 1 / n, k = Math.min(n - 1, Math.floor(p / seg)), local = clamp((p - k * seg) / seg);
-      const from = k === 0 ? fit(view(0), top + 40, bot, pad, .62) : fit(view(k - 1), top, bot, pad, FK), to = fit(view(k), top, bot, pad, FK), m = clamp(local / .45), e = ease(m), hop = k === 0 ? 0 : Math.sin(Math.PI * m) * .16;
+      const from = k === 0 ? fit(view(0), top, bot, pad, FK) : fit(view(k - 1), top, bot, pad, FK), to = fit(view(k), top, bot, pad, FK), m = clamp(local / .45), e = ease(m), hop = k === 0 ? 0 : Math.sin(Math.PI * m) * .16;
       const s0 = lerp(from.s, to.s, e), cam = { s: s0 * (1 - hop), x: lerp(from.x, to.x, e), y: lerp(from.y, to.y, e) };
       if (hop > 0) { const cx = vw / 2, cy = geo.pinH / 2; cam.x = cx - (cx - cam.x) * (cam.s / s0); cam.y = cy - (cy - cam.y) * (cam.s / s0); }
       const tf = `translate(${cam.x.toFixed(2)}px,${cam.y.toFixed(2)}px) scale(${cam.s.toFixed(5)})`;
@@ -1004,7 +1004,7 @@ workspaceAfterFirstPaint(/** Callback contract: Initialize scenes in ordered gro
       if (!servicesReady || !len) return;
       const r = sn.getBoundingClientRect(); if (r.bottom < -200 || r.top > innerHeight + 200) return;
       // title: hides while scrolling down through the section, comes back on scroll up
-      const tr = title.getBoundingClientRect(), tq = clamp(-(tr.top - 40) / (tr.height * .9));
+      const tr = title.getBoundingClientRect(), tq = clamp(-r.top / (tr.height * .9));
       title.style.opacity = (1 - tq).toFixed(3); title.style.transform = `translateY(${(-tq * 60).toFixed(1)}px)`; title.style.filter = tq > .01 ? `blur(${(tq * 8).toFixed(1)}px)` : '';
       // the comet rides at ~62% of the viewport height
       const line = innerHeight * .62 - r.top; let pT = 0;
@@ -1292,7 +1292,7 @@ workspaceAfterFirstPaint(/** Callback contract: Initialize scenes in ordered gro
       abLastY = scrollY;
       const r = wrap.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) { abSettled = true; return; }
       if (!abH) abH = wrap.offsetHeight;
-      const p = clamp(-r.top / (abH - innerHeight)), drawP = clamp(p / .85);
+      const p = clamp(-r.top / (abH - innerHeight)), drawP = clamp(.3 + (p / .85) * .7);
       lap = lerp(lap, drawP, reduce ? 1 : .12);
       if (Math.abs(drawP - lap) < .0005) lap = drawP;
       abSettled = lap === drawP;
@@ -1304,7 +1304,7 @@ workspaceAfterFirstPaint(/** Callback contract: Initialize scenes in ordered gro
       glow.style.opacity = (.25 + lap * .55 + pen.st.fill * .2).toFixed(3);
       const k = Math.min(2, Math.floor(drawP * 3));
       if (k !== cur) { cur = k; cs.forEach((c, j) => { c.classList.toggle('on', j === k); c.classList.toggle('off', j < k); }); $('#abN').textContent = `0${k + 1}`; }
-      $('#abBar').style.width = (drawP * 100) + '%';
+      $('#abBar').style.width = (p * 100) + '%';
       wrap.classList.toggle('done', p > .9);
     })();
   })();
