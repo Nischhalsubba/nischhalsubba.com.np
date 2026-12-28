@@ -311,14 +311,26 @@ for (const page of pages) {
   for (const demo of html.matchAll(/data-src="(https:\/\/[^"/]+)/g)) {
     if (!frameSrc.includes(demo[1])) throw new Error(`preview-port: ${page} demo origin ${demo[1]} missing from src/discovery/_headers CSP frame-src (iframe would be blocked)`);
   }
+  /* WhatsApp (number provided by Nischhal 2026-12-28): footer Elsewhere
+     row + count, and a direct line on /contact. Chat CTA lives in
+     assistant.js config. Mentoring card unchanged. */
+  if (html.includes('Elsewhere</span><em>11</em>')) {
+    const waRow = '<a class="ft-ln" href="https://wa.me/9779842552348?text=Hi%20Nischhal%2C%20I%20found%20you%20through%20your%20website." target="_blank" rel="noopener noreferrer"><span class="mono">WhatsApp</span><span>+977 98425 52348</span><span aria-hidden="true">↗</span></a>';
+    html = html.replace('Elsewhere</span><em>11</em>', 'Elsewhere</span><em>12</em>');
+    html = html.replace(/(<a class="ft-ln" href="mailto:[^<]*<span class="mono">Email<\/span>.*?<\/a>)/, '$1' + waRow);
+  }
+  if (page === 'contact.html') {
+    html = html.replace('Prefer plain email? It lands in the same inbox:',
+      'Fastest is <a href="https://wa.me/9779842552348?text=Hi%20Nischhal%2C%20I%20found%20you%20through%20your%20website." target="_blank" rel="noopener noreferrer">WhatsApp</a>. Prefer plain email? It lands in the same inbox:');
+  }
   html = applyCriticalCss(html, page);
   html = applyAvif(html);
   html = applyHdoc(html, page);
   /* Navbar dotted avatar + scripted chat assistant on every page
      (Hridoy Mita reference, 2026-12-28). */
   if (!html.includes('/assistant.css')) {
-    html = html.replace('</head>', '<link rel="stylesheet" href="/assistant.css?v=20261228m"></head>');
-    html = html.replace('</body>', '<script src="/assistant.js?v=20261228m" defer></script></body>');
+    html = html.replace('</head>', '<link rel="stylesheet" href="/assistant.css?v=20261228n"></head>');
+    html = html.replace('</body>', '<script src="/assistant.js?v=20261228n" defer></script></body>');
   }
   if (!html.includes('application/rss+xml')) html = html.replace('</head>', `${rssLink}</head>`);
   fs.mkdirSync(path.dirname(path.join(dist, page)), { recursive: true });
