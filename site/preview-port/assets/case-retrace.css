@@ -1,0 +1,160 @@
+/* The Interest Payment — case-study components for nischhalsubba.com.np
+   Loaded after hdoc / hdoc2 so the document system stays intact and only
+   page-specific blocks (actions, stats, contents, video, sources) are styled. */
+
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-actions{
+  display:flex!important;flex-wrap:wrap!important;align-items:center!important;gap:10px!important;
+  margin:0 0 8px!important;padding:0!important;
+}
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-actions .chbtn{margin:0!important;text-decoration:none!important;white-space:nowrap}
+
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-kicker{
+  font:11px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace!important;letter-spacing:.16em!important;
+  text-transform:uppercase!important;color:#8a8a94!important;margin:0 0 12px!important;
+}
+
+/* headline anchors under the hero */
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-stats{
+  list-style:none!important;display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  gap:0!important;margin:44px 0 0!important;padding:0!important;
+  border-top:1px solid #262626!important;border-bottom:1px solid #262626!important;
+}
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-stats li{
+  display:block!important;min-width:0!important;margin:0!important;padding:18px 18px 16px 0!important;
+  border:0!important;border-right:1px solid #262626!important;list-style:none!important;
+}
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-stats li+li{padding-left:18px!important}
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-stats li:last-child{border-right:0!important;padding-right:0!important}
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-stat-n{
+  display:block!important;font-size:36px!important;line-height:1.05!important;font-weight:600!important;
+  letter-spacing:-.03em!important;color:#fff!important;
+}
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-stat-n--red{color:#ff8a7a!important}
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-stat-l{
+  display:block!important;margin-top:8px!important;font-size:14px!important;line-height:1.5!important;color:#b5b5b5!important;
+}
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-stat-src{
+  display:block!important;margin-top:8px!important;font:11px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace!important;
+  letter-spacing:.12em!important;text-transform:uppercase!important;color:#8a8a94!important;
+}
+
+/* contents */
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-toc{
+  margin:56px 0 0!important;padding:24px 0 0!important;border-top:1px solid #262626!important;
+}
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-toc-title{
+  font:11px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace!important;letter-spacing:.14em!important;
+  text-transform:uppercase!important;color:#8a8a94!important;margin:0 0 16px!important;
+}
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-toc ol{
+  list-style:decimal!important;margin:0!important;padding-left:20px!important;columns:2;column-gap:28px;
+}
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-toc li{
+  margin:0 0 8px!important;padding:0!important;font-size:14px!important;line-height:1.55!important;
+  color:#8a8a94!important;break-inside:avoid;
+}
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-toc a{
+  color:#b5b5b5!important;text-decoration:none!important;font-size:14px!important;line-height:1.55!important;
+}
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-toc a:hover{color:#7cc6ff!important;opacity:1!important}
+
+/* deck-page figures: consistent dark plate and caption inside the 1116px breakout */
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-figure{
+  border:1px solid #222!important;border-radius:14px!important;overflow:hidden!important;background:#0a0a0b!important;
+}
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-figure img{border-radius:0!important}
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-figure figcaption{
+  margin:0!important;padding:14px 18px 16px!important;border-top:1px solid #1f1f1f!important;
+  background:#0a0a0b!important;color:#9a9aa4!important;text-align:left!important;
+}
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-figure figcaption strong{color:#fff!important}
+
+/* evidence-label key */
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-legend{
+  list-style:none!important;margin:20px 0 0!important;padding:0!important;border-top:1px solid #262626!important;
+}
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-legend li{
+  margin:0!important;padding:12px 0!important;border-bottom:1px solid #1c1c1c!important;
+  font-size:14px!important;line-height:1.6!important;color:#b5b5b5!important;
+}
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-legend strong{color:#fff!important;font-weight:600!important}
+
+/* walkthrough video — same breakout as the case figures */
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-video{
+  width:min(1116px,calc(100vw - 40px))!important;max-width:1116px!important;
+  margin:40px 0 0!important;margin-left:calc(50% - min(558px,calc(50vw - 20px)))!important;
+  padding:0!important;border:1px solid #222!important;border-radius:14px!important;overflow:hidden!important;background:#000!important;
+  box-sizing:border-box!important;
+}
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-video video{
+  display:block!important;width:100%!important;max-width:100%!important;height:auto!important;
+  aspect-ratio:16/9!important;background:#0d1318!important;border:0!important;border-radius:0!important;
+}
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-video-note{
+  margin:12px 0 0!important;font-size:13px!important;line-height:20px!important;color:#8a8a94!important;
+}
+
+/* scene-by-scene transcript */
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-scenes{
+  margin:28px 0 0!important;padding:18px 0!important;border-top:1px solid #262626!important;border-bottom:1px solid #262626!important;
+}
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-scenes summary{
+  font-size:15px!important;line-height:24px!important;font-weight:600!important;color:#fff!important;cursor:pointer!important;
+}
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-scenes ol{margin:16px 0 0!important;padding-left:22px!important}
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-scenes li{
+  margin:0 0 10px!important;font-size:14px!important;line-height:1.6!important;color:#b5b5b5!important;
+}
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-scenes li strong{color:#fff!important;font-weight:600!important}
+
+/* sources */
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-sources{
+  list-style:none!important;margin:20px 0 0!important;padding:0!important;border-top:1px solid #262626!important;
+}
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-sources li{
+  margin:0!important;padding:11px 0!important;border-bottom:1px solid #1c1c1c!important;
+  font-size:14px!important;line-height:1.55!important;color:#b5b5b5!important;
+}
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-sources a{color:#5b8cff!important}
+html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main #links .ip-actions{margin-top:28px!important}
+
+@media(max-width:759px){
+  html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-stats{grid-template-columns:1fr!important}
+  html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-stats li{
+    padding:16px 0!important;border-right:0!important;border-top:1px solid #262626!important;
+  }
+  html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-stats li:first-child{border-top:0!important;padding-top:4px!important}
+  html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-stats li+li{padding-left:0!important}
+  html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-toc ol{columns:1!important}
+  html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-video{
+    width:100%!important;max-width:100%!important;margin-left:0!important;
+  }
+  html>body.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-actions .chbtn{white-space:normal!important}
+}
+
+/* action buttons: the doc sheet flattens anchors inside main; restore the pill */
+html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-actions a.chbtn{
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  height:44px!important;min-height:44px!important;padding:0 20px!important;margin:0!important;
+  border:1px solid #3a3a3a!important;border-radius:22px!important;background:transparent!important;
+  color:#fff!important;text-decoration:none!important;
+  font:600 15px/1 ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif!important;
+  letter-spacing:0!important;text-transform:none!important;white-space:nowrap!important;
+}
+html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-actions a.chbtn .lb{
+  color:#fff!important;font:inherit!important;letter-spacing:inherit!important;text-transform:inherit!important;text-decoration:none!important;
+}
+html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-actions a.chbtn:hover{border-color:#666!important;background:#fff!important;color:#000!important;opacity:1!important}
+html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-actions a.chbtn:hover .lb{color:#000!important}
+html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-figure-link{display:block!important;text-decoration:none!important}
+html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-figure-link img{cursor:zoom-in}
+@media(max-width:759px){
+  html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main .ip-actions a.chbtn{white-space:normal!important;text-align:center!important;padding:0 16px!important}
+}
+
+/* meta cards: show the complete value rather than clamping at two lines */
+html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main .hdoc2-meta .hdoc2-meta-card{min-height:86px!important;height:auto!important}
+html>body.hdoc.hdoc[data-hdoc="case"]:not(.hdoc-show) main .hdoc2-meta .hdoc2-meta-value{
+  display:block!important;-webkit-line-clamp:unset!important;overflow:visible!important;
+  white-space:normal!important;text-overflow:clip!important;overflow-wrap:break-word!important;
+}
