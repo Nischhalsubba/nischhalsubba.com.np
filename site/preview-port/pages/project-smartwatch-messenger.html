@@ -1,0 +1,673 @@
+<!doctype html>
+<html lang="en" data-theme="dark"><head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kinvox — Afterglow: An Accessible Wear OS Messenger</title>
+<link rel="canonical" href="https://nischhalsubba.com.np/project-smartwatch-messenger" />
+<meta name="color-scheme" content="light dark" />
+<meta name="msapplication-TileColor" content="#11110f" />
+<link rel="alternate" type="application/rss+xml" title="Nischhal Raj Subba - Product Design Writing" href="https://nischhalsubba.com.np/feed.xml" />
+<meta name="theme-color" content="#07070A">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/workspace-home/vendor/fonts.gstatic.com/latin-ab38da6f5df1b377-7848674fdec7.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/workspace-home/vendor/fonts.gstatic.com/latin-c2bef016fb9b4bcd-a439b7da5662.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/workspace-home/vendor/fonts.gstatic.com/latin-541119bccb21575e-7e4e1900aad3.woff2">
+<link rel="stylesheet" href="/workspace-home/vendor/fonts.googleapis.com/ceaca49b99bd7ce7.css?v=20261227k">
+<link rel="stylesheet" href="/bundle-case-part1.css?v=20261227k">
+<link rel="stylesheet" href="/bundle-shared-part2.css?v=20261227k">
+<link rel="stylesheet" href="/bundle-case-part3.css?v=20261227k">
+<link rel="stylesheet" href="/bundle-case-part4.css?v=20261227k">
+<link rel="stylesheet" href="/case-smartwatch.css?v=20270102a">
+<meta name="description" content="An accessible Wear OS messenger for Uxcel Brief 469, built on Google’s Material 3 Wear OS kits (M3 Baseline): 13 template-framed screens, an accessibility matrix, a rationale, and a live keyboard-accessible watch simulator.">
+<meta property="og:title" content="Kinvox — Afterglow: An Accessible Wear OS Messenger">
+<meta property="og:description" content="An accessible Wear OS messenger for Uxcel Brief 469, built on Google’s Material 3 Wear OS kits (M3 Baseline): 13 template-framed screens, an accessibility matrix, a rationale, and a live keyboard-accessible watch simulator.">
+<meta property="og:url" content="https://nischhalsubba.com.np/project-smartwatch-messenger">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Nischhal Raj Subba">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://nischhalsubba.com.np/assets/case-smartwatch/og-smartwatch.jpg">
+<meta property="og:image:secure_url" content="https://nischhalsubba.com.np/assets/case-smartwatch/og-smartwatch.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kinvox — Afterglow: an accessible Wear OS messenger built on Google’s Material 3 Wear OS system.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kinvox — Afterglow: An Accessible Wear OS Messenger">
+<meta name="twitter:description" content="An accessible Wear OS messenger for Uxcel Brief 469, built on Google’s Material 3 Wear OS kits (M3 Baseline): 13 template-framed screens, an accessibility matrix, a rationale, and a live keyboard-accessible watch simulator.">
+<meta name="twitter:image" content="https://nischhalsubba.com.np/assets/case-smartwatch/og-smartwatch.jpg">
+<meta name="twitter:image:alt" content="Kinvox — Afterglow cover — Wear OS smartwatch messenger.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="author" content="Nischhal Raj Subba">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://nischhalsubba.com.np/#website", "name": "Nischhal Raj Subba", "alternateName": "Nischhal", "url": "https://nischhalsubba.com.np/", "inLanguage": "en", "publisher": {"@id": "https://nischhalsubba.com.np/#nischhal-raj-subba"}}, {"@type": "Person", "@id": "https://nischhalsubba.com.np/#nischhal-raj-subba", "name": "Nischhal Raj Subba", "jobTitle": "Freelance Lead Product Designer", "url": "https://nischhalsubba.com.np/", "image": "https://nischhalsubba.com.np/workspace-home/assets/portrait.webp", "sameAs": ["https://www.linkedin.com/in/nischhal/", "https://www.behance.net/nischhal", "https://github.com/Nischhalsubba", "https://app.uxcel.com/ux/nischhal", "https://contra.com/nischhal", "https://dribbble.com/Nischhal", "https://x.com/Nischhalsubba", "https://himalayas.app/@nischhalrajsubba", "https://www.producthunt.com/@nischhalsubba", "https://www.instagram.com/nischhalsubba/", "https://anytutor.ai/u/nischhal-raj-subba", "https://orcid.org/0009-0008-9734-2846"]}, {"@type": "WebPage", "@id": "https://nischhalsubba.com.np/project-smartwatch-messenger#webpage", "url": "https://nischhalsubba.com.np/project-smartwatch-messenger", "name": "Kinvox — Afterglow: An Accessible Wear OS Messenger", "description": "An accessible Wear OS messenger for Uxcel Brief 469, built on Google’s Material 3 Wear OS kits (M3 Baseline): 13 template-framed screens, an accessibility matrix, a rationale, and a live keyboard-accessible watch simulator.", "isPartOf": {"@id": "https://nischhalsubba.com.np/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://nischhalsubba.com.np/assets/case-smartwatch/og-smartwatch.jpg", "width": 1200, "height": 630}, "inLanguage": "en", "author": {"@id": "https://nischhalsubba.com.np/#nischhal-raj-subba"}}, {"@type": "CreativeWork", "@id": "https://nischhalsubba.com.np/project-smartwatch-messenger#case-study", "name": "Kinvox — Afterglow: An Accessible Wear OS Messenger", "headline": "Kinvox — Afterglow", "url": "https://nischhalsubba.com.np/project-smartwatch-messenger", "description": "An accessible Wear OS messenger for Uxcel Brief 469, built on Google’s Material 3 Wear OS kits (M3 Baseline): 13 template-framed screens, an accessibility matrix, a rationale, and a live keyboard-accessible watch simulator.", "image": {"@type": "ImageObject", "url": "https://nischhalsubba.com.np/assets/case-smartwatch/og-smartwatch.jpg", "width": 1200, "height": 630}, "creator": {"@id": "https://nischhalsubba.com.np/#nischhal-raj-subba"}, "author": {"@id": "https://nischhalsubba.com.np/#nischhal-raj-subba"}, "mainEntityOfPage": {"@id": "https://nischhalsubba.com.np/project-smartwatch-messenger#webpage"}, "inLanguage": "en", "genre": "Interaction design and accessibility case study", "about": ["Wear OS", "Material 3 Expressive", "Smartwatch messenger", "Accessibility", "Interaction design"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://nischhalsubba.com.np/"}, {"@type": "ListItem", "position": 2, "name": "Work", "item": "https://nischhalsubba.com.np/projects"}, {"@type": "ListItem", "position": 3, "name": "Kinvox — Afterglow", "item": "https://nischhalsubba.com.np/project-smartwatch-messenger"}]}, {"@type": "FAQPage", "@id": "https://nischhalsubba.com.np/project-smartwatch-messenger#faq", "url": "https://nischhalsubba.com.np/project-smartwatch-messenger", "mainEntity": [{"@type": "Question", "name": "What is this project?", "acceptedAnswer": {"@type": "Answer", "text": "Kinvox — Afterglow is an accessible smartwatch messenger designed for Uxcel Brief 469. It selects Wear OS, designs 13 watch screens following Google’s Material 3 Wear OS kits (M3 Baseline mode), explains the rationale and ships a live in-page simulator as the interactive bonus."}}, {"@type": "Question", "name": "Which platform did you choose, and why?", "acceptedAnswer": {"@type": "Answer", "text": "Wear OS by Google. Its official M3 Wear OS Apps and Tiles kits gave a specified system (curved clock, pill rows, edge-hugging primary action, Roboto Flex type scale, published accessibility rules) and its default M3 Baseline colour mode gave a warm palette that is still 100% Google token-based. Apple watchOS was runner-up, rejected for closed SF fonts and rectangular geometry."}}, {"@type": "Question", "name": "Did you use the supplied smartwatch template?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Uxcel’s Figma Community file “30+ Free Smartwatch Mockups & Templates” (the same file the brief calls “80 Free Smartwatch Mockups & Templates”) was duplicated into Nischhal’s drafts. I cloned 11 round and 2 square template frames, captioned them and placed the final screens inside; original pages remain untouched as Template originals · Uxcel."}}, {"@type": "Question", "name": "How is accessibility handled for motor and visual disabilities?", "acceptedAnswer": {"@type": "Answer", "text": "50dp pill rows with a 58dp edge primary (48dp minimum), every gesture duplicated by a visible button, tap-to-toggle voice with live transcript, 60-second cap that stops to Review and never auto-sends, no reply timeouts, explicit Send with 5-second Undo, measured token contrast 7.17–18.51:1, an XL + high-contrast 18sp variant with 2.5px outlines, screen-reader labels and a live announcement region."}}, {"@type": "Question", "name": "Is the prototype interactive?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — and it is the bonus submission. The simulator inside this page is real HTML/CSS/JS: reveal, triage, open thread, suggestion → draft → Send → Sending/Sent/Delivered, offline queue, one-shot failure with Retry, 5-second Undo, tap-to-toggle voice with transcript and review, readout with speed and progress, live settings for Large text, High contrast and Reduce motion, plus keyboard and crown controls."}}, {"@type": "Question", "name": "Was this tested with disabled users?", "acceptedAnswer": {"@type": "Answer", "text": "No. No moderated usability testing with disabled users was run and no physical watch testing was done. T1–T5 are proposed pass criteria for the next round, not findings; automated Playwright checks verify the simulator’s flows and target sizing."}}, {"@type": "Question", "name": "Why does the palette look like Google’s M3 Baseline?", "acceptedAnswer": {"@type": "Answer", "text": "Because it is. Colour roles come from the duplicated M3 Wear OS Apps Design Kit’s official default M3 Baseline colour mode rather than an invented brand palette. Kinvox adds only its name and two-ring mark. It is an independent concept, not affiliated with or endorsed by Google or Wear OS."}}, {"@type": "Question", "name": "What is the main limitation?", "acceptedAnswer": {"@type": "Answer", "text": "It is a concept: no production backend, no physical watch testing, no disabled-user study, and some survey data is older or based on specific samples. Competitor features change fast; all facts are dated 1 Jan 2027 or labelled older."}}]}]}</script>
+</head>
+<body id="top" data-case="smartwatch" class="flagship-case case-web" data-portfolio-design="workspace-inner-v1"><a class="skip-link" href="#main-content">Skip to main content</a><div class="workspace-progress" aria-hidden="true"></div><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="chGrad" x1="0" x2="1"><stop offset="0" stop-color="#1E6BFF"/><stop offset=".55" stop-color="#7B4DFF"/><stop offset="1" stop-color="#FF6E28"/></linearGradient></defs></svg><div class="atmo" aria-hidden="true"><div class="dots"></div></div><div class="grain" aria-hidden="true"></div><div class="workspace-grid" aria-hidden="true"></div><nav class="workspace-filebar workspace-breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Nischhal</a></li><li><a href="/projects">Work</a></li><li aria-current="page">Kinvox — Afterglow</li></ol></nav>
+<main id="main-content" class="agent-main editorial-page sw-case">
+<header class="sw-hero">
+  <div class="sw-wrap">
+    <p class="sw-kicker">Uxcel Brief 469 · Smartwatch Design for Messenger App · Wear OS</p>
+    <h1 class="sw-title">Kinvox — <em>Afterglow</em></h1>
+    <p class="sw-deck">An accessible Wear OS messenger built on Google’s Material 3 Wear OS system. Thirteen screens in Uxcel’s smartwatch template, a motor + visual accessibility matrix, a written rationale — and a live watch simulator you can use with a keyboard.</p>
+    <dl class="sw-facts">
+      <div><dt>Role</dt><dd>Product design · interaction · accessibility · research</dd></div>
+      <div><dt>Platform</dt><dd>Wear OS · Material 3 Expressive (M3 Baseline)</dd></div>
+      <div><dt>Type</dt><dd>Independent brief study · 13 screens + live prototype</dd></div>
+      <div><dt>Deliverables</dt><dd>Cut at 1 Jan 2027 · 12-page deck · 48.6 s film · case study</dd></div>
+    </dl>
+    <div class="sw-actions">
+      <a class="sw-btn sw-primary" href="#prototype"><span class="mi" aria-hidden="true">touch_app</span>Try the live prototype</a>
+      <a class="sw-btn" href="#walkthrough">Watch the 48.6 s walkthrough</a>
+      <a class="sw-btn" href="https://www.figma.com/design/fCMZFypWJMkuVktu0oR9zX" target="_blank" rel="noopener noreferrer">Figma — mockups + deck ↗</a>
+      <a class="sw-btn" href="https://www.figma.com/board/oHNh2oxcx160gU509rXvrS" target="_blank" rel="noopener noreferrer">FigJam board ↗</a>
+      <a class="sw-btn" href="/assets/case-smartwatch/kinvox-afterglow-smartwatch-messenger.pdf" target="_blank" rel="noopener noreferrer">12-page PDF</a>
+    </div>
+    <figure class="sw-hero-art"><img src="/assets/case-smartwatch/card-cover.webp" width="1200" height="900" alt="Kinvox — Afterglow cover: the Kinvox wordmark beside a round Wear OS watch showing the Kinvox conversation screen."></figure>
+  </div>
+</header>
+<nav class="sw-toc" aria-label="Case study sections"><div class="sw-wrap" style="display:flex;flex-wrap:wrap;gap:8px">
+  <a href="#brief">Brief</a><a href="#research">Research</a><a href="#platform">Platform</a><a href="#system">Design system</a><a href="#product">Product</a><a href="#screens">Screens</a><a href="#accessibility">Accessibility</a><a href="#states">States &amp; privacy</a><a href="#prototype">Live prototype</a><a href="#validation">Validation</a><a href="#decisions">Decisions</a><a href="#limits">Limits</a><a href="#sources">Sources</a><a href="#files">Files</a><a href="#faq">FAQ</a>
+</div></nav>
+
+<section class="sw-sec" id="brief"><div class="sw-wrap">
+  <p class="sw-kicker">01 · The brief, decoded</p>
+  <h2 class="sw-h2">What Uxcel Brief 469 actually asks for.</h2>
+  <p class="sw-lead">Scenario: a UX/UI designer at a startup messenger app; the team is adding a smartwatch version to grow share. The brief is graded on four criteria — Usability, Accessibility, Visual design and Presentation — and rewards an interactive submission as a bonus.</p>
+  <div class="sw-tablewrap"><table class="sw-table">
+    <thead><tr><th>Brief requirement</th><th>How this submission answers it</th><th>Where to check</th></tr></thead>
+    <tbody>
+      <tr><td><b>Select the type of platform</b></td><td>Wear OS by Google, round-first, following Google’s Material 3 Expressive system and its official Wear OS kits.</td><td><a href="#platform">Platform rationale</a> · deck p03</td></tr>
+      <tr><td><b>Create a design or prototype of a messenger app optimized for smartwatches</b></td><td>Kinvox: an 8-screen triage-and-reply loop — alert, triage, conversation, composer, voice capture, readout, states, settings — plus Ripple tile, Halo complication and two square adaptations (13 screens).</td><td><a href="#screens">Screens</a> · <a href="#prototype">live prototype</a></td></tr>
+      <tr><td><b>Ensure the app is accessible, including for people with motor or visual disabilities</b></td><td>50dp pill rows + 58dp edge primary (48dp minimum), gesture alternatives, tap-to-toggle voice, live transcript, 60-second cap to Review, no timeouts, measured contrast 7.17–18.51:1, XL + high-contrast variant, screen-reader labels and announcements.</td><td><a href="#accessibility">Accessibility matrix</a></td></tr>
+      <tr><td><b>Explain the rationale in the submission</b></td><td>A 12-page deck, a FigJam evidence board and this case study: why Wear OS, why triage-and-reply, why each screen exists, what was cut and what remains untested.</td><td><a href="#decisions">Decisions &amp; trade-offs</a></td></tr>
+      <tr><td><b>Use the provided smartwatch templates to showcase your designs</b></td><td>Uxcel’s Figma Community file was duplicated into Nischhal’s drafts. Thirteen template device frames (11 round, 2 square) were cloned, captioned and filled; originals stay untouched as <em>Template originals · Uxcel</em>.</td><td><a href="#files">Figma files</a></td></tr>
+      <tr><td><b>Bonus: make the submission interactive</b></td><td>A real, dependency-free HTML/CSS/JS wear simulator inside this page: pointer + keyboard, crown buttons, live settings, offline queue, failure / retry, 5-second Undo, Web Speech readout with transcript fallback.</td><td><a href="#prototype">Try it</a></td></tr>
+    </tbody>
+  </table></div>
+  <div class="sw-grid cols3">
+    <div class="sw-card"><h4>Format constraints</h4><p>Intermediate · 2 hours recommended · 750 PX · UX discipline, Mobile Design skill. Deliverable must be a Uxcel project page with a link to the full case.</p></div>
+    <div class="sw-card"><h4>Provided lessons applied</h4><p>Designing for Wearables (glanceability, one task per screen, seconds not minutes, dark backgrounds, privacy), Mobile-Specific Functions &amp; Interactions (gestures supplement visible controls, haptics confirm, avoid sound for private actions) and Mobile Notifications &amp; Dialogs (clear dismissal, outcome-named buttons, ~30-char title / ~40-char body).</p></div>
+    <div class="sw-card"><h4>Provided resources applied</h4><p>Adobe XD’s “Designing for Wearables: 11 Things to Keep in Mind” (if an interaction takes more than a few seconds, redesign; quick replies + voice over keyboard; privacy; offline handling) and ProtoPie’s “UX for Wearables” (interaction cost; sparse animation; avoid thin/small fonts). Marketing statistics from the undated guides were not cited.</p></div>
+  </div>
+  <div class="sw-note"><b>What “winning” looks like in this brief’s field:</b> only 8 public submissions exist. The top score is 4.2. None demonstrably used the brief’s template, none is truly interactive inside Uxcel, and only one (Elene, 3.5) attempts an explicit motor/visual accessibility rationale — whose tiny targets reviewers still flagged. Accessibility as the spine, honest compliance with Google’s system, template use and a live prototype are the whitespace.</div>
+</div></section>
+
+<section class="sw-sec" id="research"><div class="sw-wrap">
+  <p class="sw-kicker">02 · Research</p>
+  <h2 class="sw-h2">The wrist is a glance, not a phone.</h2>
+  <p class="sw-lead">Every number below is cited with its date. Surveys describe respondents, not the whole market; older WHO (2022) and JMIR (2023) figures are labelled older.</p>
+  <div class="sw-grid cols4">
+    <div class="sw-card"><span class="sw-big">37<small>%</small></span><p>of US adults own a smartwatch — 44% among under-50s.</p><span class="sw-src">Pew Research · 17 Jun 2026 · n = 5,022</span></div>
+    <div class="sw-card"><span class="sw-big">91<small>%</small></span><p>of German smartwatch users use it for incoming messages; 37% for health data.</p><span class="sw-src">Bitkom · 3 Sep 2024 · n = 1,149</span></div>
+    <div class="sw-card"><span class="sw-big">13.8<small>s</small></span><p>median delay before interacting with a WhatsApp notification.</p><span class="sw-src">Stach et al. · 19 Apr 2024 · 922 users, ~10M notifications</span></div>
+    <div class="sw-card"><span class="sw-big">83<small>%</small></span><p>of US wearable owners wear their device five or more days a week.</p><span class="sw-src">Rock Health · 1 Jun 2026 · n = 8,000</span></div>
+    <div class="sw-card"><span class="sw-big">151</span><p>notifications logged per day by young Android users (mean).</p><span class="sw-src">Dekker et al. · 28 Mar 2024 · n = 205</span></div>
+    <div class="sw-card"><span class="sw-big">54</span><p>participants in a study showing watch notification previews can leak content to bystanders.</p><span class="sw-src">TouchTone · ACM MobiSys · Jun 2024</span></div>
+    <div class="sw-card"><span class="sw-big">44<small>%</small></span><p>of blind / low-vision respondents owned a smartwatch or fitness band.</p><span class="sw-src">JMIR · 4 May 2023 · older, specific sample</span></div>
+    <div class="sw-card"><span class="sw-big">2.5<small>B</small></span><p>people need at least one assistive product — 900M excluding spectacles.</p><span class="sw-src">WHO · 2022 · older</span></div>
+  </div>
+  <div class="sw-note"><b>Interpretation, not fact:</b> at a 13.8-second median delay, an inbox is the wrong shape; one unread card, one reply and one clear next step fit the wrist. Hidden previews are the correct default when 54 participants showed bystander leakage. Designing for tremor and low vision improves the product for every one-handed, sound-off moment.</div>
+  <h3 style="margin:34px 0 10px">What the 8 existing submissions already prove</h3>
+  <div class="sw-tablewrap"><table class="sw-table">
+    <thead><tr><th>Submission · rating (reviews)</th><th>What works</th><th>Gap reviewers noticed</th></tr></thead>
+    <tbody>
+      <tr><td><b>Mez — The Messaging App</b> · 4.2 (5)</td><td>Strong 4:3 watch cover; clean dark chat screen with quick replies; readable rationale.</td><td>Timestamp text too small; no platform rationale, no motor/visual accessibility, no prototype.</td></tr>
+      <tr><td><b>Fedir — Modern messaging app for Apple Watch</b> · 4.0 (4)</td><td>Convincing Apple Watch craft; contact + chat + dictate.</td><td>Body ~14px too small; no accessibility; Figma link no longer public.</td></tr>
+      <tr><td><b>Laksika — Smartwatch Design for Messenger App</b> · 3.7 (6)</td><td>Large volume of watch screens, consistent palette, generous buttons.</td><td>Scope drift into alarms/weather; contrast, type size and target failures; placeholder data; no written rationale; prototype link dead.</td></tr>
+      <tr><td><b>Annie — Smart Watch Messaging UI</b> · 3.5 (4)</td><td>Lilac mockups; notification + chat thread.</td><td>Only 3 screens; Read / Dismiss colours too similar; no link or prototype.</td></tr>
+      <tr><td><b>Elene — The eye</b> · 3.5 (2)</td><td>Only entry with an explicit accessibility rationale; quick replies + voice.</td><td>Close, “view more” and typing buttons too small; small nicknames; dead prototype.</td></tr>
+      <tr><td><b>Saumya — Tappy</b> · 3.3 (3)</td><td>~24 watch frames; public Figma prototype; accessibility tags.</td><td>Thumbnails dominate hierarchy; Lorem ipsum; no motor/visual rationale.</td></tr>
+      <tr><td><b>Matthieu — SmartWatch signal message</b> · 3.0 (1)</td><td>Clean white Apple Watch mockup.</td><td>Sent time tiny; image distorted; tiny expand target; no accessibility.</td></tr>
+      <tr><td><b>Robert — Smartwatch Messenger Design</b> · 3.0 (1)</td><td>High-contrast, voice-edit path noted for writing difficulties.</td><td>Too much on screen for 448×368; typing button instead of larger mic; recipient missing from header.</td></tr>
+    </tbody>
+  </table></div>
+  <p class="sw-small">Snapshot from the Uxcel public API, 1 Jan 2027. None of the eight shows template use; prototype links that existed at submission are often dead — which is why the interactive bonus here is an HTML simulator hosted on this page.</p>
+  <div class="sw-grid cols2">
+    <div class="sw-card sw-warm"><h4>Reference scan that shaped the final UI</h4><p>Dribbble and Behance smartwatch/messaging projects (viewed 1 Jan 2027): Pecode “Smartwatch App”, “Glance, Speak, Send” (Smartwatch Messaging UX), “Reimagining Messaging for the Wrist”, “Rattat” Apple Watch app, Wear OS tiles and watch-face explorations. Direction only — no assets copied.</p><p>Google’s official <b>M3 Wear OS Apps Design Kit</b> and <b>M3 Wear OS Tiles Design Kit</b> were then duplicated as the actual design base; every colour, type step and shape in the final screens comes from those files.</p></div>
+    <div class="sw-card"><h4>Competitor reality (checked 1 Jan 2027)</h4><p>Apple Messages, WhatsApp (native Apple Watch since Nov 2025; Wear OS 3+), Google Messages and Telegram (first native watch apps 11 Jun 2026) already handle watch replies. Signal lists no watch client; Messenger retired its standalone Apple Watch app in 2023 and has no native Wear OS app.</p><p>So Kinvox does not claim “no competitors”. It competes on calm triage, privacy defaults and an accessibility-first interaction model.</p></div>
+  </div>
+</div></section>
+
+<section class="sw-sec" id="platform"><div class="sw-wrap">
+  <p class="sw-kicker">03 · Platform choice</p>
+  <h2 class="sw-h2">Wear OS — following Google’s system, not imitating it.</h2>
+  <p class="sw-lead">The brief says “select the type of platform”. I chose Wear OS and then followed Google’s Material 3 Wear OS rules literally: the official apps and tiles kits were duplicated into my Figma drafts, their layer measurements were read directly, and the colour roles come from the kit’s official <b>M3 Baseline</b> expressive mode — not a custom palette.</p>
+  <div class="sw-grid cols3">
+    <div class="sw-card sw-warm"><h4>Chosen</h4><h3>Wear OS by Google</h3><p>Round-first Material 3 Expressive guidance. <b>Roboto Flex</b> is SIL OFL — legally embeddable in Figma, web, PDF and the prototype. Published rules: 48dp minimum targets, six font sizes, magnification, colour correction, reduced animation, TalkBack and rotary input.</p></div>
+    <div class="sw-card"><h4>Runner-up</h4><h3>Apple Watch · watchOS</h3><p>Deep HIG and strong accessibility — VoiceOver, AssistiveTouch, Dynamic Type to 140%+, 44×44pt default targets, short-look notifications. Rejected because SF Compact is closed to public embedding and the rectangular geometry is less distinct for this study.</p></div>
+    <div class="sw-card"><h4>Not this brief</h4><h3>Garmin · Fitbit</h3><p>Button-first, long-battery devices with reply notifications, but weaker rich voice + TTS flows for a full messenger. Samsung One UI Watch runs on Wear OS and inherits the same rules.</p></div>
+  </div>
+  <div class="sw-grid cols2">
+    <div class="sw-card sw-butter"><h4>What was taken from the official kits</h4><ul><li><b>Layout:</b> curved clock at the top, centred screen title, content well, secondary tonal row above an edge-hugging primary button.</li><li><b>Components:</b> full-pill list rows (52dp in the kit; 50dp in these screens), filled / tonal buttons, pill switches, cards with 26dp radius, scrolling indicator, notification card anatomy.</li><li><b>Colour:</b> the kit’s <b>M3 Baseline</b> expressive mode — primary #E9DDFF, on-primary #210F48, primary-container #4D3D76, secondary-container #3A4376, tertiary #FFDCC2, error-container #8C1D18, surface #332E3C on #000.</li><li><b>Type:</b> Roboto Flex kit scale — display 40/30/24, title 18/16/14, label 20/15/13, body 16/14/12/10 (sp), doubled for a 560px canvas.</li><li><b>Shapes:</b> xs 4 · sm 8 · md 18 · lg 26 · xl 36 · full (dp).</li></ul></div>
+    <div class="sw-card"><h4>Boundaries respected</h4><ul><li>No Google, Wear OS or Material logos or wordmarks in any deliverable.</li><li>No claim of affiliation, endorsement or “official template”.</li><li>Independent concept; Kinvox name and two-ring mark are the only custom brand elements.</li><li>Apple HIG was read for comparison only; no SF fonts or Apple assets are used.</li><li>Uxcel’s community smartwatch template supplied the device frames and is attributed everywhere.</li></ul>
+      <p style="margin-top:12px"><b>Trade-off:</b> Wear OS-only means no watchOS parity; the two square screens prove the layout reflows beyond round, not beyond the platform.</p></div>
+  </div>
+  <figure class="sw-figure"><a href="/assets/case-smartwatch/pages/03-platform-choice.webp" target="_blank" rel="noopener noreferrer"><img src="/assets/case-smartwatch/pages/03-platform-choice.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="Deck page 03 — Why Wear OS: Wear OS chosen, Apple Watch runner-up, Garmin/Fitbit not this brief, and what is borrowed from M3 Expressive."></a><figcaption><b>Deck p03 — Platform choice.</b> Chosen, runner-up and rejected, with the boundaries stated as plainly as the borrowings.</figcaption></figure>
+</div></section>
+
+<section class="sw-sec" id="system"><div class="sw-wrap">
+  <p class="sw-kicker">04 · Design system</p>
+  <h2 class="sw-h2">Every colour and component is a kit token.</h2>
+  <p class="sw-lead">Kinvox adds two things — a name and a two-ring mark. Everything else is Material 3 Wear OS in the kit’s default M3 Baseline colour mode: pure black AMOLED, cool purple surfaces, lavender primary, peach tertiary, thick pill targets and one edge-hugging action. Typography follows Google’s own pairing: <b>Google Sans Flex</b> for headings and display in this case study, and <b>Roboto Flex</b> — the kit’s typeface — for body text, the watch screens and the simulator.</p>
+  <h3 style="margin:26px 0 6px">M3 Baseline colour roles</h3>
+  <p class="sw-small">Values and contrast ratios measured from the tokens in the duplicated M3 Wear OS Apps Design Kit (mode <code>M3 Baseline</code>). Ratios calculated with the WCAG 2.2 relative-luminance formula; see <a href="#calculations">calculations</a>.</p>
+  <div class="sw-tokens"><div class="sw-token"><i style="background:#000000;border-bottom:1px solid rgba(255,255,255,.08)"></i><div><b>Background</b><span>#000000</span><em>AMOLED base</em></div></div><div class="sw-token"><i style="background:#332E3C;"></i><div><b>Surface container</b><span>#332E3C</span><em>11.59:1 on-surface</em></div></div><div class="sw-token"><i style="background:#F5EEFB;"></i><div><b>On surface</b><span>#F5EEFB</span><em>18.51:1 on black</em></div></div><div class="sw-token"><i style="background:#E9DDFF;"></i><div><b>Primary</b><span>#E9DDFF</span><em>16.25:1 on black</em></div></div><div class="sw-token"><i style="background:#4D3D76;"></i><div><b>Primary container</b><span>#4D3D76</span><em>8.23:1 with on-container</em></div></div><div class="sw-token"><i style="background:#3A4376;"></i><div><b>Secondary container</b><span>#3A4376</span><em>8.24:1 with on-container</em></div></div><div class="sw-token"><i style="background:#FFDCC2;"></i><div><b>Tertiary</b><span>#FFDCC2</span><em>16.27:1 on black</em></div></div><div class="sw-token"><i style="background:#8C1D18;"></i><div><b>Error container</b><span>#8C1D18</span><em>7.17:1 with on-error</em></div></div></div>
+  <h3 style="margin:30px 0 6px">Measured contrast pairs</h3>
+  <div class="sw-contrast"><div class="sw-ct"><b>18.51:1</b><span><i style="background:#F5EEFB"></i>On-surface #F5EEFB on #000</span></div><div class="sw-ct"><b>11.59:1</b><span><i style="background:#F5EEFB"></i>On-surface #F5EEFB on #332E3C</span></div><div class="sw-ct"><b>8.92:1</b><span><i style="background:#CAC4D0"></i>On-surface-variant #CAC4D0 on #272430</span></div><div class="sw-ct"><b>16.25:1</b><span><i style="background:#E9DDFF"></i>Primary #E9DDFF on #000</span></div><div class="sw-ct"><b>13.25:1</b><span><i style="background:#E9DDFF"></i>On-primary #210F48 on #E9DDFF</span></div><div class="sw-ct"><b>8.23:1</b><span><i style="background:#4D3D76"></i>On-primary-container #F6EDFF on #4D3D76</span></div><div class="sw-ct"><b>8.24:1</b><span><i style="background:#3A4376"></i>On-secondary-container #F0EFFF on #3A4376</span></div><div class="sw-ct"><b>16.27:1</b><span><i style="background:#FFDCC2"></i>Tertiary #FFDCC2 on #000</span></div><div class="sw-ct"><b>13.3:1</b><span><i style="background:#FFDCC2"></i>On-tertiary #2E1500 on #FFDCC2</span></div><div class="sw-ct"><b>7.17:1</b><span><i style="background:#8C1D18"></i>On-error-container #F9DEDC on #8C1D18</span></div><div class="sw-ct"><b>12.3:1</b><span><i style="background:#F2B8B5"></i>Error #F2B8B5 on #000</span></div><div class="sw-ct"><b>6.65:1</b><span><i style="background:#948F9A"></i>Outline #948F9A on #000</span></div></div>
+  <p class="sw-small">All text and on-colour pairs exceed 4.5:1; the lowest pair used for text is 7.17:1 and the highest is 18.51:1. UI boundaries and rings use ≥3:1 against their surroundings.</p>
+  <div class="sw-grid cols3">
+    <div class="sw-card"><h4>Type scale · Roboto Flex</h4><p><b>Display</b> 40 / 30 / 24sp · <b>Title</b> 18 / 16 / 14sp · <b>Label</b> 20 / 15 / 13sp · <b>Body</b> 16 / 14 / 12 / 10sp. Doubled for a 560px canvas (2px per sp). Headers use 32px Bold (title/medium), outgoing voice card text 30px, bubbles 32px (body/large), rows 30px (label/medium).</p></div>
+    <div class="sw-card"><h4>Shape &amp; targets</h4><p><b>Radii</b> xs 4 · sm 8 · md 18 · lg 26 · xl 36 · full (dp → 8/16/36/52/72/full px on the 560 canvas). Pill rows and tonal buttons 50dp, edge primary 58dp visible, never below 48dp.</p></div>
+    <div class="sw-card"><h4>Signature composition</h4><p>Curved clock at the top (SVG text on an arc), centred title, full-width tonal rows or a surface card, then a secondary tonal row above a primary pill that hugs and merges with the bottom bezel — straight from the kit’s canonical layouts.</p></div>
+  </div>
+  <div class="sw-pills"><span class="sw-pill">Roboto Flex + Google Sans Flex · SIL OFL 1.1</span><span class="sw-pill">Material Symbols Rounded · Apache 2.0</span><span class="sw-pill sw-but">M3 Baseline · official kit mode</span><span class="sw-pill sw-ok">No Google/Wear OS marks</span></div>
+  <figure class="sw-figure"><a href="/assets/case-smartwatch/pages/04-product-identity.webp" target="_blank" rel="noopener noreferrer"><img src="/assets/case-smartwatch/pages/04-product-identity.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="Deck page 04 — Kinvox Afterglow identity: official M3 Baseline tokens with measured contrast, type scale and three motifs."></a><figcaption><b>Deck p04 — Identity &amp;amp; tokens.</b> The token table that every screen, deck page and simulator style references.</figcaption></figure>
+</div></section>
+
+<section class="sw-sec" id="product"><div class="sw-wrap">
+  <p class="sw-kicker">05 · Product</p>
+  <h2 class="sw-h2">Kinvox — private by default, audible on demand, glanceable in seconds.</h2>
+  <p class="sw-lead">Kinvox (working name: <em>kin + voice</em>) is a messenger for the people closest to you. The wrist version does not shrink the phone app. It handles triage → read → reply → listen, and hands everything long back to the phone.</p>
+  <div class="sw-grid cols3">
+    <div class="sw-card sw-warm"><h4>Person 01</h4><h3>Maya, 29 — the commuter</h3><p>One hand on the rail, phone in a pocket, 07:40. Clears five chats by seeing who wrote, replying “On my way” and keeping moving — without typing.</p><span class="sw-pill">Job: clear the important ones fast</span></div>
+    <div class="sw-card"><h4>Person 02</h4><h3>Arjun, 46 — low vision</h3><p>Uses XL text, high contrast and readout daily. Needs large, high-contrast text and to hear the thread at 1.5× while following the transcript.</p><span class="sw-pill sw-but">Job: read or listen without exposing my screen</span></div>
+    <div class="sw-card"><h4>Person 03</h4><h3>Sam, 33 — tremor</h3><p>Avoids tiny icons and long presses. Needs big buttons, tap-to-toggle voice and a review step before anything sends.</p><span class="sw-pill sw-ok">Job: reply without typing, without mistakes</span></div>
+  </div>
+  <p class="sw-small">Maya, Arjun and Sam are illustrative composites, not research participants. Portrait photographs are placeholders from pravatar.cc.</p>
+  <div class="sw-grid cols2">
+    <div class="sw-card"><h4>Phone owns</h4><ul><li>Sign-up and a 6-digit pairing approval</li><li>Contacts, full history, media search</li><li>Privacy defaults and recovery</li><li>“Edit on phone” for long replies</li></ul></div>
+    <div class="sw-card sw-butter"><h4>Watch owns</h4><ul><li>Notification → Reveal → Triage</li><li>Conversation → Readout</li><li>Composer → Voice capture → Review → Send</li><li>Delivery states, settings and trust cues</li></ul></div>
+  </div>
+  <h3 style="margin:32px 0 8px">One loop, eight screens</h3>
+  <div class="sw-flow">
+    <div class="sw-frow"><div class="sw-node"><b>01 · Alert</b><strong>Locked alert</strong><span>Wear OS notification: sender + type only · Reveal edge / Dismiss tonal</span></div><div class="sw-node hi"><b>02 · Triage</b><strong>Triage deck</strong><span>One card · “2 of 5 unread” · Prev / Later / Done / Next + Reply edge</span></div><div class="sw-node"><b>03 · Conversation</b><strong>Conversation</strong><span>Surface bubble + outgoing primary voice card · play opens Readout</span></div><div class="sw-node hi"><b>04 · Reply</b><strong>Composer</strong><span>Suggestion chip becomes the draft · Send edge · Voice note tonal</span></div></div>
+    <div class="sw-frow"><div class="sw-node"><b>05 · Voice</b><strong>Voice capture</strong><span>Recording icon + timer + live transcript · Cancel / Stop</span></div><div class="sw-node hi"><b>Review</b><strong>Review before sending</strong><span>Send · Re-record · Cancel — 60-second cap stops here, never sends</span></div><div class="sw-node"><b>06 · Readout</b><strong>Readout</strong><span>Now reading + progress · speeds 1× / 1.5× / 2× · Next in card · Pause edge</span></div><div class="sw-node ter"><b>07 · Settings</b><strong>Access &amp; privacy</strong><span>Preview · Read aloud · Large text · High contrast · Reduce motion</span></div></div>
+    <div class="sw-frow"><div class="sw-node ter"><b>08 · Delivery</b><strong>States</strong><span>Sending → Sent → Delivered · Queued offline · Not sent → Retry / Edit</span></div><div class="sw-node"><b>Surfaces</b><strong>Ripple tile + Halo complication</strong><span>3 unread · masked preview · unread ring + count — never message text</span></div><div class="sw-node"><b>Adapt</b><strong>Square triage + conversation</strong><span>Same components at 464×560 — round-first, not round-only</span></div></div>
+  </div>
+  <div class="sw-note"><b>Cut from v1 on purpose:</b> media picker · group chats · full history search · SOS / check-in · sign-up or QR on wrist · watch-face store. Every cut removes a tiny target, a deep hierarchy or a liability that cannot be tested in a two-hour brief. “Edit on phone” is the pressure valve.</div>
+  <figure class="sw-figure"><a href="/assets/case-smartwatch/pages/06-flow-map.webp" target="_blank" rel="noopener noreferrer"><img src="/assets/case-smartwatch/pages/06-flow-map.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="Deck page 06 — Flow map: one loop across eight screens with surfaces and the cut list."></a><figcaption><b>Deck p06 — Flow map.</b> One loop, eight screens, three support surfaces — and an explicit list of what is not in v1.</figcaption></figure>
+</div></section>
+
+<section class="sw-sec" id="screens"><div class="sw-wrap">
+  <p class="sw-kicker">06 · The 13 screens</p>
+  <h2 class="sw-h2">Alert → decide → read. Reply without typing.</h2>
+  <p class="sw-lead">Every screen shares the same curved clock, pill geometry and edge-hugging primary. Screens 01–11 are round (560×560); 12–13 adapt the same components to square Wear OS displays (464×560). All sit inside cloned Uxcel template frames in the Figma file.</p>
+  <h3 style="margin:26px 0 10px">The glance loop</h3>
+  <div class="sw-gallery">
+    <div class="sw-scr"><img src="/assets/case-smartwatch/screens/screen-locked-alert.webp" width="1120" height="1120" loading="lazy" decoding="async" alt="Locked alert — Kinvox Wear OS screen"><div class="sw-scr-meta"><h4><i>01</i>Locked alert</h4><p>Wear OS notification card: app + sender + “Voice note · 0:12”. No body text. Preview chip + lock icon; Reveal edge primary, Dismiss tonal.</p></div></div>
+    <div class="sw-scr"><img src="/assets/case-smartwatch/screens/screen-triage-deck.webp" width="1120" height="1120" loading="lazy" decoding="async" alt="Triage deck — Kinvox Wear OS screen"><div class="sw-scr-meta"><h4><i>02</i>Triage deck</h4><p>One unread card, “2 of 5 unread”. Reply edge primary; Later / Done and Prev / Next in the tonal row. Unread = mark icon + label + count.</p></div></div>
+    <div class="sw-scr"><img src="/assets/case-smartwatch/screens/screen-conversation.webp" width="1120" height="1120" loading="lazy" decoding="async" alt="Conversation — Kinvox Wear OS screen"><div class="sw-scr-meta"><h4><i>03</i>Conversation</h4><p>Incoming surface bubble + outgoing primary voice-note card with transcript. Play opens Readout. Delivered = check icon + word.</p></div></div>
+  </div>
+  <h3 style="margin:26px 0 10px">Reply without typing</h3>
+  <div class="sw-gallery">
+    <div class="sw-scr"><img src="/assets/case-smartwatch/screens/screen-composer.webp" width="1120" height="1120" loading="lazy" decoding="async" alt="Composer — Kinvox Wear OS screen"><div class="sw-scr-meta"><h4><i>04</i>Composer</h4><p>The primary-filled suggestion chip becomes the draft with “Draft · not sent”. The list scrolls for the third suggestion. Send edge primary; Voice note tonal.</p></div></div>
+    <div class="sw-scr"><img src="/assets/case-smartwatch/screens/screen-voice-capture.webp" width="1120" height="1120" loading="lazy" decoding="async" alt="Voice capture — Kinvox Wear OS screen"><div class="sw-scr-meta"><h4><i>05</i>Voice capture</h4><p>Recording icon + timer + live transcript with the active word underlined and heavier. Cancel tonal / Stop edge. No hold-only path; 60s cap stops to Review.</p></div></div>
+    <div class="sw-scr"><img src="/assets/case-smartwatch/screens/screen-readout.webp" width="1120" height="1120" loading="lazy" decoding="async" alt="Readout — Kinvox Wear OS screen"><div class="sw-scr-meta"><h4><i>06</i>Readout</h4><p>Now-reading line + progress in a surface card. Next sits inside the card; Pause is the edge action. 1× / 1.5× / 2× toggle row; tertiary bar + label mark the active line.</p></div></div>
+  </div>
+  <h3 style="margin:26px 0 10px">Trust, access and edge cases</h3>
+  <div class="sw-gallery">
+    <div class="sw-scr"><img src="/assets/case-smartwatch/screens/screen-settings.webp" width="1120" height="1120" loading="lazy" decoding="async" alt="Access &amp;amp; privacy — Kinvox Wear OS screen"><div class="sw-scr-meta"><h4><i>07</i>Access &amp;amp; privacy</h4><p>Kit-style pill list. Selected rows use primary-container + check icon. Three rows visible; scroll for text size, high contrast and reduce motion.</p></div></div>
+    <div class="sw-scr"><img src="/assets/case-smartwatch/screens/screen-states.webp" width="1120" height="1120" loading="lazy" decoding="async" alt="Delivery states — Kinvox Wear OS screen"><div class="sw-scr-meta"><h4><i>08</i>Delivery states</h4><p>Failure card names the cause (“Not sent”), keeps the draft and explains the queue. Edit on phone tonal; Retry edge primary. Icon + word + action, never colour alone.</p></div></div>
+    <div class="sw-scr"><img src="/assets/case-smartwatch/screens/screen-large-text.webp" width="1120" height="1120" loading="lazy" decoding="async" alt="XL + high contrast — Kinvox Wear OS screen"><div class="sw-scr-meta"><h4><i>09</i>XL + high contrast</h4><p>Message text rises to 18sp with 2.5px outlines on pure black. Sent bubble uses tertiary #FFDCC2 with on-tertiary text (13.3:1). Readout + Reply remain in the dock.</p></div></div>
+  </div>
+  <h3 style="margin:26px 0 10px">Surfaces and square adaptations</h3>
+  <div class="sw-gallery">
+    <div class="sw-scr"><img src="/assets/case-smartwatch/screens/screen-ripple-tile.webp" width="1120" height="1120" loading="lazy" decoding="async" alt="Ripple tile — Kinvox Wear OS screen"><div class="sw-scr-meta"><h4><i>10</i>Ripple tile</h4><p>“3 unread” hero count + triple ring for three threads, sender + masked preview card, Reply + Open tile buttons.</p></div></div>
+    <div class="sw-scr"><img src="/assets/case-smartwatch/screens/screen-halo-complication.webp" width="1120" height="1120" loading="lazy" decoding="async" alt="Halo complication — Kinvox Wear OS screen"><div class="sw-scr-meta"><h4><i>11</i>Halo complication</h4><p>Unread ring + count “2” + Kinvox mark inside the complication slot. The watch face shows time, date and placeholder status pills only — never message text.</p></div></div>
+    <div class="sw-scr sw-sq"><img src="/assets/case-smartwatch/screens/square-triage.webp" width="1120" height="1120" loading="lazy" decoding="async" alt="Square triage — Kinvox Wear OS screen"><div class="sw-scr-meta"><h4><i>12</i>Square triage</h4><p>The same M3 components, type scale, 50dp targets and edge action reflow to 464×560. Round-first, not round-only.</p></div></div>
+  </div>
+  <div class="sw-gallery" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+    <div class="sw-scr sw-sq"><img src="/assets/case-smartwatch/screens/square-conversation.webp" width="1120" height="1120" loading="lazy" decoding="async" alt="Square conversation — Kinvox Wear OS screen"><div class="sw-scr-meta"><h4><i>13</i>Square conversation</h4><p>Square adaptation of the thread: incoming bubble + outgoing primary voice card with transcript, fitting above the edge Reply action.</p></div></div>
+    <div class="sw-card sw-warm"><h4>Why these screens, not more</h4><p>Eight loop screens answer the brief’s “messenger app optimized for smartwatches”. The Ripple tile and Halo complication show the messenger outside the app; the square pair proves the system is not round-only; XL + high contrast proves the accessibility claim on a real screen rather than a checklist.</p><p><b>Rejected:</b> a full inbox list (too dense), on-wrist sign-up, media pickers, group chats, full search and SOS — all add targets or liability this brief cannot test.</p></div>
+  </div>
+  <figure class="sw-figure"><a href="/assets/case-smartwatch/pages/07-watch-screens-i.webp" target="_blank" rel="noopener noreferrer"><img src="/assets/case-smartwatch/pages/07-watch-screens-i.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="Deck page 07 — Watch screens I: Locked alert, Triage deck and Conversation with numbered annotations."></a><figcaption><b>Deck p07 — Watch screens I.</b> The glance loop, with the a11y reason for each decision printed next to the mockup.</figcaption></figure>
+  <figure class="sw-figure"><a href="/assets/case-smartwatch/pages/08-watch-screens-ii.webp" target="_blank" rel="noopener noreferrer"><img src="/assets/case-smartwatch/pages/08-watch-screens-ii.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="Deck page 08 — Watch screens II: Composer, Voice capture and Readout with numbered annotations."></a><figcaption><b>Deck p08 — Watch screens II.</b> Reply without typing: chips never send, tap-to-toggle voice, review before Send, visible transcript during Readout.</figcaption></figure>
+</div></section>
+
+<section class="sw-sec" id="accessibility"><div class="sw-wrap">
+  <p class="sw-kicker">07 · Accessibility</p>
+  <h2 class="sw-h2">Accessibility is the interaction model.</h2>
+  <p class="sw-lead">The brief asks specifically for motor and visual disabilities. These are the requirements that shaped the screens, the widget and the Figma mockups — mapped to WCAG 2.2 AA applied by analogy and to Wear OS guidance.</p>
+  <div class="sw-tablewrap"><table class="sw-table">
+    <thead><tr><th>Area</th><th>Requirement shipped</th><th>Where it shows up</th></tr></thead>
+    <tbody>
+      <tr><td><b>Targets</b></td><td>50dp pill rows and tonal buttons, 58dp edge primary; 48dp minimum across mockups and widget. 4dp pill gaps as in the kit’s list layout; never the 28pt / 40dp platform minimum.</td><td>Triage row, Settings list, edge actions, widget CSS (rows 64px, edge 75px visible at 360px)</td></tr>
+      <tr><td><b>Gestures</b></td><td>Every swipe, crown scroll, double-tap and long-press has a labelled button alternative. Crown scrolls lists and steps Triage cards — it never sends or deletes.</td><td>Prev / Next buttons · Crown ↑ ↓ buttons · Arrow keys in widget</td></tr>
+      <tr><td><b>Voice</b></td><td>Tap-to-toggle recording is the default; hold is only an optional shortcut. Live transcript with active word underlined + heavier. 60-second soft cap stops <b>to Review</b> — never auto-sends. Cancel tonal / Stop edge.</td><td>Screen 05 · simulator voice flow (idle → recording → review → Send)</td></tr>
+      <tr><td><b>No traps</b></td><td>Drafts and transcripts persist wrist-down; no reply timers; explicit Send; 5-second Undo; queued messages stay visible.</td><td>Composer · Delivery states · widget Undo + Retry</td></tr>
+      <tr><td><b>Type</b></td><td>Kit scale: labels 13–15sp, body 14–16sp, display 24–40sp. XL variant bumps message text to 18sp and reflows without truncating names or messages.</td><td>Screen 09 · widget Large text switch (15% message increase)</td></tr>
+      <tr><td><b>Contrast</b></td><td>Text ≥4.5:1, UI/graphics ≥3:1. Measured M3 Baseline token pairs run 7.17–18.51:1. High-contrast mode swaps fills for 2.5px white outlines and tertiary sent bubbles.</td><td><a href="#calculations">Contrast table</a> · Screen 09 · widget High contrast switch</td></tr>
+      <tr><td><b>Screen reader</b></td><td>Name, role and value on every control; logical focus order; visible headings receive focus on screen change; announcements for “Message from Maya, 2 of 5 unread”, Sent, Delivered, Failed, Queued, Undo window.</td><td>Semantic buttons, role=switch switches, aria-pressed, aria-live region</td></tr>
+      <tr><td><b>Status</b></td><td>Icon + word + shape for unread, sent, delivered, waiting and failed — tested in greyscale; colour is never the only signal.</td><td>Triage meta · delivery cards · voice active word underline</td></tr>
+      <tr><td><b>Privacy</b></td><td>Preview hidden by default; Reveal ≥48dp; Always On and lock surfaces show no content; read aloud through headphones by default; tile/complication show counts or initials only.</td><td>Screen 01 · Settings · tile + complication · widget Preview / Read aloud switches</td></tr>
+      <tr><td><b>Motion</b></td><td>Prototype and film use fades only; respects prefers-reduced-motion; no autoplay or looping bounce on critical content.</td><td>Widget Reduce motion switch · video crossfades</td></tr>
+    </tbody>
+  </table></div>
+  <div class="sw-grid cols2">
+    <div class="sw-card sw-warm"><h4>Test tasks — proposed, not run</h4><ul><li><b>T1 One-hand reply:</b> from wrist-up notification reply “On my way” one-handed. Pass ≤10 s, no mistaps, no keyboard; screen-reader read target ≤8 s.</li><li><b>T2 Tremor:</b> Hold Duration + Ignore Repeat simulated; voice reply then Undo. Pass zero unintended sends, no long-press required; Stop lands in Review.</li><li><b>T3 Screen reader:</b> VoiceOver / TalkBack open message, quick reply, confirm sent. Pass: each control reached once, in order, correctly named; Sent / Failed announced.</li><li><b>T4 Low vision:</b> max text, high contrast, greyscale / colour correction. Pass: no clipping or overlap; text ≥4.5:1 and UI ≥3:1; 18sp reflows.</li><li><b>T5 Switch + rotary:</b> Switch Access analogue; crown scroll + activate. Pass: every step reachable without swipes or two-finger input; crown value never sends.</li></ul></div>
+    <div class="sw-card sw-err"><h4>Honest limits</h4><p><b>No moderated usability testing with disabled users was run, and nothing was tested on physical watches.</b> T1–T5 are pass criteria for the next round, not findings. SUS ≥80 (n ≥8) and mentor review are proposed targets, not results.</p><p>The widget was tested with Playwright for pointer + keyboard paths, offline queue, failure / Retry, Undo, live settings and overflow; automated checks cannot substitute for disabled participants or hardware testing (rotary feel, haptics, speech output, TalkBack verbosity).</p></div>
+  </div>
+  <figure class="sw-figure"><a href="/assets/case-smartwatch/pages/09-accessibility-by-design.webp" target="_blank" rel="noopener noreferrer"><img src="/assets/case-smartwatch/pages/09-accessibility-by-design.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="Deck page 09 — Accessibility: Settings screen, XL + high contrast screen, requirement table and measured token contrast band."></a><figcaption><b>Deck p09 — Accessibility by design.</b> Motor + visual requirements are printed beside the screens that implement them, with measured contrast values.</figcaption></figure>
+</div></section>
+
+<section class="sw-sec" id="states"><div class="sw-wrap">
+  <p class="sw-kicker">08 · States, privacy &amp; surfaces</p>
+  <h2 class="sw-h2">Nothing is lost. Nothing leaks.</h2>
+  <p class="sw-lead">A messenger is trusted for what it does when things fail — and for what a bystander can see. Sending, Sent, Delivered, Waiting for connection and Not sent each keep the message safe. Lock, Always On, tile and complication never show body text.</p>
+  <div class="sw-grid cols2">
+    <div class="sw-card sw-warm"><h4>Delivery state model</h4><ul><li><b>Sending…</b> — spinning indicator + “To Maya K.” in the simulator; collapses to the edge action once confirmed.</li><li><b>Sent → Delivered</b> — check icon + word + time. 5-second Undo restores the draft.</li><li><b>Waiting for connection</b> — cloud_off icon + “Queued · sends when online”. Retry while still offline keeps the queue; going online sends it.</li><li><b>Not sent</b> — error-container icon + “Draft saved — nothing lost”. Edit on phone (tonal) and Retry (edge primary).</li></ul></div>
+    <div class="sw-card"><h4>Privacy rules</h4><ul><li>Preview hidden until Reveal; turning the setting off shows the body on the lock card and updates the chip to “Preview shown”.</li><li>No message body on lock, Always On, tile or complication.</li><li>Read aloud is headphones-only by default; turning it off keeps Readout as transcript.</li><li>Tile hero shows only counts, sender and a masked preview; complication shows an unread ring and count.</li></ul></div>
+  </div>
+  <figure class="sw-figure"><a href="/assets/case-smartwatch/pages/10-states-privacy-surfaces.webp" target="_blank" rel="noopener noreferrer"><img src="/assets/case-smartwatch/pages/10-states-privacy-surfaces.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="Deck page 10 — States, privacy and surfaces: Delivery states, Ripple tile, Halo complication, square adaptations and privacy rules."></a><figcaption><b>Deck p10 — States, privacy &amp;amp; surfaces.</b> Failure, tile, complication and square adaptations on one page.</figcaption></figure>
+</div></section>
+<section class="sw-sec" id="prototype-sec"><div class="sw-wrap"><div class="sw-proto-wrap"><section class="kv-widget" id="prototype" aria-label="Kinvox interactive watch prototype">
+  <div class="kv-head">
+    <p class="kv-kicker">Interactive bonus · Try it below</p>
+    <h3>Kinvox watch simulator — the Google Material 3 Wear OS UI, alive.</h3>
+    <p>Every screen, button and state below mirrors the 13 mockups: locked notification → triage → conversation → composer → voice → readout → delivery states → settings. Use touch, keyboard (Tab / Enter / Space), the crown buttons or the arrow keys when the simulator is focused. No third-party libraries.</p>
+  </div>
+  <div class="kv-stage">
+    <div class="kv-left">
+      <div class="kv-device">
+        <span class="kv-crown" aria-hidden="true"></span>
+        <div class="kv-screen" id="kvScreen" role="group" aria-label="Kinvox watch screen, round 360 pixels">
+          <svg class="kv-arc" viewBox="0 0 560 560" aria-hidden="true"><defs><path id="kvTimeArc" d="M 62 280 A 218 218 0 0 1 498 280"/></defs><text><textPath href="#kvTimeArc" startOffset="50%" text-anchor="middle">14:32</textPath></text></svg>
+
+          <!-- 01 ALERT -->
+          <section class="kv-panel" data-panel="alert" aria-label="Locked alert">
+            <div class="kv-body kv-dock2" style="top:78px">
+              <div class="kv-notif">
+                <div class="kv-ntop">
+                  <span class="kv-appicon" aria-hidden="true"><svg viewBox="0 0 64 64"><circle cx="25" cy="32" r="17" fill="none" stroke="#210F48" stroke-width="7" stroke-linecap="round" stroke-dasharray="78 29" transform="rotate(-60 25 32)"/><circle cx="39" cy="32" r="17" fill="none" stroke="#210F48" stroke-width="7" stroke-linecap="round" stroke-dasharray="78 29" transform="rotate(120 39 32)"/></svg></span>
+                  <span class="kv-app">Kinvox</span><span class="kv-at">· now</span>
+                  <span class="mi kv-lock" aria-hidden="true">lock</span>
+                </div>
+                <h4 class="kv-ptitle" tabindex="-1" data-focus>Maya K.</h4>
+                <div class="kv-nb">Voice note · 0:12</div>
+                <div class="kv-nchips">
+                  <span class="kv-nchip"><span class="mi" aria-hidden="true">visibility_off</span><span id="kvPrevChip">Preview hidden</span></span>
+                  <span class="kv-nchip"><span class="mi" aria-hidden="true">graphic_eq</span>0:12</span>
+                </div>
+                <p class="kv-preview" id="kvPreviewText" hidden>“Are we still on for 7?”</p>
+              </div>
+            </div>
+            <div class="kv-dock">
+              <button type="button" class="kv-sec" data-action="dismiss">Dismiss</button>
+              <button type="button" class="kv-edge" data-action="reveal">Reveal</button>
+            </div>
+          </section>
+
+          <!-- 02 TRIAGE -->
+          <section class="kv-panel" data-panel="triage" aria-label="Triage deck" hidden>
+            <div class="kv-hdr"><h4 class="kv-title" tabindex="-1" data-focus>Triage</h4><div class="kv-sub" id="kvTriageSub">2 of 5 unread</div></div>
+            <div class="kv-body kv-dock2 kv-hassub kv-center">
+              <button type="button" class="kv-tcard-btn" data-action="open-thread" aria-label="Open conversation with the current sender">
+                <span class="kv-ttop">
+                  <span class="kv-ph"><img id="kvTriageImg" src="/assets/case-smartwatch/avatars/maya.jpg" alt=""></span>
+                  <span><span class="kv-who" id="kvTriageWho">Maya K.</span><span class="kv-when">now · Kinvox</span></span>
+                  <span class="mi kv-mark" aria-hidden="true">mark_chat_unread</span>
+                </span>
+                <span class="kv-msg" id="kvTriageMsg">Are we still on for 7?</span>
+                <span class="kv-meta"><span id="kvTriageMeta">Unread · 1 message</span><span class="kv-tm">14:32</span></span>
+              </button>
+            </div>
+            <div class="kv-dock">
+              <div class="kv-secrow" role="group" aria-label="Triage actions">
+                <button type="button" class="kv-sqbtn" data-action="triage-prev" aria-label="Previous message"><span class="mi" aria-hidden="true">chevron_left</span></button>
+                <button type="button" class="kv-sec" data-action="later">Later</button>
+                <button type="button" class="kv-sec" data-action="done">Done</button>
+                <button type="button" class="kv-sqbtn" data-action="triage-next" aria-label="Next message"><span class="mi" aria-hidden="true">chevron_right</span></button>
+              </div>
+              <button type="button" class="kv-edge" data-action="reply">Reply</button>
+            </div>
+          </section>
+
+          <!-- 03 CONVERSATION -->
+          <section class="kv-panel" data-panel="conversation" aria-label="Conversation" hidden>
+            <div class="kv-hdr"><h4 class="kv-title" tabindex="-1" data-focus id="kvConvName">Maya K.</h4><div class="kv-sub">Kinvox · active now</div></div>
+            <div class="kv-body kv-dock1 kv-hassub">
+              <div class="kv-bub kv-in" id="kvConvMsg">Are we still on for 7?</div>
+              <div class="kv-out">
+                <div class="kv-vtop">
+                  <button type="button" class="kv-play" data-action="open-readout" aria-label="Play the voice reply and open Readout"><span class="mi" aria-hidden="true">play_arrow</span></button>
+                  <span class="kv-wave" aria-hidden="true"><i class="kv-hot" style="height:6px"></i><i class="kv-hot" style="height:12px"></i><i style="height:9px"></i><i class="kv-hot" style="height:17px"></i><i style="height:10px"></i><i class="kv-hot" style="height:19px"></i><i class="kv-hot" style="height:11px"></i><i style="height:8px"></i><i class="kv-hot" style="height:15px"></i><i style="height:10px"></i><i style="height:6px"></i><i class="kv-hot" style="height:9px"></i></span>
+                  <span class="kv-vdur">0:11</span>
+                </div>
+                <div class="kv-tr">
+                  <div class="kv-lab"><span class="mi" aria-hidden="true">subject</span>Transcript</div>
+                  <div class="kv-txt">“On my way — see you at seven.”</div>
+                </div>
+              </div>
+              <div class="kv-status"><span class="mi" aria-hidden="true">check_circle</span>Delivered · 14:31</div>
+            </div>
+            <div class="kv-dock"><button type="button" class="kv-edge" data-action="reply">Reply</button></div>
+          </section>
+
+          <!-- 04 COMPOSER -->
+          <section class="kv-panel" data-panel="composer" aria-label="Composer" hidden>
+            <div class="kv-hdr"><h4 class="kv-title" tabindex="-1" data-focus id="kvCompTitle">Reply to Maya</h4></div>
+            <div class="kv-body kv-dock2">
+              <button type="button" class="kv-chip" data-chip="On my way" aria-pressed="false"><span><span>On my way</span><span class="kv-tag" hidden>Draft · not sent</span></span><span class="mi kv-tick" aria-hidden="true">radio_button_unchecked</span></button>
+              <button type="button" class="kv-chip" data-chip="Call you in 5" aria-pressed="false"><span><span>Call you in 5</span><span class="kv-tag" hidden>Draft · not sent</span></span><span class="mi kv-tick" aria-hidden="true">radio_button_unchecked</span></button>
+              <button type="button" class="kv-chip" data-chip="Can’t talk — text?" aria-pressed="false"><span><span>Can’t talk — text?</span><span class="kv-tag" hidden>Draft · not sent</span></span><span class="mi kv-tick" aria-hidden="true">radio_button_unchecked</span></button>
+            </div>
+            <div class="kv-dock">
+              <button type="button" class="kv-sec" data-action="voice-note">Voice note</button>
+              <button type="button" class="kv-edge" data-action="send-draft" id="kvSendDraft" disabled>Send</button>
+            </div>
+          </section>
+
+          <!-- 05 VOICE -->
+          <section class="kv-panel" data-panel="voice" aria-label="Voice capture" hidden>
+            <div class="kv-hdr"><h4 class="kv-title" tabindex="-1" data-focus id="kvVoiceTitle">Voice reply</h4><div class="kv-sub" id="kvVoiceSub">Tap Start, then Stop to review</div></div>
+            <div class="kv-body kv-dock2 kv-hassub">
+              <div id="kvVoiceIdle">
+                <div class="kv-rectop">
+                  <div class="kv-recorb" aria-hidden="true"><span class="mi">mic</span></div>
+                  <div><div class="kv-reclab" id="kvRecLab">Ready to record</div><div class="kv-timer" id="kvTimer">0:00</div></div>
+                </div>
+                <div class="kv-live">
+                  <div class="kv-lab"><span class="mi" aria-hidden="true">graphic_eq</span>Live transcript</div>
+                  <div class="kv-txt" id="kvLiveText">Tap Start to record.</div>
+                </div>
+              </div>
+              <div id="kvVoiceReview" hidden>
+                <div class="kv-live">
+                  <div class="kv-lab"><span class="mi" aria-hidden="true">fact_check</span>Review before sending</div>
+                  <div class="kv-txt" id="kvReviewText">“On my way — see you at seven.”</div>
+                </div>
+                <p class="kv-note">Review first. The 60-second cap stops here — it never auto-sends.</p>
+              </div>
+            </div>
+            <div class="kv-dock">
+              <button type="button" class="kv-sec" data-action="voice-secondary" id="kvVoiceSec">Cancel</button>
+              <button type="button" class="kv-edge" data-action="voice-primary" id="kvVoicePri">Start</button>
+            </div>
+          </section>
+
+          <!-- 06 READOUT -->
+          <section class="kv-panel" data-panel="readout" aria-label="Readout" hidden>
+            <div class="kv-hdr"><h4 class="kv-title" tabindex="-1" data-focus>Readout</h4><div class="kv-sub" id="kvReadSub">Maya K. · 2 messages</div></div>
+            <div class="kv-body kv-dock1 kv-hassub">
+              <div class="kv-ro">
+                <button type="button" class="kv-nextbtn" data-action="readout-next" aria-label="Next message"><span class="mi" aria-hidden="true">skip_next</span></button>
+                <div class="kv-roactive">
+                  <div class="kv-lab"><span class="mi" aria-hidden="true">graphic_eq</span><span id="kvNowLabel">Now reading · 2 of 2</span></div>
+                  <div class="kv-txt" id="kvNowText">“Yes — leaving in five.”</div>
+                </div>
+                <div class="kv-bar" id="kvBar" role="progressbar" aria-label="Readout progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="kvBarFill"></i></div>
+                <div class="kv-nums"><span id="kvCur">0:00</span><span id="kvDur">0:07</span></div>
+              </div>
+              <div class="kv-seg" role="group" aria-label="Speech speed">
+                <button type="button" class="kv-segbtn" data-speed="1" aria-pressed="false"><span class="mi" aria-hidden="true">check</span>1×</button>
+                <button type="button" class="kv-segbtn" data-speed="1.5" aria-pressed="true"><span class="mi" aria-hidden="true">check</span>1.5×</button>
+                <button type="button" class="kv-segbtn" data-speed="2" aria-pressed="false"><span class="mi" aria-hidden="true">check</span>2×</button>
+              </div>
+            </div>
+            <div class="kv-dock"><button type="button" class="kv-edge" data-action="readout-toggle" id="kvReadToggle">Play</button></div>
+          </section>
+
+          <!-- 07 STATES -->
+          <section class="kv-panel" data-panel="states" aria-label="Delivery states" hidden>
+            <div class="kv-hdr"><h4 class="kv-title" tabindex="-1" data-focus id="kvStateTitle">Delivery</h4><div class="kv-sub" id="kvStateSub">Delivered · draft ready</div></div>
+            <div class="kv-body kv-dock1 kv-hassub" id="kvStateBody"></div>
+            <div class="kv-dock" id="kvStateDock"></div>
+          </section>
+
+          <!-- 08 SETTINGS -->
+          <section class="kv-panel" data-panel="settings" aria-label="Access and privacy settings" hidden>
+            <div class="kv-hdr"><h4 class="kv-title" tabindex="-1" data-focus>Access &amp; privacy</h4></div>
+            <div class="kv-body kv-dock1 kv-set-body">
+              <div class="kv-setlist">
+                <button type="button" class="kv-row kv-sel" role="switch" aria-checked="true" data-setting="preview"><span class="mi" aria-hidden="true">visibility_off</span><span class="kv-rl"><span class="kv-rt">Preview hidden</span><span class="kv-rs">Reveal required</span></span><span class="kv-sw"><span class="kv-swt">On</span><i aria-hidden="true"></i></span></button>
+                <button type="button" class="kv-row kv-sel" role="switch" aria-checked="true" data-setting="readaloud"><span class="mi" aria-hidden="true">headphones</span><span class="kv-rl"><span class="kv-rt">Read aloud</span><span class="kv-rs">Headphones only</span></span><span class="kv-sw"><span class="kv-swt">On</span><i aria-hidden="true"></i></span></button>
+                <button type="button" class="kv-row" role="switch" aria-checked="false" data-setting="xl"><span class="mi" aria-hidden="true">format_size</span><span class="kv-rl"><span class="kv-rt">Large text</span><span class="kv-rs">+15% message size</span></span><span class="kv-sw"><span class="kv-swt">Off</span><i aria-hidden="true"></i></span></button>
+                <button type="button" class="kv-row" role="switch" aria-checked="false" data-setting="hc"><span class="mi" aria-hidden="true">contrast</span><span class="kv-rl"><span class="kv-rt">High contrast</span><span class="kv-rs">2px outlines on black</span></span><span class="kv-sw"><span class="kv-swt">Off</span><i aria-hidden="true"></i></span></button>
+                <button type="button" class="kv-row kv-sel" role="switch" aria-checked="true" data-setting="reduce"><span class="mi" aria-hidden="true">slow_motion_video</span><span class="kv-rl"><span class="kv-rt">Reduce motion</span><span class="kv-rs">Fades only, no bounce</span></span><span class="kv-sw"><span class="kv-swt">On</span><i aria-hidden="true"></i></span></button>
+              </div>
+            </div>
+            <div class="kv-dock"><button type="button" class="kv-edge" data-action="settings-done">Done</button></div>
+          </section>
+
+          <!-- CAUGHT UP -->
+          <section class="kv-panel" data-panel="caughtup" aria-label="All caught up" hidden>
+            <div class="kv-body kv-dock1 kv-center">
+              <div class="kv-caught">
+                <h4 class="kv-ptitle" tabindex="-1" data-focus id="kvCaughtTitle" style="margin-top:0">All caught up</h4>
+                <span class="kv-msg" id="kvCaughtMsg" style="font-size:17px;margin-top:6px;display:block">Nothing left in the deck.</span>
+                <div class="kv-meta"><span id="kvCaughtMeta">Triage complete</span></div>
+              </div>
+            </div>
+            <div class="kv-dock"><button type="button" class="kv-edge" data-action="back-triage">Back to Triage</button></div>
+          </section>
+        </div>
+      </div>
+      <div class="kv-crown-controls" role="group" aria-label="Crown and demo controls">
+        <button type="button" class="kv-ctl" data-action="crown-up"><span class="mi" aria-hidden="true">keyboard_arrow_up</span>Crown up</button>
+        <button type="button" class="kv-ctl" data-action="crown-down"><span class="mi" aria-hidden="true">keyboard_arrow_down</span>Crown down</button>
+        <button type="button" class="kv-ctl" data-action="reset"><span class="mi" aria-hidden="true">restart_alt</span>Reset demo</button>
+      </div>
+    </div>
+    <div class="kv-right">
+      <div class="kv-steps" role="group" aria-label="Jump to simulator screen">
+        <button type="button" class="kv-step" data-step="alert" aria-current="step"><span class="kv-sn">1</span>Alert · Reveal</button>
+        <button type="button" class="kv-step" data-step="triage"><span class="kv-sn">2</span>Triage · 2 of 5</button>
+        <button type="button" class="kv-step" data-step="conversation"><span class="kv-sn">3</span>Conversation</button>
+        <button type="button" class="kv-step" data-step="composer"><span class="kv-sn">4</span>Composer · Send</button>
+        <button type="button" class="kv-step" data-step="voice"><span class="kv-sn">5</span>Voice · Review</button>
+        <button type="button" class="kv-step" data-step="readout"><span class="kv-sn">6</span>Readout · Speech</button>
+        <button type="button" class="kv-step" data-step="states"><span class="kv-sn">7</span>States · Offline / Retry</button>
+        <button type="button" class="kv-step" data-step="settings"><span class="kv-sn">8</span>Settings · XL / HC / Motion</button>
+      </div>
+      <div class="kv-demo">
+        <h4>Demo controls</h4>
+        <label class="kv-toggle"><input type="checkbox" id="kvOffline"> Simulate offline</label>
+        <label class="kv-toggle"><input type="checkbox" id="kvFail"> Simulate failed send (one-shot)</label>
+        <p class="kv-hint">Send a reply, then tick offline or failure and try again to see the Queued / Not sent states and Retry. Use Crown ↑ ↓ (or Arrow keys inside the simulator) to scroll lists and step Triage cards.</p>
+      </div>
+      <div class="kv-log"><span class="kv-log-k">Screen reader announcement</span><span id="kvAnnounce" role="status" aria-live="polite" aria-atomic="true">Watch simulator ready. Step 1 of 8: locked alert.</span></div>
+      <div class="kv-legend">
+        <h4>What is simulated</h4>
+        <ul>
+          <li><span class="mi" aria-hidden="true">check_circle</span><span><b>Real controls:</b> touch + keyboard, visible focus, ≥48px CSS targets, ARIA labels, switches and a polite live region.</span></li>
+          <li><span class="mi" aria-hidden="true">check_circle</span><span><b>State machine:</b> suggestion → draft → Send → Sending → Sent → Delivered; offline queue, one-shot failure, Retry, 5-second Undo, 60-second voice cap to Review.</span></li>
+          <li><span class="mi" aria-hidden="true">check_circle</span><span><b>Live settings:</b> Large text, High contrast and Reduce motion change the watch immediately; Read aloud uses Web Speech when available and falls back to the transcript.</span></li>
+          <li><span class="mi" aria-hidden="true">info</span><span><b>Not a product build:</b> delivery is simulated locally; nothing leaves your browser.</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+</div><p class="sw-small" style="margin-top:14px">This simulator is the interactive bonus. It uses the same tokens, components and copy as the Figma mockups; it is not a production build and no data leaves your browser.</p></div></section>
+<section class="sw-sec" id="validation"><div class="sw-wrap">
+  <p class="sw-kicker">10 · Validation</p>
+  <h2 class="sw-h2">What was verified — and what was not.</h2>
+  <div class="sw-grid cols2">
+    <div class="sw-card sw-butter"><h4>Verified in this build</h4><ul><li>Contrast computed from the real tokens: 7.17–18.51:1 for text and on-colour pairs (table in <a href="#calculations">calculations</a>).</li><li>Target sizes: 50dp rows, 58dp edge primary, 48dp minimum in mockups; simulator rows 64px, edge primary 75px visible at 360px — all ≥48px CSS.</li><li>Playwright run on the simulator: alert → triage → composer → Send → Delivered; Undo restores draft; offline queue and Retry; one-shot failure → Not sent → Retry → Delivered; voice recording → transcript → Review → Send; Readout play / pause / speed / next; 5 switches apply classes; preview toggle; reset; keyboard Enter flow; Arrow Down advances Triage.</li><li>Deck QA: 12 pages rendered at 1600×1200 with zero text overflow; PDF 12 pages; cover 2400×1800; film 1920×1080, 60 fps, 48.6 s, 11 MB (under the 25 MiB Cloudflare asset limit).</li><li>Figma: 13 Uxcel-template mockup frames, 12 editable deck frames, 12 FigJam exports; FigJam board has 11 numbered sections + title/legend.</li></ul></div>
+    <div class="sw-card sw-err"><h4>Not verified / not run</h4><ul><li>No moderated usability testing with disabled users.</li><li>No testing on physical Wear OS watches (rotary feel, haptics, real TalkBack verbosity, battery, LTE).</li><li>No clinical or legal accessibility audit; WCAG 2.2 is applied by analogy, not as a formal conformance claim.</li><li>No Web Speech pronunciation testing across voices/languages; the simulator falls back to transcript if speech synthesis is unavailable.</li><li>No claim that Google has reviewed or endorsed this concept; the default M3 Baseline mode is one of the kit’s official expressive modes, not a Kinvox invention.</li></ul></div>
+  </div>
+  <figure class="sw-figure"><a href="/assets/case-smartwatch/pages/11-prototype-validation.webp" target="_blank" rel="noopener noreferrer"><img src="/assets/case-smartwatch/pages/11-prototype-validation.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="Deck page 11 — Interactive prototype and validation plan with proposed tests T1–T5 and a limits callout."></a><figcaption><b>Deck p11 — Prototype &amp;amp; validation plan.</b> Tests are marked proposed, not results, on the page itself.</figcaption></figure>
+</div></section>
+
+<section class="sw-sec" id="calculations"><div class="sw-wrap">
+  <p class="sw-kicker">11 · Calculations &amp; assumptions</p>
+  <h2 class="sw-h2">Show the working.</h2>
+  <div class="sw-grid cols2">
+    <div class="sw-card"><h4>Contrast ratio · WCAG 2.2</h4><p>Relative luminance L = 0.2126R + 0.7152G + 0.0722B, where each channel c is linearised: c/12.92 if c ≤ 0.03928, else ((c + 0.055)/1.055)<sup>2.4</sup>. Contrast = (L<sub>lighter</sub> + 0.05) / (L<sub>darker</sub> + 0.05).</p><p>Worked example — on-surface #F5EEFB on #000000: L(#F5EEFB) = 0.827…, L(#000000) = 0 → (0.827 + 0.05) / 0.05 = <b>17.13:1</b>. Lowest token pair used for text — on-error-container #F9DEDC on #8C1D18 → <b>7.17:1</b>. Every text pair exceeds WCAG AA 4.5:1; UI rings and outlines exceed 3:1.</p></div>
+    <div class="sw-card"><h4>dp → px on a 560 px canvas</h4><p>The 560×560 mockup is treated as a 280dp round watch screen at 2 px per dp/sp. Therefore 50dp pill rows = 100px, 48dp minimum = 96px, 58dp edge primary visible = 116px (element 146px tall, bottom −30px), 52px card radius = 26dp, 100px bubble height etc.</p><p>Simulator at 360px = 560 × 0.6429: rows 64px (≈50dp), edge primary 75px visible (≈58dp), buttons never below 48px CSS. Text: header 20.5px, rows 19px, bubbles 19px (XL 21.5px).</p></div>
+    <div class="sw-card"><h4>Film timing</h4><p>12 scenes × 276 frames at 60 fps = 4.6 s per clip; 11 crossfades of 0.6 s at 4.0 s offsets; final clip runs 4.6 s → last visible time = 4.0 × 11 + 4.6 = <b>48.6 s</b>. Output: 1920×1080, H.264 High, 60 fps, CRF 23, yuv420p, faststart; 11 MB &lt; 25 MiB.</p></div>
+    <div class="sw-card"><h4>When a number is an estimate</h4><p>Survey figures are reported as published (Pew Jun 2026, Bitkom Sep 2024, Rock Health Jun 2026); none is extrapolated to “all smartwatch users”. WHO 2022 and JMIR 2023 are older and labelled. The 151 notifications/day figure is a young-Android-user mean and is not compared like-for-like with battery tests. Competitor features were checked 1 Jan 2027 and can change.</p></div>
+  </div>
+</div></section>
+
+<section class="sw-sec" id="decisions"><div class="sw-wrap">
+  <p class="sw-kicker">12 · Decisions &amp; alternatives</p>
+  <h2 class="sw-h2">What we chose, what we rejected, what we accepted.</h2>
+  <div class="sw-tablewrap"><table class="sw-table">
+    <thead><tr><th>Decision</th><th>Chosen</th><th>Why — and what was rejected</th></tr></thead>
+    <tbody>
+      <tr><td><b>Platform</b></td><td>Wear OS · M3 Wear OS kits · default M3 Baseline</td><td>Open type (Roboto Flex OFL), published rules, the kit’s own default M3 Baseline scheme — lavender primary on true black. Rejected: watchOS (closed fonts, rectangular); Garmin/Fitbit (weak voice/TTS); custom palette (would not be “following Google”).</td></tr>
+      <tr><td><b>Core loop</b></td><td>Triage-and-reply in 8 screens</td><td>The 13.8 s median delay rewards one-card decisions, not an inbox. Rejected: full inbox list with tiny rows; full media/groups/search in v1.</td></tr>
+      <tr><td><b>Quick replies</b></td><td>Chip fills a draft; Send is separate</td><td>Gives review and prevents accidental sends. Rejected: one-tap auto-send chips (common in watch messengers) because they remove the review step.</td></tr>
+      <tr><td><b>Voice</b></td><td>Tap-to-toggle · live transcript · 60 s cap → Review</td><td>Hold-to-record fails users with tremor; transcripts serve deaf/low-vision users and edit-before-send. Rejected: hold-only recording; auto-send at cap.</td></tr>
+      <tr><td><b>Outgoing voice</b></td><td>Primary-filled card in the thread</td><td>Makes the reply the visual hero and carries the transcript inside it; Play opens Readout. Rejected: neutral grey ticker rows that hide the transcript.</td></tr>
+      <tr><td><b>Locked alert</b></td><td>Wear OS notification card</td><td>Follows Google’s surfacing instead of an iOS contact-poster copy. Privacy is visible in the chip + lock icon and default-hidden preview.</td></tr>
+      <tr><td><b>Accessibility</b></td><td>Requirements implemented on screens</td><td>Settings, XL + high-contrast and every target/label/trap rule are shown on the artefacts and checked in the widget.</td></tr>
+      <tr><td><b>Interactive bonus</b></td><td>In-page HTML simulator</td><td>Public, keyboard-accessible, no dead Figma prototype links. Rejected: Figma prototype reactions (MCP cannot reliably wire them); Figma is static mockups + deck + FigJam.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="sw-note"><b>Trade-offs accepted:</b> phone owns long work; no media, groups or search in v1; Wear OS only (square is an adaptation, not watchOS parity); Kinvox is a working name and is not trademark-cleared; portrait photos are placeholders; Uxcel’s template frames are attributed, not presented as original; the palette is Google’s M3 Baseline mode, not a custom Kinvox palette.</div>
+</div></section>
+
+<section class="sw-sec" id="limits"><div class="sw-wrap">
+  <p class="sw-kicker">13 · Limits &amp; bias</p>
+  <h2 class="sw-h2">Read this before citing anything.</h2>
+  <div class="sw-card"><ul class="sw-limits">
+    <li><b>No disabled-user testing.</b> No moderated usability testing with people with motor or visual disabilities was run, and nothing was tested on physical watches. T1–T5 are proposed pass criteria, not findings.</li>
+    <li><b>Concept, not production.</b> The HTML simulator simulates delivery, voice and TTS locally; no backend, accounts, encryption or real messaging exists. Wear OS behaviours (TalkBack verbosity, rotary detents, haptics, battery) are designed against published rules, not measured.</li>
+    <li><b>Survey and older data.</b> Pew, Bitkom, Rock Health and Counterpoint are surveys/estimates, not prevalence proofs; WHO 2022 and JMIR 2023 are older and labelled. Comparator “151 notifications/day” is a young-Android sample.</li>
+    <li><b>Market volatility.</b> Competitor watch features (WhatsApp, Telegram, Signal, Messenger, Google Messages, Apple Messages) were checked 1 Jan 2027 and change quickly.</li>
+    <li><b>Platform compliance.</b> UI follows Google’s official M3 Wear OS Apps + Tiles kits and the default M3 Baseline mode; it is an independent concept, not a Google product or an officially reviewed template. No Google/Wear OS marks are used.</li>
+    <li><b>Template licence.</b> Uxcel’s community smartwatch file supplied the device frames; originals are preserved and attributed on every artefact. It is not a Google or Wear OS template.</li>
+    <li><b>Working name.</b> No exact US App Store match for “Kinvox” was found on 1 Jan 2027; this is not trademark or domain clearance. “Tether” was dropped because of the Tether/USDT brand collision.</li>
+    <li><b>Placeholder people.</b> Maya, Arjun and Sam are illustrative composites; portrait photos are placeholders from pravatar.cc. Nine of the thirteen UI text values are static demonstration copy.</li>
+  </ul></div>
+</div></section>
+
+<section class="sw-sec" id="sources"><div class="sw-wrap">
+  <p class="sw-kicker">14 · Sources</p>
+  <h2 class="sw-h2">Sources &amp; further reading.</h2>
+  <p class="sw-small">All checked 1 January 2027 unless marked older. Where a legal or medical claim is implied, the qualified professional should be consulted; this is a design study.</p>
+  <div class="sw-grid cols2">
+    <div class="sw-card"><h4>Brief, template &amp; lessons</h4><ol class="sw-srcs">
+      <li><b>Uxcel Brief 469 — Smartwatch Design for Messenger App.</b> app.uxcel.com/project-briefs/messenger-app-smartwatch-design-469</li>
+      <li><b>Uxcel — “30+ Free Smartwatch Mockups &amp; Templates” (Figma Community 1349323099534343321).</b> Duplicated as device frames; originals kept.</li>
+      <li><b>Uxcel lessons:</b> Designing for Wearables (design-for-wearables-456) · Mobile-Specific Functions &amp; Interactions (mobile-specific-functions--interactions-814) · Mobile Notifications &amp; Dialogs (mobile-notifications--dialogs-142).</li>
+      <li><b>Adobe XD — “Designing for Wearables: 11 Things to Keep in Mind”</b> (2019/2020; principles only).</li>
+      <li><b>ProtoPie — “UX for Wearables: Your Ultimate Guide”</b> (undated; principles only; its market statistics are not cited).</li>
+      <li><b>Reference scan (direction only):</b> Dribbble + Behance smartwatch and watch-messaging projects viewed 1 Jan 2027 — Pecode “Smartwatch App”, “Glance, Speak, Send”, “Reimagining Messaging for the Wrist”, “Rattat”.</li>
+    </ol></div>
+    <div class="sw-card"><h4>Google Material 3 Wear OS</h4><ol class="sw-srcs" style="counter-reset:src 6">
+      <li><b>M3 Wear OS Apps Design Kit</b> — Figma Community 1506418396052412186, Android Design. Duplicated as the design base; colour tokens read from the “M3 Baseline” variable mode; type/component measurements from kit layers.</li>
+      <li><b>M3 Wear OS Tiles Design Kit</b> — Figma Community 1507852095734722321, Android Design.</li>
+      <li><b>Android Developers — Wear OS design guidance:</b> design for wearables, typography, colour roles, accessibility, notifications, voice input, rotary input, tiles (developer.android.com/design/ui/wear).</li>
+      <li><b>Google Fonts — Roboto Flex</b> (SIL OFL 1.1) and <b>Material Symbols Rounded</b> (Apache 2.0).</li>
+      <li><b>W3C — WCAG 2.2</b>, 12 Dec 2024 (w3.org/TR/WCAG22/).</li>
+      <li><b>Apple — watchOS HIG &amp; accessibility pages</b>, checked 1 Jan 2027, for comparison only.</li>
+    </ol></div>
+    <div class="sw-card"><h4>Evidence cited</h4><ol class="sw-srcs" style="counter-reset:src 12">
+      <li><b>Pew Research</b> — “About 4 in 10 U.S. adults have a smartwatch”, 17 Jun 2026 (n = 5,022).</li>
+      <li><b>Bitkom</b> — “Consumer Technology 2024”, 3 Sep 2024 (n = 1,149).</li>
+      <li><b>Stach et al.</b> — notification interaction study, PMC11053777, 19 Apr 2024 (922 users, ~10M notifications).</li>
+      <li><b>Dekker et al.</b> — notification logging study, 28 Mar 2024 (n = 205).</li>
+      <li><b>Rock Health</b> — 2025 consumer adoption survey, 1 Jun 2026 (n = 8,000).</li>
+      <li><b>Counterpoint</b> — global smartwatch shipments 2025, 24 Feb 2026.</li>
+      <li><b>TouchTone</b> — wearable privacy study, ACM MobiSys, Jun 2024 (n = 54).</li>
+      <li><b>JMIR</b> — blind / low-vision wearable ownership, 4 May 2023 (older).</li>
+      <li><b>WHO</b> — assistive technology, 2022 (older).</li>
+    </ol></div>
+    <div class="sw-card"><h4>Competitors, checked 1 Jan 2027</h4><ol class="sw-srcs" style="counter-reset:src 21">
+      <li><b>Apple</b> — Messages on Apple Watch; Watch Series 11 tech specs (Sep 2025, 24 h rated with 90 notifications/day).</li>
+      <li><b>WhatsApp</b> — WhatsApp for Apple Watch (Nov 2025); Wear OS 3+ support.</li>
+      <li><b>Google Messages</b> — Wear OS messaging help.</li>
+      <li><b>Telegram</b> — native watch apps (11 Jun 2026).</li>
+      <li><b>Signal</b> — download page lists Android, iPhone/iPad, Desktop only (no watch client).</li>
+      <li><b>Messenger</b> — standalone Apple Watch app retired (2023); no native Wear OS app.</li>
+    </ol></div>
+  </div>
+</div></section>
+
+<section class="sw-sec" id="files"><div class="sw-wrap">
+  <p class="sw-kicker">15 · Files &amp; walkthrough</p>
+  <h2 class="sw-h2">Open the artefacts.</h2>
+  <div class="sw-actions" style="margin-top:0">
+    <a class="sw-btn sw-primary" href="https://www.figma.com/design/fCMZFypWJMkuVktu0oR9zX" target="_blank" rel="noopener noreferrer">Figma — Uxcel template mockups + 12-page deck ↗</a>
+    <a class="sw-btn" href="https://www.figma.com/board/oHNh2oxcx160gU509rXvrS" target="_blank" rel="noopener noreferrer">FigJam — 11-section research, accessibility &amp; flow board ↗</a>
+    <a class="sw-btn" href="/assets/case-smartwatch/kinvox-afterglow-smartwatch-messenger.pdf" target="_blank" rel="noopener noreferrer">12-page PDF</a>
+    <a class="sw-btn" href="/assets/case-smartwatch/kinvox-afterglow-walkthrough.mp4" download>Download the film (MP4)</a>
+  </div>
+  <div class="sw-grid cols3">
+    <div class="sw-card"><h4>Figma</h4><h3>Template frames, mockups, deck</h3><p><b>Template originals · Uxcel</b> (untouched) · <b>Watch mockups · Wear OS</b> (13 cloned Uxcel frames filled with the final screens and captions) · <b>Deck · 12 pages</b> (12 editable 1600×1200 frames with real text and chart layers) · <b>FigJam exports</b> (12 frames: title + 11 sections). Anyone with the link can view.</p></div>
+    <div class="sw-card"><h4>FigJam</h4><h3>11 numbered sections + legend</h3><p>01 Evidence &amp; opportunity · 02 Platform choice · 03 Identity &amp; tokens · 04 People, jobs &amp; moments · 05 Flow map · 06 Screens I · 07 Screens II · 08 Accessibility matrix · 09 States, privacy &amp; surfaces · 10 Prototype &amp; validation plan · 11 Trade-offs, limits &amp; sources. Exported back into the Figma file.</p></div>
+    <div class="sw-card"><h4>Deck, film &amp; data</h4><h3>12 pages · 48.6 s · 11 MB</h3><p>1600×1200 pages, 2400×1800 cover, 12-page PDF, 1080p60 silent walkthrough with 12 crossfaded scenes, title + 11 FigJam export images. Uxcel cover: the same 2400×1800 cover, hosted on Uxcel’s CDN.</p></div>
+  </div>
+  <div id="walkthrough">
+    <h3 style="margin:34px 0 6px">The 48.6-second walkthrough</h3>
+    <p class="sw-small">Silent · 48.6 s · 1080p60 · 12 scenes · H.264 · 11 MB. Crossfades between the actual deck scenes, no stock footage.</p>
+    <div class="sw-video"><video controls preload="metadata" playsinline width="1920" height="1080" poster="/assets/case-smartwatch/walkthrough-poster.jpg" aria-label="Kinvox — Afterglow walkthrough"><source src="/assets/case-smartwatch/kinvox-afterglow-walkthrough.mp4" type="video/mp4">Your browser cannot play the video. <a href="/assets/case-smartwatch/kinvox-afterglow-walkthrough.mp4">Download the MP4</a>.</video></div>
+    <details class="sw-scenes"><summary>Scene by scene — 12 cards</summary><ol>
+      <li><strong>01 · Cover</strong> — Kinvox / Afterglow, Wear OS, Material 3. 13 screens, live prototype.</li>
+      <li><strong>02 · The wrist opportunity</strong> — 37% · 91% · 13.8 s · 83%, and the privacy / low-vision context.</li>
+      <li><strong>03 · Platform choice</strong> — Wear OS chosen, watchOS runner-up, Garmin/Fitbit not this brief.</li>
+      <li><strong>04 · The loop</strong> — Reveal → Triage → Reply → Readout.</li>
+      <li><strong>05 · Screens I</strong> — Locked alert, Triage deck, Conversation.</li>
+      <li><strong>06 · Screens II</strong> — Composer, Voice capture, Readout.</li>
+      <li><strong>07 · Voice + review</strong> — Nothing sends itself: tap-to-toggle, live transcript, 60 s cap, explicit Send + Undo.</li>
+      <li><strong>08 · Accessibility</strong> — 50/58dp targets, gesture alternatives, measured contrast, screen-reader readiness.</li>
+      <li><strong>09 · States &amp; surfaces</strong> — Delivery states, Ripple tile, Halo complication.</li>
+      <li><strong>10 · System, not a lookalike</strong> — M3 Baseline tokens and type scale from the kit.</li>
+      <li><strong>11 · Try it, then test it</strong> — the live simulator, T1–T5 proposed tests.</li>
+      <li><strong>12 · Bottom line</strong> — Glance → decide → reply or listen → done.</li>
+    </ol></details>
+  </div>
+  <figure class="sw-figure"><a href="/assets/case-smartwatch/pages/05-people-jobs-moments.webp" target="_blank" rel="noopener noreferrer"><img src="/assets/case-smartwatch/pages/05-people-jobs-moments.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="Deck page 05 — People, jobs and moments: Maya, Arjun and Sam; phone vs watch ownership; three moments."></a><figcaption><b>Deck p05 — People, jobs &amp;amp; moments.</b> Three illustrative composites, the phone/watch split and the moments Kinvox is designed for.</figcaption></figure>
+</div></section>
+
+<section class="sw-sec" id="faq"><div class="sw-wrap">
+  <p class="sw-kicker">16 · FAQ</p>
+  <h2 class="sw-h2">Frequently asked questions.</h2>
+  <div class="sw-faq"><details open><summary>What is this project?</summary><p>Kinvox — Afterglow is an accessible smartwatch messenger designed for Uxcel Brief 469. It selects Wear OS, designs 13 watch screens following Google’s Material 3 Wear OS kits (M3 Baseline mode), explains the rationale and ships a live in-page simulator as the interactive bonus.</p></details><details><summary>Which platform did you choose, and why?</summary><p>Wear OS by Google. Its official M3 Wear OS Apps and Tiles kits gave a specified system (curved clock, pill rows, edge-hugging primary action, Roboto Flex type scale, published accessibility rules) and its default M3 Baseline colour mode gave a warm palette that is still 100% Google token-based. Apple watchOS was runner-up, rejected for closed SF fonts and rectangular geometry.</p></details><details><summary>Did you use the supplied smartwatch template?</summary><p>Yes. Uxcel’s Figma Community file “30+ Free Smartwatch Mockups &amp; Templates” (the same file the brief calls “80 Free Smartwatch Mockups &amp; Templates”) was duplicated into Nischhal’s drafts. I cloned 11 round and 2 square template frames, captioned them and placed the final screens inside; original pages remain untouched as Template originals · Uxcel.</p></details><details><summary>How is accessibility handled for motor and visual disabilities?</summary><p>50dp pill rows with a 58dp edge primary (48dp minimum), every gesture duplicated by a visible button, tap-to-toggle voice with live transcript, 60-second cap that stops to Review and never auto-sends, no reply timeouts, explicit Send with 5-second Undo, measured token contrast 7.17–18.51:1, an XL + high-contrast 18sp variant with 2.5px outlines, screen-reader labels and a live announcement region.</p></details><details><summary>Is the prototype interactive?</summary><p>Yes — and it is the bonus submission. The simulator inside this page is real HTML/CSS/JS: reveal, triage, open thread, suggestion → draft → Send → Sending/Sent/Delivered, offline queue, one-shot failure with Retry, 5-second Undo, tap-to-toggle voice with transcript and review, readout with speed and progress, live settings for Large text, High contrast and Reduce motion, plus keyboard and crown controls.</p></details><details><summary>Was this tested with disabled users?</summary><p>No. No moderated usability testing with disabled users was run and no physical watch testing was done. T1–T5 are proposed pass criteria for the next round, not findings; automated Playwright checks verify the simulator’s flows and target sizing.</p></details><details><summary>Why does the palette look like Google’s M3 Baseline?</summary><p>Because it is. Colour roles come from the duplicated M3 Wear OS Apps Design Kit’s official default M3 Baseline colour mode rather than an invented brand palette. Kinvox adds only its name and two-ring mark. It is an independent concept, not affiliated with or endorsed by Google or Wear OS.</p></details><details><summary>What is the main limitation?</summary><p>It is a concept: no production backend, no physical watch testing, no disabled-user study, and some survey data is older or based on specific samples. Competitor features change fast; all facts are dated 1 Jan 2027 or labelled older.</p></details></div>
+  <div class="sw-actions">
+    <a class="sw-btn sw-primary" href="#prototype">Try the live prototype</a>
+    <a class="sw-btn" href="https://www.figma.com/design/fCMZFypWJMkuVktu0oR9zX" target="_blank" rel="noopener noreferrer">Open in Figma ↗</a>
+    <a class="sw-btn" href="https://www.figma.com/board/oHNh2oxcx160gU509rXvrS" target="_blank" rel="noopener noreferrer">FigJam board ↗</a>
+    <a class="sw-btn" href="/assets/case-smartwatch/kinvox-afterglow-smartwatch-messenger.pdf" target="_blank" rel="noopener noreferrer">Open the PDF</a>
+    <a class="sw-btn" href="https://app.uxcel.com/showcase/" target="_blank" rel="noopener noreferrer">Open on Uxcel ↗</a>
+  </div>
+</div></section>
+
+<section class="sw-close"><div class="sw-wrap">
+  <h2>Glance → decide → <em>reply or listen</em> → done.</h2>
+  <p>Kinvox treats the watch as a triage-and-reply tool, not a tiny inbox — and makes the accessible path the default path for everyone.</p>
+  <div class="sw-actions" style="justify-content:center">
+    <a class="sw-btn sw-primary" href="#prototype">Try the simulator</a>
+    <a class="sw-btn" href="#brief">Back to the brief</a>
+  </div>
+</div></section>
+<script src="/case-smartwatch.js?v=20270102a" defer></script></main>
+<section class="workspace-connect"><span class="mono">NEXT FILE / YOUR PRODUCT</span><h2>Got a product <span>in mind?</span></h2><a class="chbtn" href="/contact"><svg class="fr" aria-hidden="true" preserveAspectRatio="none"><path class="body"/><path class="flood"/><path class="ringp"/><path class="brk"/></svg><span class="lb">Let’s talk</span><svg class="ar" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M18.5 12L4.99997 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M13 18C13 18 19 13.5811 19 12C19 10.4188 13 6 13 6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg></a></section><footer>
+  <div class="wrap ftx" id="ftx">
+    <div class="ft-c ft-time"><span class="ft-sp"></span>
+      <div class="ft-h"><svg class="hi" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5"/><path d="M12 8V12L14 14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg><span>Local time</span><em>UTC+05:45</em></div>
+      <div class="ft-clk"><span id="clock">--:--:--</span></div>
+      <div class="ft-day" aria-hidden="true"><i id="ftDay"></i><span>00</span><span>06</span><span>12</span><span>18</span><span>24</span></div>
+      <span class="ft-sub">Nepal · <b id="ftAw">Awake</b></span>
+    </div>
+    <div class="ft-c ft-now"><span class="ft-sp"></span>
+      <div class="ft-h"><svg class="hi" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2.00127 8.5L1.99911 13.997C1.99782 17.2979 1.99717 18.9484 3.02235 19.974C4.04754 20.9996 5.69801 20.9996 8.99895 20.9997L15 20.9998C18.2994 20.9999 19.949 21 20.9741 19.9751C21.9992 18.9502 21.9996 17.3005 22.0002 14.0012L22.0013 8.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M8.49857 6.5C8.49857 5.09554 8.49857 4.39331 8.83563 3.88886C8.98154 3.67048 9.16904 3.48298 9.38743 3.33706C9.89187 3 10.5941 3 11.9986 3C13.403 3 14.1053 3 14.6097 3.33706C14.8281 3.48298 15.0156 3.67048 15.1615 3.88886C15.4986 4.39331 15.4986 5.09554 15.4986 6.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M3.99885 6.5L19.998 6.50016C21.1024 6.50023 21.998 7.39582 21.9981 8.5003C21.998 10.7093 20.2068 12.5005 17.9978 12.5006H5.99901C3.79005 12.5004 1.99876 10.7091 1.99866 8.50013C1.99876 7.39568 2.8944 6.50007 3.99885 6.5Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M9.99857 12.5V13.5C9.99857 13.965 9.99857 14.1975 10.0497 14.3882C10.1884 14.9059 10.5927 15.3102 11.1103 15.4489C11.3011 15.5 11.5336 15.5 11.9986 15.5C12.4636 15.5 12.696 15.5 12.8868 15.4489C13.4044 15.3102 13.8088 14.9059 13.9475 14.3882C13.9986 14.1975 13.9986 13.965 13.9986 13.5V12.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg><span>Currently</span><em class="ft-open"><i></i>Open to work</em></div>
+      <p class="ft-role">Freelance Lead Product Designer<br><span>Available for work & collaborations</span></p>
+      <div class="ft-path"><span>Mokshya</span><i></i><span>Idealaya</span><i></i><span class="on">Freelance</span></div>
+    </div>
+    <div class="ft-c ft-links"><span class="ft-sp"></span>
+      <div class="ft-h"><svg class="hi" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8.64298 3.14559L6.93816 3.93362C4.31272 5.14719 3 5.75397 3 6.75C3 7.74603 4.31272 8.35281 6.93817 9.56638L8.64298 10.3544C10.2952 11.1181 11.1214 11.5 12 11.5C12.8786 11.5 13.7048 11.1181 15.357 10.3544L17.0618 9.56638C19.6873 8.35281 21 7.74603 21 6.75C21 5.75397 19.6873 5.14719 17.0618 3.93362L15.357 3.14559C13.7048 2.38186 12.8786 2 12 2C11.1214 2 10.2952 2.38186 8.64298 3.14559Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M20.788 11.0972C20.9293 11.2959 21 11.5031 21 11.7309C21 12.7127 19.6873 13.3109 17.0618 14.5072L15.357 15.284C13.7048 16.0368 12.8786 16.4133 12 16.4133C11.1214 16.4133 10.2952 16.0368 8.64298 15.284L6.93817 14.5072C4.31272 13.3109 3 12.7127 3 11.7309C3 11.5031 3.07067 11.2959 3.212 11.0972" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M20.3767 16.2661C20.7922 16.5971 21 16.927 21 17.3176C21 18.2995 19.6873 18.8976 17.0618 20.0939L15.357 20.8707C13.7048 21.6236 12.8786 22 12 22C11.1214 22 10.2952 21.6236 8.64298 20.8707L6.93817 20.0939C4.31272 18.8976 3 18.2995 3 17.3176C3 16.927 3.20778 16.5971 3.62334 16.2661" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg><span>Elsewhere</span><em>11</em></div>
+      <div class="ft-ls"><a class="ft-ln" href="mailto:hinischalsubba@gmail.com" ><span class="mono">Email</span><span>hinischalsubba@gmail.com</span><span aria-hidden="true">↗</span></a><a class="ft-ln" href="https://www.linkedin.com/in/nischhal/" target="_blank" rel="me noopener"><span class="mono">LinkedIn</span><span>in/nischhal</span><span aria-hidden="true">↗</span></a><a class="ft-ln" href="https://www.behance.net/nischhal" target="_blank" rel="me noopener"><span class="mono">Behance</span><span>@nischhal</span><span aria-hidden="true">↗</span></a><a class="ft-ln" href="https://github.com/Nischhalsubba" target="_blank" rel="me noopener"><span class="mono">GitHub</span><span>Nischhalsubba</span><span aria-hidden="true">↗</span></a><a class="ft-ln" href="https://contra.com/nischhal" target="_blank" rel="me noopener"><span class="mono">Contra</span><span>@nischhal</span><span aria-hidden="true">↗</span></a><a class="ft-ln" href="https://dribbble.com/Nischhal" target="_blank" rel="me noopener"><span class="mono">Dribbble</span><span>@Nischhal</span><span aria-hidden="true">↗</span></a><a class="ft-ln" href="https://app.uxcel.com/ux/nischhal" target="_blank" rel="me noopener"><span class="mono">Uxcel</span><span>@nischhal</span><span aria-hidden="true">↗</span></a><a class="ft-ln" href="https://x.com/Nischhalsubba" target="_blank" rel="me noopener"><span class="mono">X</span><span>@Nischhalsubba</span><span aria-hidden="true">↗</span></a><a class="ft-ln" href="https://himalayas.app/@nischhalrajsubba" target="_blank" rel="me noopener"><span class="mono">Himalayas</span><span>@nischhalrajsubba</span><span aria-hidden="true">↗</span></a><a class="ft-ln" href="https://www.producthunt.com/@nischhalsubba" target="_blank" rel="me noopener"><span class="mono">Product Hunt</span><span>@nischhalsubba</span><span aria-hidden="true">↗</span></a><a class="ft-ln" href="https://anytutor.ai/experts/expert-816" target="_blank" rel="me noopener"><span class="mono">ANYTUTOR</span><span>Book 1:1 mentoring</span><span aria-hidden="true">↗</span></a></div>
+    </div>
+    <a href="#top" class="ft-c ft-up" aria-label="Back to top"><span class="ft-sp"></span>
+      <div class="ft-h"><svg class="hi" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5.5V19" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M18 11C18 11 13.5811 5.00001 12 5C10.4188 4.99999 6 11 6 11" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg><span>Top</span><em><kbd>V</kbd></em></div>
+      <span class="totop"><svg viewBox="0 0 92 92" aria-hidden="true"><circle cx="46" cy="46" r="45" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="1"/><circle id="ring" cx="46" cy="46" r="45" fill="none" stroke="url(#rg)" stroke-width="1.5" stroke-dasharray="282.7" stroke-dashoffset="282.7"/><defs><linearGradient id="rg" x1="0" x2="1"><stop offset="0" stop-color="#0D99FF"/><stop offset="1" stop-color="#FF6E28"/></linearGradient></defs></svg><svg class="hi up" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17.9998 15C17.9998 15 13.5809 9.00001 11.9998 9C10.4187 8.99999 5.99985 15 5.99985 15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg></span>
+      <span class="ft-pc"><b id="ftPc">0</b>% scrolled</span>
+    </a>
+  </div>
+  <div class="wrap ft-rule" aria-hidden="true"><i class="ft-ticks"></i></div>
+  <div class="wrap ft-meta"><span class="mono">nischhalsubba.com.np — 2026 edition</span><span class="mono ft-mid"><svg class="hi" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="15" cy="12" r="3" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5"/><path d="M9 21C10.6569 21 12 19.6569 12 18V15H9C7.34315 15 6 16.3431 6 18C6 19.6569 7.34315 21 9 21Z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5"/><path d="M12 9V15H9C7.34315 15 6 13.6569 6 12C6 10.3431 7.34315 9 9 9H12Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M12 3V9H9C7.34315 9 6 7.65685 6 6C6 4.34315 7.34315 3 9 3H12Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M12 3V9H15C16.6569 9 18 7.65685 18 6C18 4.34315 16.6569 3 15 3H12Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg>Product thinking · built by hand</span><span class="mono">© 2026 Nischhal</span></div>
+  <div class="ft-nm"><canvas class="ft-name" id="ftName" aria-hidden="true"></canvas><div class="ft-sel" id="ftSel" aria-hidden="true"><i></i><i></i><i></i><i></i><span>Nischhal · Wordmark</span><em id="ftSz">0 × 0</em></div></div>
+</footer><nav class="tb" id="pill" aria-label="Primary">
+  <svg class="fr" aria-hidden="true" preserveAspectRatio="none"><path class="body"/><path class="ringp"/><path class="brk"/></svg>
+  <a href="/" class="tb-logo" aria-label="Nischhal, homepage"><svg class="mk" viewBox="0 0 128 128" aria-hidden="true"><circle cx="64" cy="64" r="54" fill="#0B1020" stroke="#0D99FF"/><path d="M40 88V40h10l28 37V40h10v48H78L50 51v37Z" fill="#F4F4F2"/><circle cx="110" cy="38" r="5" fill="#FF6E28"/></svg><svg class="hi cv" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M18 9.00005C18 9.00005 13.5811 15 12 15C10.4188 15 6 9 6 9" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg></a>
+  <span class="tb-sep"></span>
+  <div class="tb-tools" id="tbTools"><a class="tb-t" href="/" data-sec="top" aria-keyshortcuts="Alt+V" aria-label="Home"><svg class="hi" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9.80282 4.62973L15.8364 6.99069C19.3164 8.35243 21.0564 9.03329 20.9987 10.1133C20.941 11.1934 19.1251 11.6886 15.4933 12.6791C14.412 12.974 13.8713 13.1215 13.4964 13.4963C13.1215 13.8712 12.9741 14.4119 12.6791 15.4933C11.6887 19.125 11.1934 20.9409 10.1134 20.9986C9.03335 21.0563 8.35249 19.3163 6.99075 15.8363L4.62979 9.80276C3.20411 6.15934 2.49127 4.33764 3.41448 3.41442C4.3377 2.49121 6.15941 3.20405 9.80282 4.62973Z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5"/></svg><span class="tb-tip">Home<kbd>Alt+V</kbd></span></a><a class="tb-t" href="/about" data-sec="about" aria-keyshortcuts="Alt+A" aria-label="About"><svg class="hi" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M18.4984 19.1511C17.3377 17.4018 15.2947 16.2009 12.9313 16.0569L11.9984 16C11.6652 16.0083 11.3547 16.0194 11.0617 16.0325C8.71722 16.1376 6.66598 17.3796 5.5 19.1511" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M14.9961 10C14.9961 11.6569 13.6529 13 11.9961 13C10.3392 13 8.99609 11.6569 8.99609 10C8.99609 8.34315 10.3392 7 11.9961 7C13.6529 7 14.9961 8.34315 14.9961 10Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg><span class="tb-tip">About<kbd>Alt+A</kbd></span></a><a class="tb-t" href="/#exp" data-sec="exp" aria-keyshortcuts="Alt+E" aria-label="Experience"><svg class="hi" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2.00127 8.5L1.99911 13.997C1.99782 17.2979 1.99717 18.9484 3.02235 19.974C4.04754 20.9996 5.69801 20.9996 8.99895 20.9997L15 20.9998C18.2994 20.9999 19.949 21 20.9741 19.9751C21.9992 18.9502 21.9996 17.3005 22.0002 14.0012L22.0013 8.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M8.49857 6.5C8.49857 5.09554 8.49857 4.39331 8.83563 3.88886C8.98154 3.67048 9.16904 3.48298 9.38743 3.33706C9.89187 3 10.5941 3 11.9986 3C13.403 3 14.1053 3 14.6097 3.33706C14.8281 3.48298 15.0156 3.67048 15.1615 3.88886C15.4986 4.39331 15.4986 5.09554 15.4986 6.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M3.99885 6.5L19.998 6.50016C21.1024 6.50023 21.998 7.39582 21.9981 8.5003C21.998 10.7093 20.2068 12.5005 17.9978 12.5006H5.99901C3.79005 12.5004 1.99876 10.7091 1.99866 8.50013C1.99876 7.39568 2.8944 6.50007 3.99885 6.5Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M9.99857 12.5V13.5C9.99857 13.965 9.99857 14.1975 10.0497 14.3882C10.1884 14.9059 10.5927 15.3102 11.1103 15.4489C11.3011 15.5 11.5336 15.5 11.9986 15.5C12.4636 15.5 12.696 15.5 12.8868 15.4489C13.4044 15.3102 13.8088 14.9059 13.9475 14.3882C13.9986 14.1975 13.9986 13.965 13.9986 13.5V12.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg><span class="tb-tip">Experience<kbd>Alt+E</kbd></span></a><a class="tb-t" href="/projects" data-sec="work" aria-current="page" aria-keyshortcuts="Alt+W" aria-label="Work"><svg class="hi" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="7.5" cy="7.5" r="1.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M2.5 12C2.5 7.52166 2.5 5.28249 3.89124 3.89124C5.28249 2.5 7.52166 2.5 12 2.5C16.4783 2.5 18.7175 2.5 20.1088 3.89124C21.5 5.28249 21.5 7.52166 21.5 12C21.5 16.4783 21.5 18.7175 20.1088 20.1088C18.7175 21.5 16.4783 21.5 12 21.5C7.52166 21.5 5.28249 21.5 3.89124 20.1088C2.5 18.7175 2.5 16.4783 2.5 12Z" stroke="currentColor" stroke-width="1.5"/><path d="M5 21C9.37246 15.775 14.2741 8.88406 21.4975 13.5424" stroke="currentColor" stroke-width="1.5"/></svg><span class="tb-tip">Work<kbd>Alt+W</kbd></span></a><a class="tb-t" href="/services" data-sec="services" aria-keyshortcuts="Alt+S" aria-label="Services"><svg class="hi" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8.64298 3.14559L6.93816 3.93362C4.31272 5.14719 3 5.75397 3 6.75C3 7.74603 4.31272 8.35281 6.93817 9.56638L8.64298 10.3544C10.2952 11.1181 11.1214 11.5 12 11.5C12.8786 11.5 13.7048 11.1181 15.357 10.3544L17.0618 9.56638C19.6873 8.35281 21 7.74603 21 6.75C21 5.75397 19.6873 5.14719 17.0618 3.93362L15.357 3.14559C13.7048 2.38186 12.8786 2 12 2C11.1214 2 10.2952 2.38186 8.64298 3.14559Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M20.788 11.0972C20.9293 11.2959 21 11.5031 21 11.7309C21 12.7127 19.6873 13.3109 17.0618 14.5072L15.357 15.284C13.7048 16.0368 12.8786 16.4133 12 16.4133C11.1214 16.4133 10.2952 16.0368 8.64298 15.284L6.93817 14.5072C4.31272 13.3109 3 12.7127 3 11.7309C3 11.5031 3.07067 11.2959 3.212 11.0972" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M20.3767 16.2661C20.7922 16.5971 21 16.927 21 17.3176C21 18.2995 19.6873 18.8976 17.0618 20.0939L15.357 20.8707C13.7048 21.6236 12.8786 22 12 22C11.1214 22 10.2952 21.6236 8.64298 20.8707L6.93817 20.0939C4.31272 18.8976 3 18.2995 3 17.3176C3 16.927 3.20778 16.5971 3.62334 16.2661" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg><span class="tb-tip">Services<kbd>Alt+S</kbd></span></a><a class="tb-t" href="/blog/" data-sec="process" aria-keyshortcuts="Alt+P" aria-label="Writing"><svg class="hi" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9.5 14.5L2.5 21.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M10.5 14.5C10.5 15.0523 10.0523 15.5 9.5 15.5C8.94772 15.5 8.5 15.0523 8.5 14.5C8.5 13.9477 8.94772 13.5 9.5 13.5C10.0523 13.5 10.5 13.9477 10.5 14.5Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M18.5 12L16.7377 16.0281C15.8875 17.9715 15.4623 18.9432 14.6623 19.5664C13.8622 20.1896 12.816 20.364 10.7236 20.7127L3 22C2.44772 22 2 21.5523 2 21L3.28727 13.2764C3.636 11.184 3.81036 10.1378 4.43358 9.33773C5.0568 8.53765 6.02849 8.11254 7.97187 7.26231L12 5.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M18.3787 11.8787L12.1213 5.62132C11.7235 5.2235 11.5 4.68393 11.5 4.12132C11.5 2.94975 12.4497 2 13.6213 2C14.1839 2 14.7235 2.2235 15.1213 2.62132L21.3787 8.87868C21.7765 9.2765 22 9.81607 22 10.3787C22 11.5503 21.0503 12.5 19.8787 12.5C19.3161 12.5 18.7765 12.2765 18.3787 11.8787Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg><span class="tb-tip">Writing<kbd>Alt+P</kbd></span></a><a class="tb-t tb-blog" href="/blog/" aria-label="Blog"><svg class="hi" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 3.5h14v17H5zM8.5 7.5h7M8.5 11.5h7M8.5 15.5h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="tb-tip">Blog</span></a><a class="tb-t" href="/#testi" data-sec="testi" aria-keyshortcuts="Alt+T" aria-label="Credentials"><svg class="hi" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 13.0012H16M8 8.00122H12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M12 18.0012H15C18.2998 18.0012 19.9497 18.0012 20.9749 16.9761C22 15.951 22 14.3011 22 11.0012V9.50122C22 6.20139 22 4.55147 20.9749 3.52635C19.9497 2.50122 18.2998 2.50122 15 2.50122H9C5.70017 2.50122 4.05025 2.50122 3.02513 3.52635C2 4.55147 2 6.20139 2 9.50122V14.0012C2 14.4656 2 14.6978 2.02201 14.8931C2.20484 16.5158 3.48545 17.7964 5.10812 17.9792C5.30344 18.0012 5.53563 18.0012 6 18.0012V20.0819C6 20.9044 6 21.3157 6.26407 21.457C6.52814 21.5983 6.87033 21.3702 7.5547 20.914L12 18.0012Z" stroke="currentColor" stroke-linecap="square" stroke-linejoin="round" stroke-width="1.5"/></svg><span class="tb-tip">Credentials<kbd>Alt+T</kbd></span></a><a class="tb-t" href="/#pricing" data-sec="pricing" aria-keyshortcuts="Alt+R" aria-label="Project scope"><svg class="hi" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 2H9.01472C10.241 2 10.8541 2 11.4054 2.22836C11.9567 2.45672 12.3903 2.89027 13.2574 3.75736L21.1262 11.6263C21.6841 12.1867 21.9982 12.9449 22 13.7357L22 13.75L22 13.7643C21.9982 14.5551 21.6841 15.3133 21.1262 15.8737L15.8737 21.1262C15.3133 21.6841 14.5551 21.9982 13.7643 22L13.75 22L13.7357 22C12.9449 21.9982 12.1867 21.6841 11.6263 21.1262L3.75736 13.2574C2.89027 12.3903 2.45672 11.9567 2.22836 11.4054C2 10.8541 2 10.241 2 9.01472V8C2 5.17157 2 3.75736 2.87868 2.87868C3.75736 2 5.17157 2 8 2Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M7.5 7.25V7.5M8 7.5C8 7.77614 7.77614 8 7.5 8C7.22386 8 7 7.77614 7 7.5C7 7.22386 7.22386 7 7.5 7C7.77614 7 8 7.22386 8 7.5Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg><span class="tb-tip">Project scope<kbd>Alt+R</kbd></span></a><i class="tb-act" id="tbAct"></i></div>
+  <span class="tb-sep"></span>
+  <span class="tb-file"><span class="tb-dim">Nischhal /</span><span class="tb-now" id="islNow" aria-live="polite"><span><em>04</em>Work</span></span></span>
+  <span class="tb-av" aria-hidden="true"><span style="background:#0D99FF">NR</span><span style="background:#A259FF">C</span></span>
+  <a href="/contact" class="chbtn sm isl-ct"><svg class="fr" aria-hidden="true" preserveAspectRatio="none"><path class="body"/><path class="flood"/><path class="ringp"/><path class="brk"/></svg><span class="lb">Let’s talk</span><svg class="ar" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M18.5 12L4.99997 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M13 18C13 18 19 13.5811 19 12C19 10.4188 13 6 13 6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg></a>
+  <i class="tb-prog" id="tbProg" aria-hidden="true"></i>
+  <button type="button" class="tb-mb" id="tbMb" aria-expanded="false" aria-controls="tbMp"><span class="mono">Menu</span><i aria-hidden="true"><b></b><b></b></i></button>
+  <div class="tb-mp" id="tbMp" role="navigation" aria-label="Mobile navigation"><a href="/" data-sec="top" aria-keyshortcuts="Alt+V"><em>01</em><svg class="hi" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9.80282 4.62973L15.8364 6.99069C19.3164 8.35243 21.0564 9.03329 20.9987 10.1133C20.941 11.1934 19.1251 11.6886 15.4933 12.6791C14.412 12.974 13.8713 13.1215 13.4964 13.4963C13.1215 13.8712 12.9741 14.4119 12.6791 15.4933C11.6887 19.125 11.1934 20.9409 10.1134 20.9986C9.03335 21.0563 8.35249 19.3163 6.99075 15.8363L4.62979 9.80276C3.20411 6.15934 2.49127 4.33764 3.41448 3.41442C4.3377 2.49121 6.15941 3.20405 9.80282 4.62973Z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5"/></svg><b>Home</b><svg class="hi ar" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M18.5 12L4.99997 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M13 18C13 18 19 13.5811 19 12C19 10.4188 13 6 13 6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg></a><a href="/about" data-sec="about" aria-keyshortcuts="Alt+A"><em>02</em><svg class="hi" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M18.4984 19.1511C17.3377 17.4018 15.2947 16.2009 12.9313 16.0569L11.9984 16C11.6652 16.0083 11.3547 16.0194 11.0617 16.0325C8.71722 16.1376 6.66598 17.3796 5.5 19.1511" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M14.9961 10C14.9961 11.6569 13.6529 13 11.9961 13C10.3392 13 8.99609 11.6569 8.99609 10C8.99609 8.34315 10.3392 7 11.9961 7C13.6529 7 14.9961 8.34315 14.9961 10Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg><b>About</b><svg class="hi ar" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M18.5 12L4.99997 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M13 18C13 18 19 13.5811 19 12C19 10.4188 13 6 13 6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg></a><a href="/#exp" data-sec="exp" aria-keyshortcuts="Alt+E"><em>03</em><svg class="hi" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2.00127 8.5L1.99911 13.997C1.99782 17.2979 1.99717 18.9484 3.02235 19.974C4.04754 20.9996 5.69801 20.9996 8.99895 20.9997L15 20.9998C18.2994 20.9999 19.949 21 20.9741 19.9751C21.9992 18.9502 21.9996 17.3005 22.0002 14.0012L22.0013 8.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M8.49857 6.5C8.49857 5.09554 8.49857 4.39331 8.83563 3.88886C8.98154 3.67048 9.16904 3.48298 9.38743 3.33706C9.89187 3 10.5941 3 11.9986 3C13.403 3 14.1053 3 14.6097 3.33706C14.8281 3.48298 15.0156 3.67048 15.1615 3.88886C15.4986 4.39331 15.4986 5.09554 15.4986 6.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M3.99885 6.5L19.998 6.50016C21.1024 6.50023 21.998 7.39582 21.9981 8.5003C21.998 10.7093 20.2068 12.5005 17.9978 12.5006H5.99901C3.79005 12.5004 1.99876 10.7091 1.99866 8.50013C1.99876 7.39568 2.8944 6.50007 3.99885 6.5Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M9.99857 12.5V13.5C9.99857 13.965 9.99857 14.1975 10.0497 14.3882C10.1884 14.9059 10.5927 15.3102 11.1103 15.4489C11.3011 15.5 11.5336 15.5 11.9986 15.5C12.4636 15.5 12.696 15.5 12.8868 15.4489C13.4044 15.3102 13.8088 14.9059 13.9475 14.3882C13.9986 14.1975 13.9986 13.965 13.9986 13.5V12.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg><b>Experience</b><svg class="hi ar" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M18.5 12L4.99997 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M13 18C13 18 19 13.5811 19 12C19 10.4188 13 6 13 6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg></a><a href="/projects" data-sec="work" aria-current="page" aria-keyshortcuts="Alt+W"><em>04</em><svg class="hi" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="7.5" cy="7.5" r="1.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M2.5 12C2.5 7.52166 2.5 5.28249 3.89124 3.89124C5.28249 2.5 7.52166 2.5 12 2.5C16.4783 2.5 18.7175 2.5 20.1088 3.89124C21.5 5.28249 21.5 7.52166 21.5 12C21.5 16.4783 21.5 18.7175 20.1088 20.1088C18.7175 21.5 16.4783 21.5 12 21.5C7.52166 21.5 5.28249 21.5 3.89124 20.1088C2.5 18.7175 2.5 16.4783 2.5 12Z" stroke="currentColor" stroke-width="1.5"/><path d="M5 21C9.37246 15.775 14.2741 8.88406 21.4975 13.5424" stroke="currentColor" stroke-width="1.5"/></svg><b>Work</b><svg class="hi ar" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M18.5 12L4.99997 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M13 18C13 18 19 13.5811 19 12C19 10.4188 13 6 13 6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg></a><a href="/services" data-sec="services" aria-keyshortcuts="Alt+S"><em>05</em><svg class="hi" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8.64298 3.14559L6.93816 3.93362C4.31272 5.14719 3 5.75397 3 6.75C3 7.74603 4.31272 8.35281 6.93817 9.56638L8.64298 10.3544C10.2952 11.1181 11.1214 11.5 12 11.5C12.8786 11.5 13.7048 11.1181 15.357 10.3544L17.0618 9.56638C19.6873 8.35281 21 7.74603 21 6.75C21 5.75397 19.6873 5.14719 17.0618 3.93362L15.357 3.14559C13.7048 2.38186 12.8786 2 12 2C11.1214 2 10.2952 2.38186 8.64298 3.14559Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M20.788 11.0972C20.9293 11.2959 21 11.5031 21 11.7309C21 12.7127 19.6873 13.3109 17.0618 14.5072L15.357 15.284C13.7048 16.0368 12.8786 16.4133 12 16.4133C11.1214 16.4133 10.2952 16.0368 8.64298 15.284L6.93817 14.5072C4.31272 13.3109 3 12.7127 3 11.7309C3 11.5031 3.07067 11.2959 3.212 11.0972" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M20.3767 16.2661C20.7922 16.5971 21 16.927 21 17.3176C21 18.2995 19.6873 18.8976 17.0618 20.0939L15.357 20.8707C13.7048 21.6236 12.8786 22 12 22C11.1214 22 10.2952 21.6236 8.64298 20.8707L6.93817 20.0939C4.31272 18.8976 3 18.2995 3 17.3176C3 16.927 3.20778 16.5971 3.62334 16.2661" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg><b>Services</b><svg class="hi ar" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M18.5 12L4.99997 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M13 18C13 18 19 13.5811 19 12C19 10.4188 13 6 13 6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg></a><a href="/blog/" data-sec="process" aria-keyshortcuts="Alt+P"><em>06</em><svg class="hi" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9.5 14.5L2.5 21.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M10.5 14.5C10.5 15.0523 10.0523 15.5 9.5 15.5C8.94772 15.5 8.5 15.0523 8.5 14.5C8.5 13.9477 8.94772 13.5 9.5 13.5C10.0523 13.5 10.5 13.9477 10.5 14.5Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M18.5 12L16.7377 16.0281C15.8875 17.9715 15.4623 18.9432 14.6623 19.5664C13.8622 20.1896 12.816 20.364 10.7236 20.7127L3 22C2.44772 22 2 21.5523 2 21L3.28727 13.2764C3.636 11.184 3.81036 10.1378 4.43358 9.33773C5.0568 8.53765 6.02849 8.11254 7.97187 7.26231L12 5.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M18.3787 11.8787L12.1213 5.62132C11.7235 5.2235 11.5 4.68393 11.5 4.12132C11.5 2.94975 12.4497 2 13.6213 2C14.1839 2 14.7235 2.2235 15.1213 2.62132L21.3787 8.87868C21.7765 9.2765 22 9.81607 22 10.3787C22 11.5503 21.0503 12.5 19.8787 12.5C19.3161 12.5 18.7765 12.2765 18.3787 11.8787Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg><b>Writing</b><svg class="hi ar" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M18.5 12L4.99997 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M13 18C13 18 19 13.5811 19 12C19 10.4188 13 6 13 6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg></a><a href="/blog/" data-blog-link="true" aria-keyshortcuts="Alt+P"><em>07</em><svg class="hi" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9.5 14.5L2.5 21.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M10.5 14.5C10.5 15.0523 10.0523 15.5 9.5 15.5C8.94772 15.5 8.5 15.0523 8.5 14.5C8.5 13.9477 8.94772 13.5 9.5 13.5C10.0523 13.5 10.5 13.9477 10.5 14.5Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M18.5 12L16.7377 16.0281C15.8875 17.9715 15.4623 18.9432 14.6623 19.5664C13.8622 20.1896 12.816 20.364 10.7236 20.7127L3 22C2.44772 22 2 21.5523 2 21L3.28727 13.2764C3.636 11.184 3.81036 10.1378 4.43358 9.33773C5.0568 8.53765 6.02849 8.11254 7.97187 7.26231L12 5.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M18.3787 11.8787L12.1213 5.62132C11.7235 5.2235 11.5 4.68393 11.5 4.12132C11.5 2.94975 12.4497 2 13.6213 2C14.1839 2 14.7235 2.2235 15.1213 2.62132L21.3787 8.87868C21.7765 9.2765 22 9.81607 22 10.3787C22 11.5503 21.0503 12.5 19.8787 12.5C19.3161 12.5 18.7765 12.2765 18.3787 11.8787Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg><b>Blog</b><svg class="hi ar" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M18.5 12L4.99997 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M13 18C13 18 19 13.5811 19 12C19 10.4188 13 6 13 6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg></a><a href="/#testi" data-sec="testi" aria-keyshortcuts="Alt+T"><em>08</em><svg class="hi" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 13.0012H16M8 8.00122H12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M12 18.0012H15C18.2998 18.0012 19.9497 18.0012 20.9749 16.9761C22 15.951 22 14.3011 22 11.0012V9.50122C22 6.20139 22 4.55147 20.9749 3.52635C19.9497 2.50122 18.2998 2.50122 15 2.50122H9C5.70017 2.50122 4.05025 2.50122 3.02513 3.52635C2 4.55147 2 6.20139 2 9.50122V14.0012C2 14.4656 2 14.6978 2.02201 14.8931C2.20484 16.5158 3.48545 17.7964 5.10812 17.9792C5.30344 18.0012 5.53563 18.0012 6 18.0012V20.0819C6 20.9044 6 21.3157 6.26407 21.457C6.52814 21.5983 6.87033 21.3702 7.5547 20.914L12 18.0012Z" stroke="currentColor" stroke-linecap="square" stroke-linejoin="round" stroke-width="1.5"/></svg><b>Credentials</b><svg class="hi ar" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M18.5 12L4.99997 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M13 18C13 18 19 13.5811 19 12C19 10.4188 13 6 13 6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg></a><a href="/#pricing" data-sec="pricing" aria-keyshortcuts="Alt+R"><em>09</em><svg class="hi" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 2H9.01472C10.241 2 10.8541 2 11.4054 2.22836C11.9567 2.45672 12.3903 2.89027 13.2574 3.75736L21.1262 11.6263C21.6841 12.1867 21.9982 12.9449 22 13.7357L22 13.75L22 13.7643C21.9982 14.5551 21.6841 15.3133 21.1262 15.8737L15.8737 21.1262C15.3133 21.6841 14.5551 21.9982 13.7643 22L13.75 22L13.7357 22C12.9449 21.9982 12.1867 21.6841 11.6263 21.1262L3.75736 13.2574C2.89027 12.3903 2.45672 11.9567 2.22836 11.4054C2 10.8541 2 10.241 2 9.01472V8C2 5.17157 2 3.75736 2.87868 2.87868C3.75736 2 5.17157 2 8 2Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M7.5 7.25V7.5M8 7.5C8 7.77614 7.77614 8 7.5 8C7.22386 8 7 7.77614 7 7.5C7 7.22386 7.22386 7 7.5 7C7.77614 7 8 7.22386 8 7.5Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg><b>Project scope</b><svg class="hi ar" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M18.5 12L4.99997 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M13 18C13 18 19 13.5811 19 12C19 10.4188 13 6 13 6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg></a><a href="/contact" data-sec="contact" aria-keyshortcuts="Alt+C"><em>09</em><svg class="hi" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2 6L8.91302 9.91697C11.4616 11.361 12.5384 11.361 15.087 9.91697L22 6" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5"/><path d="M2.01577 13.4756C2.08114 16.5412 2.11383 18.0739 3.24496 19.2094C4.37608 20.3448 5.95033 20.3843 9.09883 20.4634C11.0393 20.5122 12.9607 20.5122 14.9012 20.4634C18.0497 20.3843 19.6239 20.3448 20.7551 19.2094C21.8862 18.0739 21.9189 16.5412 21.9842 13.4756C22.0053 12.4899 22.0053 11.5101 21.9842 10.5244C21.9189 7.45886 21.8862 5.92609 20.7551 4.79066C19.6239 3.65523 18.0497 3.61568 14.9012 3.53657C12.9607 3.48781 11.0393 3.48781 9.09882 3.53656C5.95033 3.61566 4.37608 3.65521 3.24495 4.79065C2.11382 5.92608 2.08114 7.45885 2.01576 10.5244C1.99474 11.5101 1.99475 12.4899 2.01577 13.4756Z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5"/></svg><b>Contact</b><svg class="hi ar" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M18.5 12L4.99997 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M13 18C13 18 19 13.5811 19 12C19 10.4188 13 6 13 6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg></a><a href="/contact" class="tb-mp-ct" data-sec="contact-cta"><span>Let’s talk</span><svg class="hi" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 6.65032C9 6.65032 15.9383 6.10759 16.9154 7.08463C17.8924 8.06167 17.3496 15 17.3496 15M16.5 7.5L6.5 17.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg></a></div>
+</nav><dialog id="mediaPreview" aria-label="Project image preview"><button type="button" id="closeMedia" aria-label="Close image preview">Close ×</button><img aria-hidden="true" alt=""></dialog></script><script type="module" src="/workspace-inner/inner.js?v=20261227k"></script><nav class="workspace-site-links mono" aria-label="Explore portfolio"><a href="/projects">Work</a><a href="/blog/">Writing</a><a href="/about">About</a><a href="/services">Services</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a></nav><script src="/preview-editorial.js?v=20261227k" defer></script><script src="/preview-demo-seo.js?v=20261227k" defer></script></body></html>

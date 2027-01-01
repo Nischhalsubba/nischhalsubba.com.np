@@ -45,7 +45,7 @@ const pages = [];
   }
 })(path.join(src, 'pages'), '');
 const sitemapPages = pages.filter(p => p !== '404.html');
-if (sitemapPages.length !== 66) throw new Error(`preview-port: expected 66 sitemap pages, found ${sitemapPages.length}`);
+if (sitemapPages.length !== 67) throw new Error(`preview-port: expected 67 sitemap pages, found ${sitemapPages.length}`);
 const headers = fs.readFileSync(path.join(root, 'src/discovery/_headers'), 'utf8');
 const frameSrc = headers.match(/frame-src ([^;]+);/)?.[1] || '';
 
@@ -614,6 +614,8 @@ if (fs.existsSync(routesFile)) {
     ['/project-retrace/', '/project-retrace'],
     ['/project-persona-value-proposition.html', '/project-persona-value-proposition'],
     ['/project-persona-value-proposition/', '/project-persona-value-proposition'],
+    ['/project-smartwatch-messenger.html', '/project-smartwatch-messenger'],
+    ['/project-smartwatch-messenger/', '/project-smartwatch-messenger'],
   ].filter(([from]) => !new RegExp(`^${from.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\s`, 'm').test(studyRedirects))
     .map(([from, to]) => `${from}  ${to}  301\n`).join('');
   if (studyLines) fs.writeFileSync(redirectsFile, studyRedirects + studyLines);
@@ -630,6 +632,8 @@ if (fs.existsSync(routesFile)) {
       sm=sm.replace('</urlset>',`<url><loc>https://nischhalsubba.com.np/project-retrace</loc><lastmod>2027-01-01</lastmod></url></urlset>`);
     if(!sm.includes('<loc>https://nischhalsubba.com.np/project-persona-value-proposition</loc>'))
       sm=sm.replace('</urlset>',`<url><loc>https://nischhalsubba.com.np/project-persona-value-proposition</loc><lastmod>2027-01-01</lastmod></url></urlset>`);
+    if(!sm.includes('<loc>https://nischhalsubba.com.np/project-smartwatch-messenger</loc>'))
+      sm=sm.replace('</urlset>',`<url><loc>https://nischhalsubba.com.np/project-smartwatch-messenger</loc><lastmod>2027-01-02</lastmod></url></urlset>`);
     fs.writeFileSync(smFile,sm);}
 }
 console.log(`[preview-port] Installed ${pages.length} preview pages + ${assets} overlay assets into dist. CSS minified ${cssBefore} -> ${cssAfter} bytes. JS minified ${jsBefore} -> ${jsAfter} bytes. AVIF ${avifUrls.size} images (${avifBytes} bytes), WebP extracted ${webpExtracted}, picture elements ${pictureCount}.`);
