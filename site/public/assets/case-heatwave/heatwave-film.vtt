@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.000
+Heatwave — a typography system for Coachella 2027. The lineup is the poster; width is billing.
+
+2
+00:00:04.000 --> 00:00:08.000
+A festival bill already ranks names. Five billing grades turn that convention into the system.
+
+3
+00:00:08.000 --> 00:00:12.000
+53 Uxcel entries, 107 reviews, 0 awards. None state a numeric contrast ratio.
+
+4
+00:00:12.000 --> 00:00:16.000
+Width 150 for headliners, down to 50 for the undercard. Weight stays 650 to 800.
+
+5
+00:00:16.000 --> 00:00:20.000
+Anybody for display, Atkinson Hyperlegible Next for text, Atkinson Mono for data.
+
+6
+00:00:20.000 --> 00:00:24.000
+One name, five grades: Dua Lipa at 150, Madonna at 125, down to Kelela at 50.
+
+7
+00:00:24.000 --> 00:00:28.000
+Fourteen roles, one 8 px baseline, clamp() formulas that never jump more than 2.44×.
+
+8
+00:00:28.000 --> 00:00:32.000
+The Day theme: three headliners cropped by the page edge, one Thermal button, one text link.
+
+9
+00:00:32.000 --> 00:00:36.000
+The full bill and the pass stubs. GA $779, VIP $1,399, shuttle $150.
+
+10
+00:00:36.000 --> 00:00:40.000
+After Dark: the one full-bleed Cobalt block on the page, with the Night theme alongside.
+
+11
+00:00:40.000 --> 00:00:44.000
+39 of 39 AA pairs pass. Thermal body copy fails at 2.90 to 1; Ink fixes it at 17.25 to 1.
+
+12
+00:00:44.000 --> 00:00:48.600
+Width is billing. Live landing page, Type Lab, Figma library, filled template and deck.

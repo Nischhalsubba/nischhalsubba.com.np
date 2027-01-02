@@ -1,0 +1,9 @@
+/* Heatwave — self-hosted OFL variable fonts + metric-matched fallbacks.
+   Fallback overrides are computed from average character width ratios against Arial
+   (Anybody 983/2000; Atkinson Next 444/1000; Atkinson Mono 632/1000) and verified with webfonts blocked. */
+@font-face{font-family:'Anybody';src:url('./anybody-latin-var.woff2') format('woff2');font-weight:100 900;font-stretch:50% 150%;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Atkinson Hyperlegible Next';src:url('./atkinson-next-latin-var.woff2') format('woff2');font-weight:200 800;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Atkinson Hyperlegible Mono';src:url('./atkinson-mono-latin-var.woff2') format('woff2');font-weight:200 800;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'HW Fallback Anybody';src:local('Arial'),local('Helvetica Neue'),local('Helvetica');size-adjust:94.2%;ascent-override:84.4%;descent-override:25.5%;line-gap-override:0%}
+@font-face{font-family:'HW Fallback Next';src:local('Arial'),local('Helvetica Neue'),local('Helvetica');size-adjust:85.1%;ascent-override:115.6%;descent-override:37.1%;line-gap-override:0%}
+@font-face{font-family:'HW Fallback Mono';src:local('Arial'),local('Helvetica Neue'),local('Helvetica');size-adjust:121.1%;ascent-override:81.3%;descent-override:26.1%;line-gap-override:0%}
