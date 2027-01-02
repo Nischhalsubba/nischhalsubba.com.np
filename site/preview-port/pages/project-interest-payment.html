@@ -30,7 +30,7 @@
   <h1 class="agent-case-title">The Interest Payment</h1>
   <p class="agent-case-deck">A 90-day and 12-month tech debt strategy for a B2B supply-chain platform: redirect 20% of engineering capacity from the workarounds and bugs already being paid for, fix the three areas behind 80% of reported bugs, and protect the feature capacity the quarter depends on.</p>
   <dl class="agent-case-facts">
-    <div><dt>Role</dt><dd>Product strategy &amp; design</dd></div>
+    <div><dt>Role</dt><dd>Product strategy &amp; design</dd></div><div><dt>Designer</dt><dd>Nischhal Raj Subba</dd></div>
     <div><dt>Year</dt><dd>2027</dd></div>
     <div><dt>Format</dt><dd>16 pages · 48.6s film · 12 wk</dd></div>
     <div><dt>Brief</dt><dd>Uxcel Brief 951 — Develop a Tech Debt Improvement Strategy</dd></div>
@@ -102,16 +102,16 @@
   <p>The brief gives six anchors: velocity, development time, bug mix, architecture hotspots, NPS and ARR exposure. They point in a direction; they do not prove root causes. I separated what each number can support from what it cannot, labelled every value, and built a two-week validation plan before any target becomes a commitment.</p>
 
   <h3>The brief’s six anchors</h3>
-  <p>The table on the right of page 03 sorts the six anchors by what they can and cannot tell us. Velocity and dev-time numbers show the direction and the tax; the bug mix gives the three areas; NPS and ARR are risk signals, not proof of cause. The brief describes six datasets but attaches no raw files, so monthly paths are reconstructions drawn to match the stated endpoints and the architecture map is illustrative.</p>
+  <p>The table on the right of page 03 sorts the six anchors by what they can and cannot tell us. Velocity and dev-time numbers show the direction and the tax; the bug mix gives the three areas; NPS and ARR are risk signals, not proof of cause. The brief describes six datasets without raw files, so the monthly paths are reconstructions drawn to match the stated endpoints, and the architecture map is a working hypothesis.</p>
   <ul class="ip-legend" aria-label="How to read every number">
     <li><strong>Brief anchor</strong> — stated on the brief page.</li>
     <li><strong>Derived</strong> — calculated from the anchors; the formula is shown.</li>
-    <li><strong>Illustrative</strong> — a planning assumption to replace in weeks 1–2.</li>
+    <li>Assumption — replace with a measured baseline in weeks 1–2.</li>
     <li><strong>Hypothesis</strong> — a proposed root cause or estimate, not yet evidence.</li>
   </ul>
   <figure class="ip-figure">
     <a class="ip-figure-link" href="/assets/case-interest-payment/pages/03-context.webp" target="_blank" rel="noopener noreferrer"><img src="/assets/case-interest-payment/pages/03-context.webp" width="1600" height="1131" loading="lazy" decoding="async" alt="Page 03, context and scope: a principal-versus-interest definition and in-scope/out-of-scope lists on the left, and a table on the right sorting six brief anchors — velocity, bug reports, architecture, development time, NPS and revenue impact — by what each tells us and what it cannot."></a>
-    <figcaption>Page 03 — Context and scope. What to notice: the right-hand table refuses to let any single anchor carry more weight than it can bear. Every number on the page is tagged brief anchor, derived or illustrative.</figcaption>
+    <figcaption>Page 03 — Context and scope. What to notice: the right-hand table refuses to let any single anchor carry more weight than it can bear. Every number on the page is tagged as a brief anchor, derived, or a planning assumption.</figcaption>
   </figure>
 
   <h3>The 15-point tax</h3>
@@ -129,10 +129,10 @@
   </figure>
 
   <h3>Where the debt lives</h3>
-  <p>The architecture map on page 06 points to the same three layers as the bug mix: H1 integration hub and connectors (35% of bugs), H2 primary DB and reporting (25%), and H3 the shared UI kit (20%). Component names and connections are an illustrative reconstruction — the brief only says engineering highlighted its highest-debt components. These are hypotheses to test in weeks 1–2 with change frequency, incident tags and trace sampling.</p>
+  <p>The architecture map on page 06 points to the same three layers as the bug mix: H1 integration hub and connectors (35% of bugs), H2 primary DB and reporting (25%), and H3 the shared UI kit (20%). Component names and connections are my working model — the brief only says engineering highlighted its highest-debt components. These are hypotheses to test in weeks 1–2 with change frequency, incident tags and trace sampling.</p>
   <figure class="ip-figure">
     <a class="ip-figure-link" href="/assets/case-interest-payment/pages/06-hotspots.webp" target="_blank" rel="noopener noreferrer"><img src="/assets/case-interest-payment/pages/06-hotspots.webp" width="1600" height="1131" loading="lazy" decoding="async" alt="Page 06, where the debt lives: an illustrative architecture map from web app and partner portal through API gateway, core services, event bus, ERP, WMS, TMS and EDI/VAN connectors, with three hotspots highlighted — H1 integration hub and connectors, H2 primary database and reporting, and H3 shared UI kit."></a>
-    <figcaption>Page 06 — Where the debt lives. What to notice: the three highlighted boxes map one-to-one onto the bug mix and the three playbooks — H1 sync (35%), H2 performance (25%) and H3 UI (20%). Topology is illustrative; the existence of engineering-identified hotspots is from the brief.</figcaption>
+    <figcaption>Page 06 — Where the debt lives. What to notice: the three highlighted boxes map one-to-one onto the bug mix and the three playbooks — H1 sync (35%), H2 performance (25%) and H3 UI (20%). Topology is a working model; the existence of engineering-identified hotspots is from the brief.</figcaption>
   </figure>
 </section>
 
@@ -165,7 +165,7 @@
   </figure>
 
   <h3>Playbook 02 — Performance and scalability</h3>
-  <p>Page 09 targets p95 latency on the top five flows −30% by day 90, performance’s share of bugs from 25% to ≤15% by month 6, support tickets per 100 accounts −20% by day 90, and NPS stabilised by month 6. The phases: measure the tail in weeks 0–2 by baselining p50/p95/p99 by workflow and tenant; repair query plans and indexes in weeks 3–8, move reports and exports to a read replica and async queue, add pagination and cache read-heavy lookups; prevent in weeks 9–90 by load-testing at 3× peak, adding p95 budgets in CI and isolating noisy neighbours. The latency budget bar at the top right is an illustrative design budget; the real baseline is measured in week 1.</p>
+  <p>Page 09 targets p95 latency on the top five flows −30% by day 90, performance’s share of bugs from 25% to ≤15% by month 6, support tickets per 100 accounts −20% by day 90, and NPS stabilised by month 6. The phases: measure the tail in weeks 0–2 by baselining p50/p95/p99 by workflow and tenant; repair query plans and indexes in weeks 3–8, move reports and exports to a read replica and async queue, add pagination and cache read-heavy lookups; prevent in weeks 9–90 by load-testing at 3× peak, adding p95 budgets in CI and isolating noisy neighbours. The latency budget bar at the top right is a design budget; the real baseline is measured in week 1.</p>
   <figure class="ip-figure">
     <a class="ip-figure-link" href="/assets/case-interest-payment/pages/09-playbook-performance.webp" target="_blank" rel="noopener noreferrer"><img src="/assets/case-interest-payment/pages/09-playbook-performance.webp" width="1600" height="1131" loading="lazy" decoding="async" alt="Page 09, playbook 02 for performance: root-cause hypotheses, actions across measure the tail (week 0–2), repair (week 3–8) and prevent (week 9–90), an illustrative latency budget bar (query 250, serial 350, render 250, network 250, headroom 550), and a 90-day scorecard with p95 latency −30%, performance bug share ≤15%, support tickets −20% and NPS stabilised."></a>
     <figcaption>Page 09 — Playbook 02, performance. What to notice: the p95 tail is the target, not the average. The scorecard’s leading metric (p95 latency on the top five flows) is what moves first; NPS is lagging and only stabilises by month 6.</figcaption>
@@ -234,14 +234,14 @@
   <h2>What I reviewed — and how it shaped the strategy</h2>
   <p><strong>Uxcel and the brief.</strong> Uxcel’s brief and rubric (Data Analysis, Prioritization, Balance, Stakeholder Management); the recommended lesson Decision-Making and Trade-Offs (20% capacity, impact/effort, weighted scoring, RICE, power/interest, decision logs, 3–6 month reviews); Prioritization, Sequencing &amp; Flow and Roadmap Planning &amp; Prioritization (RICE vs MoSCoW vs Kano, Now/Next/Later, Shape Up appetite, fixed date with variable scope, definition of done); and Uxcel’s technical-debt article and glossary (“interest”; “parts that change every week come first”). I also reviewed the two existing submissions on this brief and mentor feedback on adjacent PM briefs: baseline and target metrics, instrumentation, owners, cadence, risk and visualising the strategy were recurring asks.</p>
   <p><strong>Domain evidence.</strong> McKinsey (tech debt at 20–40% of tech-estate value and 10–20% of new-product budget, 50 CIOs); Stripe’s Developer Coefficient (13.5 hours a week on technical debt plus 3.8 on bad code in a 41.1-hour week); Accenture (about 15% of IT budget and diminishing returns); Gartner (69% have debt plans, 23% have programmes); DORA’s five delivery metrics; Fowler’s debt quadrant; Reforge’s six debt types; Codurance on measurement. AP and Reuters on the November 2024 Blue Yonder ransomware disruption are used as supply-chain reliability context, not as proof of a specific debt item. Fisher &amp; Ury’s <em>Getting to Yes</em>, Klein’s pre-mortem and Minto’s Pyramid Principle informed the stakeholder and decision approach. The design system uses IBM Carbon’s 2x Grid, type tokens and data-visualisation palette, with Source Serif 4 and IBM Plex Sans/Mono, and FT Visual Vocabulary / Storytelling with Data chart rules.</p>
-  <p>These are directional benchmarks, not claims about this fictional company. No external statistic is used as if it were the company’s data.</p>
+  <p></p>
   <p><strong>What I’d like feedback on.</strong> Whether the three-area order is defensible, and whether the day-45 gates are strong enough to stop a failing programme early.</p>
 </section>
 
 <section class="agent-section editorial-section" id="limits">
   <p class="ip-kicker">11 · Assumptions and limits</p>
   <h2>What is measured, what is modelled, what is unknown</h2>
-  <p>The brief describes six datasets but does not attach raw files; monthly velocity, workaround and NPS paths are reconstructions drawn to match stated endpoints. Architecture names and topology are illustrative; only the existence of engineering-identified hotspots is given. Working assumptions: 40 FTE, $150k loaded cost, $100M ARR, NPS baseline +34 (illustrative). Targets are planning values to replace after weeks 1–2. I have not claimed NPS causality, a probability of churn or a guaranteed recovery. Page 16 carries the method, labels, formulas and assumptions register. The PDF is not claimed to be a fully tagged accessible PDF.</p>
+  <p>The brief describes six datasets without raw files, so the monthly velocity, workaround and NPS paths are reconstructions drawn to match the stated endpoints, and the architecture names and topology are a working model. Working assumptions: 40 FTE, $150k loaded cost, $100M ARR, NPS baseline +34. Targets are planning values to replace after weeks 1–2. Page 16 carries the method, formulas and assumptions. </p>
   <figure class="ip-figure">
     <a class="ip-figure-link" href="/assets/case-interest-payment/pages/16-method.webp" target="_blank" rel="noopener noreferrer"><img src="/assets/case-interest-payment/pages/16-method.webp" width="1600" height="1131" loading="lazy" decoding="async" alt="Page 16, method and sources: a key for reading every number (brief anchor, derived, illustrative, hypothesis), data provenance, an assumptions register, sources and further reading, a formula strip for capacity loss −21.4%, interest bill $2.7M a year, break-even 3.3% and weighted score 4.50, and a what-I-would-validate-first list."></a>
     <figcaption>Page 16 — Method and sources. What to notice: every label used in the deck is defined, the four calculations are shown, and the assumptions register says what happens to the argument if each assumption is wrong.</figcaption>
@@ -299,11 +299,15 @@
     <a class="chbtn" href="https://www.figma.com/design/RSx3jVH7I682oa9mfbxH2n" target="_blank" rel="noopener noreferrer"><span class="lb">Open the deck in Figma ↗</span></a>
     <a class="chbtn" href="https://www.figma.com/board/amKOw4nWfC1dO95s6Q7I4i" target="_blank" rel="noopener noreferrer"><span class="lb">Open the FigJam metrics board ↗</span></a>
     <a class="chbtn" href="/assets/case-interest-payment/the-interest-payment.pdf" target="_blank" rel="noopener noreferrer"><span class="lb">Open the 16-page PDF</span></a>
-    <a class="chbtn" href="https://github.com/Nischhalsubba/uxcel-the-interest-payment" target="_blank" rel="noopener noreferrer"><span class="lb">View the source repository ↗</span></a>
+    <a class="chbtn" href="https://github.com/Nischhalsubba/uxcel-the-interest-payment" target="_blank" rel="noopener noreferrer"><span class="lb"></span></a>
     <a class="chbtn" href="https://app.uxcel.com/showcase/the-interest-payment-a-tech-debt-improvement-strategy-192" target="_blank" rel="noopener noreferrer"><span class="lb">View on Uxcel ↗</span></a>
   </p>
 </section>
-</main><section class="workspace-connect"><span class="mono">NEXT FILE / YOUR PRODUCT</span><h2>Got a product <span>in mind?</span></h2><a class="chbtn" href="/contact"><svg class="fr" aria-hidden="true" preserveAspectRatio="none"><path class="body"/><path class="flood"/><path class="ringp"/><path class="brk"/></svg><span class="lb">Let’s talk</span><svg class="ar" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M18.5 12L4.99997 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M13 18C13 18 19 13.5811 19 12C19 10.4188 13 6 13 6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg></a></section><footer>
+<section id="about-designer" style="max-width:760px;margin:56px 0 12px;padding-top:30px;border-top:1px solid rgba(255,255,255,.14);color:inherit">
+  <p style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;opacity:.6;margin:0 0 10px">About the designer</p>
+  <h2 style="font-size:26px;line-height:1.22;letter-spacing:-.02em;margin:0 0 10px;color:inherit">Designed and written by Nischhal Raj Subba.</h2>
+  <p style="font-size:15.5px;line-height:1.65;opacity:.82;margin:0 0 16px">I’m a product designer based in Biratnagar, Nepal. I work across product strategy, UI/UX, design systems and front-end prototyping. This project is my own end-to-end work: the research, the design direction, the screens, the prototype and the writing. If you’d like to talk through it, or about a role or project, <a href="/contact" style="color:inherit;text-decoration:underline">get in touch</a> or see <a href="/projects" style="color:inherit;text-decoration:underline">more of my work</a>.</p>
+</section></main><section class="workspace-connect"><span class="mono">NEXT FILE / YOUR PRODUCT</span><h2>Got a product <span>in mind?</span></h2><a class="chbtn" href="/contact"><svg class="fr" aria-hidden="true" preserveAspectRatio="none"><path class="body"/><path class="flood"/><path class="ringp"/><path class="brk"/></svg><span class="lb">Let’s talk</span><svg class="ar" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M18.5 12L4.99997 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M13 18C13 18 19 13.5811 19 12C19 10.4188 13 6 13 6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg></a></section><footer>
   <div class="wrap ftx" id="ftx">
     <div class="ft-c ft-time"><span class="ft-sp"></span>
       <div class="ft-h"><svg class="hi" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5"/><path d="M12 8V12L14 14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg><span>Local time</span><em>UTC+05:45</em></div>
