@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.000
+Ampline — a scannable mobile analytics dashboard for solar field operations. Field instrument, iOS mobile, 2027.
+
+00:00:04.000 --> 00:00:08.000
+Maya, a field operations lead, has twenty seconds between site visits: is today on track, and what needs me now?
+
+00:00:08.000 --> 00:00:12.000
+Today gives four numbers, a fleet strip and one sentence: generation is 12% below target. Juniper Ridge is offline.
+
+00:00:12.000 --> 00:00:16.000
+Trend opens on 46 kW at 13:00. Solid actual, dashed expected. A summary, a table, and steppers — drag is optional.
+
+00:00:16.000 --> 00:00:20.000
+Alerts use Changed, Likely, Next. One primary action per card, an SLA countdown and a ceiling of three open items.
+
+00:00:20.000 --> 00:00:24.000
+Sites are ranked by output gap: 8 on track, 3 below target, 1 offline across 12 sites and 103 kilowatts peak.
+
+00:00:24.000 --> 00:00:28.000
+Site detail shows today against target, a 64% battery ring, health rows, service history and a ticket action.
+
+00:00:28.000 --> 00:00:32.000
+Five states are designed, not improvised: offline with cached data, loading, empty, error with retry, and partial access.
+
+00:00:32.000 --> 00:00:36.000
+135 of 135 applicable colour pairs pass WCAG 2.2 AA across three themes. 18 of 18 targets are at least 44 points.
+
+00:00:36.000 --> 00:00:40.000
+Bricolage Grotesque, Public Sans and DM Mono. Deep pine ink, one signal lime for action, teal for data.
+
+00:00:40.000 --> 00:00:44.000
+Every figure regenerates from the metric scripts: expected 422.3 kilowatt hours, actual 371.8, 88% attainment.
+
+00:00:44.000 --> 00:00:48.600
+Ampline — a scannable field instrument, with a live prototype, a 12-page deck, Figma, FigJam and an extended case study.

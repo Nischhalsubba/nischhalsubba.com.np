@@ -45,7 +45,7 @@ const pages = [];
   }
 })(path.join(src, 'pages'), '');
 const sitemapPages = pages.filter(p => p !== '404.html');
-if (sitemapPages.length !== 68) throw new Error(`preview-port: expected 68 sitemap pages, found ${sitemapPages.length}`);
+if (sitemapPages.length !== 69) throw new Error(`preview-port: expected 69 sitemap pages, found ${sitemapPages.length}`);
 const headers = fs.readFileSync(path.join(root, 'src/discovery/_headers'), 'utf8');
 const frameSrc = headers.match(/frame-src ([^;]+);/)?.[1] || '';
 
@@ -618,6 +618,8 @@ if (fs.existsSync(routesFile)) {
     ['/project-smartwatch-messenger/', '/project-smartwatch-messenger'],
     ['/project-hearth-color-system.html', '/project-hearth-color-system'],
     ['/project-hearth-color-system/', '/project-hearth-color-system'],
+    ['/project-ampline-mobile-analytics.html', '/project-ampline-mobile-analytics'],
+    ['/project-ampline-mobile-analytics/', '/project-ampline-mobile-analytics'],
   ].filter(([from]) => !new RegExp(`^${from.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\s`, 'm').test(studyRedirects))
     .map(([from, to]) => `${from}  ${to}  301\n`).join('');
   if (studyLines) fs.writeFileSync(redirectsFile, studyRedirects + studyLines);
@@ -638,6 +640,8 @@ if (fs.existsSync(routesFile)) {
       sm=sm.replace('</urlset>',`<url><loc>https://nischhalsubba.com.np/project-smartwatch-messenger</loc><lastmod>2027-01-02</lastmod></url></urlset>`);
     if(!sm.includes('<loc>https://nischhalsubba.com.np/project-hearth-color-system</loc>'))
       sm=sm.replace('</urlset>',`<url><loc>https://nischhalsubba.com.np/project-hearth-color-system</loc><lastmod>2027-01-02</lastmod></url></urlset>`);
+    if(!sm.includes('<loc>https://nischhalsubba.com.np/project-ampline-mobile-analytics</loc>'))
+      sm=sm.replace('</urlset>',`<url><loc>https://nischhalsubba.com.np/project-ampline-mobile-analytics</loc><lastmod>2027-01-02</lastmod></url></urlset>`);
     fs.writeFileSync(smFile,sm);}
 }
 console.log(`[preview-port] Installed ${pages.length} preview pages + ${assets} overlay assets into dist. CSS minified ${cssBefore} -> ${cssAfter} bytes. JS minified ${jsBefore} -> ${jsAfter} bytes. AVIF ${avifUrls.size} images (${avifBytes} bytes), WebP extracted ${webpExtracted}, picture elements ${pictureCount}.`);
